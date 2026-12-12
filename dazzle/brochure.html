@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brochures : Dazzle | SISPet — PT. SISTAR Indonesia</title>
+  <!-- SP_SHELL_START --><link rel="stylesheet" href="./assets/sispet_shell.css?v=2.0"><script src="./assets/translations_id.js?v=2.0" defer></script><script src="./assets/dazzle_petfood_data.js?v=2.0" defer></script><script src="./assets/sispet_shell.js?v=2.0" defer></script><!-- SP_SHELL_END -->
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body.sp-standalone-page { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #F4F6F9; color: #0B1F3A; line-height: 1.6; }
+    .dzb-toolbar {
+      position: sticky; top: var(--sp-bar-h, 44px); z-index: 9990;
+      background: rgba(255,255,255,0.97); backdrop-filter: blur(8px);
+      border-bottom: 1px solid #CBD5E1; padding: 10px 3.5vw;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .dzb-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; font-size: 13px; font-weight: 600; }
+    .dzb-nav a { color: #334155; text-decoration: none; }
+    .dzb-nav a:hover { color: #0D9488; }
+    .dzb-back { color: #0B1F3A !important; font-weight: 700; padding-right: 10px; border-right: 1px solid #CBD5E1; }
+    .dzb-print-btn {
+      background: #0F766E; color: #FFFFFF; border: 1px solid #0D9488; border-radius: 6px;
+      padding: 8px 16px; font-size: 13.5px; font-weight: 700; cursor: pointer;
+    }
+    .dzb-print-btn:hover { background: #0B1F3A; border-color: #0B1F3A; }
+
+    .dzb-sheet { max-width: 1180px; margin: 26px auto 52px; padding: 0 20px; }
+    .dzb-cover {
+      background: linear-gradient(135deg, #0B172A 0%, #0F293A 60%, #0F3D3E 100%);
+      color: #FFFFFF; border-radius: 14px; padding: 38px 42px; margin-bottom: 24px;
+      border: 1px solid #1E3A5F; box-shadow: 0 14px 34px rgba(11,23,42,0.14);
+    }
+    .dzb-kicker {
+      display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.09em;
+      color: #FACC15; background: rgba(250,204,21,0.14); border: 1px solid rgba(250,204,21,0.35);
+      padding: 4px 12px; border-radius: 4px; margin-bottom: 12px;
+    }
+    .dzb-cover h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(25px, 3.3vw, 36px); font-weight: 700; margin-bottom: 10px; line-height: 1.2; }
+    .dzb-cover p { font-size: 15px; color: #CBD5E1; max-width: 880px; line-height: 1.68; }
+
+    .dzb-sec { background: #FFFFFF; border: 1px solid #DCE2EA; border-radius: 12px; padding: 30px 32px; margin-bottom: 24px; }
+    .dzb-sec-tag { font-size: 11.5px; font-weight: 700; color: #0F766E; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 5px; }
+    .dzb-sec-title { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #0B1F3A; margin-bottom: 16px; }
+
+    .dzb-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .dzb-fbtn {
+      padding: 7px 14px; border-radius: 999px; border: 1px solid #CBD5E1; background: #FFFFFF;
+      color: #334155; font-size: 12.8px; font-weight: 700; cursor: pointer;
+    }
+    .dzb-fbtn.active { background: #0B1F3A; color: #FFFFFF; border-color: #0B1F3A; }
+
+    .dzb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+    .dzb-card {
+      background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 10px; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .dzb-imgbox {
+      height: 170px; background: #F8FAFC; border-bottom: 1px solid #E2E8F0;
+      display: flex; align-items: center; justify-content: center; padding: 12px; cursor: zoom-in;
+    }
+    .dzb-imgbox img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .dzb-body { padding: 16px 18px; }
+    .dzb-kind { font-size: 10.8px; font-weight: 700; color: #0F766E; text-transform: uppercase; letter-spacing: 0.06em; }
+    .dzb-name { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; color: #0B1F3A; margin: 3px 0 6px; line-height: 1.3; word-break: break-word; }
+    .dzb-file { font-family: monospace; font-size: 11px; color: #64748B; margin-bottom: 8px; }
+    .dzb-desc { font-size: 12.6px; color: #334155; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+    .dzb-foot {
+      background: #F8FAFC; border-top: 1px solid #E2E8F0; padding: 10px 18px;
+      display: flex; align-items: center; justify-content: space-between; font-size: 12.2px; font-weight: 700;
+    }
+    .dzb-foot a { color: #0F766E; text-decoration: none; }
+    .dzb-foot a:hover { text-decoration: underline; }
+
+    .dzb-modal { position: fixed; inset: 0; background: rgba(2,6,23,0.82); z-index: 2147483500; display: none; align-items: center; justify-content: center; padding: 24px; }
+    .dzb-modal.open { display: flex; }
+    .dzb-modal-box { background: #FFFFFF; border-radius: 14px; max-width: 540px; width: 100%; padding: 24px; text-align: center; position: relative; }
+    .dzb-modal-close { position: absolute; top: 10px; right: 16px; font-size: 24px; border: none; background: none; cursor: pointer; color: #475569; }
+    .dzb-modal-box img { max-width: 100%; max-height: 360px; object-fit: contain; margin-bottom: 12px; }
+
+    @media print {
+      @page { size: A4 portrait; margin: 10mm; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      body.sp-standalone-page { background: #FFFFFF !important; padding-top: 0 !important; font-size: 10.5px; }
+      .dzb-toolbar, .dzb-filters, .dzb-modal, #sp-topbar, #sp-footer { display: none !important; }
+      .dzb-sheet { max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      .dzb-cover, .dzb-sec, .dzb-card { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; }
+      .dzb-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
+    }
+  </style>
+</head>
+<body class="sp-standalone-page">
+  <div class="dzb-toolbar notranslate">
+    <nav class="dzb-nav">
+      <a href="./index.html" class="dzb-back" id="dzb-back"></a>
+      <a href="#dzb-overview" id="dzb-nav1"></a>
+      <a href="#dzb-items" id="dzb-nav2"></a>
+      <a href="./contact-us.html" id="dzb-nav3"></a>
+    </nav>
+    <button type="button" class="dzb-print-btn" onclick="window.print()" id="dzb-print"></button>
+  </div>
+
+  <main class="dzb-sheet notranslate" id="dzbApp"></main>
+
+  <div class="dzb-modal notranslate" id="dzbModal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="dzb-modal-box">
+      <button type="button" class="dzb-modal-close" onclick="document.getElementById('dzbModal').classList.remove('open')">&times;</button>
+      <img id="dzbModalImg" src="" alt="">
+      <h3 id="dzbModalTitle" style="font-size:17px;color:#0B1F3A;margin-bottom:4px;"></h3>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var curFilter = "all";
+      var TXT = {
+        en: {
+          back: "\u2190 Back to Dazzle Petfood",
+          nav1: "01. Overview",
+          nav2: "02. Product & Page Compendium",
+          nav3: "03. Contact & B2B",
+          print: "Save / Print A4 PDF",
+          kicker: "SISPET \u00D7 DAZZLE PETFOOD \u2022 OFFICIAL PRODUCT COMPENDIUM",
+          title: "Dazzle Petfood Product & Nutrition Brochure",
+          sub: "Companion animal nutrition and pet care range supplied in partnership with PT. SISTAR Indonesia (sispet.sistarcompany.com \u2022 sispet@sistarcompany.com).",
+          ovTag: "SECTION 01 // BRAND & SUPPLY OVERVIEW",
+          ovTitle: "Dazzle Petfood \u00D7 SISPet (PT. SISTAR Indonesia)",
+          ovBody: "This brochure compiles the Dazzle Petfood pages, product lines, categories, and storage media captured from the Dazzle Petfood web archive for partner review and A4 PDF printing.",
+          catTag: "SECTION 02 // EXTRACTED DAZZLE PETFOOD COMPENDIUM",
+          catTitle: "Dazzle Petfood Pages, Categories & Product Specifications",
+          fAll: "All Items", fProd: "Products", fCat: "Categories", fCore: "Core & Ingredients",
+          openPage: "Open Page \u2192", zoomImg: "Enlarge Image"
+        },
+        id: {
+          back: "\u2190 Kembali ke Dazzle Petfood",
+          nav1: "01. Ringkasan",
+          nav2: "02. Kompendium Produk & Halaman",
+          nav3: "03. Kontak & B2B",
+          print: "Simpan / Cetak PDF A4",
+          kicker: "SISPET \u00D7 DAZZLE PETFOOD \u2022 KOMPENDIUM PRODUK RESMI",
+          title: "Brosur Produk & Nutrisi Resmi Dazzle Petfood",
+          sub: "Rangkaian nutrisi dan perawatan hewan kesayangan bersama PT. SISTAR Indonesia (sispet.sistarcompany.com \u2022 sispet@sistarcompany.com).",
+          ovTag: "BAGIAN 01 // RINGKASAN MEREK & DISTRIBUSI",
+          ovTitle: "Dazzle Petfood \u00D7 SISPet (PT. SISTAR Indonesia)",
+          ovBody: "Brosur ini merangkum halaman, lini produk, kategori, dan aset gambar Dazzle Petfood untuk kebutuhan evaluasi mitra serta pencetakan PDF A4.",
+          catTag: "BAGIAN 02 // KOMPENDIUM DAZZLE PETFOOD",
+          catTitle: "Halaman, Kategori & Spesifikasi Produk Dazzle Petfood",
+          fAll: "Semua Item", fProd: "Produk", fCat: "Kategori", fCore: "Profil & Komposisi",
+          openPage: "Buka Halaman \u2192", zoomImg: "Perbesar Gambar"
+        }
+      };
+
+      function getLang() {
+        try { return localStorage.getItem("sp_lang") === "id" ? "id" : "en"; } catch(e) { return "en"; }
+      }
+      window.dzbZoom = function(src, title) {
+        document.getElementById("dzbModalImg").src = src;
+        document.getElementById("dzbModalTitle").textContent = title;
+        document.getElementById("dzbModal").classList.add("open");
+      };
+      window.dzbSetFilter = function(f) {
+        curFilter = f;
+        renderBrochure(getLang());
+      };
+
+      function renderBrochure(lang) {
+        var L = TXT[lang] || TXT.en;
+        var list = window.SP_DAZZLE_PAGES || [];
+        document.getElementById("dzb-back").textContent = L.back;
+        document.getElementById("dzb-nav1").textContent = L.nav1;
+        document.getElementById("dzb-nav2").textContent = L.nav2;
+        document.getElementById("dzb-nav3").textContent = L.nav3;
+        document.getElementById("dzb-print").textContent = L.print;
+
+        var filtered = curFilter === "all" ? list : list.filter(function(p) { return p.kind === curFilter; });
+        var cards = filtered.map(function(p) {
+          var safeTitle = (p.title || p.file).replace(/'/g, "\\'");
+          var imgBlock = p.image
+            ? '<div class="dzb-imgbox" onclick="dzbZoom(\\'' + p.image + '\\',\\'' + safeTitle + '\\')"><img src="' + p.image + '" alt="' + safeTitle + '"></div>'
+            : '';
+          var zoomBtn = p.image
+            ? '<a href="javascript:void(0)" onclick="dzbZoom(\\'' + p.image + '\\',\\'' + safeTitle + '\\')">' + L.zoomImg + '</a>'
+            : '<span></span>';
+          return '<article class="dzb-card">' +
+            '<div>' + imgBlock +
+              '<div class="dzb-body">' +
+                '<div class="dzb-kind">' + p.kind + '</div>' +
+                '<h3 class="dzb-name">' + (p.title || p.file) + '</h3>' +
+                '<div class="dzb-file">' + p.file + '</div>' +
+                '<p class="dzb-desc">' + (p.excerpt || "") + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="dzb-foot">' + zoomBtn + '<a href="./' + p.file + '">' + L.openPage + '</a></div>' +
+          '</article>';
+        }).join("");
+
+        document.getElementById("dzbApp").innerHTML =
+          '<header class="dzb-cover"><span class="dzb-kicker">' + L.kicker + '</span><h1>' + L.title + '</h1><p>' + L.sub + '</p></header>' +
+          '<section class="dzb-sec" id="dzb-overview"><div class="dzb-sec-tag">' + L.ovTag + '</div><h2 class="dzb-sec-title">' + L.ovTitle + '</h2><p style="font-size:14.2px;color:#334155;">' + L.ovBody + '</p></section>' +
+          '<section class="dzb-sec" id="dzb-items"><div class="dzb-sec-tag">' + L.catTag + '</div><h2 class="dzb-sec-title">' + L.catTitle + ' (' + filtered.length + ')</h2>' +
+            '<div class="dzb-filters">' +
+              '<button type="button" class="dzb-fbtn' + (curFilter==="all"?" active":"") + '" onclick="dzbSetFilter(\\'all\\')">' + L.fAll + ' (' + list.length + ')</button>' +
+              '<button type="button" class="dzb-fbtn' + (curFilter==="product"?" active":"") + '" onclick="dzbSetFilter(\\'product\\')">' + L.fProd + '</button>' +
+              '<button type="button" class="dzb-fbtn' + (curFilter==="category"?" active":"") + '" onclick="dzbSetFilter(\\'category\\')">' + L.fCat + '</button>' +
+              '<button type="button" class="dzb-fbtn' + (curFilter==="core"?" active":"") + '" onclick="dzbSetFilter(\\'core\\')">' + L.fCore + '</button>' +
+            '</div>' +
+            '<div class="dzb-grid">' + cards + '</div>' +
+          '</section>';
+      }
+
+      window.spApplyPageTranslation = function(lang) { renderBrochure(lang); };
+      function boot() {
+        if (window.SP_DAZZLE_PAGES) renderBrochure(getLang());
+        else setTimeout(boot, 50);
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+      else boot();
+    })();
+  </script>
+</body>
+</html>
