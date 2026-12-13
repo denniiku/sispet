@@ -1,6 +1,9 @@
 /* ==========================================================================
-   sisPet Animal healthCare (*SC- sistarcompany) — Unified Single Shell JS
-   Single Source of Truth (SSOT) for Header, Footer, Contact, EN/ID & CTAs
+   sisPet Animal healthCare x DAZZLE Super-Premium — Unified Shell JS (Stage 1)
+   - Single Frosted Porcelain & Botanical Header / Footer
+   - Dedicated Small Breed (5mm) Navigation & 3-Tier Pack Display
+   - Strict Runtime Zero-Price / Zero-SRP Scrubber
+   - Exact 1:1 EN <-> ID File Router
    ========================================================================== */
 (function () {
   "use strict";
@@ -9,6 +12,7 @@
     company: "PT. SISTAR Indonesia",
     division: "sisPet Animal healthCare",
     parentGroup: "*SC- sistarcompany",
+    nutritionalTier: "SUPER PREMIUM",
     email: "sispet@sistarcompany.com",
     whatsapp1: { display: "0857-2218-1825", intl: "6285722181825" },
     whatsapp2: { display: "081 394 411 002", intl: "6281394411002" },
@@ -19,9 +23,9 @@
       sistar: "https://sistarcompany.com"
     },
     socials: {
-      facebook: "#",
-      instagram: "#",
-      youtube: "#",
+      facebook: "https://www.facebook.com/profile.php?id=61582610297425&amp;locale=vi_VN",
+      instagram: "https://www.instagram.com/dazzle.vietnam?igsh=MWx3dmtkeHFnNHRqeg%3D%3D&amp;utm_source=qr",
+      youtube: "https://www.youtube.com/embed/wC9QEFcQPN8?feature=oembed",
       tiktok: "#"
     },
     pages: {
@@ -31,105 +35,124 @@
       ingredients: "manufacturing-ingredients.html",
       petfood: "pet-food.html",
       shop: "shop.html",
+      smallBreed: "product__dazzle-small-breed-dog-food.html",
+      allStageDog: "product__dazzle-lamb-rice-dog-food.html",
+      catProd: "product-category__dry-food.html",
       dogDry: "product-category__dry-food__for-dogs.html",
       catDry: "product-category__dry-food__for-cats.html",
       softDog: "product-category__soft-food-gen-2.html",
       brochure: "brochure.html",
       contact: "contact-us.html"
     },
-    existingIdFiles: ["id__auto-draft.html","id__contact-us.html","id__dazzle-beauty.html","id__index.html","id__introduction.html","id__manufacturing-ingredients.html","id__pet-food.html","id__product__dazzle-lamb-rice-dog-food.html","id__product__dazzle-small-breed-dog-food.html","id__product__dry-food-cat-dazzle-all-life-stages.html","id__product__soft-dog-food-dazzle-tear-stain.html","id__product__soft-dog-food-lamb-rice-all-life-stages.html","id__product-category__dry-food.html","id__product-category__dry-food__for-cats.html","id__product-category__dry-food__for-dogs.html","id__product-category__for-cats.html","id__product-category__for-dogs.html","id__product-category__soft-food-gen-2.html","id__product-category__soft-food-gen-2__for-dogs-soft-food-gen-2.html","id__shop.html","id__vision-mission.html"]
+    idFileMap: {"auto-draft.html":"id__auto-draft.html","contact-us.html":"id__contact-us.html","dazzle-beauty.html":"id__dazzle-beauty.html","index.html":"id__index.html","introduction.html":"id__introduction.html","manufacturing-ingredients.html":"id__manufacturing-ingredients.html","pet-food.html":"id__pet-food.html","product-category__dry-food.html":"id__product-category__dry-food.html","product-category__dry-food__for-cats.html":"id__product-category__dry-food__for-cats.html","product-category__dry-food__for-dogs.html":"id__product-category__dry-food__for-dogs.html","product-category__for-cats.html":"id__product-category__for-cats.html","product-category__for-dogs.html":"id__product-category__for-dogs.html","product-category__soft-food-gen-2.html":"id__product-category__soft-food-gen-2.html","product-category__soft-food-gen-2__for-dogs-soft-food-gen-2.html":"id__product-category__soft-food-gen-2__for-dogs-soft-food-gen-2.html","product__dazzle-lamb-rice-dog-food.html":"id__product__dazzle-lamb-rice-dog-food.html","product__dazzle-small-breed-dog-food.html":"id__product__dazzle-small-breed-dog-food.html","product__dry-food-cat-dazzle-all-life-stages.html":"id__product__dry-food-cat-dazzle-all-life-stages.html","product__soft-dog-food-dazzle-tear-stain.html":"id__product__soft-dog-food-dazzle-tear-stain.html","product__soft-dog-food-lamb-rice-all-life-stages.html":"id__product__soft-dog-food-lamb-rice-all-life-stages.html","shop.html":"id__shop.html","vision-mission.html":"id__vision-mission.html"}
   };
 
   window.SISPET_CONFIG = SISPET_CONFIG;
 
   var I18N = {
     en: {
-      subBrand: "Animal healthCare | PT. SISTAR Indonesia",
+      utilTier: "KOREAN SUPER-PREMIUM",
+      utilText: "Official Importer: PT. SISTAR Indonesia • SAJO DONGAONE HACCP • 100% Pork-Free Guaranteed",
+      subBrand: "Animal healthCare • PT. SISTAR Indonesia",
       navHome: "Home",
-      navAbout: "About Dazzle",
-      navIntro: "Brand Story & PREMIX",
-      navVision: "Vision & Mission",
-      navIngred: "Ingredients & HACCP",
-      navProducts: "Pet Food",
-      navAllProducts: "All Imported Pet Food",
-      navDogDry: "Dry Food — For Dogs",
-      navCatDry: "Dry Food — For Cats",
-      navSoftDog: "Soft Food (2nd-Gen)",
+      navScience: "Brand & Science",
+      navIntro: "Super-Premium Story & PREMIX",
+      navVision: "Vision & Clinical Philosophy",
+      navIngred: "SAJO Manufacturing & Ingredients",
+      navLineup: "Super-Premium Lineup",
+      navAllProducts: "Full Imported Lineup",
+      navSmallBreed: "Dog — Small Breed Dedicated",
+      navAllStageDog: "Dog — All Life Stage",
+      navCatAllStage: "Cat — Chicken & Salmon (FLUTD)",
+      navSoftGen2: "Dog — 2nd-Gen Soft Functional",
       navBrochure: "Brochure",
-      navContact: "Contact",
-      btnB2B: "B2B / Partner Inquiry",
-      stripBadge: "Indonesia Official Importer",
-      stripText: "DAZZLE 100% Korean Premium Pet Food — Officially Imported & Distributed by PT. SISTAR Indonesia (sisPet Animal healthCare)",
-      stripBtnCatalog: "View Full Lineup",
-      stripBtnBrochure: "Digital Brochure",
-      stripBtnWa: "B2B WhatsApp Desk",
-      pdpEyebrow: "Official Indonesia Distribution • PT. SISTAR Indonesia",
-      pdpTitle: "Interested in Stocking or Purchasing This Product?",
-      pdpDesc: "We supply veterinary clinics, pet shops, grooming salons, and regional resellers across Indonesia. Pet owners may also inquire for authorized retail availability.",
-      pdpWaBtn: "WhatsApp Inquiry (B2B / Product Info)",
-      pdpBrochureBtn: "View Dazzle Brochure",
+      navContact: "B2B & Contact",
+      btnB2B: "B2B Partner Inquiry",
+      cred1: "SUPER-PREMIUM HOLISTIC",
+      cred2: "SAJO DONGAONE 70-YR PLANT",
+      cred3: "100% PORK-FREE GUARANTEED",
+      cred4: "SMALL BREED 5MM PRECISION",
+      cred5: "1.5KG • 15KG • 70G×150 SAMPLE BOX",
+      stripCatalog: "Explore Lineup",
+      stripSmallBreed: "Small Breed 5mm",
+      stripWa: "B2B WhatsApp Desk",
+      pdpEyebrow: "SUPER-PREMIUM KOREAN NUTRITION • PT. SISTAR INDONESIA",
+      pdpTitle: "Official B2B Wholesale & Authorized Supply Inquiry",
+      pdpDesc: "Strict market price integrity (no public price dumping). Available for Pet Shops, Vet Clinics, Grooming Salons, and Regional Distributors across Indonesia.",
+      pdpWaBtn: "Request B2B Partner Terms (WhatsApp)",
+      pdpBrochureBtn: "Technical Brochure",
       pdpMailBtn: "Email sisPet Desk",
-      consultEyebrow: "PT. SISTAR Indonesia • sisPet Animal healthCare",
-      consultTitle: "B2B Partnership & Product Consultation Desk",
-      consultDesc: "Connect directly with our Indonesia Pet Healthcare team via WhatsApp or Email for wholesale pricing, reseller onboarding, clinic supply, and product specifications.",
-      ftrDesc: "Official Importer & B2B Distribution Hub for DAZZLE Korean Premium Pet Nutrition in Indonesia. Dedicated to veterinary clinics, pet shops, salons, and pet lovers nationwide.",
-      ftrColProducts: "Dazzle Pet Food",
+      consultEyebrow: "PT. SISTAR INDONESIA • sisPet Animal healthCare",
+      consultTitle: "Become an Authorized DAZZLE Super-Premium Partner",
+      consultDesc: "Protected retail margins, 70g × 150EA (10.50 Kg) trial sampling boxes, SAJO DONGAONE COA & MAFRA Health Certificate compliance. Contact our Indonesia desk directly.",
+      ftrDesc: "Official Importer & B2B Distribution Hub for DAZZLE Korean Super-Premium Pet Nutrition in Indonesia. Empowering veterinary clinics, pet shops, grooming salons, and discerning pet parents.",
+      ftrColProducts: "Super-Premium Lineup",
       ftrColEcosystem: "*SC Web Ecosystem",
-      ftrColContact: "Contact Indonesia Desk",
+      ftrColContact: "Indonesia Official Desk",
       ftrLegal: "© 2026 PT. SISTAR Indonesia | sisPet Animal healthCare (*SC- sistarcompany). All Rights Reserved.",
-      ftrTrademark: "DAZZLE® Pet Food — Officially Imported & Distributed in Indonesia by PT. SISTAR Indonesia.",
-      waFab: "WhatsApp sisPet",
-      waPopTitle: "sisPet Indonesia Desk",
-      waPopSub: "PT. SISTAR Indonesia (B2B & Product Info)",
-      waLine1Sub: "B2B Partnership & Wholesale",
-      waLine2Sub: "Distribution & Customer Care",
-      waPreMsg: "Hello PT. SISTAR Indonesia (sisPet), I would like to inquire about DAZZLE Pet Food in Indonesia."
+      ftrTrademark: "DAZZLE® Super-Premium Pet Food — Officially Imported & Distributed in Indonesia by PT. SISTAR Indonesia.",
+      waFab: "sisPet B2B Desk",
+      waPopTitle: "sisPet Animal healthCare",
+      waPopSub: "PT. SISTAR Indonesia • Super-Premium B2B Desk",
+      waLine1Sub: "B2B Dealership & Wholesale Terms",
+      waLine2Sub: "Distribution & Product Consultation",
+      waPreMsg: "Hello PT. SISTAR Indonesia (sisPet), I would like to inquire about DAZZLE Super-Premium Pet Food partnership in Indonesia."
     },
     id: {
-      subBrand: "Animal healthCare | PT. SISTAR Indonesia",
+      utilTier: "SUPER-PREMIUM KOREA",
+      utilText: "Importir Resmi: PT. SISTAR Indonesia • Pabrik SAJO DONGAONE HACCP • 100% Bebas Babi (Pork-Free)",
+      subBrand: "Animal healthCare • PT. SISTAR Indonesia",
       navHome: "Beranda",
-      navAbout: "Tentang Dazzle",
-      navIntro: "Kisah Brand & PREMIX",
-      navVision: "Visi & Misi",
-      navIngred: "Bahan Baku & HACCP",
-      navProducts: "Produk Pakan",
-      navAllProducts: "Semua Produk Pet Food",
-      navDogDry: "Dry Food — Anjing",
-      navCatDry: "Dry Food — Kucing",
-      navSoftDog: "Soft Food (Generasi ke-2)",
+      navScience: "Brand & Sains",
+      navIntro: "Kisah Super-Premium & PREMIX",
+      navVision: "Visi & Filosofi Nutrisi",
+      navIngred: "Pabrik SAJO & Bahan Baku",
+      navLineup: "Lini Super-Premium",
+      navAllProducts: "Semua Lini Produk Resmi",
+      navSmallBreed: "Anjing — Khusus Small Breed",
+      navAllStageDog: "Anjing — All Life Stage",
+      navCatAllStage: "Kucing — Chicken & Salmon (FLUTD)",
+      navSoftGen2: "Anjing — Soft Food Fungsional Gen-2",
       navBrochure: "Brosur",
-      navContact: "Kontak",
+      navContact: "B2B & Kontak",
       btnB2B: "Kemitraan B2B",
-      stripBadge: "Importir Resmi Indonesia",
-      stripText: "DAZZLE 100% Pakan Hewan Premium Korea — Diimpor & Didistribusikan secara Resmi oleh PT. SISTAR Indonesia (sisPet Animal healthCare)",
-      stripBtnCatalog: "Lihat Katalog",
-      stripBtnBrochure: "Brosur Digital",
-      stripBtnWa: "WhatsApp B2B",
-      pdpEyebrow: "Distribusi Resmi Indonesia • PT. SISTAR Indonesia",
-      pdpTitle: "Tertarik Menjadi Mitra Reseller atau Membeli Produk Ini?",
-      pdpDesc: "Kami melayani klinik hewan, pet shop, salon grooming, dan distributor di seluruh Indonesia. Pemilik hewan peliharaan juga dapat menghubungi kami untuk informasi produk.",
-      pdpWaBtn: "Tanya via WhatsApp (B2B / Info Produk)",
-      pdpBrochureBtn: "Buka Brosur Dazzle",
+      cred1: "HOLISTIK SUPER-PREMIUM",
+      cred2: "PABRIK SAJO DONGAONE 70+ THN",
+      cred3: "JAMINAN 100% PORK-FREE",
+      cred4: "SMALL BREED KIBBLE 5MM",
+      cred5: "1.5KG • 15KG • SAMPEL 70G×150",
+      stripCatalog: "Lihat Produk",
+      stripSmallBreed: "Small Breed 5mm",
+      stripWa: "WhatsApp B2B",
+      pdpEyebrow: "NUTRISI SUPER-PREMIUM KOREA • PT. SISTAR INDONESIA",
+      pdpTitle: "Permintaan Kemitraan Resmi B2B & Informasi Suplai",
+      pdpDesc: "Kebijakan perlindungan harga pasar yang ketat (tanpa ekspos harga publik). Tersedia untuk Pet Shop, Klinik Hewan, Salon Grooming, dan Distributor Regional di seluruh Indonesia.",
+      pdpWaBtn: "Minta Penawaran Mitra B2B (WhatsApp)",
+      pdpBrochureBtn: "Brosur Teknis",
       pdpMailBtn: "Email Tim sisPet",
-      consultEyebrow: "PT. SISTAR Indonesia • sisPet Animal healthCare",
-      consultTitle: "Layanan Kemitraan B2B & Konsultasi Produk",
-      consultDesc: "Hubungi langsung tim sisPet Animal healthCare kami melalui WhatsApp atau Email untuk penawaran grosir/reseller, suplai klinik, dan informasi nutrisi produk.",
-      ftrDesc: "Importir Resmi & Pusat Distribusi B2B Nutrisi Hewan Premium Korea DAZZLE di Indonesia. Melayani klinik hewan, pet shop, salon grooming, dan pecinta hewan di seluruh Indonesia.",
-      ftrColProducts: "Produk Dazzle",
+      consultEyebrow: "PT. SISTAR INDONESIA • sisPet Animal healthCare",
+      consultTitle: "Bergabung Sebagai Mitra Resmi DAZZLE Super-Premium",
+      consultDesc: "Margin mitra terlindungi, dukungan karton sampel 70g × 150EA (10.50 Kg), sertifikasi lengkap COA SAJO DONGAONE & Sertifikat Kesehatan MAFRA Korea.",
+      ftrDesc: "Importir Resmi & Pusat Distribusi B2B Nutrisi Hewan Super-Premium Korea DAZZLE di Indonesia. Mendukung pertumbuhan klinik hewan, pet shop, salon grooming, dan kesehatan hewan kesayangan.",
+      ftrColProducts: "Lini Super-Premium",
       ftrColEcosystem: "Ekosistem *SC",
       ftrColContact: "Kontak Resmi Indonesia",
       ftrLegal: "© 2026 PT. SISTAR Indonesia | sisPet Animal healthCare (*SC- sistarcompany). Hak Cipta Dilindungi.",
-      ftrTrademark: "DAZZLE® Pet Food — Diimpor & Didistribusikan secara Resmi di Indonesia oleh PT. SISTAR Indonesia.",
-      waFab: "WhatsApp sisPet",
-      waPopTitle: "Layanan sisPet Indonesia",
-      waPopSub: "PT. SISTAR Indonesia (B2B & Info Produk)",
-      waLine1Sub: "Kemitraan B2B & Grosir",
-      waLine2Sub: "Distribusi & Layanan Pelanggan",
-      waPreMsg: "Halo PT. SISTAR Indonesia (sisPet), saya ingin bertanya mengenai produk DAZZLE Pet Food di Indonesia."
+      ftrTrademark: "DAZZLE® Super-Premium Pet Food — Diimpor & Didistribusikan secara Resmi di Indonesia oleh PT. SISTAR Indonesia.",
+      waFab: "B2B sisPet",
+      waPopTitle: "sisPet Animal healthCare",
+      waPopSub: "PT. SISTAR Indonesia • Layanan B2B Super-Premium",
+      waLine1Sub: "Kemitraan B2B & Syarat Grosir",
+      waLine2Sub: "Distribusi & Konsultasi Produk",
+      waPreMsg: "Halo PT. SISTAR Indonesia (sisPet), saya ingin menanyakan kemitraan B2B DAZZLE Super-Premium Pet Food di Indonesia."
     }
   };
 
-  var idPrefix = SISPET_CONFIG.idPrefix;
+  var ReverseIdMap = {};
+  Object.keys(SISPET_CONFIG.idFileMap).forEach(function (enKey) {
+    ReverseIdMap[SISPET_CONFIG.idFileMap[enKey]] = enKey;
+  });
+
   var pathname = window.location.pathname || "";
   var inDazzleFolder = pathname.indexOf("/dazzle") !== -1;
   var basePrefix = inDazzleFolder ? "./" : "/dazzle/";
@@ -137,53 +160,52 @@
   if (currentFile === "" || currentFile === "dazzle") currentFile = "index.html";
 
   var urlParams = new URLSearchParams(window.location.search);
-  var isId = currentFile.indexOf(idPrefix) === 0 || urlParams.get("lang") === "id";
+  var isId = /^id_+/.test(currentFile) || Boolean(ReverseIdMap[currentFile]) || urlParams.get("lang") === "id";
   var lang = isId ? "id" : "en";
   var t = I18N[lang];
 
-  function hasIdFile(enFile) {
-    var candidate = idPrefix + enFile;
-    return SISPET_CONFIG.existingIdFiles.indexOf(candidate) !== -1;
+  function getBaseEnFile(file) {
+    if (ReverseIdMap[file]) return ReverseIdMap[file];
+    return file.replace(/^id_+/, "");
   }
 
   function pageHref(enFile) {
     if (isId) {
-      if (hasIdFile(enFile)) return basePrefix + idPrefix + enFile;
+      var mapped = SISPET_CONFIG.idFileMap[enFile];
+      if (mapped) return basePrefix + mapped;
       return basePrefix + enFile + "?lang=id";
     }
     return basePrefix + enFile;
   }
 
-  function getBaseEnFile(file) {
-    if (file.indexOf(idPrefix) === 0) return file.substring(idPrefix.length);
-    return file;
-  }
-
   function switchLanguage(targetLang) {
+    var homeId = SISPET_CONFIG.idFileMap["index.html"] || (SISPET_CONFIG.idPrefix + "index.html");
     if (!inDazzleFolder) {
-      window.location.href = targetLang === "id" ? "/dazzle/" + idPrefix + "index.html" : "/dazzle/index.html";
+      window.location.href = targetLang === "id" ? "/dazzle/" + homeId : "/dazzle/index.html";
       return;
     }
     var baseEn = getBaseEnFile(currentFile);
     if (targetLang === "id") {
-      if (hasIdFile(baseEn)) {
-        window.location.href = "./" + idPrefix + baseEn;
-      } else {
-        window.location.href = "./" + baseEn + "?lang=id";
-      }
+      var mapped = SISPET_CONFIG.idFileMap[baseEn];
+      window.location.href = mapped ? ("./" + mapped) : ("./" + baseEn + "?lang=id");
     } else {
       window.location.href = "./" + baseEn;
     }
   }
 
   function waUrl(intlNum, customText) {
-    var msg = encodeURIComponent(customText || t.waPreMsg);
-    return "https://wa.me/" + intlNum + "?text=" + msg;
+    return "https://wa.me/" + intlNum + "?text=" + encodeURIComponent(customText || t.waPreMsg);
+  }
+
+  function scrubAnyPrices() {
+    // 가격 및 SRP 노출 원천 봉쇄 (Zero-Price Policy)
+    document.querySelectorAll(".price, .product-page-price, .price-wrapper, .woocommerce-Price-amount, form.cart").forEach(function (el) {
+      el.remove();
+    });
   }
 
   function removeLegacyShells() {
-    var oldIds = ["sispet-topbar", "sispet-shell-bar", "sispet-header", "sispet-footer"];
-    oldIds.forEach(function (id) {
+    ["sispet-topbar", "sispet-shell-bar", "sispet-header", "sispet-footer"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.remove();
     });
@@ -198,7 +220,7 @@
     var p = SISPET_CONFIG.pages;
 
     var isHome = baseEn === "index.html";
-    var isAbout = [p.intro, p.vision, p.ingredients, p.petfood].indexOf(baseEn) !== -1;
+    var isScience = [p.intro, p.vision, p.ingredients, p.petfood].indexOf(baseEn) !== -1;
     var isProd = baseEn === p.shop || baseEn.indexOf("product") === 0;
     var isBrochure = baseEn === p.brochure;
     var isContact = baseEn === p.contact;
@@ -206,43 +228,61 @@
     var header = document.createElement("div");
     header.id = "sispet-unified-header";
     header.innerHTML =
+      '<div class="sp-utility-ribbon">' +
+        '<div class="sp-utility-inner">' +
+          '<div class="sp-util-left">' +
+            '<span class="sp-tier-pill">' + t.utilTier + '</span>' +
+            '<span>' + t.utilText + '</span>' +
+          '</div>' +
+          '<div class="sp-util-right">' +
+            '<a href="' + SISPET_CONFIG.urls.sispet + '">sispet.sistarcompany.com</a>' +
+            '<span>•</span>' +
+            '<a href="' + SISPET_CONFIG.urls.sistar + '" target="_blank" rel="noopener">*SC- sistarcompany.com</a>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+
       '<div class="sp-hdr-inner">' +
         '<div class="sp-brand-group">' +
           '<a class="sp-brand-main" href="' + pageHref(p.home) + '">' +
             '<span class="sp-brand-title">' +
               '<span><span class="sp-sis">sis</span>Pet</span>' +
               '<span class="sp-divider">/</span>' +
-              '<span class="sp-dazzle-tag">DAZZLE</span>' +
+              '<span class="sp-dazzle-tag">DAZZLE SUPER-PREMIUM</span>' +
             '</span>' +
             '<span class="sp-brand-sub">' + t.subBrand + '</span>' +
           '</a>' +
-          '<a class="sp-parent-chip" href="' + SISPET_CONFIG.urls.sistar + '" target="_blank" rel="noopener">*SC- sistarcompany</a>' +
         '</div>' +
 
-        '<nav class="sp-nav" aria-label="Main Navigation">' +
+        '<nav class="sp-nav" aria-label="Primary Navigation">' +
           '<div class="sp-nav-item">' +
             '<a class="sp-nav-link' + (isHome ? " is-active" : "") + '" href="' + pageHref(p.home) + '">' + t.navHome + '</a>' +
           '</div>' +
+
           '<div class="sp-nav-item">' +
-            '<a class="sp-nav-link' + (isAbout ? " is-active" : "") + '" href="' + pageHref(p.intro) + '">' + t.navAbout + ' <span class="sp-caret">▾</span></a>' +
+            '<a class="sp-nav-link' + (isScience ? " is-active" : "") + '" href="' + pageHref(p.intro) + '">' + t.navScience + ' <span class="sp-caret">▾</span></a>' +
             '<div class="sp-dropdown">' +
-              '<a href="' + pageHref(p.intro) + '">' + t.navIntro + '</a>' +
-              '<a href="' + pageHref(p.vision) + '">' + t.navVision + '</a>' +
-              '<a href="' + pageHref(p.ingredients) + '">' + t.navIngred + '</a>' +
+              '<a href="' + pageHref(p.intro) + '"><span>' + t.navIntro + '</span><span class="sp-dd-badge">UMAMI</span></a>' +
+              '<a href="' + pageHref(p.ingredients) + '"><span>' + t.navIngred + '</span><span class="sp-dd-badge">HACCP</span></a>' +
+              '<a href="' + pageHref(p.vision) + '"><span>' + t.navVision + '</span></a>' +
             '</div>' +
           '</div>' +
+
           '<div class="sp-nav-item">' +
-            '<a class="sp-nav-link' + (isProd ? " is-active" : "") + '" href="' + pageHref(p.shop) + '">' + t.navProducts + ' <span class="sp-caret">▾</span></a>' +
+            '<a class="sp-nav-link' + (isProd ? " is-active" : "") + '" href="' + pageHref(p.shop) + '">' + t.navLineup + ' <span class="sp-caret">▾</span></a>' +
             '<div class="sp-dropdown">' +
-              '<a href="' + pageHref(p.shop) + '">' + t.navAllProducts + '</a>' +
-              '<a href="' + pageHref(p.dogDry) + '">' + t.navDogDry + '</a>' +
-              '<a href="' + pageHref(p.catDry) + '">' + t.navCatDry + '</a>' +
-              '<a href="' + pageHref(p.softDog) + '">' + t.navSoftDog + '</a>' +
+              '<a href="' + pageHref(p.shop) + '"><span>' + t.navAllProducts + '</span></a>' +
+              '<a href="' + pageHref(p.smallBreed) + '"><span>' + t.navSmallBreed + '</span><span class="sp-dd-badge">5MM</span></a>' +
+              '<a href="' + pageHref(p.allStageDog) + '"><span>' + t.navAllStageDog + '</span><span class="sp-dd-badge">7MM</span></a>' +
+              '<a href="' + pageHref(p.catProd) + '"><span>' + t.navCatAllStage + '</span><span class="sp-dd-badge">32% CP</span></a>' +
+              '<a href="' + pageHref(p.softDog) + '"><span>' + t.navSoftGen2 + '</span><span class="sp-dd-badge">SOFT</span></a>' +
             '</div>' +
           '</div>' +
+
           '<div class="sp-nav-item">' +
             '<a class="sp-nav-link' + (isBrochure ? " is-active" : "") + '" href="' + pageHref(p.brochure) + '">' + t.navBrochure + '</a>' +
           '</div>' +
+
           '<div class="sp-nav-item">' +
             '<a class="sp-nav-link' + (isContact ? " is-active" : "") + '" href="' + pageHref(p.contact) + '">' + t.navContact + '</a>' +
           '</div>' +
@@ -264,26 +304,25 @@
     drawer.id = "sispet-mobile-drawer";
     drawer.innerHTML =
       '<div class="sp-mob-links">' +
-        '<a href="' + pageHref(p.home) + '">' + t.navHome + '</a>' +
-        '<a href="' + pageHref(p.intro) + '">' + t.navAbout + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.intro) + '">• ' + t.navIntro + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.vision) + '">• ' + t.navVision + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.ingredients) + '">• ' + t.navIngred + '</a>' +
-        '<a href="' + pageHref(p.shop) + '">' + t.navAllProducts + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.dogDry) + '">• ' + t.navDogDry + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.catDry) + '">• ' + t.navCatDry + '</a>' +
-        '<a class="sp-mob-sub" href="' + pageHref(p.softDog) + '">• ' + t.navSoftDog + '</a>' +
-        '<a href="' + pageHref(p.brochure) + '">' + t.navBrochure + '</a>' +
-        '<a href="' + pageHref(p.contact) + '">' + t.navContact + ' (' + t.btnB2B + ')</a>' +
+        '<a href="' + pageHref(p.home) + '"><span>' + t.navHome + '</span></a>' +
+        '<a href="' + pageHref(p.intro) + '"><span>' + t.navScience + '</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.intro) + '"><span>• ' + t.navIntro + '</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.ingredients) + '"><span>• ' + t.navIngred + '</span><span class="sp-dd-badge">SAJO</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.vision) + '"><span>• ' + t.navVision + '</span></a>' +
+        '<a href="' + pageHref(p.shop) + '"><span>' + t.navAllProducts + '</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.smallBreed) + '"><span>• ' + t.navSmallBreed + '</span><span class="sp-dd-badge">5MM</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.allStageDog) + '"><span>• ' + t.navAllStageDog + '</span><span class="sp-dd-badge">7MM</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.catProd) + '"><span>• ' + t.navCatAllStage + '</span><span class="sp-dd-badge">FLUTD</span></a>' +
+        '<a class="sp-mob-sub" href="' + pageHref(p.softDog) + '"><span>• ' + t.navSoftGen2 + '</span></a>' +
+        '<a href="' + pageHref(p.brochure) + '"><span>' + t.navBrochure + '</span></a>' +
+        '<a href="' + pageHref(p.contact) + '"><span>' + t.btnB2B + '</span></a>' +
       '</div>' +
       '<div class="sp-mob-meta">' +
-        '<strong>' + SISPET_CONFIG.company + '</strong><br>' +
+        '<strong style="color:#FDE68A;">' + SISPET_CONFIG.company + '</strong><br>' +
         SISPET_CONFIG.division + ', ' + SISPET_CONFIG.parentGroup + '<br><br>' +
-        'WhatsApp 1: <a href="' + waUrl(SISPET_CONFIG.whatsapp1.intl) + '" style="color:#86efac;" target="_blank" rel="noopener">' + SISPET_CONFIG.whatsapp1.display + '</a><br>' +
-        'WhatsApp 2: <a href="' + waUrl(SISPET_CONFIG.whatsapp2.intl) + '" style="color:#86efac;" target="_blank" rel="noopener">' + SISPET_CONFIG.whatsapp2.display + '</a><br>' +
-        'Email: <a href="mailto:' + SISPET_CONFIG.email + '" style="color:#fdba74;">' + SISPET_CONFIG.email + '</a><br><br>' +
-        '<a href="' + SISPET_CONFIG.urls.sispet + '" style="color:#93c5fd;">sispet.sistarcompany.com</a> &nbsp;|&nbsp; ' +
-        '<a href="' + SISPET_CONFIG.urls.sistar + '" style="color:#93c5fd;" target="_blank" rel="noopener">sistarcompany.com</a>' +
+        'WhatsApp 1: <a href="' + waUrl(SISPET_CONFIG.whatsapp1.intl) + '" style="color:#86EFAC;" target="_blank" rel="noopener">' + SISPET_CONFIG.whatsapp1.display + '</a><br>' +
+        'WhatsApp 2: <a href="' + waUrl(SISPET_CONFIG.whatsapp2.intl) + '" style="color:#86EFAC;" target="_blank" rel="noopener">' + SISPET_CONFIG.whatsapp2.display + '</a><br>' +
+        'Email: <a href="mailto:' + SISPET_CONFIG.email + '" style="color:#FDBA74;">' + SISPET_CONFIG.email + '</a>' +
       '</div>';
 
     header.insertAdjacentElement("afterend", drawer);
@@ -306,7 +345,7 @@
     }
   }
 
-  function renderHomeStrip() {
+  function renderHomeCredentialStrip() {
     var baseEn = getBaseEnFile(currentFile);
     if (!inDazzleFolder || baseEn !== "index.html") return;
     if (document.getElementById("sispet-b2b-hero-strip")) return;
@@ -316,14 +355,17 @@
     strip.id = "sispet-b2b-hero-strip";
     strip.innerHTML =
       '<div class="sp-strip-inner">' +
-        '<div class="sp-strip-text">' +
-          '<span class="sp-strip-badge">' + t.stripBadge + '</span>' +
-          '<span>' + t.stripText + '</span>' +
+        '<div class="sp-strip-pills">' +
+          '<span class="sp-cred-chip is-forest">' + t.cred1 + '</span>' +
+          '<span class="sp-cred-chip">' + t.cred2 + '</span>' +
+          '<span class="sp-cred-chip">' + t.cred3 + '</span>' +
+          '<span class="sp-cred-chip">' + t.cred4 + '</span>' +
+          '<span class="sp-cred-chip">' + t.cred5 + '</span>' +
         '</div>' +
         '<div class="sp-strip-ctas">' +
-          '<a class="sp-strip-btn-primary" href="' + pageHref(p.shop) + '">' + t.stripBtnCatalog + '</a>' +
-          '<a class="sp-strip-btn-primary" href="' + pageHref(p.brochure) + '">' + t.stripBtnBrochure + '</a>' +
-          '<a class="sp-strip-btn-wa" href="' + waUrl(SISPET_CONFIG.whatsapp1.intl) + '" target="_blank" rel="noopener">' + t.stripBtnWa + '</a>' +
+          '<a class="sp-strip-btn-outline" href="' + pageHref(p.smallBreed) + '">' + t.stripSmallBreed + '</a>' +
+          '<a class="sp-strip-btn-outline" href="' + pageHref(p.shop) + '">' + t.stripCatalog + '</a>' +
+          '<a class="sp-strip-btn-wa" href="' + waUrl(SISPET_CONFIG.whatsapp1.intl) + '" target="_blank" rel="noopener">' + t.stripWa + '</a>' +
         '</div>' +
       '</div>';
 
@@ -349,9 +391,9 @@
         a.setAttribute("href", pageHref(p.shop));
         return;
       }
-
       if (lower.indexOf("dazzlepetfood.com") !== -1) {
         if (lower.indexOf("contact") !== -1) a.setAttribute("href", pageHref(p.contact));
+        else if (lower.indexOf("small-breed") !== -1) a.setAttribute("href", pageHref(p.smallBreed));
         else if (lower.indexOf("manufacturing") !== -1 || lower.indexOf("ingredient") !== -1) a.setAttribute("href", pageHref(p.ingredients));
         else if (lower.indexOf("vision") !== -1) a.setAttribute("href", pageHref(p.vision));
         else if (lower.indexOf("intro") !== -1 || lower.indexOf("about") !== -1) a.setAttribute("href", pageHref(p.intro));
@@ -383,25 +425,35 @@
       wpcf7.replaceWith(card);
     });
 
-    if ((baseEn.indexOf("product_") === 0 || baseEn.indexOf("product__") === 0) && !document.querySelector(".sispet-pdp-cta-box")) {
+    if (baseEn.indexOf("product") === 0 && baseEn.indexOf("product-category") === -1) {
+      var existingBox = document.querySelector(".sispet-pdp-cta-box");
+      if (existingBox) existingBox.remove();
+
       var prodSummary = document.querySelector(".product-info.summary, .summary.entry-summary, .product-main .product-info");
       if (prodSummary) {
         var h1 = document.querySelector("h1.product-title, h1.entry-title, h1");
-        var prodName = h1 ? h1.textContent.trim() : "DAZZLE Pet Food";
+        var prodName = h1 ? h1.textContent.trim() : "DAZZLE Super-Premium Pet Food";
+        var isSoft = baseEn.indexOf("soft") !== -1;
+
+        var packBadgesHtml = isSoft
+          ? '<div class="sp-pack-badges"><span class="sp-pack-tag">2ND-GEN FUNCTIONAL SOFT HAND-COOK</span><span class="sp-pack-tag">LOW-TEMP SLOW BAKED</span><span class="sp-pack-tag">100% PORK-FREE</span></div>'
+          : '<div class="sp-pack-badges"><span class="sp-pack-tag">1.50 Kg Retail Zipper</span><span class="sp-pack-tag">15.00 Kg Bulk Sack</span><span class="sp-pack-tag">70g × 150 EA (10.50 Kg) Sample Box</span></div>';
+
         var prodMsg = (isId
-          ? "Halo PT. SISTAR Indonesia (sisPet), saya ingin menanyakan info B2B / produk untuk: "
-          : "Hello PT. SISTAR Indonesia (sisPet), I would like B2B / product information regarding: ") + prodName;
+          ? "Halo PT. SISTAR Indonesia (sisPet), saya ingin menanyakan kemitraan B2B & spesifikasi untuk: "
+          : "Hello PT. SISTAR Indonesia (sisPet), I would like B2B partnership details & specifications for: ") + prodName;
 
         var box = document.createElement("div");
         box.className = "sispet-pdp-cta-box";
         box.innerHTML =
           '<div class="sp-card-eyebrow">' + t.pdpEyebrow + '</div>' +
           '<h3 class="sp-card-title">' + t.pdpTitle + '</h3>' +
+          packBadgesHtml +
           '<p class="sp-card-desc">' + t.pdpDesc + '</p>' +
           '<div class="sp-card-btns">' +
             '<a class="sp-cta-wa" href="' + waUrl(SISPET_CONFIG.whatsapp1.intl, prodMsg) + '" target="_blank" rel="noopener">' + t.pdpWaBtn + '</a>' +
             '<a class="sp-cta-sec" href="' + pageHref(p.brochure) + '">' + t.pdpBrochureBtn + '</a>' +
-            '<a class="sp-cta-mail" href="mailto:' + SISPET_CONFIG.email + '?subject=' + encodeURIComponent("DAZZLE Inquiry: " + prodName) + '">' + t.pdpMailBtn + '</a>' +
+            '<a class="sp-cta-mail" href="mailto:' + SISPET_CONFIG.email + '?subject=' + encodeURIComponent("DAZZLE B2B Inquiry: " + prodName) + '">' + t.pdpMailBtn + '</a>' +
           '</div>';
         prodSummary.appendChild(box);
       }
@@ -419,7 +471,7 @@
       '<div class="sp-ftr-grid">' +
         '<div class="sp-ftr-col">' +
           '<div class="sp-ftr-brand"><span>sis</span>Pet Animal healthCare</div>' +
-          '<div class="sp-ftr-entity">' + SISPET_CONFIG.company + ' &nbsp;|&nbsp; ' + SISPET_CONFIG.parentGroup + '</div>' +
+          '<div class="sp-ftr-entity">' + SISPET_CONFIG.company + ' • ' + SISPET_CONFIG.parentGroup + '</div>' +
           '<p class="sp-ftr-desc">' + t.ftrDesc + '</p>' +
           '<div class="sp-ftr-socials">' +
             '<a href="' + s.instagram + '" target="_blank" rel="noopener" title="Instagram">IG</a>' +
@@ -432,10 +484,10 @@
         '<div class="sp-ftr-col">' +
           '<h4>' + t.ftrColProducts + '</h4>' +
           '<ul class="sp-ftr-list">' +
-            '<li><a href="' + pageHref(p.shop) + '">' + t.navAllProducts + '</a></li>' +
-            '<li><a href="' + pageHref(p.dogDry) + '">' + t.navDogDry + '</a></li>' +
-            '<li><a href="' + pageHref(p.catDry) + '">' + t.navCatDry + '</a></li>' +
-            '<li><a href="' + pageHref(p.softDog) + '">' + t.navSoftDog + '</a></li>' +
+            '<li><a href="' + pageHref(p.smallBreed) + '">' + t.navSmallBreed + ' (5mm)</a></li>' +
+            '<li><a href="' + pageHref(p.allStageDog) + '">' + t.navAllStageDog + ' (7mm)</a></li>' +
+            '<li><a href="' + pageHref(p.catProd) + '">' + t.navCatAllStage + '</a></li>' +
+            '<li><a href="' + pageHref(p.softDog) + '">' + t.navSoftGen2 + '</a></li>' +
             '<li><a href="' + pageHref(p.ingredients) + '">' + t.navIngred + '</a></li>' +
             '<li><a href="' + pageHref(p.brochure) + '">' + t.navBrochure + '</a></li>' +
           '</ul>' +
@@ -454,7 +506,7 @@
         '<div class="sp-ftr-col">' +
           '<h4>' + t.ftrColContact + '</h4>' +
           '<div class="sp-ftr-contact-item">' +
-            '<strong>Official Entity</strong>' +
+            '<strong>Official Importer</strong>' +
             SISPET_CONFIG.company + '<br>' + SISPET_CONFIG.division + ', ' + SISPET_CONFIG.parentGroup +
           '</div>' +
           '<div class="sp-ftr-contact-item">' +
@@ -533,7 +585,6 @@
         }
       }
     }
-
     var existingDict = window.__SISPET_ID_DICT__ || window.TRANSLATIONS_ID || window.translations_id;
     if (existingDict) {
       runDict(existingDict);
@@ -548,9 +599,10 @@
   }
 
   function init() {
+    scrubAnyPrices();
     removeLegacyShells();
     renderHeader();
-    renderHomeStrip();
+    renderHomeCredentialStrip();
     repairInternalLinks();
     enhanceProductAndForms();
     renderFooter();

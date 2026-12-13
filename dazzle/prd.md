@@ -1,59 +1,63 @@
-# PRD (Product Requirements Document) — sisPet x DAZZLE Indonesia Portal
+# PRD (Product Requirements Document) — sisPet x DAZZLE Super-Premium Indonesia
 
-> **문서 지위:** 본 문서는 `sispet.sistarcompany.com/dazzle` 웹사이트의 비즈니스 목적, 브랜드 위계, 정보 구조(IA), 전환 동선을 정의하는 **최상위 기획 헌법(Constitution)**이다. 향후 모든 페이지 수정과 기능 업그레이드는 본 문서의 원칙을 따른다.
-
----
-
-## 1. 프로젝트 개요 및 목적 (Executive Summary)
-
-* **서비스 URL:** `https://sispet.sistarcompany.com/dazzle/`
-* **타겟 시장:** 인도네시아 전역 (Indonesia Nationwide)
-* **핵심 목적 (B2B2C 투트랙 전략):**
-  1. **Primary (B2B 파트너십 & 유통 확장):** 인도네시아 현지 펫샵(Pet Shop), 동물병원(Vet Clinic), 그루밍 살롱(Pet Salon), 온·오프라인 리셀러 및 지역 서브 디스트리뷰터를 대상으로 제품 신뢰도를 입증하고 즉각적인 도매·입점 문의(WhatsApp / Email) 및 브로셔 열람을 유도한다.
-  2. **Secondary (B2C 최종 소비자 레퍼런스):** 일반 반려인(Pet Owners)이 DAZZLE 전 제품의 원료, 영양학적 강점(DAZZLE PREMIX, 휴먼그레이드, HACCP 공정)을 공식적으로 확인하고 신뢰할 수 있는 브랜드 쇼케이스 역할을 수행한다.
+> **문서 지위 (Supreme Business Constitution):** 본 문서는 `sispet.sistarcompany.com/dazzle` 포털의 비즈니스 전략, 영양학적 등급, 절대 금기 사항(가격 비노출), 제품 SKU 체계, B2B2C 전환 구조를 규정하는 최상위 헌법이다.
 
 ---
 
-## 2. 브랜드 및 기업 위계 (Corporate & Brand Hierarchy)
+## 1. 핵심 포지셔닝 및 비즈니스 목적
 
-웹사이트의 모든 UI/UX는 아래 위계를 명확히 반영하되, **헤더·풋터·컨택트의 주체는 오직 `sisPet` 하나로 통일**한다.
-
-* **모기업 (Parent Group):** `*SC- sistarcompany` (`https://sistarcompany.com`)
-* **인도네시아 현지 법인 (Official Importer):** `PT. SISTAR Indonesia`
-* **펫 사업 부문 (Operating Brand & Host):** `sisPet Animal healthCare` (`https://sispet.sistarcompany.com`)
-* **수입·유통 제품 브랜드 (Product Lineup):** `DAZZLE` (100% Korean Premium Pet Food — 전 품목 공식 수입·유통)
-
----
-
-## 3. 단일 아이덴티티 및 컨택트 표준 (Single Source of Truth)
-
-### 3.1 UI 단일화 원칙
-* **단일 헤더 (Single Header):** 기존 제조사 헤더를 완전히 배제하고 `sisPet Animal healthCare` 통합 헤더 1개만 노출한다.
-* **단일 풋터 (Single Footer):** 제조사 및 테마 기본 풋터를 제거하고 `PT. SISTAR Indonesia / sisPet Animal healthCare` 공식 풋터 1개만 노출한다.
-* **단일 컨택트 (Single Contact Desk):** 타 국가(한국, 베트남, 말레이시아, 태국 등) 연락처는 일절 표기하지 않으며 아래 인도네시아 공식 정보만 표기한다.
-
-### 3.2 공식 연락처 및 도메인 레지스트리
-* **법인명:** PT. SISTAR Indonesia
-* **사업부 표기:** sisPet Animal healthCare, *SC- sistarcompany
-* **공식 웹사이트 생태계:**
-  * DAZZLE 쇼케이스: `https://sispet.sistarcompany.com/dazzle`
-  * sisPet 허브: `https://sispet.sistarcompany.com`
-  * 모기업 본사: `https://sistarcompany.com`
-* **공식 WhatsApp 비즈니스:**
-  * Line 1: `0857-2218-1825` (국제 표준 링크: `https://wa.me/6285722181825`)
-  * Line 2: `081 394 411 002` (국제 표준 링크: `https://wa.me/6281394411002`)
-* **공식 이메일:** `sispet@sistarcompany.com`
-* **소셜 네트워크(SNS) 정책:** 인도네시아 전용 공식 SNS 계정 개설 전까지 기존 SNS 아이콘 링크를 유지하며, 추후 현지 계정 생성 시 중앙 설정(`SISPET_CONFIG.socials`)에서 일괄 교체한다.
+* **영양학적 등급 (Nutritional Tier):** **100% Korean SUPER PREMIUM Holistic & Functional Pet Nutrition** (일반 커머셜·베이직 프리미엄 사료를 뛰어넘는 임상 기능성 슈퍼 프리미엄 등급)
+* **타겟 국가:** 인도네시아 전역 (Indonesia Nationwide — 자카르타/자보데타벡, 반둥, 수라바야, 스마랑, 메단, 발리, 술라웨시 등 주요 거점)
+* **비즈니스 투트랙 목표 (B2B Primary + Consumer Quality Reference):**
+  1. **B2B 파트너 영입 (Primary):** 온·오프라인 펫샵(Pet Shop), 동물병원(Vet Clinic), 그루밍 살롱(Pet Salon), 브리더 및 지역 서브 디스트리뷰터가 웹사이트만 보고도 **제조사 신뢰도(사조동아원 HACCP)·차별화된 제품력·매장 회전(70g 샘플링 & 상권 가격 보호)**을 확신하고 즉시 거래 문의(WhatsApp / Email)를 보내게 한다.
+  2. **최종 소비자 품질 검증 (Secondary):** 인도네시아 반려인이 DAZZLE의 Super-Premium 원료, 무돈육(`100% PORK FREE`), 소형견 전용 5mm 정밀 설계, 기능성 영양 성분을 깊이 이해하고 안심 소비로 이어지게 하는 공식 레퍼런스 허브 역할을 수행한다.
 
 ---
 
-## 4. 수입 제품 범위 및 다국어 정책
+## 2. 절대 불변 비즈니스 원칙 (Non-Negotiable Mandates)
 
-* **제품 범위 (Full Pet Food Lineup):**
-  * Dry Dog Food (전연령 양고기&쌀, 소형견 전용 등 건사료 라인업)
-  * Dry Cat Food (전연령 치킨&연어 등 고양이 건사료 라인업)
-  * Soft Dog Food 2nd-Gen (눈물자국 개선, 기관지·호흡기 케어 등 기능성 소프트 사료 라인업)
-  * **제외 항목:** 펫푸드와 무관한 뷰티 사업부(`dazzle-beauty`) 및 임시 페이지(`auto-draft`)는 영구 제외한다.
-* **언어 정책 (Language Policy):**
-  * **기본 언어 (Default):** 영어 (`EN`) — B2B 전문성 및 글로벌 스탠다드 전달
-  * **보조 언어 (Toggle):** 인도네시아어 (`ID`, Bahasa Indonesia) — 상단 헤더의 단일 `EN | ID` 토글을 통해 즉시 전환
+1. **절대 가격 비노출 원칙 (STRICT ZERO-PRICE & ZERO-SRP POLICY):**
+   * 웹사이트 내 어떠한 페이지, 표, 브로셔, 데이터 파일에도 **소비자 권장가(SRP), 도매 단가, 할인율(%), 루피아(`Rp`)·달러(`$`)·원화(`₩`) 등 가격 숫자를 절대 노출하지 않는다.**
+   * 모든 가격 및 거래 조건 상담은 공식 B2B 파트너 검증 후 WhatsApp 비즈니스 데스크 또는 공식 이메일을 통해서만 개별 안내한다.
+2. **기존 웹페이지 100% 보존 및 비파괴 증강 (Non-Destructive Augmentation):**
+   * 기존 웹페이지들의 원본 사진, 감성 배너, 제품 갤러리, 기존 설명 콘텐츠를 삭제하거나 폐기하지 않는다.
+   * 기존 콘텐츠를 고급 디자인 스킨으로 정돈한 뒤, 부족한 Super-Premium 영양 과학·제조사 권위·B2B 파트너십 섹션을 추가로 보강(Augment)한다.
+3. **단일 브랜드 주관 체계 (Single Corporate Host):**
+   * 헤더, 풋터, 컨택트의 공식 주체는 오직 **`sisPet Animal healthCare` (`PT. SISTAR Indonesia`, `*SC- sistarcompany`)** 하나로 통일한다.
+   * 공식 도메인: `sispet.sistarcompany.com/dazzle` | `sispet.sistarcompany.com` | `sistarcompany.com`
+   * 공식 WhatsApp: `0857-2218-1825` (`+62 857-2218-1825`) / `081 394 411 002` (`+62 813-9441-1002`)
+   * 공식 이메일: `sispet@sistarcompany.com`
+   * 언어 정책: **영어(`EN`) 메인 기본값** + **인도네시아어(`ID`) 원클릭 토글**
+
+---
+
+## 3. Super-Premium 영양 과학 & 제조사 신뢰 기둥 (6 Pillars of Trust)
+
+1. **제조사 권위 (SAJO DONGAONE Manufacturing Excellence):** 70년 이상 역사의 대한민국 대표 식품·사료 기업 **사조동아원(주) 당진사료공장** HACCP 인증 라인 생산, 자체 실험실 일일 분석 및 **한국단미사료협회 사료연구소 공인 사료검정증명서(COA)** 검증.
+2. **인도네시아 정식 수출·검역 완비:** 대한민국 농림축산식품부(MAFRA) 인도네시아향 축산물 검역증명서(Health Certificate), 자유판매증명서(CFS), 원산지증명서(COO), `DAZZLE Co., Ltd. ↔ PT. SISTAR Indonesia` 공식 MOU 체결.
+3. **99.15% 순수 동물성 오일 & `DAZZLE PREMIX` 감칠맛 과학:** 시중 71.4% 사료가 동일한 범용 기호성제를 쓸 때, 천연 글루탐산(Umami) 기반 독자 `DAZZLE PREMIX`와 99.15% 동물성 지방으로 저나트륨 상태에서 3~4배 높은 기호성과 자연 음수량을 구현.
+4. **임상 기능성 뉴트라슈티컬 배합:** 위산 생존 **3세대 3종 신바이오틱스**(*L. paracasei, B. bifidum, B. longum*), 관절·연골 **보스웰리아 + MSM**, 구강 **프로폴리스**, 대사 **L-카르니틴**, 고양이 **FLUTD 예방 약산성 요 pH + 크랜베리·블루베리·타우린**, 실내 변냄새 저감 **북미산 유카 추출물**.
+5. **인도네시아 맞춤형 클린 라벨 & 열대기후 패키징:** **`100% PORK FREE GUARANTEED`**, 무항생제, 무성장호르몬, Non-GMO 지향, 그리고 고온다습한 인도네시아 창고·매장에서 산패와 해충 유입을 원천 차단하는 **`NO AIR-HOLE` 완전 밀폐 패키지**.
+6. **Small Breed(소형견) 전용 정밀 영양 설계:** 인도네시아 도심 실내견 주류인 소형견·토이견 및 자견의 높은 기초대사량과 작은 구강 구조에 최적화된 **5mm 마이크로 키블** 전용 라인업 보유.
+
+---
+
+## 4. 공식 수입 라인업 및 3-Tier B2B 포장 규격 (가격 비노출)
+
+### A. Super-Premium Extruded Dry Food (3대 주력 포뮬러 × 3단 포장 규격 = 9 Core SKUs)
+1. **DAZZLE DOG Lamb & Rice — Small Breed Dedicated (5mm Micro-Kibble | 조단백 28% · 조지방 15%)**
+   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
+   * `15.00 Kg` (Professional / Breeder Bulk Sack)
+   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
+2. **DAZZLE DOG Lamb & Rice — All Life Stage (7mm Dental-Crunch Kibble | 조단백 28% · 조지방 15%)**
+   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
+   * `15.00 Kg` (Professional / Breeder Bulk Sack)
+   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
+3. **DAZZLE CAT Chicken & Salmon — All Life Stage (Triangular Kibble · FLUTD Care | 조단백 32% · 조지방 12%)**
+   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
+   * `15.00 Kg` (Professional / Breeder Bulk Sack)
+   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
+
+### B. 2nd-Generation Functional Soft Hand-Cook Dog Food (저온 슬로우 베이킹 기능성 소프트 라인)
+4. **DAZZLE DOG Soft Hand Cook — Tear Stains (눈물자국·간 해독 케어: 서양민들레 타락사스테롤 & 히알루론산)**
+5. **DAZZLE DOG Soft Hand Cook — Bronchi (기관지·호흡기 케어: 배 루테올린 & 양배추 추출물)**
