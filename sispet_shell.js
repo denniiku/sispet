@@ -156,8 +156,13 @@
   var pathname = window.location.pathname || "";
   var inDazzleFolder = pathname.indexOf("/dazzle") !== -1;
   var basePrefix = inDazzleFolder ? "./" : "/dazzle/";
-  var currentFile = pathname.split("/").pop() || "index.html";
-  if (currentFile === "" || currentFile === "dazzle") currentFile = "index.html";
+  var cleanPath = pathname.replace(/\/+$/, "");
+  var currentFile = cleanPath.split("/").pop() || "index.html";
+  if (currentFile === "" || currentFile.toLowerCase() === "dazzle") {
+    currentFile = "index.html";
+  } else if (currentFile.indexOf(".") === -1) {
+    currentFile = currentFile + ".html";
+  }
 
   var urlParams = new URLSearchParams(window.location.search);
   var isId = /^id_+/.test(currentFile) || Boolean(ReverseIdMap[currentFile]) || urlParams.get("lang") === "id";
@@ -599,6 +604,7 @@
   }
 
   function init() {
+    document.documentElement.setAttribute("lang", lang);
     scrubAnyPrices();
     removeLegacyShells();
     renderHeader();
