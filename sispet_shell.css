@@ -18,7 +18,7 @@
   --sp-header-h: 74px;
 }
 
-/* 1. 완전히 제거: 원본 Flatsome 헤더, 상단바, 모바일 사이드바, 원본 풋터, 회색 여백 */
+/* 1. 원본 Flatsome 헤더, 상단바, 모바일 사이드바, 원본 풋터, 회색 여백 완전 제거 */
 header#header,
 #header.header,
 .header-wrapper,
@@ -64,7 +64,7 @@ body {
   padding-top: 0 !important;
 }
 
-/* 2. 단일 통합 sisPet 헤더 (Single Unified Header) */
+/* 2. 단일 통합 sisPet 헤더 */
 #sispet-unified-header {
   position: fixed;
   top: 0;
@@ -90,7 +90,6 @@ body {
   gap: 16px;
 }
 
-/* 좌측 브랜드 락업 */
 .sp-brand-group {
   display: flex;
   align-items: center;
@@ -164,7 +163,6 @@ body {
   color: #ffffff !important;
 }
 
-/* 중앙 GNB 네비게이션 */
 .sp-nav {
   display: flex;
   align-items: center;
@@ -204,7 +202,6 @@ body {
   opacity: 0.75;
 }
 
-/* 드롭다운 서브메뉴 */
 .sp-dropdown {
   position: absolute;
   top: calc(100% + 6px);
@@ -254,7 +251,6 @@ body {
   color: #ffffff !important;
 }
 
-/* 우측 액션 & 단일 언어 토글 (EN | ID) */
 .sp-actions {
   display: flex;
   align-items: center;
@@ -314,7 +310,6 @@ body {
   background: rgba(255, 255, 255, 0.1);
 }
 
-/* 모바일 햄버거 버튼 & 드로어 */
 .sp-mobile-toggle {
   display: none;
   align-items: center;
@@ -556,7 +551,7 @@ body {
   background: #f1f5f9;
 }
 
-/* 5. 단일 통합 sisPet 풋터 (Single Unified Footer) */
+/* 5. 단일 통합 sisPet 풋터 */
 #sispet-unified-footer {
   background: #0b1727;
   color: #cbd5e1;
@@ -666,7 +661,6 @@ body {
 }
 
 .sp-ftr-contact-item strong {
-  color: #ffffff;
   display: block;
   font-size: 12px;
   text-transform: uppercase;
@@ -806,7 +800,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* 7. 전용 컨택트 페이지 (contact-us.html / id__contact-us.html) 스타일 */
+/* 7. 전용 컨택트 페이지 스타일 */
 .sp-contact-page {
   max-width: 1180px;
   margin: 0 auto;
@@ -977,7 +971,6 @@ body {
   opacity: 0.91;
 }
 
-/* 8. 반응형 (Tablet / Mobile) 및 인쇄 최적화 */
 @media (max-width: 1060px) {
   .sp-nav,
   .sp-parent-chip,

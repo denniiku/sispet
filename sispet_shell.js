@@ -12,6 +12,7 @@
     email: "sispet@sistarcompany.com",
     whatsapp1: { display: "0857-2218-1825", intl: "6285722181825" },
     whatsapp2: { display: "081 394 411 002", intl: "6281394411002" },
+    idPrefix: "id__",
     urls: {
       dazzle: "https://sispet.sistarcompany.com/dazzle",
       sispet: "https://sispet.sistarcompany.com",
@@ -128,6 +129,7 @@
     }
   };
 
+  var idPrefix = SISPET_CONFIG.idPrefix;
   var pathname = window.location.pathname || "";
   var inDazzleFolder = pathname.indexOf("/dazzle") !== -1;
   var basePrefix = inDazzleFolder ? "./" : "/dazzle/";
@@ -135,37 +137,37 @@
   if (currentFile === "" || currentFile === "dazzle") currentFile = "index.html";
 
   var urlParams = new URLSearchParams(window.location.search);
-  var isId = currentFile.indexOf("id__") === 0 || urlParams.get("lang") === "id";
+  var isId = currentFile.indexOf(idPrefix) === 0 || urlParams.get("lang") === "id";
   var lang = isId ? "id" : "en";
   var t = I18N[lang];
 
   function hasIdFile(enFile) {
-    var candidate = "id__" + enFile;
+    var candidate = idPrefix + enFile;
     return SISPET_CONFIG.existingIdFiles.indexOf(candidate) !== -1;
   }
 
   function pageHref(enFile) {
     if (isId) {
-      if (hasIdFile(enFile)) return basePrefix + "id__" + enFile;
+      if (hasIdFile(enFile)) return basePrefix + idPrefix + enFile;
       return basePrefix + enFile + "?lang=id";
     }
     return basePrefix + enFile;
   }
 
   function getBaseEnFile(file) {
-    if (file.indexOf("id__") === 0) return file.substring(4);
+    if (file.indexOf(idPrefix) === 0) return file.substring(idPrefix.length);
     return file;
   }
 
   function switchLanguage(targetLang) {
     if (!inDazzleFolder) {
-      window.location.href = targetLang === "id" ? "/dazzle/id__index.html" : "/dazzle/index.html";
+      window.location.href = targetLang === "id" ? "/dazzle/" + idPrefix + "index.html" : "/dazzle/index.html";
       return;
     }
     var baseEn = getBaseEnFile(currentFile);
     if (targetLang === "id") {
       if (hasIdFile(baseEn)) {
-        window.location.href = "./id__" + baseEn;
+        window.location.href = "./" + idPrefix + baseEn;
       } else {
         window.location.href = "./" + baseEn + "?lang=id";
       }
@@ -365,7 +367,6 @@
     var p = SISPET_CONFIG.pages;
     var baseEn = getBaseEnFile(currentFile);
 
-    // 1) 먹통 WordPress Contact Form 7 (.wpcf7) -> 실시간 sisPet B2B/제품 상담 카드로 치환
     document.querySelectorAll(".wpcf7").forEach(function (wpcf7) {
       var card = document.createElement("div");
       card.className = "sispet-consult-card";
@@ -382,8 +383,7 @@
       wpcf7.replaceWith(card);
     });
 
-    // 2) 개별 제품 상세 페이지(product__*.html)에 B2B 도매 & 소비자 문의 카드 주입
-    if (baseEn.indexOf("product__") === 0 && !document.querySelector(".sispet-pdp-cta-box")) {
+    if ((baseEn.indexOf("product_") === 0 || baseEn.indexOf("product__") === 0) && !document.querySelector(".sispet-pdp-cta-box")) {
       var prodSummary = document.querySelector(".product-info.summary, .summary.entry-summary, .product-main .product-info");
       if (prodSummary) {
         var h1 = document.querySelector("h1.product-title, h1.entry-title, h1");
@@ -464,7 +464,8 @@
           '</div>' +
           '<div class="sp-ftr-contact-item">' +
             '<strong>Email</strong>' +
-            '<a href="mailto:' + SIS          '</div>' +
+            '<a href="mailto:' + SISPET_CONFIG.email + '">' + SISPET_CONFIG.email + '</a>' +
+          '</div>' +
         '</div>' +
       '</div>' +
       '<div class="sp-ftr-bottom">' +
