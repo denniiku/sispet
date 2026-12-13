@@ -1,155 +1,1031 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+/* ==========================================================================
+   sisPet Animal healthCare (*SC- sistarcompany) — Unified Single Shell CSS
+   Target: Indonesia B2B & Consumer Reference Portal (sispet.sistarcompany.com)
+   ========================================================================== */
 
 :root {
-  --sp-bar-h: 44px;
-  --sp-total-top: 44px;
+  --sp-navy: #0b1727;
+  --sp-navy-light: #15263d;
+  --sp-orange: #ea580c;
+  --sp-orange-soft: #fb923c;
+  --sp-green: #15803d;
+  --sp-wa: #16a34a;
+  --sp-wa-dark: #15803d;
+  --sp-text: #0f172a;
+  --sp-muted: #475569;
+  --sp-border: #e2e8f0;
+  --sp-bg-soft: #f8fafc;
+  --sp-header-h: 74px;
 }
 
-html, body {
-  overflow-x: hidden !important;
-  overflow-y: auto !important;
-  height: auto !important;
-  min-height: 100vh !important;
-  scroll-padding-top: var(--sp-total-top) !important;
-}
-body {
-  padding-top: var(--sp-total-top) !important;
-  margin-top: 0 !important;
-}
-body.sp-standalone-page {
-  padding-top: var(--sp-bar-h) !important;
-}
-
-#sp-header-spacer {
-  display: block !important;
-  width: 100% !important;
-  height: var(--sp-total-top) !important;
+/* 1. 완전히 제거: 원본 Flatsome 헤더, 상단바, 모바일 사이드바, 원본 풋터, 회색 여백 */
+header#header,
+#header.header,
+.header-wrapper,
+#top-bar,
+#wpadminbar,
+#main-menu,
+.mobile-sidebar,
+footer#footer,
+.footer-wrapper,
+.absolute-footer,
+.back-to-top,
+.header-cart-link,
+.cart-item,
+form.cart,
+.add_to_cart_button,
+.ajax_add_to_cart,
+.sispet-legacy-bar {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
+  overflow: hidden !important;
   pointer-events: none !important;
 }
-body.sp-standalone-page #sp-header-spacer {
-  display: none !important;
+
+html {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  scroll-padding-top: 86px;
 }
 
-#sp-page-top-slot:empty { display: none !important; margin: 0 !important; padding: 0 !important; }
-#sp-page-top-slot:not(:empty) {
-  display: block !important;
-  width: 100% !important;
-  padding: 20px 0 6px !important;
-  box-sizing: border-box !important;
+body {
+  margin-top: 0 !important;
+  padding-top: var(--sp-header-h) !important;
+  background-color: #ffffff;
 }
 
-#sp-topbar {
-  position: fixed !important;
-  top: 0 !important; left: 0 !important; right: 0 !important;
-  min-height: var(--sp-bar-h) !important;
-  z-index: 2147483000 !important;
-  background: #0b172a !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  padding: 6px 3.5vw !important;
-  gap: 14px !important;
-  flex-wrap: wrap !important;
-  box-sizing: border-box !important;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
-  box-shadow: 0 2px 12px rgba(2, 6, 23, 0.22) !important;
+#wrapper,
+#main {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
 }
-.sp-tb-left {
-  display: flex !important; align-items: center !important; flex-wrap: wrap !important;
-  gap: 10px !important; font-size: 14px !important; line-height: 1.4 !important;
-}
-.sp-corp-link {
-  font-family: 'Space Grotesk', 'Inter', sans-serif !important; font-size: 14px !important;
-  font-weight: 700 !important; color: #ffffff !important; text-decoration: none !important;
-}
-.sp-corp-link:hover { opacity: 0.85 !important; }
-.sp-divider { color: rgba(255, 255, 255, 0.3) !important; font-size: 14px !important; user-select: none !important; }
-.sp-sub-brand { font-family: 'Inter', -apple-system, sans-serif !important; font-size: 14px !important; font-weight: 500 !important; color: #f1f5f9 !important; }
-.sp-sub-brand a { color: #facc15 !important; font-weight: 700 !important; text-decoration: none !important; }
-.sp-sub-brand a:hover { text-decoration: underline !important; }
 
-.sp-tb-right { display: flex !important; align-items: center !important; gap: 10px !important; margin-left: auto !important; }
-.sp-brochure-btn {
-  display: inline-flex !important; align-items: center !important; gap: 6px !important;
-  font-family: 'Inter', -apple-system, sans-serif !important; font-size: 13.5px !important; font-weight: 600 !important;
-  color: #f8fafc !important; background: rgba(13, 148, 136, 0.24) !important; border: 1px solid #14b8a6 !important;
-  border-radius: 6px !important; padding: 5px 14px !important; line-height: 1.3 !important;
-  text-decoration: none !important; white-space: nowrap !important;
+/* 2. 단일 통합 sisPet 헤더 (Single Unified Header) */
+#sispet-unified-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--sp-header-h);
+  background: rgba(11, 23, 39, 0.98);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 99990;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.16);
 }
-.sp-brochure-btn:hover { background: #0d9488 !important; color: #ffffff !important; }
-.sp-lang-group { display: inline-flex !important; align-items: center !important; gap: 4px !important; }
+
+.sp-hdr-inner {
+  max-width: 1280px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* 좌측 브랜드 락업 */
+.sp-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.sp-brand-main {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none !important;
+  line-height: 1.15;
+}
+
+.sp-brand-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  color: #ffffff;
+}
+
+.sp-brand-title .sp-sis {
+  color: var(--sp-orange-soft);
+}
+
+.sp-brand-title .sp-divider {
+  color: rgba(255, 255, 255, 0.28);
+  font-weight: 400;
+  font-size: 17px;
+}
+
+.sp-brand-title .sp-dazzle-tag {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+  border: 1px solid rgba(134, 239, 172, 0.3);
+}
+
+.sp-brand-sub {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  margin-top: 2px;
+}
+
+.sp-parent-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #cbd5e1 !important;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.sp-parent-chip:hover {
+  background: rgba(251, 146, 60, 0.18);
+  border-color: var(--sp-orange-soft);
+  color: #ffffff !important;
+}
+
+/* 중앙 GNB 네비게이션 */
+.sp-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sp-nav-item {
+  position: relative;
+}
+
+.sp-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 13px;
+  border-radius: 7px;
+  color: #e2e8f0 !important;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.18s ease, color 0.18s ease;
+  white-space: nowrap;
+}
+
+.sp-nav-link:hover,
+.sp-nav-link.is-active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff !important;
+}
+
+.sp-nav-link.is-active {
+  box-shadow: inset 0 -2px 0 var(--sp-orange-soft);
+}
+
+.sp-caret {
+  font-size: 10px;
+  opacity: 0.75;
+}
+
+/* 드롭다운 서브메뉴 */
+.sp-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 230px;
+  background: #0f1f35;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: all 0.18s ease;
+  z-index: 99995;
+}
+
+.sp-nav-item:hover .sp-dropdown,
+.sp-nav-item:focus-within .sp-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.sp-dropdown::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  right: 0;
+  height: 10px;
+}
+
+.sp-dropdown a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 6px;
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sp-dropdown a:hover {
+  background: rgba(251, 146, 60, 0.16);
+  color: #ffffff !important;
+}
+
+/* 우측 액션 & 단일 언어 토글 (EN | ID) */
+.sp-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.sp-btn-b2b {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 7px;
+  background: var(--sp-orange);
+  color: #ffffff !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.sp-btn-b2b:hover {
+  background: #c2410c;
+  transform: translateY(-1px);
+}
+
+.sp-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 7px;
+  padding: 2px;
+}
+
 .sp-lang-btn {
-  font-family: 'Inter', -apple-system, sans-serif !important; font-size: 13px !important; font-weight: 700 !important;
-  padding: 5px 11px !important; line-height: 1.3 !important; border-radius: 5px !important;
-  border: 1px solid transparent !important; background: transparent !important; color: #cbd5e1 !important; cursor: pointer !important;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  line-height: 1.2;
 }
-.sp-lang-btn:hover { color: #ffffff !important; }
-.sp-lang-btn.active { background: #0d9488 !important; color: #ffffff !important; border-color: #14b8a6 !important; }
 
-.sp-contact-hub-wrap {
-  width: 100% !important; max-width: 1160px !important; margin: 0 auto 18px !important;
-  padding: 0 20px !important; box-sizing: border-box !important;
+.sp-lang-btn.is-active {
+  background: #16a34a;
+  color: #ffffff;
 }
-.sp-contact-hub {
-  padding: 28px 34px !important;
-  background: linear-gradient(135deg, #0b172a 0%, #0f293a 100%) !important; color: #f8fafc !important;
-  border-radius: 16px !important; border: 1px solid rgba(20, 184, 166, 0.38) !important;
-  display: flex !important; align-items: center !important; justify-content: space-between !important;
-  flex-wrap: wrap !important; gap: 22px !important; font-family: 'Inter', -apple-system, sans-serif !important;
-}
-.sp-ch-badge {
-  display: inline-block !important; font-size: 12px !important; font-weight: 700 !important; letter-spacing: 0.08em !important;
-  text-transform: uppercase !important; color: #facc15 !important; background: rgba(250, 204, 21, 0.14) !important;
-  border: 1px solid rgba(250, 204, 21, 0.35) !important; padding: 4px 12px !important; border-radius: 999px !important; margin-bottom: 10px !important;
-}
-.sp-contact-hub h3 { font-family: 'Space Grotesk', 'Inter', sans-serif !important; font-size: 21px !important; font-weight: 700 !important; color: #ffffff !important; margin: 0 0 8px 0 !important; }
-.sp-contact-hub p { font-size: 15px !important; color: #cbd5e1 !important; margin: 0 !important; line-height: 1.65 !important; }
-.sp-ch-actions { display: flex !important; flex-wrap: wrap !important; gap: 12px !important; }
-.sp-wa-btn, .sp-mail-btn {
-  display: inline-flex !important; align-items: center !important; gap: 8px !important;
-  padding: 12px 20px !important; border-radius: 8px !important; font-size: 14.5px !important; font-weight: 700 !important; text-decoration: none !important;
-}
-.sp-wa-btn { background: #10b981 !important; color: #052e16 !important; }
-.sp-mail-btn { background: rgba(255,255,255,0.12) !important; color: #ffffff !important; border: 1px solid rgba(255,255,255,0.28) !important; }
 
-#sp-footer {
-  background: #0b172a !important; color: #cbd5e1 !important; border-top: 3px solid #0d9488 !important;
-  padding: 52px 4vw 36px !important; font-family: 'Inter', -apple-system, sans-serif !important;
-  margin-top: 56px !important; font-size: 15px !important; position: relative !important; z-index: 10 !important;
+.sp-lang-btn:not(.is-active):hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
 }
-.sp-ft-inner { max-width: 1220px !important; margin: 0 auto !important; display: grid !important; grid-template-columns: 1.35fr 1fr 1.1fr !important; gap: 36px !important; }
-@media (max-width: 860px) {
-  .sp-ft-inner { grid-template-columns: 1fr !important; gap: 28px !important; }
+
+/* 모바일 햄버거 버튼 & 드로어 */
+.sp-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
 }
+
+#sispet-mobile-drawer {
+  display: none;
+  position: fixed;
+  top: var(--sp-header-h);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #0b1727;
+  z-index: 99989;
+  overflow-y: auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#sispet-mobile-drawer.is-open {
+  display: block;
+}
+
+.sp-mob-links a {
+  display: block;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e2e8f0 !important;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.sp-mob-links a.sp-mob-sub {
+  padding-left: 28px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #94a3b8 !important;
+}
+
+.sp-mob-meta {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* 3. 메인 홈 공식 수입원 & B2B2C 신뢰 배너 스트립 */
+#sispet-b2b-hero-strip {
+  background: linear-gradient(90deg, #13233a 0%, #0f2f2a 100%);
+  color: #f8fafc;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sp-strip-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sp-strip-text {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.sp-strip-badge {
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.sp-strip-ctas {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sp-strip-ctas a {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+
+.sp-strip-btn-primary {
+  background: #ffffff;
+  color: #0b1727 !important;
+}
+
+.sp-strip-btn-primary:hover {
+  background: #e2e8f0;
+}
+
+.sp-strip-btn-wa {
+  background: #16a34a;
+  color: #ffffff !important;
+}
+
+.sp-strip-btn-wa:hover {
+  background: #15803d;
+}
+
+/* 4. 제품 상세 페이지 B2B/B2C 문의 박스 & 먹통 폼 대체 카드 */
+.sispet-pdp-cta-box,
+.sispet-consult-card {
+  margin: 22px 0;
+  padding: 22px 24px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sispet-consult-card {
+  max-width: 880px;
+  margin: 28px auto;
+  background: linear-gradient(135deg, #0b1727 0%, #162a45 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sp-card-eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--sp-orange);
+  margin-bottom: 6px;
+}
+
+.sispet-consult-card .sp-card-eyebrow {
+  color: #fb923c;
+}
+
+.sp-card-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+}
+
+.sispet-consult-card .sp-card-title {
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.sp-card-desc {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+
+.sispet-consult-card .sp-card-desc {
+  color: #cbd5e1;
+}
+
+.sp-card-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sp-cta-wa,
+.sp-cta-sec,
+.sp-cta-mail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.18s ease;
+}
+
+.sp-cta-wa {
+  background: var(--sp-wa);
+  color: #ffffff !important;
+}
+
+.sp-cta-wa:hover {
+  background: var(--sp-wa-dark);
+}
+
+.sp-cta-sec {
+  background: var(--sp-navy);
+  color: #ffffff !important;
+}
+
+.sispet-consult-card .sp-cta-sec {
+  background: var(--sp-orange);
+}
+
+.sp-cta-sec:hover {
+  opacity: 0.92;
+}
+
+.sp-cta-mail {
+  background: #ffffff;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1;
+}
+
+.sp-cta-mail:hover {
+  background: #f1f5f9;
+}
+
+/* 5. 단일 통합 sisPet 풋터 (Single Unified Footer) */
+#sispet-unified-footer {
+  background: #0b1727;
+  color: #cbd5e1;
+  padding: 56px 20px 28px;
+  border-top: 3px solid var(--sp-orange);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin-top: 48px;
+}
+
+.sp-ftr-grid {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
+  gap: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sp-ftr-brand {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.sp-ftr-brand span {
+  color: var(--sp-orange-soft);
+}
+
+.sp-ftr-entity {
+  font-size: 13px;
+  font-weight: 700;
+  color: #93c5fd;
+  margin-bottom: 12px;
+}
+
+.sp-ftr-desc {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin-bottom: 18px;
+}
+
+.sp-ftr-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sp-ftr-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0 !important;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.sp-ftr-socials a:hover {
+  background: var(--sp-orange);
+  border-color: var(--sp-orange);
+  color: #ffffff !important;
+}
+
+.sp-ftr-col h4 {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin: 0 0 16px 0;
+}
+
+.sp-ftr-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sp-ftr-list li {
+  margin-bottom: 10px;
+}
+
+.sp-ftr-list a {
+  color: #cbd5e1 !important;
+  font-size: 13.5px;
+  text-decoration: none !important;
+  transition: color 0.15s ease;
+}
+
+.sp-ftr-list a:hover {
+  color: var(--sp-orange-soft) !important;
+}
+
+.sp-ftr-contact-item {
+  margin-bottom: 11px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.sp-ftr-contact-item strong {
+  color: #ffffff;
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #94a3b8;
+}
+
+.sp-ftr-contact-item a {
+  color: #f8fafc !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.sp-ftr-contact-item a:hover {
+  color: #86efac !important;
+}
+
+.sp-ftr-bottom {
+  max-width: 1240px;
+  margin: 22px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12.5px;
+  color: #64748b;
+}
+
+/* 6. 우측 하단 플로팅 듀얼 WhatsApp 위젯 */
+#sispet-wa-widget {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 99992;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sp-wa-popover {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: 66px;
+  width: 300px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.24);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+#sispet-wa-widget.is-open .sp-wa-popover {
+  display: block;
+}
+
+.sp-wa-pop-hdr {
+  background: #15803d;
+  color: #ffffff;
+  padding: 14px 16px;
+}
+
+.sp-wa-pop-hdr strong {
+  display: block;
+  font-size: 14.5px;
+}
+
+.sp-wa-pop-hdr span {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.sp-wa-pop-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sp-wa-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #14532d !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.15s ease;
+}
+
+.sp-wa-line:hover {
+  background: #dcfce7;
+}
+
+.sp-wa-line small {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #15803d;
+}
+
+.sp-wa-mail-line {
+  display: block;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155 !important;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.sp-wa-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: none;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(22, 163, 74, 0.4);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.sp-wa-fab:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+/* 7. 전용 컨택트 페이지 (contact-us.html / id__contact-us.html) 스타일 */
+.sp-contact-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+}
+
+.sp-contact-hero {
+  background: linear-gradient(135deg, #0b1727 0%, #17324d 100%);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 42px 36px;
+  margin-bottom: 36px;
+}
+
+.sp-contact-hero .sp-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(251, 146, 60, 0.2);
+  border: 1px solid rgba(251, 146, 60, 0.45);
+  color: #fdba74;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.sp-contact-hero h1 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+}
+
+.sp-contact-hero p {
+  color: #cbd5e1;
+  font-size: 15.5px;
+  line-height: 1.65;
+  max-width: 760px;
+  margin: 0;
+}
+
+.sp-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 32px;
+}
+
+.sp-info-panel,
+.sp-form-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+}
+
+.sp-info-panel h2,
+.sp-form-panel h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 18px 0;
+}
+
+.sp-info-card {
+  padding: 15px 16px;
+  border-radius: 11px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 14px;
+}
+
+.sp-info-card label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.sp-info-card div,
+.sp-info-card a {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  text-decoration: none;
+  line-height: 1.5;
+}
+
+.sp-info-card a.sp-wa-highlight {
+  color: #15803d;
+}
+
+.sp-info-card a:hover {
+  text-decoration: underline;
+}
+
+.sp-field {
+  margin-bottom: 15px;
+}
+
+.sp-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.sp-field input,
+.sp-field select,
+.sp-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  border-radius: 9px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.sp-field textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.sp-submit-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.sp-submit-btn {
+  flex: 1 1 180px;
+  padding: 12px 16px;
+  border-radius: 9px;
+  border: none;
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.sp-submit-wa1 {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.sp-submit-wa2 {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.sp-submit-mail {
+  background: #0b1727;
+  color: #ffffff;
+}
+
+.sp-submit-btn:hover {
+  opacity: 0.91;
+}
+
+/* 8. 반응형 (Tablet / Mobile) 및 인쇄 최적화 */
+@media (max-width: 1060px) {
+  .sp-nav,
+  .sp-parent-chip,
+  .sp-btn-b2b {
+    display: none !important;
+  }
+  .sp-mobile-toggle {
+    display: inline-flex;
+  }
+  .sp-ftr-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .sp-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 640px) {
-  #sp-topbar { padding: 6px 12px !important; gap: 6px !important; }
-  .sp-tb-left, .sp-corp-link, .sp-sub-brand { font-size: 12.5px !important; gap: 6px !important; }
-  .sp-brochure-btn { font-size: 12px !important; padding: 4px 10px !important; }
-  .sp-lang-btn { font-size: 12px !important; padding: 4px 8px !important; }
-  .sp-contact-hub { padding: 20px 18px !important; }
-  .sp-wa-btn, .sp-mail-btn { width: 100% !important; justify-content: center !important; }
+  :root {
+    --sp-header-h: 66px;
+  }
+  .sp-brand-title {
+    font-size: 18px;
+  }
+  .sp-ftr-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .sp-contact-hero {
+    padding: 28px 22px;
+  }
+  .sp-contact-hero h1 {
+    font-size: 24px;
+  }
+  .sp-wa-fab span.sp-wa-text {
+    display: none;
+  }
 }
-.sp-ft-title { font-family: 'Space Grotesk', 'Inter', sans-serif !important; font-size: 18px !important; font-weight: 700 !important; color: #ffffff !important; margin: 0 0 14px 0 !important; }
-.sp-ft-title span { color: #facc15 !important; }
-.sp-ft-text { font-size: 14.5px !important; line-height: 1.7 !important; color: #cbd5e1 !important; margin: 0 0 12px 0 !important; }
-.sp-ft-list { list-style: none !important; padding: 0 !important; margin: 0 !important; }
-.sp-ft-list li { font-size: 15px !important; margin-bottom: 10px !important; color: #e2e8f0 !important; line-height: 1.6 !important; }
-.sp-ft-list a, .sp-ft-bottom a { color: #5eead4 !important; text-decoration: none !important; font-weight: 600 !important; }
-.sp-ft-list a:hover, .sp-ft-bottom a:hover { text-decoration: underline !important; }
-.sp-ft-wa-pill {
-  display: inline-flex !important; align-items: center !important; gap: 6px !important; margin-top: 8px !important;
-  padding: 8px 16px !important; border-radius: 999px !important; background: rgba(16, 185, 129, 0.16) !important;
-  border: 1px solid rgba(16, 185, 129, 0.48) !important; color: #4ade80 !important; font-size: 13.5px !important; font-weight: 700 !important; text-decoration: none !important;
-}
-.sp-ft-bottom {
-  max-width: 1220px !important; margin: 32px auto 0 !important; padding-top: 20px !important;
-  border-top: 1px solid rgba(255, 255, 255, 0.12) !important; display: flex !important; align-items: center !important;
-  justify-content: space-between !important; flex-wrap: wrap !important; gap: 12px !important; font-size: 13.5px !important; color: #94a3b8 !important;
-}
+
 @media print {
-  #sp-topbar, #sp-footer, #sp-header-spacer { display: none !important; }
-  body { padding-top: 0 !important; }
+  #sispet-unified-header,
+  #sispet-mobile-drawer,
+  #sispet-b2b-hero-strip,
+  #sispet-unified-footer,
+  #sispet-wa-widget {
+    display: none !important;
+  }
+  body {
+    padding-top: 0 !important;
+  }
 }
