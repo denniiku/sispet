@@ -98,17 +98,9 @@ body {
   background-color: transparent !important;
 }
 
-/* 기존 페이지 타이포그래피 품격 업그레이드 */
-#main h1, #main h2, #main h3, #main h4,
-.section-title b, .section-title span, .entry-title, .product-title {
-  font-family: var(--sp-font-sans) !important;
-  color: var(--sp-forest) !important;
-  letter-spacing: -0.02em;
-}
-
-#main p, #main li {
+/* 기존 페이지 타이포그래피 폰트 패밀리만 부드럽게 상속 (색상 강제 덮어쓰기 금지) */
+:where(#main) :where(h1, h2, h3, h4, p, li) {
   font-family: var(--sp-font-sans);
-  color: var(--sp-ink);
 }
 
 /* 기존 Flatsome 제품 카드 & 이미지 박스 에디토리얼 정돈 */
@@ -1037,4 +1029,103 @@ body {
     display: none !important;
   }
   body { padding-top: 0 !important; background: #FFFFFF !important; }
+}
+
+/* === HIGH-CONTRAST VISIBILITY GUARD === */
+/* 1. 모든 딥 포레스트(#10281F) 다크 카드 내부의 제목(h1~h4) 및 본문(p, li) 고대비 흰색 보장 */
+body #main .sp-exec-card h1,
+body #main .sp-exec-card h2,
+body #main .sp-exec-card h3,
+body #main .sp-pal-insight h2,
+body #main .sp-pal-insight h3,
+body #main .sp-b2b-closing-bar h2,
+body #main .sp-b2b-closing-bar h3,
+body #main .sp-s3-hero-box h1,
+body #main .sp-s3-hero-box h2,
+body #main .sp-s3-hero-box h3,
+body #main .sp-s3-cta-banner h2,
+body #main .sp-s3-cta-banner h3,
+body #main .sp-cat-header-box h1,
+body #main .sp-cat-header-box h2,
+body #main .sp-cat-header-box h3,
+body #main .sp-vademecum-box h2,
+body #main .sp-vademecum-box h3,
+body #main .sp-s5-hero h1,
+body #main .sp-s5-hero h2,
+body #main .sispet-consult-card h3,
+body #main .sp-contact-hero h1 {
+  color: #FFFFFF !important;
+}
+
+/* 다크 카드 내부의 이탤릭 강조어(em) 및 서브 타이틀은 고휘도 샴페인 골드(#FDE68A)로 고정 */
+body #main .sp-exec-card h2 em,
+body #main .sp-s3-hero-box h2 em,
+body #main .sp-s5-hero h1 em,
+body #main .sp-s5-shield-box h3 {
+  color: #FDE68A !important;
+}
+
+/* 다크 카드 내부의 단락(p), 리스트(li), 볼드(strong) 시인성 100% 확보 */
+body #main .sp-exec-card p,
+body #main .sp-pal-insight p,
+body #main .sp-b2b-closing-bar p,
+body #main .sp-s3-hero-box p,
+body #main .sp-s3-cta-banner p,
+body #main .sp-cat-header-box p,
+body #main .sp-s5-hero p,
+body #main .sp-s5-shield-list li,
+body #main .sp-vm-item span,
+body #main .sispet-consult-card p,
+body #main .sp-contact-hero p {
+  color: #EDF4F0 !important;
+}
+
+body #main .sp-s5-hero p strong,
+body #main .sp-s5-shield-list li strong,
+body #main .sp-exec-card p strong {
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+}
+
+/* 우측 쉴드 박스 및 다크 내부 카드 배경 대비 보강 */
+body #main .sp-s5-shield-box {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border: 1px solid rgba(253, 230, 138, 0.45) !important;
+}
+
+/* B2B 인콰이어리 미리보기(<pre>)가 기존 테마 회색 배경과 충돌하지 않도록 고정 */
+body #main .sp-preview-box .sp-preview-pre {
+  background: rgba(0, 0, 0, 0.24) !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  padding: 12px 14px !important;
+  border-radius: 10px !important;
+}
+
+/* 2. 밝은 크림색 배경 위의 골드 강조어·배지 가독성 강화 (딥 브론즈 골드) */
+body #main .sp-sec-title em,
+body #main .sp-s3-title em,
+body #main .sp-s5-title em,
+body #main .sp-sec-kicker,
+body #main .sp-s3-tag,
+body #main .sp-s4-tag,
+body #main .sp-s5-tag,
+body #main .sp-nutra-tag {
+  color: #8A5A14 !important;
+}
+
+/* 3. 노트북 화면(125%~150% 배율)에서 상단 GNB가 두 줄로 넘치지 않도록 반응형 분기 보정 */
+@media (max-width: 1220px) {
+  .sp-brand-title .sp-dazzle-tag {
+    font-size: 10.5px;
+    padding: 2px 6px;
+  }
+  .sp-nav-link {
+    padding: 7px 9px !important;
+    font-size: 12.5px !important;
+  }
+}
+@media (max-width: 1120px) {
+  .sp-nav, .sp-btn-b2b, .sp-util-right { display: none !important; }
+  .sp-mobile-toggle { display: inline-flex !important; }
 }

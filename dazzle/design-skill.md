@@ -50,3 +50,7 @@
 * **Single Unified Frosted Header:** 상단 28px 딥 포레스트 공식 수입원 트러스트 바와 68px 웜 포슬린 글래스(`backdrop-filter: blur(14px)`) GNB가 하나로 결합된 단일 `sisPet` 헤더를 사용하여 기존 페이지의 밝은 히어로 사진과 이질감 없이 연결한다.
 * **Bento Spec Cards:** 모든 추가 보강 섹션은 `border-radius: 18px`, `1px solid var(--sp-border)`, 은은한 다층 그림자(`0 10px 30px -10px rgba(16, 40, 31, 0.07)`)를 가진 벤토 그리드 카드로 설계한다.
 * **Touch & Accessibility:** 모바일 버튼 최소 높이 `44px`, 포커스 링 명확화, `@media print` 인쇄 시 내비게이션·플로팅 버튼 자동 숨김을 필수 적용한다.
+
+## 5. Specificity & Contrast Guardrail
+- Never apply #main h1..h4 { color: ... !important; } globally, as it overrides white text inside dark forest (#10281F) hero cards and original dark banners.
+- All dark forest surfaces must enforce #FFFFFF on headings, #FDE68A on <em> / eyebrows, and #EDF4F0 on body/list items.
