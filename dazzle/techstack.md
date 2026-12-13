@@ -27,3 +27,10 @@
 * **Local Repository:** `C:\projects\sispet`
 * **GitHub Remote:** `https://github.com/denniiku/sispet.git`
 * **Edge Deployment:** Cloudflare Pages (`sispet.sistarcompany.com` 자동 배포, `?v=YYYYMMDD_sN` 쿼리 캐시 버스팅 적용)
+
+## 3. 5-Stage Upgrade Modules Inventory
+- super_premium_data.js (Stage 1 Master Bilingual Data)
+- stage2_home.css/.js (Stage 2 Flagship Home Science & Kibble Tabs)
+- stage3_science.css/.js (Stage 3 SAJO Plant & 12-Ingredient Explorer)
+- stage4_catalog.css/.js (Stage 4 Catalog, 5-SKU PDP Dossiers & Print Brochure)
+- stage5_b2b.css, 2b-partnership.html, contact-us.html (Stage 5 B2B Dealership Hub & Smart SKU Inquiry Desk)

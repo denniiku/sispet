@@ -316,10 +316,10 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 9px 13px;
+  padding: 8px 11px;
   border-radius: 8px;
   color: var(--sp-ink) !important;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 700;
   text-decoration: none !important;
   transition: all 0.16s ease;
@@ -511,7 +511,7 @@ body {
 
 .sp-mob-links a.sp-mob-sub {
   padding-left: 24px;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--sp-muted) !important;
 }
@@ -675,7 +675,7 @@ body {
 }
 
 .sp-card-desc {
-  font-size: 13.5px;
+  font-size: 13px;
   color: var(--sp-muted) !important;
   line-height: 1.65;
   margin: 0 0 16px 0;
@@ -701,7 +701,7 @@ body {
   min-height: 44px;
   padding: 10px 17px;
   border-radius: 9px;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 700;
   text-decoration: none !important;
   transition: all 0.18s ease;
@@ -778,7 +778,7 @@ body {
 }
 
 .sp-ftr-desc {
-  font-size: 13.5px;
+  font-size: 13px;
   line-height: 1.68;
   color: #B6C9C0;
   margin-bottom: 18px;
@@ -834,7 +834,7 @@ body {
 
 .sp-ftr-list a {
   color: #E2ECE7 !important;
-  font-size: 13.5px;
+  font-size: 13px;
   text-decoration: none !important;
   transition: color 0.15s ease;
 }
@@ -845,7 +845,7 @@ body {
 
 .sp-ftr-contact-item {
   margin-bottom: 12px;
-  font-size: 13.5px;
+  font-size: 13px;
   line-height: 1.55;
 }
 
@@ -980,7 +980,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.22);
   background: var(--sp-wa);
   color: #FFFFFF;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 800;
   cursor: pointer;
   box-shadow: 0 10px 26px rgba(21, 115, 71, 0.35);
