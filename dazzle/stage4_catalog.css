@@ -1,0 +1,624 @@
+/* ==========================================================================
+   [STAGE 4] DAZZLE SUPER-PREMIUM CATALOG, PDP DOSSIER & BROCHURE CSS
+   Follows design-skill.md: Warm Alabaster, Botanical Forest, Champagne Gold
+   Non-Destructive & Strict Zero-Price / Zero-SRP Compliance
+   ========================================================================== */
+
+.sp-s4-wrap {
+  font-family: var(--sp-font-sans);
+  color: var(--sp-ink);
+  box-sizing: border-box;
+}
+
+.sp-s4-wrap *,
+.sp-s4-wrap *::before,
+.sp-s4-wrap *::after {
+  box-sizing: border-box;
+}
+
+.sp-s4-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* 1. CATALOG & CATEGORY FILTER RIBBON */
+#sp-s4-catalog-bar {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--sp-canvas) 100%);
+  border-bottom: 1px solid var(--sp-border);
+  padding: 24px 0 20px;
+  margin-bottom: 18px;
+}
+
+.sp-cat-header-box {
+  background: var(--sp-forest);
+  color: #FFFFFF;
+  border-radius: 20px;
+  padding: 26px 30px;
+  border: 1px solid rgba(181, 133, 59, 0.38);
+  box-shadow: 0 16px 36px -14px rgba(16, 40, 31, 0.22);
+}
+
+.sp-cat-top-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.sp-cat-kicker {
+  display: inline-block;
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FDE68A;
+  background: rgba(181, 133, 59, 0.25);
+  border: 1px solid rgba(253, 230, 138, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.sp-cat-header-box h2 {
+  font-family: var(--sp-font-sans) !important;
+  font-size: clamp(21px, 2.4vw, 29px) !important;
+  font-weight: 800 !important;
+  color: #FFFFFF !important;
+  margin: 0 0 6px 0 !important;
+  line-height: 1.24 !important;
+}
+
+.sp-cat-header-box p {
+  font-size: 13.8px;
+  color: #D2DFD9 !important;
+  margin: 0 !important;
+  max-width: 720px;
+}
+
+.sp-cat-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sp-cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #F8FAFC !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+
+.sp-cat-pill:hover,
+.sp-cat-pill.is-active {
+  background: #FDE68A;
+  border-color: #FDE68A;
+  color: var(--sp-forest) !important;
+}
+
+.sp-cat-pill.is-sb {
+  border-color: rgba(253, 230, 138, 0.65);
+}
+
+/* Live Badge Overlay on Existing Flatsome Product Grid Cards */
+.sp-grid-spec-strip {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--sp-border);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sp-grid-spec-main {
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sp-forest);
+  background: var(--sp-gold-bg);
+  border: 1px solid rgba(181, 133, 59, 0.35);
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  width: fit-content;
+}
+
+.sp-grid-spec-packs {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  color: var(--sp-muted);
+  font-weight: 600;
+}
+
+/* 2. PDP INTERACTIVE 3-TIER PACK CONFIGURATOR (Top Summary Upgrade) */
+.sp-pdp-configurator {
+  margin: 18px 0 22px;
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--sp-surface);
+  border: 1.5px solid var(--sp-border-strong);
+  box-shadow: var(--sp-shadow-soft);
+}
+
+.sp-cfg-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--sp-forest);
+  color: #FDE68A;
+  margin-bottom: 12px;
+}
+
+.sp-cfg-quick-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.sp-cfg-qm {
+  background: var(--sp-canvas);
+  border: 1px solid var(--sp-border);
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+
+.sp-cfg-qm small {
+  display: block;
+  font-family: var(--sp-font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--sp-muted);
+}
+
+.sp-cfg-qm strong {
+  font-family: var(--sp-font-mono);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--sp-forest);
+}
+
+.sp-cfg-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--sp-forest);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.sp-pack-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sp-pack-btn {
+  padding: 10px 10px;
+  border-radius: 10px;
+  border: 1.5px solid var(--sp-border-strong);
+  background: var(--sp-canvas);
+  color: var(--sp-ink);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.16s ease;
+}
+
+.sp-pack-btn:hover {
+  border-color: var(--sp-gold);
+  background: var(--sp-gold-bg);
+}
+
+.sp-pack-btn.is-selected {
+  background: var(--sp-forest);
+  border-color: var(--sp-forest);
+  color: #FFFFFF;
+}
+
+.sp-pack-btn strong {
+  display: block;
+  font-family: var(--sp-font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.sp-pack-btn span {
+  display: block;
+  font-size: 11px;
+  opacity: 0.85;
+  line-height: 1.3;
+}
+
+.sp-pack-btn.is-selected strong {
+  color: #FDE68A;
+}
+
+.sp-pack-role-note {
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: var(--sp-gold-bg);
+  border: 1px solid rgba(181, 133, 59, 0.35);
+  font-size: 12.8px;
+  color: var(--sp-forest);
+  line-height: 1.52;
+  margin-bottom: 14px;
+}
+
+.sp-zero-price-note {
+  font-size: 11.8px;
+  color: var(--sp-muted);
+  margin-bottom: 14px;
+  line-height: 1.45;
+}
+
+.sp-cfg-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.sp-cfg-btn-wa,
+.sp-cfg-btn-brochure,
+.sp-cfg-btn-mail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+
+.sp-cfg-btn-wa {
+  flex: 1 1 220px;
+  background: var(--sp-wa);
+  color: #FFFFFF !important;
+}
+
+.sp-cfg-btn-wa:hover {
+  background: var(--sp-wa-dark);
+}
+
+.sp-cfg-btn-brochure {
+  background: var(--sp-terracotta);
+  color: #FFFFFF !important;
+}
+
+.sp-cfg-btn-brochure:hover {
+  background: var(--sp-terracotta-dark);
+}
+
+.sp-cfg-btn-mail {
+  background: var(--sp-surface-alt);
+  border: 1px solid var(--sp-border-strong);
+  color: var(--sp-forest) !important;
+}
+
+/* 3. PDP FULL CLINICAL & B2B MERCHANDISING DOSSIER (Injected Below Main Info) */
+#sp-s4-pdp-dossier {
+  margin-top: 28px;
+  border-top: 1px solid var(--sp-border);
+}
+
+.sp-s4-sec {
+  padding: 58px 0;
+  border-bottom: 1px solid var(--sp-border);
+}
+
+.sp-s4-sec.is-alt {
+  background: var(--sp-surface-alt);
+}
+
+.sp-s4-sec.is-white {
+  background: var(--sp-surface);
+}
+
+.sp-s4-tag {
+  display: inline-block;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sp-gold);
+  background: var(--sp-gold-bg);
+  border: 1px solid rgba(181, 133, 59, 0.36);
+  padding: 4px 11px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.sp-s4-title {
+  font-family: var(--sp-font-sans) !important;
+  font-size: clamp(22px, 2.4vw, 30px) !important;
+  font-weight: 800 !important;
+  color: var(--sp-forest) !important;
+  margin: 0 0 10px 0 !important;
+  line-height: 1.25 !important;
+}
+
+.sp-s4-sub {
+  font-size: 14.5px;
+  color: var(--sp-muted) !important;
+  max-width: 780px;
+  margin: 0 0 28px 0 !important;
+  line-height: 1.65;
+}
+
+.sp-pdp-2col {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 26px;
+  align-items: stretch;
+}
+
+.sp-dossier-card {
+  background: var(--sp-surface);
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--sp-shadow-soft);
+}
+
+/* Guaranteed Analysis Progress Bars */
+.sp-ga-row {
+  margin-bottom: 14px;
+}
+
+.sp-ga-row:last-child {
+  margin-bottom: 0;
+}
+
+.sp-ga-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--sp-forest);
+  margin-bottom: 5px;
+}
+
+.sp-ga-val {
+  font-family: var(--sp-font-mono);
+  color: var(--sp-terracotta);
+}
+
+.sp-ga-track {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--sp-surface-alt);
+  overflow: hidden;
+}
+
+.sp-ga-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sp-forest) 0%, var(--sp-gold) 100%);
+}
+
+/* Kibble & Packaging Card */
+.sp-kibble-showcase-box {
+  background: var(--sp-canvas);
+  border: 1px dashed var(--sp-border-strong);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Daily Feeding Guide Table */
+.sp-feed-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sp-feed-table th {
+  background: var(--sp-forest);
+  color: #FDE68A;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.sp-feed-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--sp-border);
+  font-family: var(--sp-font-mono);
+  font-size: 12.5px;
+  color: var(--sp-ink);
+  background: var(--sp-surface);
+}
+
+/* Staff VadeMecum (Store / Vet / Groomer Counseling Cheat Sheet) */
+.sp-vademecum-box {
+  background: var(--sp-forest);
+  color: #FFFFFF;
+  border-radius: 18px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sp-vademecum-box h3 {
+  color: #FFFFFF !important;
+  font-size: 20px !important;
+  font-weight: 800 !important;
+  margin: 0 0 14px 0 !important;
+}
+
+.sp-vm-item {
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  margin-bottom: 10px;
+}
+
+.sp-vm-item strong {
+  display: block;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  color: #FDE68A;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.sp-vm-item span {
+  font-size: 13.3px;
+  color: #E2ECE7;
+  line-height: 1.55;
+  display: block;
+}
+
+/* 4. DIGITAL BROCHURE EXECUTIVE PRINT APPENDIX & FLOATING PRINT TOOLBAR */
+#sp-s4-brochure-toolbar {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 99991;
+  display: flex;
+  gap: 8px;
+}
+
+.sp-print-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 46px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--sp-gold);
+  background: var(--sp-forest);
+  color: #FDE68A !important;
+  font-family: var(--sp-font-sans);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(16, 40, 31, 0.28);
+  text-decoration: none !important;
+}
+
+.sp-print-fab:hover {
+  background: var(--sp-forest-mid);
+}
+
+#sp-s4-brochure-appendix {
+  max-width: 1140px;
+  margin: 36px auto 48px;
+  padding: 0 20px;
+}
+
+.sp-brochure-sheet {
+  background: #FFFFFF;
+  border: 2px solid var(--sp-forest);
+  border-radius: 18px;
+  padding: 34px 36px;
+  box-shadow: var(--sp-shadow-soft);
+}
+
+.sp-brochure-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--sp-border);
+  margin-bottom: 22px;
+}
+
+.sp-brochure-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.8px;
+  margin-bottom: 22px;
+}
+
+.sp-brochure-table th {
+  background: var(--sp-forest);
+  color: #FDE68A;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 11px 12px;
+  text-align: left;
+}
+
+.sp-brochure-table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--sp-border);
+  vertical-align: top;
+}
+
+@media (max-width: 980px) {
+  .sp-pdp-2col {
+    grid-template-columns: 1fr;
+  }
+  .sp-pack-selector {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .sp-cfg-quick-metrics {
+    grid-template-columns: 1fr;
+  }
+  .sp-cat-header-box,
+  .sp-dossier-card,
+  .sp-vademecum-box,
+  .sp-brochure-sheet {
+    padding: 22px 18px;
+  }
+  #sp-s4-brochure-toolbar {
+    left: 14px;
+    bottom: 14px;
+  }
+}
+
+@media print {
+  #sp-s4-brochure-toolbar,
+  #sp-s4-catalog-bar {
+    display: none !important;
+  }
+  #sp-s4-brochure-appendix {
+    margin: 16px auto;
+    padding: 0;
+    page-break-inside: avoid;
+  }
+  .sp-brochure-sheet {
+    box-shadow: none !important;
+    border: 1.5px solid #10281F !important;
+  }
+}
