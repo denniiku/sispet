@@ -21,6 +21,6 @@
 
 - [x] **Stage 1:** 4대 헌법 수립 + `super_premium_data.js` 구축 + Zero-Price Shield + 글로벌 디자인 리스킨(`sispet_shell.css/.js`)
 - [x] **Stage 2:** `index.html` / `id_index.html` 메인 페이지 내 Super-Premium 영양 과학·Small Breed·사조동아원·3단 패키징 섹션 비파괴 증강
-- [ ] **Stage 3:** `introduction.html`, `manufacturing-ingredients.html`, `vision-mission.html` (+ `id_`) 제조사 권위·한국 정부 검역/COA·원료 해부도 보강
+- [x] **Stage 3:** `introduction.html`, `manufacturing-ingredients.html`, `vision-mission.html` (+ `id_`) 제조사 권위·한국 정부 검역/COA·원료 해부도 보강
 - [ ] **Stage 4:** `shop.html`, 전 품목 `product_*.html` (+ `id_`), `brochure.html` 상세 영양 차트·키블 가이드·포장 규격 탭·매장 셀링 포인트 보강
 - [ ] **Stage 5:** B2B 파트너십 전용 허브 & SKU 선택형 스마트 인콰이어리 데스크(`contact-us.html` / `id_`) 완성 및 최종 QA

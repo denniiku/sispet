@@ -1,0 +1,557 @@
+/* ==========================================================================
+   [STAGE 3] DAZZLE BRAND AUTHORITY, SAJO MANUFACTURING & INGREDIENT SCIENCE CSS
+   Follows design-skill.md: Warm Alabaster, Botanical Forest, Champagne Gold
+   Non-Destructive: Preserves 100% of existing page images & paragraphs
+   ========================================================================== */
+
+.sp-s3-wrap {
+  font-family: var(--sp-font-sans);
+  color: var(--sp-ink);
+  box-sizing: border-box;
+}
+
+.sp-s3-wrap *,
+.sp-s3-wrap *::before,
+.sp-s3-wrap *::after {
+  box-sizing: border-box;
+}
+
+.sp-s3-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* 1. CHAPTER DOSSIER SUB-NAVIGATION & EXECUTIVE HEADER */
+#sp-s3-chapter-bar {
+  background: var(--sp-surface);
+  border-bottom: 1px solid var(--sp-border);
+  padding: 12px 0;
+}
+
+.sp-chap-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.sp-chap-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--sp-canvas);
+  border: 1px solid var(--sp-border);
+  color: var(--sp-muted) !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.sp-chap-link:hover {
+  border-color: var(--sp-gold);
+  color: var(--sp-forest) !important;
+}
+
+.sp-chap-link.is-current {
+  background: var(--sp-forest);
+  border-color: var(--sp-forest);
+  color: #FFFFFF !important;
+}
+
+.sp-chap-num {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  color: var(--sp-gold);
+}
+
+.sp-chap-link.is-current .sp-chap-num {
+  color: #FDE68A;
+}
+
+.sp-s3-hero-ribbon {
+  padding: 28px 0 20px;
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--sp-canvas) 100%);
+  border-bottom: 1px solid var(--sp-border);
+}
+
+.sp-s3-hero-box {
+  background: var(--sp-forest);
+  color: #FFFFFF;
+  border-radius: 20px;
+  padding: 32px 36px;
+  border: 1px solid rgba(181, 133, 59, 0.38);
+  box-shadow: 0 18px 42px -16px rgba(16, 40, 31, 0.25);
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.sp-s3-kicker {
+  display: inline-block;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FDE68A;
+  background: rgba(181, 133, 59, 0.24);
+  border: 1px solid rgba(253, 230, 138, 0.35);
+  padding: 4px 11px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.sp-s3-hero-box h2 {
+  font-family: var(--sp-font-sans) !important;
+  font-size: clamp(23px, 2.7vw, 33px) !important;
+  font-weight: 800 !important;
+  color: #FFFFFF !important;
+  line-height: 1.22 !important;
+  margin: 0 0 10px 0 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.sp-s3-hero-box h2 em {
+  font-family: var(--sp-font-serif);
+  font-style: italic;
+  font-weight: 600;
+  color: #FDE68A;
+}
+
+.sp-s3-hero-box p {
+  font-size: 14.5px;
+  line-height: 1.66;
+  color: #D2DFD9 !important;
+  margin: 0 !important;
+}
+
+.sp-s3-hero-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sp-s3-stat {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 13px;
+  padding: 14px 15px;
+}
+
+.sp-s3-stat strong {
+  display: block;
+  font-family: var(--sp-font-mono);
+  font-size: 19px;
+  font-weight: 700;
+  color: #FDE68A;
+  margin-bottom: 3px;
+}
+
+.sp-s3-stat span {
+  font-size: 12px;
+  color: #E2ECE7;
+  line-height: 1.4;
+  display: block;
+}
+
+/* 2. SECTION SCAFFOLDING */
+.sp-s3-sec {
+  padding: 68px 0;
+  border-top: 1px solid var(--sp-border);
+}
+
+.sp-s3-sec.is-alt {
+  background: var(--sp-surface-alt);
+}
+
+.sp-s3-sec.is-white {
+  background: var(--sp-surface);
+}
+
+.sp-s3-head {
+  max-width: 820px;
+  margin-bottom: 36px;
+}
+
+.sp-s3-tag {
+  display: inline-block;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sp-gold);
+  background: var(--sp-gold-bg);
+  border: 1px solid rgba(181, 133, 59, 0.36);
+  padding: 4px 11px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.sp-s3-title {
+  font-family: var(--sp-font-sans) !important;
+  font-size: clamp(23px, 2.5vw, 32px) !important;
+  font-weight: 800 !important;
+  color: var(--sp-forest) !important;
+  line-height: 1.25 !important;
+  margin: 0 0 10px 0 !important;
+}
+
+.sp-s3-title em {
+  font-family: var(--sp-font-serif);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--sp-gold);
+}
+
+.sp-s3-lead {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--sp-muted) !important;
+  margin: 0 !important;
+}
+
+/* 3. BENTO CARDS & 3-COLUMN / 4-COLUMN GRIDS */
+.sp-s3-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sp-s3-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.sp-s3-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.sp-s3-card {
+  background: var(--sp-surface);
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: var(--sp-shadow-soft);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.sp-s3-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--sp-gold);
+}
+
+.sp-s3-card-num {
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: var(--sp-terracotta);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.sp-s3-card h3,
+.sp-s3-card h4 {
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  color: var(--sp-forest) !important;
+  margin: 0 0 9px 0 !important;
+}
+
+.sp-s3-card p {
+  font-size: 13.8px;
+  line-height: 1.65;
+  color: var(--sp-muted) !important;
+  margin: 0 !important;
+}
+
+/* 4. OPEN-FARM STYLE INTERACTIVE INGREDIENT EXPLORER */
+.sp-ing-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 24px;
+}
+
+.sp-ing-fbtn {
+  min-height: 42px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--sp-border-strong);
+  background: var(--sp-surface);
+  color: var(--sp-ink);
+  font-family: var(--sp-font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.sp-ing-fbtn:hover {
+  border-color: var(--sp-gold);
+  background: var(--sp-gold-bg);
+}
+
+.sp-ing-fbtn.is-active {
+  background: var(--sp-forest);
+  border-color: var(--sp-forest);
+  color: #FFFFFF;
+}
+
+.sp-ing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.sp-ing-card {
+  background: var(--sp-surface);
+  border: 1px solid var(--sp-border);
+  border-radius: 16px;
+  padding: 22px 24px;
+  box-shadow: var(--sp-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sp-ing-card.is-hidden {
+  display: none !important;
+}
+
+.sp-ing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.sp-ing-cat {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--sp-gold-bg);
+  color: var(--sp-forest);
+  text-transform: uppercase;
+}
+
+.sp-ing-origin {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  color: var(--sp-muted);
+}
+
+.sp-ing-card h4 {
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  color: var(--sp-forest) !important;
+  margin: 0 0 6px 0 !important;
+}
+
+.sp-ing-active {
+  font-family: var(--sp-font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--sp-terracotta);
+  margin-bottom: 9px;
+}
+
+.sp-ing-card p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--sp-muted) !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.sp-ing-used {
+  padding-top: 10px;
+  border-top: 1px dashed var(--sp-border);
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  color: var(--sp-forest);
+  font-weight: 600;
+}
+
+/* 5. TECHNICAL SPECIFICATION MATRIX & TRANSITION BAR */
+.sp-matrix-wrap {
+  background: var(--sp-surface);
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  overflow-x: auto;
+  box-shadow: var(--sp-shadow-soft);
+}
+
+.sp-matrix-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.sp-matrix-table th {
+  background: var(--sp-forest);
+  color: #FDE68A;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 15px 16px;
+}
+
+.sp-matrix-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--sp-border);
+  vertical-align: top;
+  line-height: 1.52;
+  color: var(--sp-ink);
+}
+
+.sp-matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+.sp-matrix-table tr.is-sb-highlight td {
+  background: rgba(251, 245, 232, 0.55);
+}
+
+.sp-mono-badge {
+  display: inline-block;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: var(--sp-gold-bg);
+  border: 1px solid rgba(181, 133, 59, 0.35);
+  color: var(--sp-forest);
+  margin: 2px 3px 2px 0;
+}
+
+/* 7-Day Feeding Transition Meter */
+.sp-trans-step {
+  background: var(--sp-surface);
+  border: 1px solid var(--sp-border);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: var(--sp-shadow-soft);
+}
+
+.sp-trans-day {
+  font-family: var(--sp-font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--sp-terracotta);
+  margin-bottom: 8px;
+}
+
+.sp-trans-bar {
+  height: 12px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  overflow: hidden;
+  margin: 10px 0;
+  display: flex;
+}
+
+.sp-trans-fill {
+  background: var(--sp-forest);
+  height: 100%;
+}
+
+/* B2B CTA Strip inside Science Pages */
+.sp-s3-cta-banner {
+  margin-top: 34px;
+  background: var(--sp-forest);
+  color: #FFFFFF;
+  border-radius: 20px;
+  padding: 30px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.sp-s3-cta-banner h3 {
+  color: #FFFFFF !important;
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  margin: 0 0 6px 0 !important;
+}
+
+.sp-s3-cta-banner p {
+  color: #CBDAD3 !important;
+  font-size: 13.8px;
+  margin: 0 !important;
+  max-width: 660px;
+}
+
+.sp-s3-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sp-s3-btn-wa,
+.sp-s3-btn-terra,
+.sp-s3-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+
+.sp-s3-btn-wa { background: var(--sp-wa); color: #FFFFFF !important; }
+.sp-s3-btn-wa:hover { background: var(--sp-wa-dark); }
+.sp-s3-btn-terra { background: var(--sp-terracotta); color: #FFFFFF !important; }
+.sp-s3-btn-terra:hover { background: var(--sp-terracotta-dark); }
+.sp-s3-btn-outline { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); color: #FFFFFF !important; }
+.sp-s3-btn-outline:hover { background: rgba(255,255,255,0.18); }
+
+@media (max-width: 1024px) {
+  .sp-s3-hero-box,
+  .sp-s3-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .sp-s3-grid-3,
+  .sp-ing-grid,
+  .sp-s3-grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .sp-s3-hero-box,
+  .sp-s3-cta-banner {
+    padding: 24px 20px;
+  }
+  .sp-s3-hero-stats,
+  .sp-s3-grid-3,
+  .sp-ing-grid,
+  .sp-s3-grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
