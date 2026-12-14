@@ -1,0 +1,296 @@
+/* ==========================================================================
+   sispet.sistarcompany.com — Stage 7 Smart B2B & Development Contact Desk CSS
+   WCAG AAA High-Contrast Verified on All Light & Dark Surfaces
+   ========================================================================== */
+
+.ct-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.35fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.ct-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 118px;
+}
+
+.ct-info-card {
+  background: var(--corp-surface);
+  border: 1px solid var(--corp-border);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--corp-shadow);
+}
+
+.ct-info-card h2 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 0 0 16px 0;
+}
+
+.ct-info-row {
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--corp-bg);
+  border: 1px solid var(--corp-border);
+  margin-bottom: 11px;
+}
+
+.ct-info-row:last-child {
+  margin-bottom: 0;
+}
+
+.ct-info-row small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--corp-muted);
+  margin-bottom: 4px;
+}
+
+.ct-info-row strong,
+.ct-info-row a {
+  font-size: 14.2px;
+  font-weight: 700;
+  color: var(--corp-navy);
+  text-decoration: none;
+  line-height: 1.5;
+}
+
+.ct-info-row a.is-wa {
+  color: var(--corp-wa);
+  font-size: 15.5px;
+}
+
+.ct-info-row a:hover {
+  text-decoration: underline;
+}
+
+.ct-teams-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ct-teams-list li {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--corp-border);
+  font-size: 13px;
+  color: var(--corp-muted);
+  line-height: 1.5;
+}
+
+.ct-teams-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ct-teams-list li strong {
+  color: var(--corp-navy);
+  display: block;
+  font-size: 13.5px;
+}
+
+/* Main Smart Proposal Builder Card */
+.ct-builder-card {
+  background: var(--corp-surface);
+  border: 1.5px solid var(--corp-border-strong);
+  border-radius: 22px;
+  padding: 34px 36px;
+  box-shadow: var(--corp-shadow-lg);
+}
+
+.ct-builder-card h2 {
+  font-size: clamp(22px, 2.4vw, 28px);
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 4px 0 6px;
+}
+
+.ct-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.ct-field {
+  margin-bottom: 18px;
+}
+
+.ct-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin-bottom: 7px;
+}
+
+.ct-field input[type="text"],
+.ct-field input[type="email"],
+.ct-field select,
+.ct-field textarea {
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--corp-border-strong);
+  background: #FFFFFF;
+  color: var(--corp-ink);
+  font-family: var(--corp-font-sans);
+  font-size: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ct-field input:focus,
+.ct-field select:focus,
+.ct-field textarea:focus {
+  outline: none;
+  border-color: var(--corp-azure);
+  box-shadow: 0 0 0 3px rgba(20, 93, 160, 0.14);
+}
+
+.ct-field textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.ct-preset-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.ct-preset-btn {
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--corp-border-strong);
+  background: var(--corp-azure-soft);
+  color: var(--corp-azure);
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ct-preset-btn:hover {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+  color: #FFFFFF;
+}
+
+.ct-check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.ct-check-grid.is-3col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.ct-chk-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: var(--corp-bg);
+  border: 1px solid var(--corp-border);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--corp-ink);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.14s ease;
+}
+
+.ct-chk-pill:hover {
+  border-color: var(--corp-azure);
+  background: var(--corp-azure-soft);
+}
+
+.ct-chk-pill input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--corp-orange);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* High-Contrast Live Proposal Preview Box */
+.ct-preview-panel {
+  background: var(--corp-navy-deep);
+  border: 1px solid rgba(253, 230, 138, 0.38);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 20px 0 22px;
+}
+
+.ct-preview-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--corp-gold-bright);
+  margin-bottom: 10px;
+}
+
+.ct-preview-text {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 13px 15px;
+  margin: 0;
+  font-family: var(--corp-font-mono);
+  font-size: 12px;
+  line-height: 1.58;
+  color: #F8FAFC !important;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.ct-dispatch-btns {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr auto;
+  gap: 10px;
+}
+
+@media (max-width: 1040px) {
+  .ct-layout {
+    grid-template-columns: 1fr;
+  }
+  .ct-sidebar {
+    position: static;
+  }
+  .ct-check-grid.is-3col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ct-dispatch-btns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .ct-builder-card,
+  .ct-info-card {
+    padding: 22px 18px;
+  }
+  .ct-form-grid-2,
+  .ct-check-grid,
+  .ct-check-grid.is-3col,
+  .ct-dispatch-btns {
+    grid-template-columns: 1fr;
+  }
+}

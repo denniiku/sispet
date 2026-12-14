@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" width="540" height="200" role="img" aria-label="sisPet Inc. Global and Indonesia Nationwide B2B Network">
+  <defs>
+    <linearGradient id="gnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#14335E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="536" height="196" rx="16" fill="url(#gnBg)" stroke="#2E5488" stroke-width="1.5"/>
+
+  <!-- Connection Arcs -->
+  <path d="M 120 62 Q 260 18, 405 62" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <path d="M 120 92 Q 260 128, 405 92" fill="none" stroke="#FDBA74" stroke-width="1.8" stroke-dasharray="5 3"/>
+
+  <!-- Left Hub: Korea & Global -->
+  <rect x="22" y="34" width="146" height="132" rx="12" fill="#0E2647" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="34" y="55" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">KOREA &amp; GLOBAL</text>
+  <text x="34" y="75" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="800">R&amp;D • ODM • Sourcing</text>
+  <text x="34" y="96" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• sisLab R&amp;D Center</text>
+  <text x="34" y="113" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• HACCP / GMP Plants</text>
+  <text x="34" y="130" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Vet Bio &amp; POC Principals</text>
+  <text x="34" y="149" fill="#FDE68A" font-family="monospace" font-size="9.5">KR • US • JP • CN • SG</text>
+
+  <!-- Center Hub: AI Digital Bridge -->
+  <rect x="196" y="48" width="148" height="104" rx="14" fill="#133563" stroke="#E85D2A" stroke-width="2"/>
+  <text x="270" y="70" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">SISPET INC. (*SC)</text>
+  <text x="270" y="92" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">AI B2B Bridge</text>
+  <text x="270" y="112" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Team RA • Team CS/SCM</text>
+  <text x="270" y="130" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="10">WA: 081 394 411 002</text>
+
+  <!-- Right Hub: PT. SISTAR Indonesia Nationwide -->
+  <rect x="372" y="34" width="146" height="132" rx="12" fill="#0E2647" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="384" y="55" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">INDONESIA HQ</text>
+  <text x="384" y="75" fill="#FFFFFF" font-family="sans-serif" font-size="12.5" font-weight="800">PT. SISTAR Indonesia</text>
+  <text x="384" y="96" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Jabodetabek (JKT/TGR)</text>
+  <text x="384" y="113" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Java (BDG / SMR / SBY)</text>
+  <text x="384" y="130" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Sumatra, Bali &amp; Sulawesi</text>
+  <text x="384" y="149" fill="#7DD3FC" font-family="monospace" font-size="9.5">MDN • BLI • SLW • KAL</text>
+</svg>

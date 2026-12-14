@@ -54,12 +54,12 @@
 
 ## 4. Non-Omission Verification Checklist (Must Pass in Every Stage)
 
-- [ ] Top Identity: `sisPet Inc., *sc- sistar company` + `PT. SISTAR Indonesia`
-- [ ] Bilingual Toggle: Seamless `EN` (default) <-> `ID` (Bahasa Indonesia) across all UI & content
-- [ ] Contacts: WhatsApp `081 394 411 002` (`wa.me/6281394411002`) & `sispet@sistarcompany.com`
-- [ ] Domains: `sispet.sistarcompany.com`, `sistarcompany.com`, `sistar-medix.sistarcompany.com`, `/dazzle/`
-- [ ] All 8 Brands: Scarlett the Cat, Forever Young Dog, N.B.S. (Nutri Balance System), Botanical Edition, Clinical Edition, Ayurvedic Therapy, IruKa is Back, Dazzle
-- [ ] All Product/Tech Lines: Vaccines, Diagnostics, Petfood, Hygienic Items, Nutrients, Litters, General Pet (Grooming/Living), Pet-Tech, AI Solutions
-- [ ] All 6 Key Features: AI, Pet Tech, Volume-wise deal on AI commerce/AI trading, Global presences, ODM manufacturing, Pet shop/Pet clinic/Pet Salon
-- [ ] Milestone: 20 years beloved in pet healthcare (distribution/ODM/nationwide/online), 3 years ago IT company, 2 years ago AI PetTech / Manufacturing / R&D Center
-- [ ] GitHub Sync: UTF-8 (No BOM) file encoding + clean `git commit` & `git push` at every stage
+- [x] Top Identity: `sisPet Inc., *sc- sistar company` + `PT. SISTAR Indonesia`
+- [x] Bilingual Toggle: Seamless `EN` (default) <-> `ID` (Bahasa Indonesia) across all UI & content
+- [x] Contacts: WhatsApp `081 394 411 002` (`wa.me/6281394411002`) & `sispet@sistarcompany.com`
+- [x] Domains: `sispet.sistarcompany.com`, `sistarcompany.com`, `sistar-medix.sistarcompany.com`, `/dazzle/`
+- [x] All 8 Brands: Scarlett the Cat, Forever Young Dog, N.B.S. (Nutri Balance System), Botanical Edition, Clinical Edition, Ayurvedic Therapy, IruKa is Back, Dazzle
+- [x] All Product/Tech Lines: Vaccines, Diagnostics, Petfood, Hygienic Items, Nutrients, Litters, General Pet (Grooming/Living), Pet-Tech, AI Solutions
+- [x] All 6 Key Features: AI, Pet Tech, Volume-wise deal on AI commerce/AI trading, Global presences, ODM manufacturing, Pet shop/Pet clinic/Pet Salon
+- [x] Milestone: 20 years beloved in pet healthcare (distribution/ODM/nationwide/online), 3 years ago IT company, 2 years ago AI PetTech / Manufacturing / R&D Center
+- [x] GitHub Sync: UTF-8 (No BOM) file encoding + clean `git commit` & `git push` at every stage
