@@ -13,15 +13,194 @@
         sistar: "https://sistarcompany.com",
         ptSistar: "https://sistarcompany.com/pt-sistar-indonesia/",
         medix: "https://sistar-medix.sistarcompany.com",
-        dazzle: "./dazzle/index.html"
+        dazzle: "./dazzle/index.html",
+        sistarFair: "https://proposal.sistarcompany.com/sistar-fair/",
+        sistarFair3Card: "https://proposal.sistarcompany.com/sistar-fair/#fair-3-card"
       }
     },
+
+    /* ======================================================================
+       SISTAR FAIR 3-CARD B2B PROPOSAL & MOTIVATION ENGINE
+       Linked directly to https://proposal.sistarcompany.com/sistar-fair/#fair-3-card
+       ====================================================================== */
+    b2bProposals: {
+      fairUrl: "https://proposal.sistarcompany.com/sistar-fair/",
+      fair3CardUrl: "https://proposal.sistarcompany.com/sistar-fair/#fair-3-card",
+      fairCards: [
+        {
+          no: "FAIR CARD 01 • IMMEDIATE MARGIN SURGE",
+          metric: "Up to 50%+",
+          metricSubEn: "Effective Partner Value",
+          metricSubId: "Total Nilai Keuntungan Mitra",
+          featured: true,
+          titleEn: "SISTAR Fair Special Appreciation Offer",
+          titleId: "Paket Apresiasi Khusus SISTAR Fair",
+          descEn: "Designed to deliver immediate cash-flow & high retail margins for priority partner slots—combining base reseller margin, special fair stacked discount, and high-SRP free goods.",
+          descId: "Dirancang untuk memberikan arus kas cepat & margin ritel maksimal bagi slot mitra prioritas—menggabungkan diskon dasar, diskon tambahan Fair, dan bonus produk gratis bernilai SRP tinggi.",
+          bulletsEn: [
+            "Stacked Reseller + Special Fair Promo Discount + High-Velocity Free Goods",
+            "Extra COD / Advance Payment benefit & 1st/2nd Order Launch Boost",
+            "Priority allocation for limited partner slots (#1–#10 per territory)"
+          ],
+          bulletsId: [
+            "Kombinasi Diskon Reseller + Diskon Ekstra Fair + Produk Gratis (Free Goods)",
+            "Keuntungan tambahan pembayaran COD / Advance & Bonus Order ke-1/ke-2",
+            "Alokasi prioritas terbatas (Slot Mitra #1–#10 per wilayah)"
+          ],
+          offerCode: "SISTAR Fair Card 01 — Max Margin & Free-Goods Offer"
+        },
+        {
+          no: "FAIR CARD 02 • RPF CASHBACK & TERRITORY",
+          metric: "5% – 10%",
+          metricSubEn: "Monthly RPF Cashback",
+          metricSubId: "Cashback Bulanan RPF",
+          featured: false,
+          titleEn: "Volume-Wise & Rolling Forecast (RPF) Deal",
+          titleId: "Kontrak Volume & Rolling Forecast (RPF)",
+          descEn: "Rewarding planned monthly growth. Commit to a 3–6 month Rolling Purchasing Forecast to unlock monthly cashback rebates, free scheduled deliveries, and territorial exclusivity.",
+          descId: "Apresiasi bagi mitra dengan perencanaan rutin. Dapatkan cashback bulanan, pengiriman terjadwal gratis, hingga hak eksklusif wilayah melalui komitmen Rolling Forecast.",
+          bulletsEn: [
+            "5%–10% monthly RPF cashback rebate + Purchase-Mileage points",
+            "Free regular Zone / Day Delivery & 30-day credit track for repeat accounts",
+            "Territorial Exclusivity: SISTAR online orders routed directly to your shop"
+          ],
+          bulletsId: [
+            "Cashback RPF bulanan 5%–10% + poin Purchase-Mileage (Trip Korea/Bali)",
+            "Gratis pengiriman rutin terjadwal & opsi kredit 30 hari bagi mitra aktif",
+            "Eksklusivitas Wilayah: pesanan online SISTAR diteruskan langsung ke toko Anda"
+          ],
+          offerCode: "SISTAR Fair Card 02 — Volume-Wise & RPF Cashback Deal"
+        },
+        {
+          no: "FAIR CARD 03 • ZERO RISK & 2X INCOME",
+          metric: "100% Safe",
+          metricSubEn: "6-Mo Buy-Back Shield",
+          metricSubId: "Jaminan Buy-Back 6 Bulan",
+          featured: false,
+          titleEn: "Zero-Risk Buy-Back & Zero-Cost Double Income",
+          titleId: "Garansi Buy-Back & Zero-Cost Double Income",
+          descEn: "Eliminate dead-stock anxiety completely. Unsold goods are eligible for 6-month return/exchange, alongside asset-light SOD non-inventory and salon/school dual-income models.",
+          descId: "Hilangkan risiko stok mati sepenuhnya. Produk yang belum terjual dilindungi program tukar/buy-back 6 bulan, ditambah model bisnis tanpa stok (SOD) & penghasilan ganda salon.",
+          bulletsEn: [
+            "6-Month Robust Buy-Back & Flexible Product Exchange (Zero Wastage)",
+            "Zero-Cost Double Income upgrade for Pet Salons, Clinics & Schools",
+            "SISTAR SOD (Non-Inventory Dropship / Affiliate / mall.sisTV.id) option"
+          ],
+          bulletsId: [
+            "Program Buy-Back / Tukar Guling Produk 6 Bulan (Nol Kerugian Stok)",
+            "Upgrade Zero-Cost Double Income untuk Salon Grooming, Klinik & Akademi",
+            "Opsi bisnis tanpa stok SISTAR SOD & kolaborasi live mall.sisTV.id"
+          ],
+          offerCode: "SISTAR Fair Card 03 — 6-Mo Buy-Back & Zero-Cost Double Income"
+        }
+      ],
+
+      simTiers: [
+        {
+          code: "TIER 01 • FAIR STARTER SLOT",
+          nameEn: "SISTAR Fair Priority Reseller",
+          nameId: "Mitra Prioritas SISTAR Fair",
+          headlineEn: "Fast-Start High-Margin Trial + Free Goods Pack (Ideal for Independent Shops, Clinics & Salons)",
+          headlineId: "Paket Mulai Cepat Margin Tinggi + Bonus Produk Gratis (Ideal untuk Pet Shop, Klinik & Salon)",
+          descEn: "Enter with low capital commitment while enjoying stacked SISTAR Fair discounts, free high-SRP bonus goods, 70g customer trial sachets, and 6-month stock exchange protection.",
+          descId: "Mulai kemitraan dengan modal terukur namun langsung menikmati diskon berlapis SISTAR Fair, bonus barang gratis, sachet sampel 70g, dan perlindungan tukar stok 6 bulan.",
+          perksEn: [
+            ["FINANCIAL MARGIN", "Stacked Fair Discount + High-SRP Free Goods (~50%+ Effective Value)"],
+            ["RISK MITIGATION", "6-Month Product Exchange / Buy-Back + Free Pos-of-Sale Trial Sachets"],
+            ["SELL-OUT GEAR", "Counter POP Kit, VadeMecum Guide & Free sisCart Map Storefront"],
+            ["PAYMENT BONUS", "Additional Cash/COD Advantage + 2nd-Order Continuity Coupon"]
+          ],
+          perksId: [
+            ["MARGIN FINANSIAL", "Diskon Berlapis Fair + Bonus Barang Gratis (~50%+ Nilai Efektif)"],
+            ["PERLINDUNGAN RISIKO", "Tukar Produk / Buy-Back 6 Bulan + Sachet Sampel Pelanggan Gratis"],
+            ["ALAT BANTU JUAL", "Kit POP Kasir, Buku VadeMecum & Halaman Peta Digital sisCart"],
+            ["BONUS PEMBAYARAN", "Keuntungan Ekstra COD/Tunai + Voucher Diskon Repeat Order ke-2"]
+          ]
+        },
+        {
+          code: "TIER 02 • GROWTH RPF PARTNER",
+          nameEn: "Rolling Forecast (RPF) & Zone Dealer",
+          nameId: "Mitra Rolling Forecast (RPF) & Zona",
+          headlineEn: "Monthly 5%–10% Cashback Rebate + Free Regular Delivery + Co-Branding Funds",
+          headlineId: "Cashback Bulanan 5%–10% + Pengiriman Rutin Gratis + Dana Dukungan Promosi",
+          descEn: "Designed for active multi-SKU stores, veterinary hospitals, and regional wholesalers committing to a monthly Rolling Purchasing Forecast.",
+          descId: "Dirancang bagi toko aktif, rumah sakit hewan, dan grosir yang menjadwalkan pembelian rutin bulanan (Rolling Forecast).",
+          perksEn: [
+            ["MONTHLY CASHBACK", "5% to 10% RPF Monthly Rebate + Tier II Membership Upgrade"],
+            ["LOGISTICS SAVING", "Complimentary Regular Zone / Day Delivery on Scheduled Forecasts"],
+            ["FINANCE FLEXIBILITY", "30-Day Credit Facility Track (for verified repeat accounts)"],
+            ["MILEAGE & PROMO", "Business Support Funds, SPG Deployment & Korea/Bali Trip Mileage"]
+          ],
+          perksId: [
+            ["CASHBACK BULANAN", "Rebate RPF 5% hingga 10% Setiap Bulan + Status Membership Tier II"],
+            ["HEMAT LOGISTIK", "Gratis Pengiriman Rutin Terjadwal (Zone / Day Delivery)"],
+            ["FLEKSIBILITAS TERMIN", "Jalur Fasilitas Kredit 30 Hari untuk Mitra Rutin Terverifikasi"],
+            ["POIN & PROMOSI", "Dana Promosi Lokal, Dukungan SPG & Poin Mileage Trip Korea/Bali"]
+          ]
+        },
+        {
+          code: "TIER 03 • VIP VOLUME & TERRITORY",
+          nameEn: "VIP sisMarket Territorial Distributor",
+          nameId: "Distributor Eksklusif Wilayah (VIP sisMarket)",
+          headlineEn: "Container / Pallet Volume Economics + Territorial Exclusivity + Online Order Routing",
+          headlineId: "Skema Volume Kontainer/Palet + Hak Eksklusif Wilayah + Limpahan Order Online",
+          descEn: "Our highest commercial tier for provincial wholesalers and major chains—securing landmark volume discounts, territory protection, and direct Korea factory tour invitations.",
+          descId: "Level kemitraan tertinggi untuk distributor provinsi & jaringan besar—memberikan margin volume maksimal, proteksi wilayah, dan undangan tur pabrik Korea.",
+          perksEn: [
+            ["LANDMARK VOLUME DEAL", "Up to 50% Volume-Wise Structure + Co-Purchasing Container Power"],
+            ["TERRITORY SHIELD", "Exclusive Territory Rights + All SISTAR Online Orders Routed to You"],
+            ["EXECUTIVE REWARDS", "VIP Korea Factory Tour Invitation, Academic Camp & Overseas Trips"],
+            ["DEDICATED FORCE", "Dedicated Field Promo Agents, Shop-in-Shop Booths & Custom ODM"]
+          ],
+          perksId: [
+            ["SKEMA VOLUME BESAR", "Struktur Diskon Volume Maksimal + Daya Beli Kontainer Bersama"],
+            ["EKSKLUSIVITAS WILAYAH", "Hak Wilayah Eksklusif + Seluruh Order Online SISTAR Masuk ke Anda"],
+            ["APRESIASI VIP", "Undangan Tur Pabrik Korea, Camp Akademik & Perjalanan Luar Negeri"],
+            ["TIM KHUSUS", "Dukungan Tim Promosi Lapangan, Booth Shop-in-Shop & Opsi ODM"]
+          ]
+        },
+        {
+          code: "TIER 04 • SOD & 2X INCOME",
+          nameEn: "Zero-Cost Double Income & SOD Partner",
+          nameId: "Mitra Zero-Cost Double Income & Tanpa Stok",
+          headlineEn: "Build Revenue with Zero Upfront Inventory Risk — Salons, Schools, Resellers & Creators",
+          headlineId: "Bangun Penghasilan Ganda Tanpa Risiko Stok — Untuk Salon, Sekolah, Reseller & Kreator",
+          descEn: "Turn your grooming salon, vet clinic, online community, or influencer channel into a dual-income engine backed by SISTAR fulfillment and academic licensing.",
+          descId: "Ubah salon grooming, klinik, komunitas online, atau kanal media sosial Anda menjadi mesin penghasilan ganda dengan dukungan logistik & akademi SISTAR.",
+          perksEn: [
+            ["ZERO INVENTORY (SOD)", "Dropship, Affiliate & Celeb Co-Branded Malls (mall.sisTV.id / sisPet.id)"],
+            ["SALON/SCHOOL UPGRADE", "Zero-Cost Franchise Upgrade + IruKa Grooming Licensing Courses"],
+            ["REFERRAL BONUSES", "Direct Cash / Credit Rewards for Introducing New Wholesale Accounts"],
+            ["IT & CRM SUITE", "Ready-to-Use Zoho / sisCart Order Dashboard & Automated Fulfillment"]
+          ],
+          perksId: [
+            ["TANPA STOK (SOD)", "Dropship, Afiliasi & Live Mall Selebritas (mall.sisTV.id / sisPet.id)"],
+            ["UPGRADE SALON/SEKOLAH", "Upgrade Waralaba Tanpa Biaya + Sertifikasi Sekolah Grooming IruKa"],
+            ["KOMISI REFERENSI", "Bonus Tunai / Kredit Langsung Saat Mereferensikan Mitra Grosir Baru"],
+            ["SISTEM IT & CRM", "Dashboard Order Digital sisCart / Zoho & Pengiriman oleh SISTAR"]
+          ]
+        }
+      ],
+
+      motivationGears: [
+        { num: "GEAR 01", icon: "💰", en: "Max 50%+ Stacked Value & Cashback", id: "Nilai Margin ~50%+ & Cashback RPF", descEn: "Volume-wise tiers, SISTAR Fair free-goods bundles, COD/advance discounts, and 5%–10% monthly RPF cashback.", descId: "Diskon volume berjenjang, paket produk gratis SISTAR Fair, diskon COD/tunai, serta cashback RPF 5%–10%/bulan." },
+        { num: "GEAR 02", icon: "🛡️", en: "6-Month Buy-Back & Exchange Shield", id: "Garansi Buy-Back & Tukar Stok 6 Bulan", descEn: "Zero dead-stock fear: return or exchange slow-moving items every 6 months to keep your working capital healthy.", descId: "Bebas risiko barang mengendap: tukar atau buy-back stok setiap 6 bulan agar perputaran modal toko selalu sehat." },
+        { num: "GEAR 03", icon: "🗺️", en: "Territory Exclusivity + O2O Order Routing", id: "Eksklusivitas Wilayah + Limpahan Order Online", descEn: "Exclusive regional dealers receive online customer orders placed on SISTAR platforms within their territory.", descId: "Mitra eksklusif wilayah menerima limpahan pesanan konsumen online dari platform SISTAR di area mereka." },
+        { num: "GEAR 04", icon: "🚚", en: "Free Zone & Day Delivery on RPF", id: "Gratis Pengiriman Rutin & Day Delivery", descEn: "Zero delivery fee on scheduled rolling forecasts plus metropolitan Day-Delivery logistics.", descId: "Bebas ongkos kirim untuk jadwal pengiriman rutin (RPF) serta dukungan pengiriman cepat Day-Delivery." },
+        { num: "GEAR 05", icon: "✈️", en: "Mileage Points → Korea Factory & Bali Trips", id: "Poin Mileage → Tur Pabrik Korea & Trip Bali", descEn: "Every invoice accumulates Purchase-Mileage redeemable for cash-back, gifts, Korea factory tours, and overseas trips.", descId: "Setiap pembelanjaan mengumpulkan poin mileage untuk hadiah, cashback, tur pabrik Korea, hingga wisata Bali/luar negeri." },
+        { num: "GEAR 06", icon: "🏪", en: "Zero-Cost Double Income & SOD Non-Stock", id: "Zero-Cost Double Income & Bisnis Tanpa Stok", descEn: "Free franchise/salon upgrade models and SISTAR SOD zero-inventory online reselling.", descId: "Program upgrade salon/waralaba tanpa biaya awal serta bisnis reseller tanpa stok (SISTAR SOD)." },
+        { num: "GEAR 07", icon: "🎯", en: "Field SPG Forces, Free Trials & Biz Funds", id: "Tim SPG, Sampel Gratis & Dana Promosi", descEn: "Dedicated promo agents, 70g trial cartons, Shop-in-Shop racks, and co-branding marketing funds.", descId: "Dukungan tim SPG lapangan, sampel gratis 70g, rak display Shop-in-Shop, dan dana promosi bersama." },
+        { num: "GEAR 08", icon: "🤝", en: "Customer Referral Cash & Digital CRM", id: "Bonus Referensi Mitra & Aplikasi Order CRM", descEn: "Earn direct cash/credit rewards for referring B2B buyers, managed transparently via our Zoho/sisCart portal.", descId: "Dapatkan bonus tunai/kredit saat mereferensikan mitra B2B baru, terkelola transparan via dashboard CRM kami." }
+      ]
+    },
+
     kpis: [
       { num: "20+ YRS", en: "Beloved in Pet Healthcare", id: "Dedikasi Kesehatan Hewan", subEn: "Distribution • ODM • Nationwide Network", subId: "Distribusi • ODM • Jaringan Nasional" },
-      { num: "8 BRANDS", en: "SISTAR Core Brand Portfolio", id: "8 Brand Unggulan SISTAR", subEn: "Nutrition • Clinical • Botanical • Salon", subId: "Nutrisi • Klinis • Botani • Salon" },
-      { num: "9 PILLARS", en: "Full-Spectrum Supply & Tech", id: "9 Kategori Produk & AI", subEn: "Vaccines & Diagnostics to Pet-Tech", subId: "Vaksin & Diagnostik hingga Pet-Tech" },
+      { num: "UP TO 50%+", en: "Partner Value & 6-Mo Buy-Back", id: "Margin Mitra & Garansi Buy-Back", subEn: "SISTAR Fair 3-Card Win-Win Proposals", subId: "Paket Penawaran Win-Win SISTAR Fair" },
+      { num: "8 BRANDS", en: "SISTAR Core Brand Portfolio", id: "8 Brand Unggulan SISTAR", subEn: "9 Supply Pillars: Vaccines to Pet-Tech", subId: "9 Pilar Produk: Vaksin hingga Pet-Tech" },
       { num: "AI + R&D", en: "IT Corp (3Y) & AI R&D (2Y)", id: "Perusahaan IT (3Th) & R&D AI (2Th)", subEn: "Volume-Wise AI Trading & ODM Mfg.", subId: "AI Volume Trading & Manufaktur ODM" }
     ],
+
     brands: [
       {
         id: "scarlett", name: "Scarlett the Cat", seg: "nutrition", img: "./storage/corp/brand-scarlett.svg",
@@ -39,10 +218,10 @@
         channels: ["Pet Shop", "Vet Clinic", "Breeder"],
         badgeEn: "CANINE LONGEVITY & VITALITY", badgeId: "VITALITAS & UMUR PANJANG ANJING",
         tagEn: "Active Longevity, Cellular Vitality & Lifelong Mobility.", tagId: "Vitalitas Seluler, Mobilitas Sendi & Kesehatan Jangka Panjang.",
-        descEn: "Modeled on leading US canine longevity nutrition standards, Forever Young Dog delivers joint cartilage protection, heart endurance, and cellular antioxidants from puppyhood through senior years.",
+        descEn: "Modeled on leading US canine longevity nutrition standards, Forever Young Dog delivers joint cartilage protection, heart endurance, and cellular antioxidants—backed by Forever Young LifetimeCare Services.",
         descId: "Mengacu pada standar nutrisi umur panjang anjing terkemuka di AS, Forever Young Dog melindungi tulang rawan sendi, kesehatan jantung, dan daya tahan antioksidan di setiap usia.",
-        featEn: ["Joint patella/cartilage & lean muscle matrix", "Cellular antioxidant & immune defense", "High-repeat daily wellness SKU for B2B retailers"],
-        featId: ["Matriks pelindung sendi & pemeliharaan otot aktif", "Pertahanan antioksidan seluler & sistem imun", "Tingkat pembelian ulang bulanan tinggi di toko"],
+        featEn: ["Joint patella/cartilage & lean muscle matrix", "Forever Young LifetimeCare VIP partner campaign", "High-repeat daily wellness SKU for B2B retailers"],
+        featId: ["Matriks pelindung sendi & pemeliharaan otot aktif", "Kampanye resmi Forever Young LifetimeCare Services", "Tingkat pembelian ulang bulanan tinggi di toko"],
         href: "./brands.html#forever-young"
       },
       {
@@ -85,8 +264,8 @@
         tagEn: "Ancient Herbal Balance Meets Therapeutic Pet Grooming.", tagId: "Warisan Herbal Ayurveda untuk Grooming Terapeutik Profesional.",
         descEn: "Transforms ordinary pet bathing into high-margin Therapeutic Grooming using neem, turmeric, ashwagandha, and calming botanicals—available in salon gallons and pet name-tag loyalty bottles.",
         descId: "Mengubah layanan mandi biasa menjadi Therapeutic Grooming bernilai tinggi dengan neem, kunyit, dan ashwagandha—tersedia dalam galon salon & botol membership bernama hewan.",
-        featEn: ["Standardized Therapeutic Grooming spa protocols", "Salon back-bar gallons + name-tag re-visit bottles", "Raises salon average ticket & customer retention"],
-        featId: ["Dilengkapi protokol standar Therapeutic Grooming", "Program botol bernama hewan pendorong kunjungan ulang", "Meningkatkan omzet layanan & penjualan ritel salon"],
+        featEn: ["Standardized Therapeutic Grooming spa protocols", "Salon back-bar gallons + name-tag re-visit bottles", "Eligible for Zero-Cost Double Income Salon Upgrade"],
+        featId: ["Dilengkapi protokol standar Therapeutic Grooming", "Program botol bernama hewan pendorong kunjungan ulang", "Mendukung program Zero-Cost Double Income Salon"],
         href: "./brands.html#ayurvedic"
       },
       {
@@ -96,8 +275,8 @@
         tagEn: "The Beloved PetCare Icon Returns — Products, Academy, Salon & Travel.", tagId: "Kembalinya Ikon PetCare — Produk, Akademi, Salon & Travel.",
         descEn: "Reviving IRUKA PetCare Group (ILoveIruka.com & P.I.K. Product of Iruka Korea): professional salon tools, general pet living goods, Grooming School certification (EduSis), O2O franchises, and Pet Travel.",
         descId: "Melanjutkan kiprah IRUKA PetCare Group (ILoveIruka.com & P.I.K. Korea): peralatan salon, produk pet living, Sekolah Grooming bersertifikat (EduSis), waralaba O2O, dan Pet Travel.",
-        featEn: ["IruKa Grooming School & EduSis license certification", "Shop / Salon / Vet Corner franchise & sisCart CRM", "P.I.K. grooming equipment, general living & Pet Travel"],
-        featId: ["Kurikulum Sekolah Grooming & sertifikasi resmi", "Model kemitraan Shop / Salon / Vet Corner & sisCart", "Peralatan salon P.I.K., kebutuhan harian & Pet Travel"],
+        featEn: ["IruKa Grooming School & EduSis license certification", "Zero-Cost Double Income Franchise & sisCart CRM", "P.I.K. grooming equipment, general living & Pet Travel"],
+        featId: ["Kurikulum Sekolah Grooming & sertifikasi resmi", "Waralaba Zero-Cost Double Income & CRM sisCart", "Peralatan salon P.I.K., kebutuhan harian & Pet Travel"],
         href: "./brands.html#iruka"
       },
       {
@@ -112,6 +291,7 @@
         href: "./dazzle/index.html"
       }
     ],
+
     categories: [
       { code: "CAT-01", grp: "medical", icon: "💉", en: "Vaccines", id: "Vaksin Hewan (Vaccines)", descEn: "Preventive canine & feline biologicals delivered via validated 2°C–8°C cold-chain vaccine boxes to licensed veterinary clinics.", descId: "Produk biologis imunisasi anjing & kucing dengan sistem pengiriman boks rantai dingin 2°C–8°C untuk klinik hewan resmi.", itemsEn: "Core Biologicals • Safe Cold-Chain Box • Vet Support", itemsId: "Vaksin Inti • Boks Rantai Dingin Aman • Dukungan Klinik" },
       { code: "CAT-02", grp: "medical", icon: "🔬", en: "Diagnostics", id: "Diagnostik Veteriner (Diagnostics)", descEn: "10-minute rapid point-of-care (POC) antigen/antibody test kits and compact clinical analyzers in synergy with SISTAR Medix.", descId: "Kit uji cepat (rapid test POC) 10 menit dan alat analisis laboratorium klinik bersinergi dengan divisi SISTAR Medix.", itemsEn: "Rapid Test Kits • POC Analyzers • SISTAR Medix Synergy", itemsId: "Rapid Test Kit • Alat Analisis POC • Sinergi SISTAR Medix" },
@@ -121,21 +301,23 @@
       { code: "CAT-06", grp: "care", icon: "🐾", en: "Litters", id: "Pasir Kucing (Litters)", descEn: "Container-scale 99.5% dust-free clumping bentonite and flushable plant tofu/cassava cat litters optimized for Volume AI Deals.", descId: "Pasir kucing bentonit bebas debu dan pasir organik tahu/singkong ramah toilet dengan skema harga volume kontainer/grosir.", itemsEn: "Tofu/Cassava Litter • Dust-Free Bentonite • FCL Deals", itemsId: "Pasir Tofu Organik • Bentonit Bebas Debu • Volume Kontainer" },
       { code: "CAT-07", grp: "general", icon: "✂️", en: "Grooming & Salon Aesthetics", id: "Grooming & Estetika Salon", descEn: "Botanical & Ayurvedic therapeutic spa shampoos (gallons & name-tag bottles) plus professional P.I.K. clippers, shears, and dryers.", descId: "Sampo spa terapeutik Botani & Ayurveda (galon & botol nama hewan) serta peralatan salon profesional P.I.K. Korea.", itemsEn: "Therapeutic Spa Baths • Salon Gallons • Pro Grooming Tools", itemsId: "Sampo Spa Terapeutik • Galon Salon • Peralatan Grooming Pro" },
       { code: "CAT-08", grp: "general", icon: "🏠", en: "Pet Living & General Items", id: "Pet Living & Kebutuhan Umum", descEn: "One-stop general pet merchandise: orthopedic beds, joint steps, bowls, IATA travel carriers, harnesses, fashion, and toys.", descId: "Produk gaya hidup one-stop distributor: kasur, tangga sendi, tempat makan, kandang travel IATA, harness, dan mainan.", itemsEn: "IATA Carriers • Beds & Steps • Toys, Bowls & Harnesses", itemsId: "Kandang Travel IATA • Kasur & Tangga • Mainan & Aksesori" },
-      { code: "CAT-09", grp: "tech", icon: "🤖", en: "Pet-Tech & AI Solutions", id: "Pet-Tech & Solusi AI", descEn: "Smart IoT feeders/fountains, AI volume-wise B2B trading (sisMarket), map O2O salon/shop CRM (sisCart), sisTV live & EduSis.", descId: "Perangkat pintar IoT, grosir berbasis AI (sisMarket), booking peta O2O toko/salon (sisCart), live commerce sisTV & EduSis.", itemsEn: "AI Volume Trading • Smart IoT • sisCart CRM • EduSis", itemsId: "Perdagangan Volume AI • IoT Pintar • CRM sisCart • EduSis" }
+      { code: "CAT-09", grp: "tech", icon: "🤖", en: "Pet-Tech & AI Solutions", id: "Pet-Tech & Solusi AI", descEn: "Smart IoT feeders/fountains, AI volume-wise B2B trading (sisMarket), map O2O salon/shop CRM (sisCart / Zoho), sisTV & EduSis.", descId: "Perangkat pintar IoT, grosir berbasis AI (sisMarket), booking peta O2O toko/salon (sisCart / Zoho), live commerce sisTV & EduSis.", itemsEn: "AI Volume Trading • Smart IoT • sisCart CRM • EduSis", itemsId: "Perdagangan Volume AI • IoT Pintar • CRM sisCart • EduSis" }
     ],
+
     keyFeatures: [
       { code: "KF-01", tag: "AI INTELLIGENCE", en: "AI-Driven Commerce & Assortment", id: "Kecerdasan Buatan (AI) Bisnis & Katalog", descEn: "Predictive demand analytics, regional SKU matching, and smart B2B merchandising engineered by our dedicated IT company.", descId: "Analitik permintaan prediktif, pencocokan SKU wilayah, dan rekomendasi pintar karya perusahaan IT internal kami." },
       { code: "KF-02", tag: "PET TECH ECOSYSTEM", en: "Connected Pet Tech Hardware & SaaS", id: "Ekosistem Perangkat & Platform Pet Tech", descEn: "Uniting smart IoT pet appliances with map-based O2O salon/shop booking (sisCart + s-Quick) and live video commerce (sisTV.id).", descId: "Menyatukan perangkat pintar IoT dengan sistem booking O2O salon/toko (sisCart + s-Quick) dan live commerce (sisTV.id)." },
-      { code: "KF-03", tag: "AI VOLUME TRADING", en: "Volume-Wise Deal on AI Commerce / Trading", id: "Transaksi Volume Besar di AI Commerce / Trading", descEn: "Container, pallet, and regional B2B group-buy aggregation (sisMarket) unlocking direct principal/importer volume margins.", descId: "Agregasi pembelian kontainer, palet, dan group-buy regional (sisMarket) untuk efisiensi harga pengadaan & margin terbaik." },
+      { code: "KF-03", tag: "AI VOLUME TRADING", en: "Volume-Wise Deal on AI Commerce / Trading", id: "Transaksi Volume Besar di AI Commerce / Trading", descEn: "Container, pallet, and regional B2B group-buy aggregation (sisMarket) unlocking up to 50% volume margins & 6-mo buy-back safety.", descId: "Agregasi pembelian kontainer, palet, dan group-buy regional (sisMarket) dengan margin volume maksimal & proteksi buy-back." },
       { code: "KF-04", tag: "GLOBAL PRESENCES", en: "Cross-Border Global & Nationwide Network", id: "Jaringan Global & Distribusi Nasional", descEn: "Integrated corridor connecting Korean R&D/manufacturing and global principals with PT. SISTAR Indonesia's nationwide sales network.", descId: "Koridor lintas negara yang menghubungkan R&D/manufaktur Korea & prinsipal global dengan jaringan nasional PT. SISTAR Indonesia." },
       { code: "KF-05", tag: "ODM MANUFACTURING", en: "Turnkey ODM / OEM & In-House R&D Center", id: "Manufaktur ODM / OEM & Pusat R&D", descEn: "End-to-end private-label & co-brand creation—from sisLab R&D formulation and packaging localization to Team RA licensing & production.", descId: "Pembuatan produk merek sendiri menyeluruh—dari formulasi R&D sisLab, desain kemasan, izin regulasi RA, hingga produksi massal." },
-      { code: "KF-06", tag: "TRI-CHANNEL B2B", en: "Pet Shop • Pet Clinic • Pet Salon Synergy", id: "Sinergi Pet Shop • Klinik Hewan • Salon", descEn: "Tailored channel assortments, 70g trial kits, VadeMecum counseling guides, Therapeutic Grooming protocols & IruKa Grooming School.", descId: "Kurasi produk khusus kanal, sampel 70g, panduan VadeMecum, protokol Therapeutic Grooming & Sekolah Grooming IruKa." }
+      { code: "KF-06", tag: "TRI-CHANNEL B2B", en: "Pet Shop • Pet Clinic • Pet Salon Synergy", id: "Sinergi Pet Shop • Klinik Hewan • Salon", descEn: "Tailored channel Offer Sheets, 70g trial kits, Zero-Cost Double Income salon upgrades, VadeMecum guides & IruKa Grooming School.", descId: "Offer Sheet khusus kanal, sampel 70g, upgrade salon Zero-Cost Double Income, panduan VadeMecum & Sekolah Grooming IruKa." }
     ],
+
     milestones: [
       { eraEn: "20+ YEARS FOUNDATION", eraId: "FONDASI 20+ TAHUN", en: "20 Years Beloved in Pet Healthcare", id: "20 Tahun Dipercaya di Kesehatan Hewan", descEn: "Two decades dedicated to animal healthcare, multi-brand distribution, ODM manufacturing, nationwide B2B sales networks, and online commerce.", descId: "Dua dekade dedikasi di kesehatan hewan, distribusi multi-brand, manufaktur ODM, jaringan penjualan B2B nasional, dan bisnis online.", accent: false },
       { eraEn: "3 YEARS AGO • IT SPIN-OFF", eraId: "3 TAHUN LALU • PERUSAHAAN IT", en: "Dedicated IT Company Established", id: "Pendirian Perusahaan IT Khusus", descEn: "Founded an in-house IT company to engineer sisMarket, sisMall, sisPet, sisCart O2O booking CRM, sisTV broadcasting, and EduSis e-learning.", descId: "Mendirikan perusahaan IT khusus untuk membangun platform sisMarket, sisMall, sisPet, CRM O2O sisCart, sisTV, dan e-learning EduSis.", accent: false },
       { eraEn: "2 YEARS AGO • AI & R&D", eraId: "2 TAHUN LALU • AI & R&D CENTER", en: "AI PetTech, Manufacturing & R&D Center", id: "Peluncuran AI PetTech, Manufaktur & R&D Center", descEn: "Full-scale launch of AI PetTech solutions, dedicated manufacturing operations, and our Pet Healthcare R&D Center (sisLab).", descId: "Peluncuran penuh solusi AI PetTech, fasilitas manufaktur mandiri, dan Pusat R&D Kesehatan Hewan (sisLab).", accent: true },
-      { eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "Global Multi-Brand & AI B2B Hub", id: "Pusat Multi-Brand & B2B AI Global", descEn: "Scaling 8 core SISTAR brands and 9 supply/tech pillars with sisPet Inc. (*sc- sistar company), PT. SISTAR Indonesia, and SISTAR Medix.", descId: "Mengakselerasi 8 brand utama SISTAR dan 9 pilar produk/AI bersama sisPet Inc. (*sc- sistar company), PT. SISTAR Indonesia & SISTAR Medix.", accent: true }
+      { eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "SISTAR Fair & Global AI B2B Hub", id: "SISTAR Fair & Pusat B2B AI Global", descEn: "Empowering partners via SISTAR Fair Win-Win Offer Sheets, 8 signature brands, and 9 supply/tech pillars across Indonesia & global markets.", descId: "Memberdayakan mitra melalui Offer Sheet Win-Win SISTAR Fair, 8 brand utama, dan 9 pilar produk/AI di Indonesia & pasar global.", accent: true }
     ]
   };
 })();

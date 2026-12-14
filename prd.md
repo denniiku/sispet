@@ -81,3 +81,10 @@ Modeled on full-spectrum US pet manufacturer & distributor catalogs:
 * **Stage 5:** Full 9-Category Products, AI Volume Trading & Pet-Tech page (`solutions.html`).
 * **Stage 6:** B2B Distribution/ODM Partnership Hub (`partnership.html`) & 20-Year Milestone / Family Ecosystem page (`about.html`).
 * **Stage 7:** `storage/corp/` visual SVG/image asset pack generation, Smart B2B & Development Contact Desk (`contact.html`), full `EN`/`ID` & contrast QA, and final GitHub deployment.
+
+---
+
+## 7. SISTAR Fair 3-Card & B2B Motivation Proposal Engine
+- **Official Fair Integration:** https://proposal.sistarcompany.com/sistar-fair/#fair-3-card & dedicated ./proposals.html hub.
+- **3-Card Win-Win Offer Architecture:** (1) Up to 50%+ Effective Partner Value (Stacked Fair Discount + Free Goods), (2) 5%–10% Monthly RPF Cashback + Free Zone Delivery + Territorial O2O Order Routing, (3) 6-Month Buy-Back / Product Exchange Shield + Zero-Cost Double Income & SISTAR SOD Non-Inventory models.
+- **sisPet B2B Desk (contact.html):** Offer-Sheet-driven proposal configurator routing directly to WhatsApp  81 394 411 002 and sispet@sistarcompany.com.

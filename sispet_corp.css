@@ -202,3 +202,305 @@ body.sispet-corp-body {
   .corp-navbar { height: 60px; padding: 0 16px; }
   .corp-kpi-grid, .corp-grid-4, .corp-grid-3, .corp-grid-2, .corp-timeline, .smart-chk-grid, .corp-ftr-grid { grid-template-columns: 1fr; }
 }
+
+/* === B2B PROPOSAL & SISTAR FAIR UPGRADE === */
+.corp-nav a { padding: 8px 10px; font-size: 13px; }
+.corp-nav a.is-hot-nav {
+  color: var(--corp-orange-dark);
+  background: var(--corp-orange-soft);
+  border: 1px solid rgba(232, 93, 42, 0.28);
+}
+.corp-nav a.is-hot-nav:hover,
+.corp-nav a.is-hot-nav.is-active {
+  background: var(--corp-orange);
+  color: #FFFFFF !important;
+}
+
+/* Top Campaign Announcement Strip */
+.fair-promo-ribbon {
+  background: linear-gradient(90deg, #9A3412 0%, #E85D2A 50%, #B45309 100%);
+  color: #FFFFFF;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.fair-promo-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+}
+.fair-promo-pill {
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #0B1F3A;
+  color: #FDE68A;
+  letter-spacing: 0.05em;
+}
+.fair-promo-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fair-promo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #0B1F3A !important;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.fair-promo-link:hover { transform: translateY(-1px); }
+.fair-promo-link.is-dark {
+  background: #0B1F3A;
+  color: #FDE68A !important;
+  border: 1px solid rgba(253, 230, 138, 0.4);
+}
+
+/* SISTAR Fair 3-Card Spotlight (#fair-3-card) */
+.fair-3card-wrap {
+  background: linear-gradient(135deg, #071426 0%, #0F294A 60%, #173B66 100%);
+  border: 1.5px solid rgba(253, 230, 138, 0.38);
+  border-radius: 26px;
+  padding: 42px 40px;
+  color: #FFFFFF;
+  box-shadow: var(--corp-shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+.fair-3card-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.fair-3card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.fair-deal-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+.fair-deal-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.11);
+  border-color: #FDE68A;
+}
+.fair-deal-card.is-featured {
+  background: linear-gradient(180deg, rgba(232, 93, 42, 0.22) 0%, rgba(11, 31, 58, 0.75) 100%);
+  border: 2px solid #FDBA74;
+}
+.fair-card-no {
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #FDE68A;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.fair-big-metric {
+  font-family: var(--corp-font-mono);
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.12;
+  margin-bottom: 8px;
+}
+.fair-big-metric span {
+  color: #86EFAC;
+}
+.fair-deal-card h3 {
+  color: #FFFFFF !important;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+.fair-deal-card p {
+  color: #E2E8F0 !important;
+  font-size: 13.5px;
+  line-height: 1.6;
+  margin: 0 0 14px 0;
+}
+.fair-deal-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+.fair-deal-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 7px;
+  font-size: 12.8px;
+  color: #F1F5F9 !important;
+  line-height: 1.48;
+}
+.fair-deal-list li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #FDE68A;
+  font-size: 11px;
+}
+.fair-card-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Interactive Partner Motivation Tier Simulator */
+.mot-tier-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 22px;
+}
+.mot-tier-btn {
+  padding: 14px 15px;
+  border-radius: 14px;
+  border: 1.5px solid var(--corp-border-strong);
+  background: #FFFFFF;
+  color: var(--corp-navy);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.mot-tier-btn:hover {
+  border-color: var(--corp-azure);
+  background: var(--corp-azure-soft);
+}
+.mot-tier-btn.is-active {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(11, 31, 58, 0.18);
+}
+.mot-tier-btn small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--corp-orange-dark);
+  margin-bottom: 3px;
+}
+.mot-tier-btn.is-active small { color: #FDE68A; }
+.mot-tier-btn strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 800;
+}
+
+.mot-sim-output {
+  background: #FFFFFF;
+  border: 1.5px solid var(--corp-border-strong);
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow: var(--corp-shadow);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.mot-perk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mot-perk-tile {
+  background: var(--corp-bg);
+  border: 1px solid var(--corp-border);
+  border-left: 4px solid var(--corp-orange);
+  border-radius: 12px;
+  padding: 14px 15px;
+}
+.mot-perk-tile small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--corp-muted);
+  margin-bottom: 3px;
+}
+.mot-perk-tile strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  line-height: 1.4;
+}
+
+/* 8 Motivation Gears Grid */
+.gear-card {
+  background: #FFFFFF;
+  border: 1px solid var(--corp-border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--corp-shadow);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.gear-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--corp-orange);
+}
+.gear-icon-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.gear-num {
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--corp-orange-soft);
+  color: var(--corp-orange-dark);
+}
+.gear-card h4 {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 0 0 7px 0;
+}
+.gear-card p {
+  font-size: 13.2px;
+  color: var(--corp-muted);
+  line-height: 1.58;
+  margin: 0;
+}
+
+@media (max-width: 1080px) {
+  .fair-3card-grid { grid-template-columns: 1fr; }
+  .mot-tier-tabs { grid-template-columns: 1fr 1fr; }
+  .mot-sim-output { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .fair-3card-wrap, .mot-sim-output { padding: 24px 18px; }
+  .mot-tier-tabs, .mot-perk-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 205" width="560" height="205" role="img" aria-label="SISTAR Fair 3-Card B2B Motivation Architecture">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#163763"/>
+    </linearGradient>
+    <linearGradient id="goldG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E85D2A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="201" rx="16" fill="url(#fBg)" stroke="#3B629B" stroke-width="1.5"/>
+  <rect x="18" y="16" width="524" height="26" rx="8" fill="url(#goldG)"/>
+  <text x="280" y="33" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">SISTAR FAIR 3-CARD WIN-WIN ENGINE • proposal.sistarcompany.com/sistar-fair</text>
+
+  <!-- Card 1 -->
+  <rect x="18" y="54" width="166" height="133" rx="12" fill="#0E2647" stroke="#FDBA74" stroke-width="1.4"/>
+  <text x="30" y="75" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">CARD 01 • PROFIT SURGE</text>
+  <text x="30" y="97" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">Up to 50%+ Value</text>
+  <text x="30" y="117" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Stacked Fair Discount</text>
+  <text x="30" y="134" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• High-SRP Free Goods</text>
+  <text x="30" y="151" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Priority Partner Slots</text>
+  <text x="30" y="173" fill="#86EFAC" font-family="monospace" font-size="9.5" font-weight="700">IMMEDIATE ROI BOOST</text>
+
+  <!-- Card 2 -->
+  <rect x="197" y="54" width="166" height="133" rx="12" fill="#133461" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="209" y="75" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">CARD 02 • RPF &amp; VOLUME</text>
+  <text x="209" y="97" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">5%–10% Cashback</text>
+  <text x="209" y="117" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Monthly RPF Rebates</text>
+  <text x="209" y="134" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Free Zone Delivery</text>
+  <text x="209" y="151" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Territory O2O Exclusivity</text>
+  <text x="209" y="173" fill="#FDE68A" font-family="monospace" font-size="9.5" font-weight="700">KOREA / BALI MILEAGE</text>
+
+  <!-- Card 3 -->
+  <rect x="376" y="54" width="166" height="133" rx="12" fill="#0E2647" stroke="#86EFAC" stroke-width="1.4"/>
+  <text x="388" y="75" fill="#86EFAC" font-family="monospace" font-size="10" font-weight="700">CARD 03 • ZERO RISK</text>
+  <text x="388" y="97" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">6-Mo Buy-Back</text>
+  <text x="388" y="117" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• 100% Stock Exchange</text>
+  <text x="388" y="134" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• Zero-Cost 2x Income</text>
+  <text x="388" y="151" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">• SOD Non-Inventory Biz</text>
+  <text x="388" y="173" fill="#7DD3FC" font-family="monospace" font-size="9.5" font-weight="700">ZERO WASTAGE SHIELD</text>
+</svg>
