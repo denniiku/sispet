@@ -1,0 +1,340 @@
+/* ==========================================================================
+   sispet.sistarcompany.com — Stage 6 Partnership & 20-Yr Heritage Styles
+   WCAG AAA High-Contrast Verified on All Dark & Light Surfaces
+   ========================================================================== */
+
+.s6-diagram-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.24);
+}
+
+/* 6 Partnership Program Cards */
+.s6-prog-card {
+  background: var(--corp-surface);
+  border: 1px solid var(--corp-border);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--corp-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.s6-prog-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--corp-azure);
+  box-shadow: var(--corp-shadow-lg);
+}
+
+.s6-prog-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.s6-prog-num {
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--corp-orange-dark);
+  background: var(--corp-orange-soft);
+  border: 1px solid rgba(232, 93, 42, 0.28);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.s6-prog-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+}
+
+.s6-prog-ideal {
+  font-family: var(--corp-font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--corp-azure);
+  background: var(--corp-azure-soft);
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+/* Therapeutic Grooming & Tri-Channel Playbook Tabs */
+.s6-channel-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.s6-ch-tab {
+  min-height: 46px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 1.5px solid var(--corp-border-strong);
+  background: var(--corp-surface);
+  color: var(--corp-navy);
+  font-family: var(--corp-font-sans);
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.s6-ch-tab:hover {
+  border-color: var(--corp-azure);
+  background: var(--corp-azure-soft);
+}
+
+.s6-ch-tab.is-active {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+  color: #FFFFFF;
+}
+
+.s6-ch-panel {
+  background: var(--corp-surface);
+  border: 1px solid var(--corp-border);
+  border-radius: 22px;
+  padding: 34px;
+  box-shadow: var(--corp-shadow);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.s6-ch-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.s6-ch-box {
+  background: var(--corp-bg);
+  border: 1px solid var(--corp-border);
+  border-radius: 14px;
+  padding: 15px 16px;
+}
+
+.s6-ch-box small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--corp-orange-dark);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.s6-ch-box strong {
+  display: block;
+  font-size: 14px;
+  color: var(--corp-navy);
+  margin-bottom: 4px;
+}
+
+.s6-ch-box span {
+  display: block;
+  font-size: 12.8px;
+  color: var(--corp-muted);
+  line-height: 1.5;
+}
+
+/* ODM Dark Pipeline Section (100% High Contrast) */
+.s6-odm-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.s6-odm-step {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 20px 18px;
+}
+
+.s6-odm-step small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--corp-gold-bright);
+  margin-bottom: 6px;
+}
+
+.s6-odm-step h4 {
+  color: #FFFFFF !important;
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+}
+
+.s6-odm-step p {
+  color: #E2E8F0 !important;
+  font-size: 12.8px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* Sell-Out Arsenal 3-Column Toolkit */
+.s6-arsenal-card {
+  background: var(--corp-surface);
+  border: 1px solid var(--corp-border);
+  border-top: 4px solid var(--corp-azure);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: var(--corp-shadow);
+}
+
+.s6-arsenal-card.is-orange {
+  border-top-color: var(--corp-orange);
+}
+
+.s6-arsenal-card h3 {
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 8px 0 14px;
+}
+
+/* About Page: Vertical Milestone & Corporate Family Cards */
+.s6-mile-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.s6-mile-row {
+  background: var(--corp-surface);
+  border: 1px solid var(--corp-border);
+  border-left: 5px solid var(--corp-navy);
+  border-radius: 18px;
+  padding: 26px 30px;
+  box-shadow: var(--corp-shadow);
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.s6-mile-row.is-highlight {
+  border-left-color: var(--corp-orange);
+  background: linear-gradient(90deg, #FFF9F5 0%, #FFFFFF 100%);
+}
+
+.s6-mile-year {
+  font-family: var(--corp-font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--corp-orange-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+
+.s6-mile-badge {
+  display: inline-block;
+  font-family: var(--corp-font-mono);
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--corp-navy);
+}
+
+.s6-mile-row h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  margin: 0 0 8px 0;
+}
+
+.s6-mile-row p {
+  font-size: 14.2px;
+  color: var(--corp-muted);
+  line-height: 1.66;
+  margin: 0;
+}
+
+/* Corporate Family & Digital Platform Cards */
+.s6-entity-card {
+  background: var(--corp-surface);
+  border: 1.5px solid var(--corp-border-strong);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: var(--corp-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.s6-entity-domain {
+  font-family: var(--corp-font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--corp-azure);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.s6-ethos-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+
+.s6-ethos-card strong {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 11.5px;
+  color: var(--corp-gold-bright);
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.s6-ethos-card h4 {
+  color: #FFFFFF !important;
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+}
+
+.s6-ethos-card p {
+  color: #E2E8F0 !important;
+  font-size: 13.5px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1080px) {
+  .s6-odm-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .s6-ch-panel,
+  .s6-mile-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .s6-odm-steps,
+  .s6-ch-pillars {
+    grid-template-columns: 1fr;
+  }
+  .s6-ch-panel,
+  .s6-mile-row,
+  .s6-prog-card {
+    padding: 22px 18px;
+  }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" width="540" height="210" role="img" aria-label="20-Year Heritage to AI PetTech V-Spiral Growth Curve">
+  <defs>
+    <linearGradient id="vBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#143258"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="536" height="206" rx="16" fill="url(#vBg)" stroke="#2E5384" stroke-width="1.5"/>
+  <line x1="44" y1="172" x2="504" y2="172" stroke="#475569" stroke-width="1.5"/>
+  <line x1="44" y1="28" x2="44" y2="172" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Wave 1: 20-Year Foundation Curve -->
+  <path d="M 52 162 Q 130 155, 195 112 T 295 86" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <!-- Wave 2: V-Spiral AI & R&D Transformation Curve -->
+  <path d="M 255 104 Q 335 95, 395 54 T 496 28" fill="none" stroke="#E85D2A" stroke-width="3.5"/>
+
+  <circle cx="95" cy="150" r="5" fill="#38BDF8"/>
+  <text x="95" y="138" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="10" font-weight="700">20+ Yrs Beloved</text>
+  <text x="95" y="188" text-anchor="middle" fill="#93C5FD" font-family="monospace" font-size="9.5">Dist. &amp; ODM</text>
+
+  <circle cx="215" cy="103" r="5" fill="#38BDF8"/>
+  <text x="205" y="88" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="10" font-weight="700">Nationwide &amp; Online</text>
+  <text x="215" y="188" text-anchor="middle" fill="#93C5FD" font-family="monospace" font-size="9.5">Multi-Channel</text>
+
+  <!-- Innovation Window -->
+  <circle cx="315" cy="88" r="16" fill="#E85D2A" fill-opacity="0.22" stroke="#FDE68A" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <circle cx="315" cy="88" r="5" fill="#FDE68A"/>
+  <text x="315" y="65" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">3Y AGO: IT CORP</text>
+  <text x="315" y="188" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="9.5">Digital Core</text>
+
+  <circle cx="408" cy="48" r="5.5" fill="#E85D2A"/>
+  <text x="400" y="34" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">2Y AGO: AI + R&amp;D</text>
+  <text x="408" y="188" text-anchor="middle" fill="#FDBA74" font-family="monospace" font-size="9.5">Mfg &amp; sisLab</text>
+
+  <circle cx="494" cy="28" r="6" fill="#FDE68A"/>
+  <text x="470" y="54" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="10.5" font-weight="800">Global AI B2B Hub</text>
+</svg>

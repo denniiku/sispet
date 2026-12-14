@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" width="540" height="200" role="img" aria-label="Tri-Channel B2B and O2O Partnership Ecosystem">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071529"/>
+      <stop offset="100%" stop-color="#13325C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="536" height="196" rx="16" fill="url(#pBg)" stroke="#2B4E80" stroke-width="1.5"/>
+  <rect x="20" y="22" width="156" height="156" rx="13" fill="#0E2749" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="98" y="45" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">COMMERCIAL B2B</text>
+  <text x="98" y="67" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="800">Tri-Channel Supply</text>
+  <text x="34" y="92" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• Pet Shops &amp; Retail</text>
+  <text x="34" y="112" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• Vet Clinics &amp; Hospitals</text>
+  <text x="34" y="132" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• Therapeutic Pet Salons</text>
+  <text x="34" y="152" fill="#FDE68A" font-family="monospace" font-size="9.5">+ Sub-Distributors</text>
+
+  <rect x="192" y="22" width="156" height="156" rx="13" fill="#133461" stroke="#E85D2A" stroke-width="2"/>
+  <rect x="218" y="34" width="104" height="18" rx="9" fill="#E85D2A"/>
+  <text x="270" y="47" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="700">SISTAR ENGINE</text>
+  <text x="270" y="73" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="800">Sell-Out &amp; O2O</text>
+  <text x="206" y="97" fill="#FDE68A" font-family="sans-serif" font-size="10.5">• sisMarket Volume AI</text>
+  <text x="206" y="116" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• sisCart Map Booking</text>
+  <text x="206" y="135" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• VadeMecum &amp; POPs</text>
+  <text x="206" y="154" fill="#7DD3FC" font-family="sans-serif" font-size="10.5">• mall.sisTV Live Promo</text>
+
+  <rect x="364" y="22" width="156" height="156" rx="13" fill="#0E2749" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="442" y="45" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">DEV PARTNERS</text>
+  <text x="442" y="67" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="800">ODM &amp; Ecosystem</text>
+  <text x="378" y="92" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• sisLab R&amp;D &amp; ODM</text>
+  <text x="378" y="112" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• IruKa Grooming School</text>
+  <text x="378" y="132" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">• AI / IoT Co-Creation</text>
+  <text x="378" y="152" fill="#7DD3FC" font-family="monospace" font-size="9.5">+ Global Principals</text>
+</svg>
