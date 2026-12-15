@@ -203,7 +203,7 @@
 
     brands: [
       {
-        id: "scarlett", name: "Scarlett the Cat", seg: "nutrition", img: "./storage/corp/brand-scarlett.svg",
+        id: "scarlett", photo: "./storage/photos/brand-scarlett-photo.jpg", name: "Scarlett the Cat", seg: "nutrition", img: "./storage/corp/brand-scarlett.svg",
         channels: ["Pet Shop", "Online Retail", "Cattery"],
         badgeEn: "FELINE CULINARY NUTRITION", badgeId: "NUTRISI KULINER KUCING",
         tagEn: "Where Every Meal is Magic — Nutrition for a Noble Spirit.", tagId: "Keajaiban Nutrisi di Setiap Sajian untuk Kucing Anggun.",
@@ -214,7 +214,7 @@
         href: "./brands.html#scarlett"
       },
       {
-        id: "forever-young", name: "Forever Young Dog", seg: "nutrition", img: "./storage/corp/brand-forever-young.svg",
+        id: "forever-young", photo: "./storage/photos/brand-foreveryoung-photo.jpg", name: "Forever Young Dog", seg: "nutrition", img: "./storage/corp/brand-forever-young.svg",
         channels: ["Pet Shop", "Vet Clinic", "Breeder"],
         badgeEn: "CANINE LONGEVITY & VITALITY", badgeId: "VITALITAS & UMUR PANJANG ANJING",
         tagEn: "Active Longevity, Cellular Vitality & Lifelong Mobility.", tagId: "Vitalitas Seluler, Mobilitas Sendi & Kesehatan Jangka Panjang.",
@@ -225,7 +225,7 @@
         href: "./brands.html#forever-young"
       },
       {
-        id: "nbs", name: "N.B.S. (Nutri Balance System)", seg: "clinical", img: "./storage/corp/brand-nbs.svg",
+        id: "nbs", photo: "./storage/photos/brand-nbs-photo.jpg", name: "N.B.S. (Nutri Balance System)", seg: "clinical", img: "./storage/corp/brand-nbs.svg",
         channels: ["Pet Shop", "Vet Clinic", "Distributor"],
         badgeEn: "SCIENTIFIC FORMULATION ENGINE", badgeId: "SISTEM FORMULASI NUTRISI ILMIAH",
         tagEn: "The Science Behind Their Vibrant Life.", tagId: "Sains Presisi di Balik Kehidupan Hewan yang Prima.",
@@ -236,7 +236,7 @@
         href: "./brands.html#nbs"
       },
       {
-        id: "botanical", name: "Botanical Edition", seg: "wellness", img: "./storage/corp/brand-botanical.svg",
+        id: "botanical", photo: "./storage/photos/brand-botanical-photo.jpg", name: "Botanical Edition", seg: "wellness", img: "./storage/corp/brand-botanical.svg",
         channels: ["Pet Shop", "Pet Salon", "Lifestyle Mall"],
         badgeEn: "CLEAN PHYTONUTRIENT & HERBAL CARE", badgeId: "PERAWATAN BOTANI & HERBAL MURNI",
         tagEn: "Pure Plant-Derived Wellness for Sensitive Companions.", tagId: "Kebaikan Ekstrak Tumbuhan Murni untuk Kulit Sensitif.",
@@ -247,7 +247,7 @@
         href: "./brands.html#botanical"
       },
       {
-        id: "clinical", name: "Clinical Edition", seg: "clinical", img: "./storage/corp/brand-clinical.svg",
+        id: "clinical", photo: "./storage/photos/brand-clinical-photo.jpg", name: "Clinical Edition", seg: "clinical", img: "./storage/corp/brand-clinical.svg",
         channels: ["Vet Clinic", "Animal Hospital", "Vet Corner"],
         badgeEn: "VETERINARY EXCLUSIVE & RECOVERY", badgeId: "KHUSUS KLINIK HEWAN & PEMULIHAN",
         tagEn: "Evidence-Based Clinical Support for Veterinary Practice.", tagId: "Solusi Nutrisi & Perawatan Klinis Berbasis Bukti Veteriner.",
@@ -258,7 +258,7 @@
         href: "./brands.html#clinical"
       },
       {
-        id: "ayurvedic", name: "Ayurvedic Therapy", seg: "wellness", img: "./storage/corp/brand-ayurvedic.svg",
+        id: "ayurvedic", photo: "./storage/photos/brand-ayurvedic-photo.jpg", name: "Ayurvedic Therapy", seg: "wellness", img: "./storage/corp/brand-ayurvedic.svg",
         channels: ["Pet Salon", "Pet Spa", "Vet Derm"],
         badgeEn: "HOLISTIC SPA & DERMAL THERAPY", badgeId: "TERAPI SPA HOLISTIK & KULIT",
         tagEn: "Ancient Herbal Balance Meets Therapeutic Pet Grooming.", tagId: "Warisan Herbal Ayurveda untuk Grooming Terapeutik Profesional.",
@@ -269,7 +269,7 @@
         href: "./brands.html#ayurvedic"
       },
       {
-        id: "iruka", name: "IruKa is Back", seg: "ecosystem", img: "./storage/corp/brand-iruka.svg",
+        id: "iruka", photo: "./storage/photos/brand-iruka-photo.jpg", name: "IruKa is Back", seg: "ecosystem", img: "./storage/corp/brand-iruka.svg",
         channels: ["Pet Salon", "Pet Shop", "Grooming School", "Franchise"],
         badgeEn: "FLAGSHIP ECOSYSTEM • P.I.K. HERITAGE", badgeId: "EKOSISTEM IKONIK • IRUKA PETCARE",
         tagEn: "The Beloved PetCare Icon Returns — Products, Academy, Salon & Travel.", tagId: "Kembalinya Ikon PetCare — Produk, Akademi, Salon & Travel.",
@@ -280,7 +280,7 @@
         href: "./brands.html#iruka"
       },
       {
-        id: "dazzle", name: "Dazzle", seg: "nutrition", img: "./storage/corp/brand-dazzle.svg",
+        id: "dazzle", photo: "./storage/photos/brand-dazzle-photo.jpg", name: "Dazzle", seg: "nutrition", img: "./storage/corp/brand-dazzle.svg",
         channels: ["Pet Shop", "Vet Clinic", "Pet Salon", "Sub-Distributor"],
         badgeEn: "KOREAN SUPER-PREMIUM • LIVE PORTAL", badgeId: "SUPER-PREMIUM KOREA • PORTAL AKTIF",
         tagEn: "Beyond Science, It's DAZZLE — 100% Pork-Free Korean Super-Premium.", tagId: "100% Super-Premium Korea Bebas Babi (Pork-Free) & Sinbiotik Gen-3.",
@@ -293,31 +293,31 @@
     ],
 
     categories: [
-      { code: "CAT-01", grp: "medical", icon: "💉", en: "Vaccines", id: "Vaksin Hewan (Vaccines)", descEn: "Preventive canine & feline biologicals delivered via validated 2°C–8°C cold-chain vaccine boxes to licensed veterinary clinics.", descId: "Produk biologis imunisasi anjing & kucing dengan sistem pengiriman boks rantai dingin 2°C–8°C untuk klinik hewan resmi.", itemsEn: "Core Biologicals • Safe Cold-Chain Box • Vet Support", itemsId: "Vaksin Inti • Boks Rantai Dingin Aman • Dukungan Klinik" },
-      { code: "CAT-02", grp: "medical", icon: "🔬", en: "Diagnostics", id: "Diagnostik Veteriner (Diagnostics)", descEn: "10-minute rapid point-of-care (POC) antigen/antibody test kits and compact clinical analyzers in synergy with SISTAR Medix.", descId: "Kit uji cepat (rapid test POC) 10 menit dan alat analisis laboratorium klinik bersinergi dengan divisi SISTAR Medix.", itemsEn: "Rapid Test Kits • POC Analyzers • SISTAR Medix Synergy", itemsId: "Rapid Test Kit • Alat Analisis POC • Sinergi SISTAR Medix" },
-      { code: "CAT-03", grp: "nutrition", icon: "🥣", en: "Petfood", id: "Pakan Hewan (Petfood)", descEn: "Super-premium dry kibble (5mm Small Breed / 7mm / Cat FLUTD), 2nd-gen slow-baked soft diets, wet food, breeder bulk & ODM.", descId: "Dry food super-premium (5mm Small Breed / 7mm / Kucing FLUTD), soft food generasi ke-2, wet food, karung bulk & ODM.", itemsEn: "Super-Premium Dry • Soft Hand-Cook • Wet • 15Kg Bulk", itemsId: "Dry Super-Premium • Soft Fungsional • Wet • Bulk 15Kg" },
-      { code: "CAT-04", grp: "nutrition", icon: "🧬", en: "Nutrients", id: "Nutrisi & Suplemen (Nutrients)", descEn: "3rd-gen triple synbiotics, Boswellia+MSM joint care, tear-stain/bronchi botanical actives, recovery gels, and functional treats.", descId: "Sinbiotik generasi ke-3, suplemen sendi Boswellia+MSM, perawatan noda air mata/pernapasan, gel pemulihan & camilan sehat.", itemsEn: "3rd-Gen Probiotics • Joint/Organ Care • Functional Treats", itemsId: "Probiotik Gen-3 • Suplemen Sendi/Organ • Camilan Fungsional" },
-      { code: "CAT-05", grp: "care", icon: "🛡️", en: "Hygienic Items", id: "Produk Kebersihan (Hygienic Items)", descEn: "High-turnover daily sanitation consumables: training underpads, propolis dental/ear/eye care, bio-odor sprays, and clinic disinfectants.", descId: "Kebutuhan sanitasi harian berputaran cepat: underpad latihan, pembersih gigi/telinga/mata, penetral bau & disinfektan.", itemsEn: "Training Underpads • Oral/Ear/Eye Care • Bio Odor Sprays", itemsId: "Underpad Latihan • Pembersih Mulut/Telinga • Semprotan Bau" },
-      { code: "CAT-06", grp: "care", icon: "🐾", en: "Litters", id: "Pasir Kucing (Litters)", descEn: "Container-scale 99.5% dust-free clumping bentonite and flushable plant tofu/cassava cat litters optimized for Volume AI Deals.", descId: "Pasir kucing bentonit bebas debu dan pasir organik tahu/singkong ramah toilet dengan skema harga volume kontainer/grosir.", itemsEn: "Tofu/Cassava Litter • Dust-Free Bentonite • FCL Deals", itemsId: "Pasir Tofu Organik • Bentonit Bebas Debu • Volume Kontainer" },
-      { code: "CAT-07", grp: "general", icon: "✂️", en: "Grooming & Salon Aesthetics", id: "Grooming & Estetika Salon", descEn: "Botanical & Ayurvedic therapeutic spa shampoos (gallons & name-tag bottles) plus professional P.I.K. clippers, shears, and dryers.", descId: "Sampo spa terapeutik Botani & Ayurveda (galon & botol nama hewan) serta peralatan salon profesional P.I.K. Korea.", itemsEn: "Therapeutic Spa Baths • Salon Gallons • Pro Grooming Tools", itemsId: "Sampo Spa Terapeutik • Galon Salon • Peralatan Grooming Pro" },
-      { code: "CAT-08", grp: "general", icon: "🏠", en: "Pet Living & General Items", id: "Pet Living & Kebutuhan Umum", descEn: "One-stop general pet merchandise: orthopedic beds, joint steps, bowls, IATA travel carriers, harnesses, fashion, and toys.", descId: "Produk gaya hidup one-stop distributor: kasur, tangga sendi, tempat makan, kandang travel IATA, harness, dan mainan.", itemsEn: "IATA Carriers • Beds & Steps • Toys, Bowls & Harnesses", itemsId: "Kandang Travel IATA • Kasur & Tangga • Mainan & Aksesori" },
-      { code: "CAT-09", grp: "tech", icon: "🤖", en: "Pet-Tech & AI Solutions", id: "Pet-Tech & Solusi AI", descEn: "Smart IoT feeders/fountains, AI volume-wise B2B trading (sisMarket), map O2O salon/shop CRM (sisCart / Zoho), sisTV & EduSis.", descId: "Perangkat pintar IoT, grosir berbasis AI (sisMarket), booking peta O2O toko/salon (sisCart / Zoho), live commerce sisTV & EduSis.", itemsEn: "AI Volume Trading • Smart IoT • sisCart CRM • EduSis", itemsId: "Perdagangan Volume AI • IoT Pintar • CRM sisCart • EduSis" }
+      { code: "CAT-01", photo: "./storage/photos/cat-01-vaccines.jpg", grp: "medical", icon: "💉", en: "Vaccines", id: "Vaksin Hewan (Vaccines)", descEn: "Preventive canine & feline biologicals delivered via validated 2°C–8°C cold-chain vaccine boxes to licensed veterinary clinics.", descId: "Produk biologis imunisasi anjing & kucing dengan sistem pengiriman boks rantai dingin 2°C–8°C untuk klinik hewan resmi.", itemsEn: "Core Biologicals • Safe Cold-Chain Box • Vet Support", itemsId: "Vaksin Inti • Boks Rantai Dingin Aman • Dukungan Klinik" },
+      { code: "CAT-02", photo: "./storage/photos/cat-02-diagnostics.jpg", grp: "medical", icon: "🔬", en: "Diagnostics", id: "Diagnostik Veteriner (Diagnostics)", descEn: "10-minute rapid point-of-care (POC) antigen/antibody test kits and compact clinical analyzers in synergy with SISTAR Medix.", descId: "Kit uji cepat (rapid test POC) 10 menit dan alat analisis laboratorium klinik bersinergi dengan divisi SISTAR Medix.", itemsEn: "Rapid Test Kits • POC Analyzers • SISTAR Medix Synergy", itemsId: "Rapid Test Kit • Alat Analisis POC • Sinergi SISTAR Medix" },
+      { code: "CAT-03", photo: "./storage/photos/cat-03-petfood.jpg", grp: "nutrition", icon: "🥣", en: "Petfood", id: "Pakan Hewan (Petfood)", descEn: "Super-premium dry kibble (5mm Small Breed / 7mm / Cat FLUTD), 2nd-gen slow-baked soft diets, wet food, breeder bulk & ODM.", descId: "Dry food super-premium (5mm Small Breed / 7mm / Kucing FLUTD), soft food generasi ke-2, wet food, karung bulk & ODM.", itemsEn: "Super-Premium Dry • Soft Hand-Cook • Wet • 15Kg Bulk", itemsId: "Dry Super-Premium • Soft Fungsional • Wet • Bulk 15Kg" },
+      { code: "CAT-04", photo: "./storage/photos/cat-04-nutrients.jpg", grp: "nutrition", icon: "🧬", en: "Nutrients", id: "Nutrisi & Suplemen (Nutrients)", descEn: "3rd-gen triple synbiotics, Boswellia+MSM joint care, tear-stain/bronchi botanical actives, recovery gels, and functional treats.", descId: "Sinbiotik generasi ke-3, suplemen sendi Boswellia+MSM, perawatan noda air mata/pernapasan, gel pemulihan & camilan sehat.", itemsEn: "3rd-Gen Probiotics • Joint/Organ Care • Functional Treats", itemsId: "Probiotik Gen-3 • Suplemen Sendi/Organ • Camilan Fungsional" },
+      { code: "CAT-05", photo: "./storage/photos/cat-05-hygienic.jpg", grp: "care", icon: "🛡️", en: "Hygienic Items", id: "Produk Kebersihan (Hygienic Items)", descEn: "High-turnover daily sanitation consumables: training underpads, propolis dental/ear/eye care, bio-odor sprays, and clinic disinfectants.", descId: "Kebutuhan sanitasi harian berputaran cepat: underpad latihan, pembersih gigi/telinga/mata, penetral bau & disinfektan.", itemsEn: "Training Underpads • Oral/Ear/Eye Care • Bio Odor Sprays", itemsId: "Underpad Latihan • Pembersih Mulut/Telinga • Semprotan Bau" },
+      { code: "CAT-06", photo: "./storage/photos/cat-06-litters.jpg", grp: "care", icon: "🐾", en: "Litters", id: "Pasir Kucing (Litters)", descEn: "Container-scale 99.5% dust-free clumping bentonite and flushable plant tofu/cassava cat litters optimized for Volume AI Deals.", descId: "Pasir kucing bentonit bebas debu dan pasir organik tahu/singkong ramah toilet dengan skema harga volume kontainer/grosir.", itemsEn: "Tofu/Cassava Litter • Dust-Free Bentonite • FCL Deals", itemsId: "Pasir Tofu Organik • Bentonit Bebas Debu • Volume Kontainer" },
+      { code: "CAT-07", photo: "./storage/photos/cat-07-grooming.jpg", grp: "general", icon: "✂️", en: "Grooming & Salon Aesthetics", id: "Grooming & Estetika Salon", descEn: "Botanical & Ayurvedic therapeutic spa shampoos (gallons & name-tag bottles) plus professional P.I.K. clippers, shears, and dryers.", descId: "Sampo spa terapeutik Botani & Ayurveda (galon & botol nama hewan) serta peralatan salon profesional P.I.K. Korea.", itemsEn: "Therapeutic Spa Baths • Salon Gallons • Pro Grooming Tools", itemsId: "Sampo Spa Terapeutik • Galon Salon • Peralatan Grooming Pro" },
+      { code: "CAT-08", photo: "./storage/photos/cat-08-living.jpg", grp: "general", icon: "🏠", en: "Pet Living & General Items", id: "Pet Living & Kebutuhan Umum", descEn: "One-stop general pet merchandise: orthopedic beds, joint steps, bowls, IATA travel carriers, harnesses, fashion, and toys.", descId: "Produk gaya hidup one-stop distributor: kasur, tangga sendi, tempat makan, kandang travel IATA, harness, dan mainan.", itemsEn: "IATA Carriers • Beds & Steps • Toys, Bowls & Harnesses", itemsId: "Kandang Travel IATA • Kasur & Tangga • Mainan & Aksesori" },
+      { code: "CAT-09", photo: "./storage/photos/cat-09-pettech.jpg", grp: "tech", icon: "🤖", en: "Pet-Tech & AI Solutions", id: "Pet-Tech & Solusi AI", descEn: "Smart IoT feeders/fountains, AI volume-wise B2B trading (sisMarket), map O2O salon/shop CRM (sisCart / Zoho), sisTV & EduSis.", descId: "Perangkat pintar IoT, grosir berbasis AI (sisMarket), booking peta O2O toko/salon (sisCart / Zoho), live commerce sisTV & EduSis.", itemsEn: "AI Volume Trading • Smart IoT • sisCart CRM • EduSis", itemsId: "Perdagangan Volume AI • IoT Pintar • CRM sisCart • EduSis" }
     ],
 
     keyFeatures: [
-      { code: "KF-01", tag: "AI INTELLIGENCE", en: "AI-Driven Commerce & Assortment", id: "Kecerdasan Buatan (AI) Bisnis & Katalog", descEn: "Predictive demand analytics, regional SKU matching, and smart B2B merchandising engineered by our dedicated IT company.", descId: "Analitik permintaan prediktif, pencocokan SKU wilayah, dan rekomendasi pintar karya perusahaan IT internal kami." },
-      { code: "KF-02", tag: "PET TECH ECOSYSTEM", en: "Connected Pet Tech Hardware & SaaS", id: "Ekosistem Perangkat & Platform Pet Tech", descEn: "Uniting smart IoT pet appliances with map-based O2O salon/shop booking (sisCart + s-Quick) and live video commerce (sisTV.id).", descId: "Menyatukan perangkat pintar IoT dengan sistem booking O2O salon/toko (sisCart + s-Quick) dan live commerce (sisTV.id)." },
-      { code: "KF-03", tag: "AI VOLUME TRADING", en: "Volume-Wise Deal on AI Commerce / Trading", id: "Transaksi Volume Besar di AI Commerce / Trading", descEn: "Container, pallet, and regional B2B group-buy aggregation (sisMarket) unlocking up to 50% volume margins & 6-mo buy-back safety.", descId: "Agregasi pembelian kontainer, palet, dan group-buy regional (sisMarket) dengan margin volume maksimal & proteksi buy-back." },
-      { code: "KF-04", tag: "GLOBAL PRESENCES", en: "Cross-Border Global & Nationwide Network", id: "Jaringan Global & Distribusi Nasional", descEn: "Integrated corridor connecting Korean R&D/manufacturing and global principals with PT. SISTAR Indonesia's nationwide sales network.", descId: "Koridor lintas negara yang menghubungkan R&D/manufaktur Korea & prinsipal global dengan jaringan nasional PT. SISTAR Indonesia." },
-      { code: "KF-05", tag: "ODM MANUFACTURING", en: "Turnkey ODM / OEM & In-House R&D Center", id: "Manufaktur ODM / OEM & Pusat R&D", descEn: "End-to-end private-label & co-brand creation—from sisLab R&D formulation and packaging localization to Team RA licensing & production.", descId: "Pembuatan produk merek sendiri menyeluruh—dari formulasi R&D sisLab, desain kemasan, izin regulasi RA, hingga produksi massal." },
-      { code: "KF-06", tag: "TRI-CHANNEL B2B", en: "Pet Shop • Pet Clinic • Pet Salon Synergy", id: "Sinergi Pet Shop • Klinik Hewan • Salon", descEn: "Tailored channel Offer Sheets, 70g trial kits, Zero-Cost Double Income salon upgrades, VadeMecum guides & IruKa Grooming School.", descId: "Offer Sheet khusus kanal, sampel 70g, upgrade salon Zero-Cost Double Income, panduan VadeMecum & Sekolah Grooming IruKa." }
+      { code: "KF-01", photo: "./storage/photos/kf-01-ai-commerce.jpg", tag: "AI INTELLIGENCE", en: "AI-Driven Commerce & Assortment", id: "Kecerdasan Buatan (AI) Bisnis & Katalog", descEn: "Predictive demand analytics, regional SKU matching, and smart B2B merchandising engineered by our dedicated IT company.", descId: "Analitik permintaan prediktif, pencocokan SKU wilayah, dan rekomendasi pintar karya perusahaan IT internal kami." },
+      { code: "KF-02", photo: "./storage/photos/kf-02-smart-iot.jpg", tag: "PET TECH ECOSYSTEM", en: "Connected Pet Tech Hardware & SaaS", id: "Ekosistem Perangkat & Platform Pet Tech", descEn: "Uniting smart IoT pet appliances with map-based O2O salon/shop booking (sisCart + s-Quick) and live video commerce (sisTV.id).", descId: "Menyatukan perangkat pintar IoT dengan sistem booking O2O salon/toko (sisCart + s-Quick) dan live commerce (sisTV.id)." },
+      { code: "KF-03", photo: "./storage/photos/kf-03-volume-cargo.jpg", tag: "AI VOLUME TRADING", en: "Volume-Wise Deal on AI Commerce / Trading", id: "Transaksi Volume Besar di AI Commerce / Trading", descEn: "Container, pallet, and regional B2B group-buy aggregation (sisMarket) unlocking up to 50% volume margins & 6-mo buy-back safety.", descId: "Agregasi pembelian kontainer, palet, dan group-buy regional (sisMarket) dengan margin volume maksimal & proteksi buy-back." },
+      { code: "KF-04", photo: "./storage/photos/kf-04-global-network.jpg", tag: "GLOBAL PRESENCES", en: "Cross-Border Global & Nationwide Network", id: "Jaringan Global & Distribusi Nasional", descEn: "Integrated corridor connecting Korean R&D/manufacturing and global principals with PT. SISTAR Indonesia's nationwide sales network.", descId: "Koridor lintas negara yang menghubungkan R&D/manufaktur Korea & prinsipal global dengan jaringan nasional PT. SISTAR Indonesia." },
+      { code: "KF-05", photo: "./storage/photos/kf-05-odm-factory.jpg", tag: "ODM MANUFACTURING", en: "Turnkey ODM / OEM & In-House R&D Center", id: "Manufaktur ODM / OEM & Pusat R&D", descEn: "End-to-end private-label & co-brand creation—from sisLab R&D formulation and packaging localization to Team RA licensing & production.", descId: "Pembuatan produk merek sendiri menyeluruh—dari formulasi R&D sisLab, desain kemasan, izin regulasi RA, hingga produksi massal." },
+      { code: "KF-06", photo: "./storage/photos/kf-06-trichannel.jpg", tag: "TRI-CHANNEL B2B", en: "Pet Shop • Pet Clinic • Pet Salon Synergy", id: "Sinergi Pet Shop • Klinik Hewan • Salon", descEn: "Tailored channel Offer Sheets, 70g trial kits, Zero-Cost Double Income salon upgrades, VadeMecum guides & IruKa Grooming School.", descId: "Offer Sheet khusus kanal, sampel 70g, upgrade salon Zero-Cost Double Income, panduan VadeMecum & Sekolah Grooming IruKa." }
     ],
 
     milestones: [
-      { eraEn: "20+ YEARS FOUNDATION", eraId: "FONDASI 20+ TAHUN", en: "20 Years Beloved in Pet Healthcare", id: "20 Tahun Dipercaya di Kesehatan Hewan", descEn: "Two decades dedicated to animal healthcare, multi-brand distribution, ODM manufacturing, nationwide B2B sales networks, and online commerce.", descId: "Dua dekade dedikasi di kesehatan hewan, distribusi multi-brand, manufaktur ODM, jaringan penjualan B2B nasional, dan bisnis online.", accent: false },
-      { eraEn: "3 YEARS AGO • IT SPIN-OFF", eraId: "3 TAHUN LALU • PERUSAHAAN IT", en: "Dedicated IT Company Established", id: "Pendirian Perusahaan IT Khusus", descEn: "Founded an in-house IT company to engineer sisMarket, sisMall, sisPet, sisCart O2O booking CRM, sisTV broadcasting, and EduSis e-learning.", descId: "Mendirikan perusahaan IT khusus untuk membangun platform sisMarket, sisMall, sisPet, CRM O2O sisCart, sisTV, dan e-learning EduSis.", accent: false },
-      { eraEn: "2 YEARS AGO • AI & R&D", eraId: "2 TAHUN LALU • AI & R&D CENTER", en: "AI PetTech, Manufacturing & R&D Center", id: "Peluncuran AI PetTech, Manufaktur & R&D Center", descEn: "Full-scale launch of AI PetTech solutions, dedicated manufacturing operations, and our Pet Healthcare R&D Center (sisLab).", descId: "Peluncuran penuh solusi AI PetTech, fasilitas manufaktur mandiri, dan Pusat R&D Kesehatan Hewan (sisLab).", accent: true },
-      { eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "SISTAR Fair & Global AI B2B Hub", id: "SISTAR Fair & Pusat B2B AI Global", descEn: "Empowering partners via SISTAR Fair Win-Win Offer Sheets, 8 signature brands, and 9 supply/tech pillars across Indonesia & global markets.", descId: "Memberdayakan mitra melalui Offer Sheet Win-Win SISTAR Fair, 8 brand utama, dan 9 pilar produk/AI di Indonesia & pasar global.", accent: true }
+      { photo: "./storage/photos/mile-01-heritage.jpg", eraEn: "20+ YEARS FOUNDATION", eraId: "FONDASI 20+ TAHUN", en: "20 Years Beloved in Pet Healthcare", id: "20 Tahun Dipercaya di Kesehatan Hewan", descEn: "Two decades dedicated to animal healthcare, multi-brand distribution, ODM manufacturing, nationwide B2B sales networks, and online commerce.", descId: "Dua dekade dedikasi di kesehatan hewan, distribusi multi-brand, manufaktur ODM, jaringan penjualan B2B nasional, dan bisnis online.", accent: false },
+      { photo: "./storage/photos/mile-02-it-company.jpg", eraEn: "3 YEARS AGO • IT SPIN-OFF", eraId: "3 TAHUN LALU • PERUSAHAAN IT", en: "Dedicated IT Company Established", id: "Pendirian Perusahaan IT Khusus", descEn: "Founded an in-house IT company to engineer sisMarket, sisMall, sisPet, sisCart O2O booking CRM, sisTV broadcasting, and EduSis e-learning.", descId: "Mendirikan perusahaan IT khusus untuk membangun platform sisMarket, sisMall, sisPet, CRM O2O sisCart, sisTV, dan e-learning EduSis.", accent: false },
+      { photo: "./storage/photos/mile-03-rnd-center.jpg", eraEn: "2 YEARS AGO • AI & R&D", eraId: "2 TAHUN LALU • AI & R&D CENTER", en: "AI PetTech, Manufacturing & R&D Center", id: "Peluncuran AI PetTech, Manufaktur & R&D Center", descEn: "Full-scale launch of AI PetTech solutions, dedicated manufacturing operations, and our Pet Healthcare R&D Center (sisLab).", descId: "Peluncuran penuh solusi AI PetTech, fasilitas manufaktur mandiri, dan Pusat R&D Kesehatan Hewan (sisLab).", accent: true },
+      { photo: "./storage/photos/mile-04-global-hub.jpg", eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "SISTAR Fair & Global AI B2B Hub", id: "SISTAR Fair & Pusat B2B AI Global", descEn: "Empowering partners via SISTAR Fair Win-Win Offer Sheets, 8 signature brands, and 9 supply/tech pillars across Indonesia & global markets.", descId: "Memberdayakan mitra melalui Offer Sheet Win-Win SISTAR Fair, 8 brand utama, dan 9 pilar produk/AI di Indonesia & pasar global.", accent: true }
     ]
   };
 })();

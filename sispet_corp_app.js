@@ -18,18 +18,64 @@
   function tx(enVal, idVal) { return lang === "id" ? (idVal || enVal) : enVal; }
   function wa(msg) { return "https://wa.me/" + D.meta.whatsappIntl + (msg ? "?text=" + encodeURIComponent(msg) : ""); }
 
-  /* Reusable SISTAR Fair 3-Card Spotlight Component (#fair-3-card) */
+  /* 6-Tile Visual Ecosystem Lookbook Gallery */
+  function buildVisualLookbookSection() {
+    var tiles = [
+      { img: "./storage/photos/hero-vet-dog.jpg",        tag: "VET CLINICS & HOSPITALS",   en: "Clinical Diagnostics & Cold-Chain Vaccines", id: "Vaksin Rantai Dingin & Diagnostik Klinik", subEn: "Clinical Edition • POC Kits • SISTAR Medix Synergy", subId: "Clinical Edition • Rapid Test • Sinergi SISTAR Medix" },
+      { img: "./storage/photos/cat-03-petfood.jpg",      tag: "SUPER-PREMIUM NUTRITION",   en: "Holistic Canine & Feline Culinary Diets",    id: "Nutrisi Super-Premium Anjing & Kucing",     subEn: "Scarlett • Forever Young • N.B.S. • DAZZLE Korea",   subId: "Scarlett • Forever Young • N.B.S. • DAZZLE Korea" },
+      { img: "./storage/photos/hero-grooming-spa.jpg",   tag: "THERAPEUTIC PET SALONS",    en: "Ayurvedic & Botanical Spa Grooming",         id: "Spa Salon Ayurveda & Grooming Terapeutik", subEn: "IruKa Grooming School • Pro Tools • Salon Gallons",  subId: "Sekolah Grooming IruKa • Alat Pro • Galon Salon" },
+      { img: "./storage/photos/hero-rnd-lab.jpg",        tag: "SISLAB R&D & ODM PLANT",    en: "Turnkey ODM Formulation & Quality QC",       id: "Pusat R&D sisLab & Manufaktur ODM",         subEn: "HACCP / GMP • Accredited COA • Team RA Compliance", subId: "HACCP / GMP • Uji Lab COA • Perizinan Tim RA" },
+      { img: "./storage/photos/hero-b2b-warehouse.jpg",  tag: "VOLUME-WISE LOGISTICS",     en: "Container, Pallet & Zone Delivery Hub",      id: "Gudang Kontainer, Palet & Pengiriman Zona", subEn: "6-Month Buy-Back • Free Scheduled RPF Delivery",   subId: "Garansi Buy-Back 6 Bln • Gratis Kirim Rutin RPF" },
+      { img: "./storage/photos/kf-01-ai-commerce.jpg",   tag: "AI PET-TECH & O2O SUITE",   en: "sisMarket AI Trading & sisCart CRM",         id: "Perdagangan AI sisMarket & CRM O2O sisCart", subEn: "3-Yr IT Corp • 2-Yr AI PetTech • mall.sisTV.id",    subId: "Perusahaan IT (3Th) • AI PetTech • mall.sisTV.id" }
+    ];
+
+    var html = tiles.map(function (t) {
+      return (
+        '<div class="lookbook-tile">' +
+          '<img src="' + t.img + '" alt="' + t.en + '" loading="lazy">' +
+          '<div class="lookbook-overlay">' +
+            '<small>' + t.tag + '</small>' +
+            '<strong>' + tx(t.en, t.id) + '</strong>' +
+            '<span>' + tx(t.subEn, t.subId) + '</span>' +
+          '</div>' +
+        '</div>'
+      );
+    }).join("");
+
+    return (
+      '<section class="corp-section is-white"><div class="corp-container">' +
+        '<div class="corp-sec-header">' +
+          '<span class="corp-kicker">' + tx("VISUAL ECOSYSTEM • FIELD TO LABORATORY", "EKOSISTEM VISUAL • DARI R&D HINGGA KLINIK & TOKO") + '</span>' +
+          '<h2 class="corp-sec-title">' + tx("Inside <em>sisPet Inc. &amp; PT. SISTAR Indonesia</em> Operations", "Operasional Terpadu <em>sisPet Inc. &amp; PT. SISTAR Indonesia</em>") + '</h2>' +
+          '<p class="corp-sec-desc">' + tx("Connecting R&D laboratories, HACCP/ODM manufacturing, nationwide logistics, veterinary hospitals, therapeutic salons, and AI commerce.", "Menghubungkan laboratorium R&D, pabrikasi ODM, logistik nasional, rumah sakit hewan, salon terapeutik, dan perdagangan AI.") + '</p>' +
+        '</div>' +
+        '<div class="lookbook-grid">' + html + '</div>' +
+      '</div></section>'
+    );
+  }
+
+  /* Reusable SISTAR Fair 3-Card Spotlight (#fair-3-card) with Photo Headers */
   function buildFair3CardSection(showFullLink) {
     var P = D.b2bProposals;
+    var fairPhotos = [
+      "./storage/photos/brand-dazzle-photo.jpg",
+      "./storage/photos/hero-b2b-warehouse.jpg",
+      "./storage/photos/hero-b2b-partnership.jpg"
+    ];
+
     var cardsHtml = P.fairCards.map(function (fc, idx) {
       var title = tx(fc.titleEn, fc.titleId);
       var bullets = (lang === "id" ? fc.bulletsId : fc.bulletsEn).map(function (b) { return '<li>' + b + '</li>'; }).join("");
       var claimHref = "./contact.html?offer=" + encodeURIComponent(fc.offerCode);
-      var waMsg = "Hello sisPet B2B Desk (PT. SISTAR Indonesia), I would like to claim / receive the official Offer Sheet for: " + fc.offerCode;
+      var waMsg = "Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to claim / receive the official Offer Sheet for: " + fc.offerCode;
+      var pImg = fairPhotos[idx % fairPhotos.length];
 
       return (
         '<article class="fair-deal-card' + (fc.featured ? ' is-featured' : '') + '">' +
           '<div>' +
+            '<div style="height:142px;margin:-28px -24px 16px -24px;overflow:hidden;border-radius:18px 18px 0 0;border-bottom:1px solid rgba(255,255,255,0.16);">' +
+              '<img src="' + pImg + '" alt="' + title + '" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">' +
+            '</div>' +
             '<div class="fair-card-no">' + fc.no + '</div>' +
             '<div class="fair-big-metric"><span>' + fc.metric + '</span></div>' +
             '<div style="font-family:var(--corp-font-mono);font-size:11px;color:#93C5FD;margin-bottom:12px;">' + tx(fc.metricSubEn, fc.metricSubId) + '</div>' +
@@ -38,7 +84,7 @@
             '<ul class="fair-deal-list">' + bullets + '</ul>' +
           '</div>' +
           '<div class="fair-card-btns">' +
-            '<a class="corp-btn corp-btn-primary" style="width:100%;" href="' + claimHref + '">' + tx("Claim Offer at sisPet B2B Desk →", "Klaim Paket di sisPet B2B Desk →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" style="width:100%;" href="' + claimHref + '">' + tx("Claim Offer Package →", "Klaim Paket Ini →") + '</a>' +
             '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
               '<a class="corp-btn corp-btn-wa" style="min-height:40px;padding:8px 10px;font-size:12px;" href="' + wa(waMsg) + '" target="_blank" rel="noopener">💬 WhatsApp</a>' +
               '<a class="corp-btn corp-btn-glass" style="min-height:40px;padding:8px 10px;font-size:12px;" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">Fair Deck ↗</a>' +
@@ -49,23 +95,23 @@
     }).join("");
 
     var extraBtn = showFullLink
-      ? '<a class="corp-btn corp-btn-primary" href="./proposals.html">' + tx("Explore All B2B Proposals & Rewards →", "Lihat Semua Proposal & Insentif B2B →") + '</a>'
+      ? '<a class="corp-btn corp-btn-primary" href="./proposals.html">' + tx("Explore All B2B Proposals →", "Lihat Semua Proposal B2B →") + '</a>'
       : '';
 
     return (
       '<div id="fair-3-card" class="fair-3card-wrap corp-dark-surface" style="scroll-margin-top:130px;">' +
         '<div class="fair-3card-head">' +
           '<div style="max-width:760px;">' +
-            '<span class="corp-kicker-dark">🔥 SISTAR FAIR SPECIAL B2B PROPOSALS • LIMITED PARTNER SLOTS</span>' +
+            '<span class="corp-kicker-dark">🔥 SISTAR FAIR SPECIAL PROPOSALS • WIN-WIN PARTNER PACKAGES</span>' +
             '<h2 style="font-size:clamp(24px,2.9vw,36px);font-weight:800;margin:0 0 10px 0;color:#FFFFFF !important;">' +
-              tx("3 High-Impact Win-Win Deals Engineered to <em>Maximize Your Store &amp; Distribution Profit</em>", "3 Penawaran Win-Win Berdampak Tinggi untuk <em>Memaksimalkan Profit Toko &amp; Distribusi Anda</em>") +
+              tx("3 High-Impact Win-Win Deals Engineered to <em>Maximize Partner Profit</em>", "3 Penawaran Win-Win untuk <em>Memaksimalkan Profit Toko &amp; Distribusi</em>") +
             '</h2>' +
             '<p style="margin:0;font-size:14.5px;color:#E2E8F0 !important;">' +
-              tx("Synchronized with the official SISTAR Fair Proposal Portal (proposal.sistarcompany.com/sistar-fair/#fair-3-card). Lock in stacked margins, RPF monthly cashbacks, and 6-month buy-back security through the sisPet B2B Desk.", "Terintegrasi langsung dengan Portal Proposal Resmi SISTAR Fair (proposal.sistarcompany.com/sistar-fair/#fair-3-card). Amankan margin berlapis, cashback RPF bulanan, dan jaminan buy-back 6 bulan melalui sisPet B2B Desk.") +
+              tx("Synchronized with proposal.sistarcompany.com/sistar-fair/#fair-3-card — combining stacked margins, RPF monthly cashbacks, and 6-month buy-back security.", "Terintegrasi dengan proposal.sistarcompany.com/sistar-fair/#fair-3-card — margin berlapis, cashback RPF bulanan, dan garansi buy-back 6 bulan.") +
             '</p>' +
           '</div>' +
           '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
-            '<a class="corp-btn corp-btn-glass" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">' + tx("Open Official SISTAR Fair 3-Card ↗", "Buka Portal Resmi SISTAR Fair ↗") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">' + tx("Official SISTAR Fair 3-Card ↗", "Portal Resmi SISTAR Fair ↗") + '</a>' +
             extraBtn +
           '</div>' +
         '</div>' +
@@ -74,7 +120,6 @@
     );
   }
 
-  /* Reusable Interactive Partner Tier & Motivation Simulator */
   function buildSimulatorInner() {
     var P = D.b2bProposals;
     var cur = P.simTiers[simIdx] || P.simTiers[0];
@@ -92,7 +137,7 @@
     }).join("");
 
     var tierName = tx(cur.nameEn, cur.nameId);
-    var waMsg = "Hello sisPet B2B Desk, I would like to request a customized B2B Proposal & Offer Sheet for: " + tierName;
+    var waMsg = "Hello sisPet Inc., I would like to request a customized Proposal & Offer Sheet for: " + tierName;
 
     return (
       '<div class="mot-tier-tabs" role="tablist">' + tabsHtml + '</div>' +
@@ -102,7 +147,7 @@
           '<h3 style="font-size:clamp(20px,2.2vw,26px);font-weight:800;color:var(--corp-navy);margin:6px 0 10px;">' + tx(cur.headlineEn, cur.headlineId) + '</h3>' +
           '<p style="font-size:14.5px;color:var(--corp-muted);line-height:1.68;margin:0 0 22px 0;">' + tx(cur.descEn, cur.descId) + '</p>' +
           '<div class="corp-btn-row" style="margin-top:0;">' +
-            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent(tierName) + '">' + tx("Configure Proposal at sisPet B2B Desk →", "Susun Proposal di sisPet B2B Desk →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent(tierName) + '">' + tx("Configure Custom Proposal →", "Susun Proposal Kustom →") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + wa(waMsg) + '" target="_blank" rel="noopener">💬 ' + tx("Instant WhatsApp Offer", "Minta Offer Sheet via WA") + '</a>' +
           '</div>' +
         '</div>' +
@@ -125,10 +170,23 @@
   }
 
   function buildMotivationGearsGrid() {
-    return D.b2bProposals.motivationGears.map(function (g) {
+    var gearPhotos = [
+      "./storage/photos/cat-03-petfood.jpg",
+      "./storage/photos/hero-b2b-warehouse.jpg",
+      "./storage/photos/kf-04-global-network.jpg",
+      "./storage/photos/kf-03-volume-cargo.jpg",
+      "./storage/photos/mile-04-global-hub.jpg",
+      "./storage/photos/hero-grooming-spa.jpg",
+      "./storage/photos/kf-06-trichannel.jpg",
+      "./storage/photos/kf-01-ai-commerce.jpg"
+    ];
+    return D.b2bProposals.motivationGears.map(function (g, i) {
       return (
         '<div class="gear-card">' +
-          '<div class="gear-icon-row"><span style="font-size:24px;">' + g.icon + '</span><span class="gear-num">' + g.num + '</span></div>' +
+          '<div style="height:118px;margin:-22px -22px 14px -22px;overflow:hidden;border-radius:17px 17px 0 0;">' +
+            '<img src="' + gearPhotos[i % gearPhotos.length] + '" alt="' + g.en + '" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">' +
+          '</div>' +
+          '<div class="gear-icon-row"><span style="font-size:22px;">' + g.icon + '</span><span class="gear-num">' + g.num + '</span></div>' +
           '<h4>' + tx(g.en, g.id) + '</h4>' +
           '<p>' + tx(g.descEn, g.descId) + '</p>' +
         '</div>'
@@ -136,6 +194,7 @@
     }).join("");
   }
 
+  /* Clean Balanced Header (Single 'B2B Proposals ->' button on far right) */
   function renderShell() {
     document.body.classList.add("sispet-corp-body");
     document.documentElement.setAttribute("lang", lang);
@@ -144,19 +203,16 @@
     var P = D.b2bProposals;
 
     var navs = [
-      { id: "home",        href: "./index.html",       en: "Home",              idTxt: "Beranda",          hot: false },
-      { id: "brands",      href: "./brands.html",      en: "Our Brands (8)",    idTxt: "Brand Kami (8)",   hot: false },
-      { id: "solutions",   href: "./solutions.html",   en: "Products & AI",     idTxt: "Produk & AI",      hot: false },
-      { id: "partnership", href: "./partnership.html", en: "Partnership & ODM", idTxt: "Kemitraan & ODM",  hot: false },
-      { id: "about",       href: "./about.html",       en: "20-Yr Milestone",   idTxt: "20 Thn Milestone", hot: false },
-      { id: "contact",     href: "./contact.html",     en: "Contact",           idTxt: "Kontak",           hot: false }
+      { id: "home",        href: "./index.html",       en: "Home",              idTxt: "Beranda" },
+      { id: "brands",      href: "./brands.html",      en: "Our Brands (8)",    idTxt: "Brand Kami (8)" },
+      { id: "solutions",   href: "./solutions.html",   en: "Products & AI",     idTxt: "Produk & AI" },
+      { id: "partnership", href: "./partnership.html", en: "Partnership & ODM", idTxt: "Kemitraan & ODM" },
+      { id: "about",       href: "./about.html",       en: "20-Yr Milestone",   idTxt: "20 Thn Milestone" },
+      { id: "contact",     href: "./contact.html",     en: "Contact",           idTxt: "Kontak" }
     ];
 
     var navHtml = navs.map(function (n) {
-      var cls = [];
-      if (page === n.id) cls.push("is-active");
-      if (n.hot) cls.push("is-hot-nav");
-      return '<a href="' + n.href + '"' + (cls.length ? ' class="' + cls.join(" ") + '"' : '') + '>' + tx(n.en, n.idTxt) + '</a>';
+      return '<a href="' + n.href + '"' + (page === n.id ? ' class="is-active"' : '') + '>' + tx(n.en, n.idTxt) + '</a>';
     }).join("");
     var mobHtml = navs.map(function (n) {
       return '<a href="' + n.href + '"><span>' + tx(n.en, n.idTxt) + '</span><span>→</span></a>';
@@ -200,12 +256,10 @@
     drw.id = "corp-mobile-drawer";
     drw.innerHTML = '<nav class="corp-mob-nav">' + mobHtml + '<a href="./proposals.html" style="color:var(--corp-orange-dark);"><span>' + tx("B2B Proposals", "Proposal B2B") + '</span><span>→</span></a></nav>' +
       '<div class="corp-mob-card"><strong style="color:#FDE68A;">' + m.topIdentity + '</strong><br>' + m.indonesiaEntity +
-      '<br><br><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;">🔥 Open Official SISTAR Fair 3-Card Proposal ↗</a>' +
-      '<br><br>WhatsApp: <a href="' + wa("Hello sisPet B2B Desk, I would like to discuss B2B Proposals & SISTAR Fair offers.") + '" target="_blank">' + m.whatsappDisplay + '</a>' +
+      '<br><br><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;">🔥 SISTAR Fair 3-Card Proposal ↗</a>' +
+      '<br><br>WhatsApp: <a href="' + wa("Hello sisPet Inc., I would like to discuss partnership & product supply.") + '" target="_blank">' + m.whatsappDisplay + '</a>' +
       '<br>Email: <a href="mailto:' + m.email + '">' + m.email + '</a></div>';
     hdr.insertAdjacentElement("afterend", drw);
-
-    /* Top Ribbon Removed for Clean Corporate Header */
 
     hdr.querySelectorAll("[data-lang]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -227,38 +281,36 @@
         '<div class="corp-ftr-col">' +
           '<div class="corp-ftr-title"><span>sis</span>Pet Inc., *sc- sistar company</div>' +
           '<div class="corp-ftr-sub">' + m.indonesiaEntity + ' • 20 Years Beloved in Pet Healthcare</div>' +
-          '<p style="font-size:13.5px;color:#94A3B8;line-height:1.65;">' + tx("Multi-brand pet healthcare supplier, nationwide distributor, turnkey R&D/ODM manufacturer, and AI volume trading group empowering partners with Win-Win Offer Sheets.", "Grup kesehatan hewan multi-brand, distributor nasional, manufaktur R&D/ODM, dan pelopor AI Volume Trading dengan paket kemitraan Win-Win.") + '</p>' +
+          '<p style="font-size:13.5px;color:#94A3B8;line-height:1.65;">' + tx("Multi-brand pet healthcare supplier, nationwide distributor, turnkey R&D/ODM manufacturer, and AI volume trading group.", "Grup kesehatan hewan multi-brand, distributor nasional, manufaktur R&D/ODM, dan pelopor AI Volume Trading.") + '</p>' +
           '<div style="font-size:13px;"><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;text-decoration:none;font-weight:800;">★ proposal.sistarcompany.com/sistar-fair ↗</a><br><a href="' + m.domains.sistar + '" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com ↗</a> &nbsp;•&nbsp; <a href="' + m.domains.medix + '" target="_blank" style="color:#7DD3FC;text-decoration:none;font-weight:700;">sistar-medix ↗</a></div>' +
         '</div>' +
         '<div class="corp-ftr-col"><h4>' + tx("SISTAR 8 Brands", "8 Brand SISTAR") + '</h4><ul class="corp-ftr-links">' + bLinks + '</ul></div>' +
-        '<div class="corp-ftr-col"><h4>' + tx("B2B Proposals & Supply", "Proposal B2B & Suplai") + '</h4><ul class="corp-ftr-links">' +
-          '<li><a href="./proposals.html" style="color:#FDE68A;font-weight:700;">🔥 SISTAR Fair &amp; B2B Offer Sheets</a></li>' +
-          '<li><a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">Official SISTAR Fair 3-Card ↗</a></li>' +
+        '<div class="corp-ftr-col"><h4>' + tx("Products & Proposals", "Produk & Proposal") + '</h4><ul class="corp-ftr-links">' +
+          '<li><a href="./proposals.html" style="color:#FDE68A;font-weight:700;">🔥 SISTAR Fair &amp; B2B Proposals</a></li>' +
           '<li><a href="./solutions.html">Vaccines, Diagnostics &amp; Petfood</a></li>' +
           '<li><a href="./solutions.html">Hygienic, Litters &amp; General Living</a></li>' +
           '<li><a href="./solutions.html">Pet-Tech &amp; AI Volume Deals</a></li>' +
           '<li><a href="./partnership.html">6-Mo Buy-Back &amp; ODM R&amp;D</a></li>' +
           '<li><a href="./about.html">20-Year Milestone</a></li>' +
         '</ul></div>' +
-        '<div class="corp-ftr-col"><h4>sisPet B2B Desk</h4>' +
+        '<div class="corp-ftr-col"><h4>' + tx("Direct Contact", "Kontak Resmi") + '</h4>' +
           '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong>' + m.topIdentity + '</strong><br>' + m.indonesiaEntity + '</p>' +
-          '<p style="font-size:13.5px;margin:0 0 8px;"><a href="' + wa("Hello sisPet B2B Desk (PT. SISTAR Indonesia), I would like to request an official B2B Offer Sheet.") + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:700;">💬 WhatsApp: ' + m.whatsappDisplay + '</a></p>' +
+          '<p style="font-size:13.5px;margin:0 0 8px;"><a href="' + wa("Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to inquire about partnership & supply.") + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:700;">💬 WhatsApp: ' + m.whatsappDisplay + '</a></p>' +
           '<p style="font-size:13.5px;margin:0 0 8px;"><a href="mailto:' + m.email + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + m.email + '</a></p>' +
-          '<p style="font-size:12.5px;margin:0;"><a href="./contact.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">Configure Custom Proposal Online →</a></p>' +
+          '<p style="font-size:12.5px;margin:0;"><a href="./contact.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">Online Inquiry &amp; Offer Builder →</a></p>' +
         '</div>' +
       '</div>' +
-      '<div class="corp-ftr-bottom"><span>© 2026 sisPet Inc., *sc- sistar company &amp; PT. SISTAR Indonesia. All Rights Reserved.</span><span>SISTAR Fair 3-Card • 6-Mo Buy-Back • Volume AI Trading • Zero-Cost 2x Income • ODM</span></div></div>';
+      '<div class="corp-ftr-bottom"><span>© 2026 sisPet Inc., *sc- sistar company &amp; PT. SISTAR Indonesia. All Rights Reserved.</span><span>AI • Pet Tech • Volume AI Trading • 6-Mo Buy-Back • ODM • Shop / Clinic / Salon</span></div></div>';
     document.body.appendChild(ftr);
 
     var w = document.createElement("div");
     w.id = "corp-wa-widget";
     w.innerHTML =
-      '<div class="corp-wa-pop"><div class="corp-wa-hdr"><strong>sisPet B2B Desk • PT. SISTAR Indonesia</strong><span>Direct Offer Sheets &amp; Fair Deals: ' + m.whatsappDisplay + '</span></div>' +
+      '<div class="corp-wa-pop"><div class="corp-wa-hdr"><strong>sisPet Inc. • PT. SISTAR Indonesia</strong><span>Direct WhatsApp: ' + m.whatsappDisplay + '</span></div>' +
       '<div class="corp-wa-body">' +
-        '<a class="corp-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa("Hello sisPet B2B Desk, I want to claim the SISTAR Fair 3-Card Special Offer (Up to 50%+ Value / Free Goods / Buy-Back).") + '" target="_blank"><div>🔥 ' + tx("Claim SISTAR Fair 3-Card Deal", "Klaim Paket 3-Kartu SISTAR Fair") + '<small style="color:#C2410C;">Up to 50%+ Value • Free Goods • Priority Slot</small></div><span>→</span></a>' +
-        '<a class="corp-wa-opt" href="' + wa("Hello sisPet B2B Desk, I would like the Volume-Wise / RPF Cashback & Territorial Exclusivity Proposal.") + '" target="_blank"><div>' + tx("Volume-Wise & RPF Cashback", "Proposal Volume & Cashback RPF") + '<small>5%–10% Monthly Rebate • Free Zone Delivery</small></div><span>→</span></a>' +
-        '<a class="corp-wa-opt" href="' + wa("Hello sisPet B2B Desk, I am interested in Zero-Cost Double Income / SOD Non-Inventory / ODM Manufacturing.") + '" target="_blank"><div>' + tx("Zero-Cost 2x Income / SOD / ODM", "Zero-Cost 2x Income / SOD / ODM") + '<small>6-Mo Buy-Back • Salon/School • Custom Brand</small></div><span>→</span></a>' +
-        '<a class="corp-wa-opt" style="background:#EEF2F7;border-color:#CBD5E1;color:#0B1F3A;" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener"><div>' + tx("Open Official SISTAR Fair Deck ↗", "Buka Deck Resmi SISTAR Fair ↗") + '<small style="color:#145DA0;">proposal.sistarcompany.com/sistar-fair</small></div><span>↗</span></a>' +
+        '<a class="corp-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa("Hello sisPet Inc., I want to claim the SISTAR Fair 3-Card Offer (Up to 50%+ Value / Free Goods / Buy-Back).") + '" target="_blank"><div>🔥 ' + tx("SISTAR Fair 3-Card Offer", "Paket 3-Kartu SISTAR Fair") + '<small style="color:#C2410C;">Up to 50%+ Value • Free Goods • Buy-Back</small></div><span>→</span></a>' +
+        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I would like to inquire about Product Distribution & Volume Deals.") + '" target="_blank"><div>' + tx("Distribution & Volume Deals", "Distribusi & Volume Deal") + '<small>Pet Shop • Vet Clinic • Salon • Wholesale</small></div><span>→</span></a>' +
+        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I am interested in ODM Manufacturing / AI Pet-Tech / Academy Partnership.") + '" target="_blank"><div>' + tx("ODM, AI Tech & Academy", "Manufaktur ODM, AI & Akademi") + '<small>sisLab R&D • Zero-Cost 2x Income</small></div><span>→</span></a>' +
       '</div></div>' +
       '<button type="button" class="corp-wa-fab" id="corp-wa-btn">💬 ' + tx("WhatsApp Inquiry", "WhatsApp Kami") + '</button>';
     document.body.appendChild(w);
@@ -266,12 +318,17 @@
     document.addEventListener("click", function (e) { if (!w.contains(e.target)) w.classList.remove("is-open"); });
   }
 
+  /* Photo-Rich Brand Card (Real HD Photo + Floating Brand Crest) */
   function brandCardHtml(b) {
     var feats = (lang === "id" ? b.featId : b.featEn).map(function (f) { return '<li>' + f + '</li>'; }).join("");
+    var pSrc = b.photo || "./storage/photos/cat-03-petfood.jpg";
     return (
       '<article class="corp-card"><div>' +
-        '<img class="brand-crest-img" src="' + b.img + '" alt="' + b.name + '">' +
-        '<span class="corp-chip is-highlight">' + tx(b.badgeEn, b.badgeId) + '</span>' +
+        '<div class="brand-photo-header">' +
+          '<img class="b-main-photo" src="' + pSrc + '" alt="' + b.name + '" loading="lazy">' +
+          '<span class="brand-photo-badge">' + tx(b.badgeEn, b.badgeId) + '</span>' +
+          '<img class="brand-crest-floating" src="' + b.img + '" alt="' + b.name + ' Emblem" loading="lazy">' +
+        '</div>' +
         '<h3>' + b.name + '</h3>' +
         '<div class="corp-brand-tagline">“' + tx(b.tagEn, b.tagId) + '”</div>' +
         '<p>' + tx(b.descEn, b.descId) + '</p>' +
@@ -283,24 +340,27 @@
     );
   }
 
+  /* Photo-Rich Category Card */
   function catCardHtml(c) {
     var title = tx(c.en, c.id);
+    var pSrc = c.photo || "./storage/photos/cat-03-petfood.jpg";
     return (
       '<article class="corp-card"><div>' +
-        '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><span style="font-size:26px;">' + c.icon + '</span><span class="corp-chip">' + c.code + '</span></div>' +
+        '<div class="card-photo-banner">' +
+          '<img src="' + pSrc + '" alt="' + title + '" loading="lazy">' +
+          '<span class="card-photo-pill">' + c.icon + ' ' + c.code + '</span>' +
+        '</div>' +
         '<h3>' + title + '</h3>' +
         '<p>' + tx(c.descEn, c.descId) + '</p>' +
       '</div><div>' +
         '<div style="padding:9px 11px;background:var(--corp-bg);border:1px solid var(--corp-border);border-radius:9px;font-family:var(--corp-font-mono);font-size:11px;font-weight:700;color:var(--corp-navy);margin-bottom:12px;">' + tx(c.itemsEn, c.itemsId) + '</div>' +
-        '<div class="corp-card-footer"><a href="./proposals.html">' + tx("Fair Deal Eligible", "Promo SISTAR Fair") + '</a>' +
+        '<div class="corp-card-footer"><a href="./solutions.html">' + tx("Category Specs", "Detail Kategori") + '</a>' +
         '<a href="./contact.html?offer=' + encodeURIComponent("Category Proposal: " + title) + '">' + tx("Request Proposal →", "Minta Proposal →") + '</a></div>' +
       '</div></article>'
     );
   }
 
-  /* ========================================================================
-     1. HOME PAGE (Upgraded with SISTAR Fair 3-Card + Partner Tier Simulator)
-     ======================================================================== */
+  /* 1. HOME PAGE */
   function renderHome(el) {
     var kpis = D.kpis.map(function (k) {
       return '<div class="corp-kpi-item"><div class="corp-kpi-num">' + k.num + '</div><div class="corp-kpi-lbl">' + tx(k.en, k.id) + '</div><div class="corp-kpi-sub">' + tx(k.subEn, k.subId) + '</div></div>';
@@ -308,10 +368,26 @@
     var bGrid = D.brands.filter(function (b) { return bFilter === "all" || b.seg === bFilter; }).map(brandCardHtml).join("");
     var cGrid = D.categories.filter(function (c) { return cFilter === "all" || c.grp === cFilter; }).map(catCardHtml).join("");
     var kfs = D.keyFeatures.map(function (f) {
-      return '<div class="dark-bento-card"><span class="corp-kicker-dark" style="margin-bottom:6px;">' + f.tag + '</span><h3>' + tx(f.en, f.id) + '</h3><p>' + tx(f.descEn, f.descId) + '</p></div>';
+      var kp = f.photo || "./storage/photos/kf-01-ai-commerce.jpg";
+      return (
+        '<div class="dark-bento-card">' +
+          '<div class="dark-photo-thumb"><img src="' + kp + '" alt="' + f.en + '" loading="lazy"></div>' +
+          '<span class="corp-kicker-dark" style="margin-bottom:6px;">' + f.tag + '</span>' +
+          '<h3>' + tx(f.en, f.id) + '</h3>' +
+          '<p>' + tx(f.descEn, f.descId) + '</p>' +
+        '</div>'
+      );
     }).join("");
     var miles = D.milestones.map(function (ms) {
-      return '<div class="corp-mile-card' + (ms.accent ? ' is-accent' : '') + '"><div class="corp-mile-era">' + tx(ms.eraEn, ms.eraId) + '</div><h4>' + tx(ms.en, ms.id) + '</h4><p>' + tx(ms.descEn, ms.descId) + '</p></div>';
+      var mp = ms.photo || "./storage/photos/mile-01-heritage.jpg";
+      return (
+        '<div class="corp-mile-card' + (ms.accent ? ' is-accent' : '') + '">' +
+          '<div class="mile-photo-thumb"><img src="' + mp + '" alt="' + ms.en + '" loading="lazy"></div>' +
+          '<div class="corp-mile-era">' + tx(ms.eraEn, ms.eraId) + '</div>' +
+          '<h4>' + tx(ms.en, ms.id) + '</h4>' +
+          '<p>' + tx(ms.descEn, ms.descId) + '</p>' +
+        '</div>'
+      );
     }).join("");
 
     el.innerHTML =
@@ -319,41 +395,32 @@
         '<div>' +
           '<span class="corp-kicker-dark">✦ SISPET INC., *SC- SISTAR COMPANY • PT. SISTAR INDONESIA</span>' +
           '<h1>' + tx("20 Years Beloved in Pet Healthcare — Scaled by <em>Multi-Brand Supply, ODM &amp; AI Pet-Tech</em>", "20 Tahun Dipercaya di Kesehatan Hewan — Diperkuat <em>Multi-Brand, ODM &amp; AI Pet-Tech</em>") + '</h1>' +
-          '<p>' + tx("Uniting 8 signature brands, 9 clinical-to-lifestyle supply pillars, turnkey R&D/ODM manufacturing, and our high-margin SISTAR Fair 3-Card B2B Proposal System (Up to 50%+ effective partner value, 5%–10% RPF monthly cashback, and 6-month buy-back security).", "Menyatukan 8 brand unggulan, 9 kategori suplai lengkap, manufaktur R&D/ODM, serta Sistem Proposal B2B 3-Kartu SISTAR Fair (Nilai keuntungan mitra hingga ~50%+, cashback RPF 5%–10%/bulan, dan jaminan buy-back 6 bulan).") + '</p>' +
+          '<p>' + tx("Modeled on leading US multi-brand pet manufacturers and one-stop distributors, sisPet Inc. (*sc- sistar company) and PT. SISTAR Indonesia unite 8 signature brands, 9 clinical-to-lifestyle supply pillars, turnkey R&D/ODM manufacturing, and Win-Win B2B Proposals.", "Mengadopsi arsitektur produsen multi-brand & distributor one-stop terkemuka AS, sisPet Inc. (*sc- sistar company) dan PT. SISTAR Indonesia menyatukan 8 brand unggulan, 9 pilar produk/AI, manufaktur R&D/ODM, dan Proposal Win-Win.") + '</p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="#fair-3-card">🔥 ' + tx("Claim SISTAR Fair 3-Card Deal →", "Klaim Paket 3-Kartu SISTAR Fair →") + '</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./proposals.html">' + tx("B2B Offer Sheets & Rewards", "Offer Sheet & Insentif B2B") + '</a>' +
-            '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet B2B Desk (PT. SISTAR Indonesia), I would like to receive the SISTAR Fair B2B Proposal & Offer Sheet.") + '" target="_blank">💬 sisPet B2B Desk: ' + D.meta.whatsappDisplay + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./brands.html">' + tx("Explore 8 Core Brands →", "Jelajahi 8 Brand Kami →") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./proposals.html">🔥 ' + tx("SISTAR Fair B2B Proposals", "Proposal SISTAR Fair") + '</a>' +
+            '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to discuss partnership & supply.") + '" target="_blank">💬 WhatsApp: ' + D.meta.whatsappDisplay + '</a>' +
           '</div>' +
         '</div>' +
         '<div class="corp-dual-panel">' +
-          '<img src="./storage/corp/b2b-fair-3card-engine.svg" alt="SISTAR Fair 3-Card Win-Win Engine" style="width:100%;height:auto;border-radius:12px;margin-bottom:14px;display:block;">' +
-          '<div class="corp-dual-track"><span class="corp-dual-tag">' + tx("MOTIVATION 01 • B2B SALES, VOLUME & FAIR DEALS", "MOTIVASI 01 • PENJUALAN B2B, VOLUME & SISTAR FAIR") + '</span><h3>' + tx("Up to 50%+ Value • RPF Cashback • 6-Mo Buy-Back", "Margin ~50%+ • Cashback RPF • Garansi Buy-Back 6 Bln") + '</h3><p>' + tx("Protected territorial margins, free scheduled zone delivery, Korea/Bali mileage rewards, and O2O online orders routed directly to partner stores.", "Margin wilayah terlindungi, pengiriman rutin gratis, poin mileage tur Korea/Bali, serta limpahan order online ke toko mitra.") + '</p></div>' +
-          '<div class="corp-dual-track"><span class="corp-dual-tag">' + tx("MOTIVATION 02 • ZERO-COST 2X INCOME, SOD & ODM", "MOTIVASI 02 • ZERO-COST 2X INCOME, SOD & ODM") + '</span><h3>' + tx("Asset-Light Growth & Turnkey sisLab R&D Mfg.", "Pertumbuhan Tanpa Risiko Stok & Pabrikasi ODM") + '</h3><p>' + tx("Non-inventory SOD dropship/live malls (mall.sisTV.id), salon/school dual-income upgrades, and custom private-label ODM.", "Bisnis tanpa stok (SOD), upgrade penghasilan ganda salon/akademi, serta pembuatan merek sendiri (ODM).") + '</p></div>' +
+          '<div class="hero-photo-mosaic">' +
+            '<div class="hero-mosaic-main"><img src="./storage/photos/hero-vet-dog.jpg" alt="Veterinary & Pet Healthcare"><span class="hero-img-caption">20+ YRS CLINICAL &amp; PET HEALTHCARE</span></div>' +
+            '<div class="hero-mosaic-stack">' +
+              '<div class="hero-mosaic-sub"><img src="./storage/photos/hero-cat-wellness.jpg" alt="Feline & Canine Nutrition"><span class="hero-img-caption">8 SIGNATURE BRANDS</span></div>' +
+              '<div class="hero-mosaic-sub"><img src="./storage/photos/hero-rnd-lab.jpg" alt="R&D and ODM Manufacturing"><span class="hero-img-caption">R&amp;D • ODM • AI TECH</span></div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="corp-dual-track"><span class="corp-dual-tag">' + tx("COMMERCIAL & DISTRIBUTION", "DISTRIBUSI & RITEL MULTI-KANAL") + '</span><h3>' + tx("For Distributors, Pet Shops, Vet Clinics & Salons", "Untuk Distributor, Pet Shop, Klinik Hewan & Salon") + '</h3><p>' + tx("Up to 50%+ SISTAR Fair partner value, RPF cashbacks, 6-month buy-back safety & nationwide logistics.", "Nilai keuntungan mitra ~50%+, cashback RPF, garansi buy-back 6 bulan & pengiriman nasional.") + '</p></div>' +
         '</div>' +
       '</div></div></section>' +
 
       '<section class="corp-kpi-bar"><div class="corp-container"><div class="corp-kpi-grid">' + kpis + '</div></div></section>' +
 
-      /* NEW SPOTLIGHT: SISTAR FAIR 3-CARD B2B PROPOSAL ENGINE */
-      '<section class="corp-section is-alt"><div class="corp-container">' +
-        buildFair3CardSection(true) +
-      '</div></section>' +
-
-      /* NEW INTERACTIVE PARTNER PROFIT & MOTIVATION SIMULATOR */
-      '<section class="corp-section is-white"><div class="corp-container">' +
-        '<div class="corp-sec-header">' +
-          '<span class="corp-kicker is-orange">' + tx("INTERACTIVE B2B MOTIVATION SIMULATOR • SISPET B2B DESK", "SIMULATOR KEUNTUNGAN & INSENTIF MITRA • SISPET B2B DESK") + '</span>' +
-          '<h2 class="corp-sec-title">' + tx("See What You Unlock When You Partner with <em>SISTAR</em>", "Lihat Keuntungan Nyata Saat Bermitra dengan <em>SISTAR</em>") + '</h2>' +
-          '<p class="corp-sec-desc">' + tx("Click your preferred partnership tier below to inspect your financial margins, buy-back risk shield, free logistics, and loyalty rewards.", "Klik tingkatan kemitraan yang sesuai dengan bisnis Anda untuk melihat paket margin, garansi buy-back, subsidi logistik, dan poin reward.") + '</p>' +
-        '</div>' +
-        '<div id="b2b-sim-mount">' + buildSimulatorInner() + '</div>' +
-      '</div></section>' +
-
+      /* 8 BRANDS WITH REAL PHOTOS + FLOATING EMBLEMS */
       '<section class="corp-section"><div class="corp-container">' +
         '<div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("OUR BRANDS • SISTAR MULTI-BRAND PORTFOLIO", "PORTOFOLIO 8 BRAND UTAMA SISTAR") + '</span>' +
-        '<h2 class="corp-sec-title">' + tx("Eight Signature Brands Built for <em>B2B Channel Growth</em>", "Delapan Brand Spesialis untuk <em>Pertumbuhan Mitra B2B</em>") + '</h2>' +
-        '<p class="corp-sec-desc">' + tx("US brand-house structure crafted for Pet Shops, Veterinary Clinics, Therapeutic Grooming Salons, and Volume Distributors.", "Portofolio multi-brand terstruktur bagi Pet Shop, Klinik Hewan, Salon Grooming Terapeutik, dan Distributor.") + '</p></div>' +
+        '<h2 class="corp-sec-title">' + tx("Eight Signature Brands Built for <em>Every Pet Healthcare Channel</em>", "Delapan Brand Spesialis untuk <em>Setiap Kanal Kesehatan Hewan</em>") + '</h2>' +
+        '<p class="corp-sec-desc">' + tx("Spanning culinary feline diets, canine longevity, clinical therapeutics, Ayurvedic grooming spas, and Korean Super-Premium nutrition.", "Mencakup nutrisi kuliner kucing, vitalitas anjing, perawatan klinis dokter hewan, spa salon Ayurveda, hingga Super-Premium Korea.") + '</p></div>' +
         '<div class="corp-filter-bar">' +
           '<button class="corp-filter-btn' + (bFilter==="all"?" is-active":"") + '" data-bf="all">' + tx("All 8 Brands", "Semua 8 Brand") + '</button>' +
           '<button class="corp-filter-btn' + (bFilter==="nutrition"?" is-active":"") + '" data-bf="nutrition">' + tx("Pet Nutrition (3)", "Nutrisi (3)") + '</button>' +
@@ -364,8 +431,12 @@
         '<div class="corp-grid-4">' + bGrid + '</div>' +
       '</div></section>' +
 
-      '<section class="corp-section is-white"><div class="corp-container">' +
-        '<div class="corp-sec-header"><span class="corp-kicker">' + tx("PRODUCTS & SOLUTIONS • ONE-STOP B2B CATALOG", "9 KATEGORI PRODUK & SOLUSI AI") + '</span>' +
+      /* 6-TILE VISUAL OPERATIONS GALLERY */
+      buildVisualLookbookSection() +
+
+      /* 9 PRODUCT & AI CATEGORIES WITH PHOTOS */
+      '<section class="corp-section is-alt"><div class="corp-container">' +
+        '<div class="corp-sec-header"><span class="corp-kicker">' + tx("PRODUCTS & SOLUTIONS • 9 SUPPLY PILLARS", "9 KATEGORI PRODUK & SOLUSI AI") + '</span>' +
         '<h2 class="corp-sec-title">' + tx("From <em>Vaccines &amp; Diagnostics</em> to Petfood, Litters &amp; AI Tech", "Dari <em>Vaksin &amp; Diagnostik</em> hingga Petfood, Pasir &amp; Solusi AI") + '</h2></div>' +
         '<div class="corp-filter-bar">' +
           '<button class="corp-filter-btn' + (cFilter==="all"?" is-active":"") + '" data-cf="all">' + tx("All 9 Pillars", "Semua 9 Kategori") + '</button>' +
@@ -378,24 +449,30 @@
         '<div class="corp-grid-3">' + cGrid + '</div>' +
       '</div></section>' +
 
+      /* SISTAR FAIR 3-CARD SPOTLIGHT */
+      '<section class="corp-section is-white"><div class="corp-container">' +
+        buildFair3CardSection(true) +
+      '</div></section>' +
+
+      /* 6 KEY FEATURES WITH PHOTOS */
       '<section class="corp-section is-dark corp-dark-surface"><div class="corp-container">' +
         '<div class="corp-sec-header"><span class="corp-kicker-dark">KEY FEATURES • 6 COMPETITIVE PILLARS</span>' +
         '<h2 class="corp-sec-title" style="color:#FFF !important;">' + tx("AI, Pet-Tech, Volume Trading &amp; <em>Turnkey ODM Infrastructure</em>", "AI, Pet-Tech, Transaksi Volume &amp; <em>Infrastruktur Manufaktur ODM</em>") + '</h2></div>' +
         '<div class="corp-grid-3">' + kfs + '</div>' +
       '</div></section>' +
 
+      /* 20-YR MILESTONE WITH PHOTOS */
       '<section class="corp-section is-alt"><div class="corp-container">' +
         '<div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("20-YEAR MILESTONE & CORPORATE ECOSYSTEM", "MILESTONE 20 TAHUN & EKOSISTEM GRUP SISTAR") + '</span>' +
         '<h2 class="corp-sec-title">' + tx("20 Years Dedicated to Pet Healthcare — <em>United with SISTAR &amp; Medix</em>", "20 Tahun Dedikasi Kesehatan Hewan — <em>Bersinergi dengan SISTAR &amp; Medix</em>") + '</h2></div>' +
         '<div class="corp-timeline" style="margin-bottom:32px;">' + miles + '</div>' +
         '<div class="corp-grid-3">' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">LIVE PROPOSAL PORTAL</span><h3>SISTAR Fair Portal</h3><p>' + tx("Official interactive Supplier's Fair & 3-Card B2B Win-Win Offer Sheet portal.", "Portal interaktif resmi Supplier's Fair & penawaran 3-Kartu B2B SISTAR.") + '</p></div><div class="corp-card-footer"><a href="https://proposal.sistarcompany.com/sistar-fair/#fair-3-card" target="_blank">proposal.sistarcompany.com/sistar-fair ↗</a></div></div>' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">CORPORATE &amp; MEDIX</span><h3>SISTAR &amp; SISTAR Medix</h3><p>' + tx("Parent corporate headquarters (sistarcompany.com) & medical diagnostics sister division.", "Grup induk perusahaan (sistarcompany.com) & divisi diagnostik medis (sistar-medix).") + '</p></div><div class="corp-card-footer"><a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix ↗</a></div></div>' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">SUPER-PREMIUM PORTAL</span><h3>DAZZLE Indonesia (/dazzle/)</h3><p>' + tx("Dedicated showcase for DAZZLE 100% Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, Pork-Free).", "Portal resmi B2B DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, 100% Pork-Free).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open DAZZLE Portal →</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/hero-b2b-partnership.jpg" alt="SISTAR Fair" loading="lazy"><span class="card-photo-pill">LIVE PROPOSAL HUB</span></div><h3>SISTAR Fair Portal</h3><p>' + tx("Official interactive Supplier's Fair & 3-Card Win-Win Offer Sheet portal.", "Portal interaktif resmi Supplier's Fair & penawaran 3-Kartu Win-Win SISTAR.") + '</p></div><div class="corp-card-footer"><a href="https://proposal.sistarcompany.com/sistar-fair/#fair-3-card" target="_blank">proposal.sistarcompany.com/sistar-fair ↗</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/cat-02-diagnostics.jpg" alt="SISTAR Medix" loading="lazy"><span class="card-photo-pill">CORPORATE &amp; MEDIX</span></div><h3>SISTAR &amp; SISTAR Medix</h3><p>' + tx("Parent corporate headquarters (sistarcompany.com) & medical diagnostics sister division.", "Grup induk perusahaan (sistarcompany.com) & divisi diagnostik medis (sistar-medix).") + '</p></div><div class="corp-card-footer"><a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix ↗</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE Korea" loading="lazy"><span class="card-photo-pill">SUPER-PREMIUM PORTAL</span></div><h3>DAZZLE Indonesia (/dazzle/)</h3><p>' + tx("Dedicated showcase for DAZZLE 100% Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, Pork-Free).", "Portal resmi DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, 100% Pork-Free).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open DAZZLE Portal →</a></div></div>' +
         '</div>' +
       '</div></section>';
 
-    bindSimulatorEvents(el);
     el.querySelectorAll("[data-bf]").forEach(function (btn) {
       btn.addEventListener("click", function () { bFilter = btn.getAttribute("data-bf"); renderHome(el); });
     });
@@ -404,26 +481,33 @@
     });
   }
 
-  /* ========================================================================
-     2. DEDICATED B2B PROPOSALS & SISTAR FAIR HUB PAGE (proposals.html)
-     ======================================================================== */
+  /* 2. B2B PROPOSALS PAGE */
   function renderProposalsPage(el) {
     var P = D.b2bProposals;
+    var offerPhotos = [
+      "./storage/photos/kf-03-volume-cargo.jpg",
+      "./storage/photos/hero-vet-dog.jpg",
+      "./storage/photos/hero-grooming-spa.jpg",
+      "./storage/photos/kf-01-ai-commerce.jpg",
+      "./storage/photos/kf-06-trichannel.jpg",
+      "./storage/photos/kf-05-odm-factory.jpg"
+    ];
     var audienceOffers = [
-      ["OFFER SHEET A • VOLUME & PROVINCIAL", "Volume-Wise Provincial Wholesaler Proposal", "Proposal Grosir Provinsi & Volume Kontainer", "Container / pallet volume discounts (up to 50% structure), territorial exclusivity, online order routing, and 30-day credit track for regular accounts.", "Struktur diskon volume kontainer/palet, hak eksklusif wilayah, limpahan order online ke jaringan Anda, dan jalur kredit 30 hari."],
-      ["OFFER SHEET B • RETAIL & VET CLINIC", "SISTAR Fair Pet Shop & Vet Clinic Booster", "Paket Booster Pet Shop & Klinik Hewan", "Stacked base + Fair promo discount + high-SRP Free Goods (~50%+ effective value), 70g trial cartons, cold-chain vaccines/POC kits & 6-mo buy-back.", "Diskon berlapis + produk gratis bernilai tinggi (~50%+ nilai efektif), karton sampel 70g, vaksin/diagnostik klinik & garansi buy-back 6 bulan."],
-      ["OFFER SHEET C • SALON & ACADEMY", "Zero-Cost Double Income Salon & School", "Zero-Cost Double Income Salon & Sekolah", "Free salon/school franchise upgrade paired with annual binding product commitment, Ayurvedic name-tag spa bottles, and IruKa/EduSis licensing.", "Upgrade salon/akademi tanpa biaya awal dengan komitmen suplai tahunan, program botol nama hewan Ayurveda, dan sertifikasi IruKa."],
-      ["OFFER SHEET D • SOD NON-INVENTORY", "SISTAR SOD (No-Stock) & Influencer Mall", "SISTAR SOD (Tanpa Stok) & Live Mall", "Zero upfront purchasing or warehouse risk—earn profit shares via sisPet.id dropship, affiliate links, and co-branded mall.sisTV.id celebrity channels.", "Tanpa modal stok awal—raih bagi hasil penjualan melalui dropship sisPet.id, afiliasi, dan kanal live-commerce mall.sisTV.id."],
-      ["OFFER SHEET E • RE-ACTIVATION & WIN-BACK", "New Account 1st/2nd Order & Win-Back Pack", "Paket Akuisisi Akun Baru & Re-Aktivasi", "Aggressive 1st & 2nd order entry incentives, product exchange offsetting for sleeping accounts, and dedicated field SPG sell-out support.", "Insentif khusus pesanan ke-1 & ke-2, opsi tukar produk (product exchange), serta dukungan tim SPG agar barang cepat terjual."],
-      ["OFFER SHEET F • CUSTOM ODM & CO-BRAND", "Global Factory ODM / Private-Label Proposal", "Proposal Manufaktur ODM / Merek Sendiri", "Leverage Korea's top production capacity & 50+ years formulation heritage via sisLab R&D to launch your exclusive brand with full RA compliance.", "Manfaatkan kapasitas pabrik kelas dunia di Korea & Pusat R&D sisLab untuk meluncurkan merek eksklusif Anda lengkap dengan izin edar."]
-    ].map(function (of) {
+      ["OFFER SHEET A • VOLUME & PROVINCIAL", "Volume-Wise Provincial Wholesaler Proposal", "Proposal Grosir Provinsi & Volume Kontainer", "Container / pallet volume discounts (up to 50% structure), territorial exclusivity, online order routing, and 30-day credit track.", "Struktur diskon volume kontainer/palet, hak eksklusif wilayah, limpahan order online & jalur kredit 30 hari."],
+      ["OFFER SHEET B • RETAIL & VET CLINIC", "SISTAR Fair Pet Shop & Vet Clinic Booster", "Paket Booster Pet Shop & Klinik Hewan", "Stacked base + Fair promo discount + high-SRP Free Goods (~50%+ effective value), 70g trial cartons & 6-mo buy-back.", "Diskon berlapis + produk gratis (~50%+ nilai efektif), karton sampel 70g, vaksin/diagnostik & garansi buy-back 6 bulan."],
+      ["OFFER SHEET C • SALON & ACADEMY", "Zero-Cost Double Income Salon & School", "Zero-Cost Double Income Salon & Sekolah", "Free salon/school franchise upgrade paired with annual binding product commitment, Ayurvedic spa bottles & IruKa licensing.", "Upgrade salon/akademi tanpa biaya awal dengan komitmen suplai tahunan, botol nama hewan Ayurveda & sertifikasi IruKa."],
+      ["OFFER SHEET D • SOD NON-INVENTORY", "SISTAR SOD (No-Stock) & Influencer Mall", "SISTAR SOD (Tanpa Stok) & Live Mall", "Zero upfront inventory risk—earn profit shares via sisPet.id dropship, affiliate links, and mall.sisTV.id celebrity channels.", "Tanpa modal stok awal—raih bagi hasil melalui dropship sisPet.id, afiliasi, dan live-commerce mall.sisTV.id."],
+      ["OFFER SHEET E • LAUNCH & WIN-BACK", "New Account 1st/2nd Order & Win-Back Pack", "Paket Akuisisi Akun Baru & Re-Aktivasi", "Aggressive 1st & 2nd order entry incentives, product exchange offsetting, and dedicated field SPG sell-out support.", "Insentif khusus pesanan ke-1 & ke-2, opsi tukar produk (product exchange), serta dukungan tim SPG lapangan."],
+      ["OFFER SHEET F • CUSTOM ODM & CO-BRAND", "Global Factory ODM / Private-Label Proposal", "Proposal Manufaktur ODM / Merek Sendiri", "Leverage Korea's top production capacity & 50+ years formulation heritage via sisLab R&D to launch your exclusive brand.", "Manfaatkan kapasitas pabrik kelas dunia di Korea & Pusat R&D sisLab untuk meluncurkan merek eksklusif Anda."]
+    ].map(function (of, i) {
       var title = tx(of[1], of[2]);
       return (
         '<article class="corp-card">' +
-          '<div><span class="corp-chip is-highlight">' + of[0] + '</span><h3>' + title + '</h3><p>' + tx(of[3], of[4]) + '</p></div>' +
+          '<div><div class="card-photo-banner"><img src="' + offerPhotos[i] + '" alt="' + title + '" loading="lazy"><span class="card-photo-pill">' + of[0] + '</span></div>' +
+          '<h3>' + title + '</h3><p>' + tx(of[3], of[4]) + '</p></div>' +
           '<div class="corp-card-footer">' +
-            '<a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request This Offer Sheet →", "Minta Offer Sheet Ini →") + '</a>' +
-            '<a href="' + wa("Hello sisPet B2B Desk, please send me the detailed Offer Sheet for: " + title) + '" target="_blank">💬 WhatsApp</a>' +
+            '<a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Offer Sheet →", "Minta Offer Sheet →") + '</a>' +
+            '<a href="' + wa("Hello sisPet Inc., please send me the Offer Sheet for: " + title) + '" target="_blank">💬 WhatsApp</a>' +
           '</div>' +
         '</article>'
       );
@@ -432,138 +516,136 @@
     el.innerHTML =
       '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
         '<div>' +
-          '<span class="corp-kicker-dark">🔥 OFFICIAL B2B PROPOSALS, OFFER SHEETS &amp; PARTNER MOTIVATION CENTER</span>' +
-          '<h1>' + tx("Special <em>Win-Win B2B Proposals</em> — High Margins, Zero Dead-Stock Risk &amp; Shared Growth", "Proposal <em>B2B Win-Win</em> — Margin Maksimal, Nol Risiko Stok Mati &amp; Tumbuh Bersama") + '</h1>' +
-          '<p>' + tx("We don't just sell inventory—we engineer partner profitability. Explore our live SISTAR Fair 3-Card Deals, 8 Motivation & Risk-Shield Gears, and tailored Offer Sheets managed directly by the sisPet B2B Desk.", "Kami tidak sekadar menjual barang—kami merancang profitabilitas mitra. Jelajahi Paket 3-Kartu SISTAR Fair, 8 Insentif Penggerak Profit, dan Offer Sheet resmi yang dikelola langsung oleh sisPet B2B Desk.") + '</p>' +
+          '<span class="corp-kicker-dark">🔥 OFFICIAL B2B PROPOSALS, OFFER SHEETS &amp; PARTNER MOTIVATION</span>' +
+          '<h1>' + tx("Special <em>Win-Win Proposals</em> — High Margins, Zero Dead-Stock Risk &amp; Shared Growth", "Proposal <em>Win-Win</em> — Margin Maksimal, Nol Risiko Stok Mati &amp; Tumbuh Bersama") + '</h1>' +
+          '<p>' + tx("Explore our live SISTAR Fair 3-Card Deals, interactive Partner Tier Simulator, and 8 Motivation Gears engineered for mutual profitability.", "Jelajahi Paket 3-Kartu SISTAR Fair, Simulator Keuntungan Mitra, dan 8 Roda Insentif kami.") + '</p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("Open SISTAR Fair #fair-3-card Portal ↗", "Buka Portal Resmi SISTAR Fair ↗") + '</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./contact.html">' + tx("Build Custom Proposal Online", "Susun Proposal Kustom") + '</a>' +
-            '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet B2B Desk, I would like to schedule a brief B2B Proposal & Offer Sheet consultation.") + '" target="_blank">💬 WhatsApp B2B Desk</a>' +
+            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("Open SISTAR Fair #fair-3-card ↗", "Buka Portal SISTAR Fair ↗") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./contact.html">' + tx("Configure Custom Proposal", "Susun Proposal Kustom") + '</a>' +
           '</div>' +
         '</div>' +
-        '<div class="corp-dual-panel">' +
-          '<img src="./storage/corp/b2b-fair-3card-engine.svg" alt="SISTAR Fair 3-Card Proposal Architecture" style="width:100%;height:auto;border-radius:12px;display:block;">' +
-        '</div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-b2b-partnership.jpg" alt="B2B Partnership Consultation"><span class="hero-img-caption">SISTAR FAIR WIN-WIN DEALERSHIP • proposal.sistarcompany.com/sistar-fair</span></div>' +
       '</div></div></section>' +
-
-      '<section class="corp-section is-alt"><div class="corp-container">' +
-        buildFair3CardSection(false) +
-      '</div></section>' +
-
-      '<section class="corp-section is-white"><div class="corp-container">' +
-        '<div class="corp-sec-header">' +
-          '<span class="corp-kicker is-orange">' + tx("02 • PARTNER TIER & PROFITABILITY SIMULATOR", "02 • SIMULATOR LEVEL MITRA & KEUNTUNGAN") + '</span>' +
-          '<h2 class="corp-sec-title">' + tx("Compare Partner Tiers &amp; <em>Unlock Progressive Benefits</em>", "Bandingkan Level Kemitraan &amp; <em>Keuntungan Berjenjang</em>") + '</h2>' +
-        '</div>' +
-        '<div id="b2b-sim-mount">' + buildSimulatorInner() + '</div>' +
-      '</div></section>' +
-
-      '<section class="corp-section"><div class="corp-container">' +
-        '<div class="corp-sec-header">' +
-          '<span class="corp-kicker">' + tx("03 • 8 MOTIVATION & RISK-MITIGATION GEARS", "03 • 8 RODA INSENTIF & PERLINDUNGAN MITRA") + '</span>' +
-          '<h2 class="corp-sec-title">' + tx("Why Top Distributors, Shops &amp; Clinics Choose <em>sisPet B2B Proposals</em>", "Mengapa Distributor, Toko &amp; Klinik Memilih <em>Proposal B2B sisPet</em>") + '</h2>' +
-          '<p class="corp-sec-desc">' + tx("Every SISTAR proposal combines aggressive financial upside with ironclad operational and inventory protection.", "Setiap proposal SISTAR memadukan insentif finansial agresif dengan perlindungan stok dan dukungan pemasaran nyata.") + '</p>' +
-        '</div>' +
-        '<div class="corp-grid-4">' + buildMotivationGearsGrid() + '</div>' +
-      '</div></section>' +
-
-      '<section class="corp-section is-alt"><div class="corp-container">' +
-        '<div class="corp-sec-header">' +
-          '<span class="corp-kicker is-orange">' + tx("04 • READY-TO-DISPATCH OFFER SHEETS BY AUDIENCE", "04 • DAFTAR OFFER SHEET SIAP KIRIM SESUAI KEBUTUHAN") + '</span>' +
-          '<h2 class="corp-sec-title">' + tx("Select Your <em>Official SISTAR Offer Sheet</em> Package", "Pilih Paket <em>Offer Sheet Resmi SISTAR</em> Anda") + '</h2>' +
-        '</div>' +
-        '<div class="corp-grid-3">' + audienceOffers + '</div>' +
-      '</div></section>';
+      '<section class="corp-section is-alt"><div class="corp-container">' + buildFair3CardSection(false) + '</div></section>' +
+      '<section class="corp-section is-white"><div class="corp-container"><div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("PARTNER TIER SIMULATOR", "SIMULATOR LEVEL MITRA") + '</span><h2 class="corp-sec-title">' + tx("Compare Partner Tiers &amp; <em>Unlock Progressive Perks</em>", "Bandingkan Level Kemitraan &amp; <em>Keuntungan Berjenjang</em>") + '</h2></div><div id="b2b-sim-mount">' + buildSimulatorInner() + '</div></div></section>' +
+      '<section class="corp-section"><div class="corp-container"><div class="corp-sec-header"><span class="corp-kicker">' + tx("8 MOTIVATION & RISK-SHIELD GEARS", "8 RODA INSENTIF & PERLINDUNGAN MITRA") + '</span><h2 class="corp-sec-title">' + tx("Financial Upside Paired with <em>6-Month Buy-Back Security</em>", "Insentif Finansial dengan <em>Garansi Buy-Back 6 Bulan</em>") + '</h2></div><div class="corp-grid-4">' + buildMotivationGearsGrid() + '</div></div></section>' +
+      '<section class="corp-section is-alt"><div class="corp-container"><div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("TAILORED OFFER SHEETS", "DAFTAR OFFER SHEET RESMI") + '</span><h2 class="corp-sec-title">' + tx("Select Your <em>Official SISTAR Offer Sheet</em>", "Pilih Paket <em>Offer Sheet Resmi SISTAR</em>") + '</h2></div><div class="corp-grid-3">' + audienceOffers + '</div></div></section>';
 
     bindSimulatorEvents(el);
   }
 
+  /* 3. BRANDS PAGE (Dual Real Lifestyle Photo + Brand Emblem Dossier) */
   function renderBrandsPage(el) {
     var rows = D.brands.map(function (b) {
       var feats = (lang === "id" ? b.featId : b.featEn).map(function (f) { return '<li>' + f + '</li>'; }).join("");
-      var chans = b.channels.map(function (c) { return '<span class="corp-chip" style="margin-right:5px;">' + c + '</span>'; }).join("");
+      var chans = b.channels.map(function (c) { return '<span class="corp-chip" style="margin-right:5px;margin-bottom:5px;">' + c + '</span>'; }).join("");
       var extra = b.id === "dazzle" ? '<a class="corp-btn corp-btn-navy" href="./dazzle/index.html">' + tx("Open Live DAZZLE Portal ↗", "Buka Portal DAZZLE ↗") + '</a>' : '<a class="corp-btn corp-btn-outline" href="./proposals.html">' + tx("View Fair 3-Card Perks →", "Lihat Promo SISTAR Fair →") + '</a>';
+      var pSrc = b.photo || "./storage/photos/cat-03-petfood.jpg";
       return (
         '<article id="' + b.id + '" class="dossier-row">' +
-          '<div><img class="brand-crest-img" src="' + b.img + '" alt="' + b.name + '"><div style="margin-top:8px;">' + chans + '</div></div>' +
+          '<div class="dossier-photo-stack">' +
+            '<img class="dossier-real-photo" src="' + pSrc + '" alt="' + b.name + ' Lifestyle" loading="lazy">' +
+            '<img class="brand-crest-img" src="' + b.img + '" alt="' + b.name + ' Emblem" style="margin-bottom:0;" loading="lazy">' +
+            '<div>' + chans + '</div>' +
+          '</div>' +
           '<div><span class="corp-chip is-highlight">' + tx(b.badgeEn, b.badgeId) + '</span>' +
-            '<h3 style="font-size:26px;font-weight:800;color:var(--corp-navy);margin:8px 0 4px;">' + b.name + '</h3>' +
-            '<div class="corp-brand-tagline" style="font-size:15px;">“' + tx(b.tagEn, b.tagId) + '”</div>' +
-            '<p style="font-size:14.8px;color:var(--corp-ink);">' + tx(b.descEn, b.descId) + '</p>' +
+            '<h3 style="font-size:27px;font-weight:800;color:var(--corp-navy);margin:8px 0 6px;">' + b.name + '</h3>' +
+            '<div class="corp-brand-tagline" style="font-size:15.5px;">“' + tx(b.tagEn, b.tagId) + '”</div>' +
+            '<p style="font-size:15px;color:var(--corp-ink);line-height:1.72;">' + tx(b.descEn, b.descId) + '</p>' +
             '<ul class="corp-bullet-list">' + feats + '</ul>' +
-            '<div class="corp-btn-row" style="margin-top:14px;"><a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet: " + b.name) + '">' + tx("Request Brand Offer Sheet →", "Minta Offer Sheet Brand →") + '</a><a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet B2B Desk, I would like B2B Offer Sheet & Fair terms for brand: " + b.name) + '" target="_blank">💬 WhatsApp</a>' + extra + '</div>' +
+            '<div class="corp-btn-row" style="margin-top:16px;"><a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet: " + b.name) + '">' + tx("Request Brand Offer Sheet →", "Minta Offer Sheet Brand →") + '</a><a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc., I would like distribution & Offer Sheet details for brand: " + b.name) + '" target="_blank">💬 WhatsApp</a>' + extra + '</div>' +
           '</div></article>'
       );
     }).join("");
 
     el.innerHTML =
-      '<section class="corp-hero corp-dark-surface"><div class="corp-container">' +
-        '<span class="corp-kicker-dark">✦ SISTAR MULTI-BRAND PORTFOLIO (8 CORE BRANDS)</span>' +
-        '<h1>' + tx("Eight Specialized Pet Healthcare Brands — Eligible for <em>SISTAR Fair Win-Win Proposals</em>", "Delapan Brand Kesehatan Hewan — Didukung <em>Proposal Win-Win SISTAR Fair</em>") + '</h1>' +
-        '<p>' + tx("Combine multiple SISTAR brands under one consolidated B2B Offer Sheet to unlock higher volume discounts, RPF cashbacks, and 6-month buy-back protection.", "Gabungkan beberapa brand SISTAR dalam satu Offer Sheet B2B untuk membuka diskon volume lebih besar, cashback RPF, dan jaminan buy-back 6 bulan.") + '</p>' +
-      '</div></section>' +
+      '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
+        '<div><span class="corp-kicker-dark">✦ SISTAR MULTI-BRAND PORTFOLIO (8 CORE BRANDS)</span>' +
+        '<h1>' + tx("Eight Specialized Pet Healthcare Brands for <em>Retail, Clinics, Salons &amp; ODM</em>", "Delapan Brand Kesehatan Hewan untuk <em>Ritel, Klinik, Salon &amp; ODM</em>") + '</h1>' +
+        '<p>' + tx("Structured on US multi-brand supplier/distributor portfolios and backed by SISTAR Fair Win-Win partner incentives.", "Portofolio multi-brand lengkap untuk Pet Shop, Klinik Hewan, Salon Grooming, dan Mitra ODM.") + '</p></div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-cat-wellness.jpg" alt="SISTAR Brand Portfolio"><span class="hero-img-caption">8 SIGNATURE BRANDS • NUTRITION TO THERAPEUTIC SPA</span></div>' +
+      '</div></div></section>' +
       '<section class="corp-section"><div class="corp-container">' + rows + '</div></section>';
   }
 
+  /* 4. SOLUTIONS PAGE */
   function renderSolutionsPage(el) {
     var cards = D.categories.map(catCardHtml).join("");
     el.innerHTML =
-      '<section class="corp-hero corp-dark-surface"><div class="corp-container">' +
-        '<span class="corp-kicker-dark">✦ 9 PRODUCT CATEGORIES, PET-TECH &amp; AI VOLUME TRADING</span>' +
-        '<h1>' + tx("One-Stop B2B Supply — Backed by <em>Volume-Wise AI Deals &amp; Offer Sheets</em>", "Pusat Suplai One-Stop B2B — Didukung <em>Volume AI Deal &amp; Offer Sheet</em>") + '</h1>' +
-        '<p>' + tx("Consolidate procurement across Vaccines, Diagnostics, Petfood, Nutrients, Hygienic Items, Litters, Grooming, Living, and Pet-Tech with guaranteed supply & buy-back safety.", "Pusatkan pengadaan Vaksin, Diagnostik, Petfood, Suplemen, Kebersihan, Pasir Kucing, Salon, hingga Pet-Tech dengan jaminan rantai pasok & buy-back.") + '</p>' +
-      '</div></section>' +
+      '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
+        '<div><span class="corp-kicker-dark">✦ 9 PRODUCT CATEGORIES, PET-TECH &amp; AI VOLUME TRADING</span>' +
+        '<h1>' + tx("One-Stop Supply — From <em>Vaccines &amp; Diagnostics</em> to Petfood, Litters &amp; AI Tech", "Pusat Suplai One-Stop — Dari <em>Vaksin &amp; Diagnostik</em> hingga Petfood, Pasir &amp; AI") + '</h1>' +
+        '<p>' + tx("Consolidate procurement across clinical biologicals, super-premium petfood, litters, salon equipment, general pet living, and AI volume deals.", "Pusatkan pengadaan Vaksin, Diagnostik, Petfood, Suplemen, Kebersihan, Pasir Kucing, Salon, hingga Pet-Tech.") + '</p></div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/cat-02-diagnostics.jpg" alt="Diagnostics and Solutions"><span class="hero-img-caption">9 COMPREHENSIVE CLINICAL, NUTRITIONAL &amp; AI PILLARS</span></div>' +
+      '</div></div></section>' +
       '<section class="corp-section"><div class="corp-container"><div class="corp-grid-3">' + cards + '</div></div></section>' +
       '<section class="corp-section is-alt"><div class="corp-container">' + buildFair3CardSection(true) + '</div></section>';
   }
 
+  /* 5. PARTNERSHIP & ODM PAGE */
   function renderPartnershipPage(el) {
+    var trackPhotos = [
+      "./storage/photos/kf-03-volume-cargo.jpg",
+      "./storage/photos/kf-06-trichannel.jpg",
+      "./storage/photos/hero-grooming-spa.jpg",
+      "./storage/photos/kf-05-odm-factory.jpg",
+      "./storage/photos/mile-04-global-hub.jpg",
+      "./storage/photos/kf-02-smart-iot.jpg"
+    ];
     var tracks = [
       ["TRACK 01 • VOLUME & TERRITORY", "Regional Exclusive Distributor & Volume Deal", "Distributor Eksklusif Wilayah & Volume Deal", "Up to 50% volume structure, territorial exclusivity, SISTAR online order routing to your network, and 30-day repeat credit track.", "Struktur margin volume maksimal, eksklusivitas wilayah, limpahan order online ke jaringan Anda & jalur kredit 30 hari."],
-      ["TRACK 02 • SISTAR FAIR RETAIL", "Pet Shop • Vet Clinic • Pet Salon Fair Pack", "Paket SISTAR Fair Toko • Klinik • Salon", "Stacked Fair discount + Free Goods (~50%+ value), 6-month buy-back guarantee, 70g trial boxes, and free sisCart O2O booking.", "Diskon berlapis Fair + Barang Gratis (~50%+ nilai), garansi buy-back 6 bulan, sampel 70g & booking peta sisCart."],
+      ["TRACK 02 • TRI-CHANNEL RETAIL", "Pet Shop • Vet Clinic • Pet Salon Accounts", "Kemitraan Pet Shop • Klinik Hewan • Salon", "Stacked Fair discount + Free Goods, 6-month buy-back guarantee, 70g trial boxes, cold-chain vaccines & free sisCart map booking.", "Diskon berlapis Fair + Barang Gratis, garansi buy-back 6 bulan, sampel 70g, vaksin klinik & booking peta sisCart."],
       ["TRACK 03 • ZERO-COST 2X INCOME", "Salon / School Upgrade & SOD Non-Inventory", "Zero-Cost Double Income & Bisnis Tanpa Stok", "Free franchise/salon upgrade with binding annual order, IruKa/EduSis licensing, or zero-stock dropship & mall.sisTV.id live commerce.", "Upgrade waralaba salon/sekolah tanpa biaya awal, sertifikasi IruKa, atau reseller tanpa stok (SISTAR SOD) & live mall."],
-      ["TRACK 04 • ODM & CO-BRANDING", "Turnkey ODM Manufacturing (sisLab & Korea)", "Manufaktur Private-Label ODM & Co-Branding", "Access Korea's #1 production capacity & 50-yr formulation heritage via sisLab R&D, localized packaging, and full RA licensing.", "Akses pabrik kapasitas tinggi di Korea & Pusat R&D sisLab untuk merek eksklusif Anda lengkap dengan izin regulasi RA."],
+      ["TRACK 04 • ODM & CO-BRANDING", "Turnkey ODM Manufacturing (sisLab & Korea)", "Manufaktur Private-Label ODM & Co-Branding", "Access Korea's top production capacity & 50-yr formulation heritage via sisLab R&D, localized packaging, and full RA licensing.", "Akses pabrik kapasitas tinggi di Korea & Pusat R&D sisLab untuk merek eksklusif Anda lengkap dengan izin regulasi RA."],
       ["TRACK 05 • MILEAGE & VIP CLUB", "VIP sisMarket Dealer & Korea/Bali Rewards", "Dealer VIP sisMarket & Reward Korea/Bali", "Membership Tiers I/II/III accumulating Purchase-Mileage for business support funds, cashback, Korea factory tours & Bali trips.", "Program Membership I/II/III dengan poin mileage untuk dana promosi, cashback, tur pabrik Korea, dan wisata luar negeri."],
-      ["TRACK 06 • TECH & REFERRAL", "AI / IT Co-Development & Referral Rewards", "Kolaborasi AI / IT & Komisi Referensi B2B", "Co-develop IoT/SaaS with our 3-yr IT company, or earn direct cash/credit bonuses by referring new wholesale customers to SISTAR.", "Kolaborasi pengembangan teknologi AI/IoT, atau raih komisi tunai langsung dengan mereferensikan mitra grosir baru."]
-    ].map(function (t) {
+      ["TRACK 06 • TECH & GLOBAL", "AI / IT Co-Development & Global Principals", "Kolaborasi AI / IT & Prinsipal Global", "Co-develop IoT/SaaS with our 3-yr IT company, or enter the Indonesian market via our 20-year nationwide importer/distributor network.", "Kolaborasi teknologi AI/IoT atau kemitraan importir-distributor nasional bagi pabrik luar negeri."]
+    ].map(function (t, i) {
       var title = tx(t[1], t[2]);
-      return '<div class="corp-card"><div><span class="corp-chip is-highlight">' + t[0] + '</span><h3>' + title + '</h3><p>' + tx(t[3], t[4]) + '</p></div>' +
-        '<div class="corp-card-footer"><a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Proposal →", "Minta Proposal →") + '</a><a href="' + wa("Hello sisPet B2B Desk, I would like to discuss: " + title) + '" target="_blank">💬 WhatsApp</a></div></div>';
+      return (
+        '<div class="corp-card"><div>' +
+          '<div class="card-photo-banner"><img src="' + trackPhotos[i] + '" alt="' + title + '" loading="lazy"><span class="card-photo-pill">' + t[0] + '</span></div>' +
+          '<h3>' + title + '</h3><p>' + tx(t[3], t[4]) + '</p></div>' +
+          '<div class="corp-card-footer"><a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Proposal →", "Minta Proposal →") + '</a><a href="' + wa("Hello sisPet Inc., I would like to discuss: " + title) + '" target="_blank">💬 WhatsApp</a></div></div>'
+      );
     }).join("");
 
     el.innerHTML =
-      '<section class="corp-hero corp-dark-surface"><div class="corp-container">' +
-        '<span class="corp-kicker-dark">✦ B2B PARTNERSHIP, MOTIVATION &amp; ODM DEVELOPMENT</span>' +
-        '<h1>' + tx("Six Win-Win Partnership Pathways Backed by <em>Ironclad Risk Protection</em>", "Enam Jalur Kemitraan Win-Win dengan <em>Perlindungan Risiko Penuh</em>") + '</h1>' +
-        '<p>' + tx("Explore our 8 Partner Motivation Gears below or open the official SISTAR Fair 3-Card Proposal portal.", "Jelajahi 8 Roda Insentif Mitra di bawah atau buka langsung portal resmi 3-Kartu SISTAR Fair.") + '</p>' +
-        '<div class="corp-btn-row"><a class="corp-btn corp-btn-primary" href="./proposals.html">🔥 ' + tx("View SISTAR Fair 3-Card Offers →", "Lihat Paket 3-Kartu SISTAR Fair →") + '</a><a class="corp-btn corp-btn-glass" href="' + D.b2bProposals.fair3CardUrl + '" target="_blank">proposal.sistarcompany.com/sistar-fair ↗</a></div>' +
-      '</div></section>' +
+      '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
+        '<div><span class="corp-kicker-dark">✦ PARTNERSHIP, DISTRIBUTION &amp; ODM DEVELOPMENT</span>' +
+        '<h1>' + tx("Six Win-Win Partnership Pathways Backed by <em>R&amp;D, ODM &amp; Buy-Back Safety</em>", "Enam Jalur Kemitraan Win-Win dengan <em>R&amp;D, ODM &amp; Garansi Buy-Back</em>") + '</h1>' +
+        '<p>' + tx("Equally serving commercial sales/procurement partners and ODM/R&D/AI Pet-Tech development partners.", "Melayani mitra distribusi/pengadaan komersial maupun mitra manufaktur ODM & teknologi AI Pet-Tech.") + '</p></div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-rnd-lab.jpg" alt="ODM and R&D Center"><span class="hero-img-caption">SISLAB R&amp;D • TURNKEY ODM • NATIONWIDE DISTRIBUTION</span></div>' +
+      '</div></div></section>' +
       '<section class="corp-section"><div class="corp-container"><div class="corp-grid-3">' + tracks + '</div></div></section>' +
       '<section class="corp-section is-white"><div class="corp-container"><div class="corp-sec-header"><span class="corp-kicker is-orange">8 PARTNER MOTIVATION GEARS</span><h2 class="corp-sec-title">' + tx("Built-In Financial, Logistical &amp; <em>Buy-Back Guarantees</em>", "Insentif Finansial, Logistik Gratis &amp; <em>Garansi Buy-Back</em>") + '</h2></div><div class="corp-grid-4">' + buildMotivationGearsGrid() + '</div></div></section>';
   }
 
+  /* 6. ABOUT / 20-YR MILESTONE PAGE */
   function renderAboutPage(el) {
     var miles = D.milestones.map(function (ms) {
-      return '<div class="corp-mile-card' + (ms.accent ? ' is-accent' : '') + '"><div class="corp-mile-era">' + tx(ms.eraEn, ms.eraId) + '</div><h4>' + tx(ms.en, ms.id) + '</h4><p>' + tx(ms.descEn, ms.descId) + '</p></div>';
+      var mp = ms.photo || "./storage/photos/mile-01-heritage.jpg";
+      return (
+        '<div class="corp-mile-card' + (ms.accent ? ' is-accent' : '') + '">' +
+          '<div class="mile-photo-thumb"><img src="' + mp + '" alt="' + ms.en + '" loading="lazy"></div>' +
+          '<div class="corp-mile-era">' + tx(ms.eraEn, ms.eraId) + '</div>' +
+          '<h4>' + tx(ms.en, ms.id) + '</h4>' +
+          '<p>' + tx(ms.descEn, ms.descId) + '</p>' +
+        '</div>'
+      );
     }).join("");
+
     el.innerHTML =
-      '<section class="corp-hero corp-dark-surface"><div class="corp-container">' +
-        '<span class="corp-kicker-dark">✦ 20 YEARS BELOVED • DEDICATED TO PET HEALTHCARE</span>' +
+      '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
+        '<div><span class="corp-kicker-dark">✦ 20 YEARS BELOVED • DEDICATED TO PET HEALTHCARE</span>' +
         '<h1>' + tx("Our 20-Year Milestone &amp; <em>SISTAR Corporate Ecosystem</em>", "20 Tahun Milestone Kesehatan Hewan &amp; <em>Ekosistem Grup SISTAR</em>") + '</h1>' +
-        '<p>' + tx("From 20 years of nationwide distribution, ODM manufacturing, and online commerce to establishing our dedicated IT company (3 years ago) and launching our AI PetTech, Manufacturing & R&D Center (2 years ago).", "Perjalanan 20 tahun distribusi nasional, manufaktur ODM, dan bisnis online—dipercepat oleh pendirian perusahaan IT (3 tahun lalu) serta peluncuran AI PetTech, Manufaktur & Pusat R&D (2 tahun lalu).") + '</p>' +
-      '</div></section>' +
-      '<section class="corp-section"><div class="corp-container"><div class="corp-timeline" style="margin-bottom:36px;">' + miles + '</div>' +
-        '<div class="corp-grid-3">' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">PARENT GROUP &amp; INDONESIA HQ</span><h3>SISTAR Company &amp; PT. SISTAR Indonesia</h3><p>' + tx("Guided by 'Makes Meaningful Differences in Life', operating cross-border healthcare, R&D, Regulatory Affairs (RA), and nationwide Indonesian distribution.", "Menaungi bisnis kesehatan lintas negara, R&D, perizinan regulasi (RA), dan jaringan distribusi nasional di Indonesia.") + '</p></div><div class="corp-card-footer"><a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank">PT. SISTAR Indonesia ↗</a></div></div>' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">MEDICAL &amp; DIAGNOSTIC DIVISION</span><h3>SISTAR Medix</h3><p>' + tx("Medical devices, clinical analyzers, and diagnostic technology sister division driving synergy with sisPet Veterinary Diagnostics & Clinical Edition.", "Divisi alat kesehatan & diagnostik medis yang memperkuat lini Diagnostik Veteriner dan Clinical Edition sisPet.") + '</p></div><div class="corp-card-footer"><a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix.sistarcompany.com ↗</a></div></div>' +
-          '<div class="corp-card"><div><span class="corp-chip is-highlight">B2B PROPOSAL PORTAL</span><h3>SISTAR Fair Proposal Hub</h3><p>' + tx("Live interactive Supplier's Fair & 3-Card Win-Win Offer Sheet platform for Indonesian & regional partners.", "Platform proposal interaktif resmi Supplier's Fair & 3-Kartu Win-Win untuk mitra B2B.") + '</p></div><div class="corp-card-footer"><a href="https://proposal.sistarcompany.com/sistar-fair/#fair-3-card" target="_blank">proposal.sistarcompany.com/sistar-fair ↗</a></div></div>' +
-        '</div>' +
-      '</div></section>';
+        '<p>' + tx("From 20 years of nationwide distribution, ODM manufacturing, and online commerce to establishing our dedicated IT company (3 years ago) and launching our AI PetTech, Manufacturing & R&D Center (2 years ago).", "Perjalanan 20 tahun distribusi nasional, manufaktur ODM, dan bisnis online—dipercepat oleh pendirian perusahaan IT (3 tahun lalu) serta peluncuran AI PetTech, Manufaktur & Pusat R&D (2 tahun lalu).") + '</p></div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/mile-01-heritage.jpg" alt="20 Years Beloved in Pet Healthcare"><span class="hero-img-caption">20+ YEARS DEDICATED TO COMPANION ANIMAL WELLNESS</span></div>' +
+      '</div></div></section>' +
+      '<section class="corp-section"><div class="corp-container"><div class="corp-timeline" style="margin-bottom:36px;">' + miles + '</div></div></section>' +
+      buildVisualLookbookSection();
   }
 
-  /* ========================================================================
-     6. UPGRADED SISPET B2B DESK & OFFER SHEET PROPOSAL BUILDER (contact.html)
-     ======================================================================== */
+  /* 7. CONTACT & PROPOSAL BUILDER PAGE */
   function renderContactPage(el) {
     var m = D.meta;
     var P = D.b2bProposals;
@@ -578,12 +660,9 @@
       "SISTAR SOD (Zero-Inventory Dropship / Affiliate / mall.sisTV.id)",
       "Turnkey ODM / Private-Label Manufacturing & sisLab R&D"
     ];
-    if (preOffer && offerOptions.indexOf(preOffer) === -1) {
-      offerOptions.unshift(preOffer);
-    }
+    if (preOffer && offerOptions.indexOf(preOffer) === -1) offerOptions.unshift(preOffer);
     var offerOptsHtml = offerOptions.map(function (o) {
-      var sel = (preOffer && o === preOffer) ? " selected" : "";
-      return '<option value="' + o + '"' + sel + '>' + o + '</option>';
+      return '<option value="' + o + '"' + (preOffer && o === preOffer ? ' selected' : '') + '>' + o + '</option>';
     }).join("");
 
     var motChecks = [
@@ -611,75 +690,54 @@
     el.innerHTML =
       '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
         '<div>' +
-          '<span class="corp-kicker-dark">✦ SISPET B2B DESK • OFFICIAL OFFER SHEET &amp; PROPOSAL CONCIERGE</span>' +
-          '<h1>' + tx("Claim Your <em>SISTAR Fair Offer Sheet</em> &amp; Custom B2B Proposal", "Klaim <em>Offer Sheet SISTAR Fair</em> &amp; Proposal B2B Kustom Anda") + '</h1>' +
-          '<p>' + tx("Select your desired SISTAR Fair 3-Card package, check the motivation incentives most valuable to your business, and dispatch directly to our executive B2B Desk via WhatsApp (081 394 411 002) or Email (sispet@sistarcompany.com).", "Pilih paket 3-Kartu SISTAR Fair yang Anda inginkan, centang program insentif & garansi buy-back yang paling dibutuhkan bisnis Anda, lalu kirim langsung ke sisPet B2B Desk.") + '</p>' +
+          '<span class="corp-kicker-dark">✦ DIRECT CONTACT • PARTNERSHIP, PROCUREMENT &amp; ODM</span>' +
+          '<h1>' + tx("Connect Directly with <em>sisPet Inc.</em> &amp; <em>PT. SISTAR Indonesia</em>", "Hubungi Langsung <em>sisPet Inc.</em> &amp; <em>PT. SISTAR Indonesia</em>") + '</h1>' +
+          '<p>WhatsApp: <strong>' + m.whatsappDisplay + '</strong> &nbsp;|&nbsp; Email: <strong>' + m.email + '</strong></p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("Reference: SISTAR Fair #fair-3-card ↗", "Referensi: SISTAR Fair #fair-3-card ↗") + '</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./proposals.html">' + tx("Compare All Offer Packages", "Bandingkan Semua Paket") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("SISTAR Fair #fair-3-card ↗", "SISTAR Fair #fair-3-card ↗") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./proposals.html">' + tx("Compare Offer Packages", "Bandingkan Paket Proposal") + '</a>' +
           '</div>' +
         '</div>' +
-        '<div class="corp-dual-panel">' +
-          '<img src="./storage/corp/b2b-fair-3card-engine.svg" alt="SISTAR Fair 3-Card Engine" style="width:100%;height:auto;border-radius:12px;display:block;">' +
-        '</div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-b2b-warehouse.jpg" alt="Warehouse and Global Supply"><span class="hero-img-caption">NATIONWIDE INDONESIA &amp; CROSS-BORDER SUPPLY DESK</span></div>' +
       '</div></div></section>' +
 
       '<section class="corp-section"><div class="corp-container"><div class="smart-layout">' +
         '<aside class="smart-panel">' +
-          '<span class="corp-chip is-highlight" style="margin-bottom:10px;">DIRECT EXECUTIVE DESK</span>' +
-          '<h3 style="margin-top:0;color:var(--corp-navy);">sisPet B2B Desk Registry</h3>' +
+          '<img src="./storage/photos/hero-vet-dog.jpg" alt="sisPet Healthcare" style="width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:16px;display:block;" loading="lazy">' +
+          '<h3 style="margin-top:0;color:var(--corp-navy);">Corporate Contact Registry</h3>' +
           '<p><strong>' + m.topIdentity + '</strong><br>' + m.indonesiaEntity + '</p>' +
-          '<p>📱 WhatsApp: <a href="' + wa("Hello sisPet B2B Desk / PT. SISTAR Indonesia") + '" target="_blank" style="color:var(--corp-wa);font-weight:800;">' + m.whatsappDisplay + '</a><br>' +
+          '<p>📱 WhatsApp: <a href="' + wa("Hello sisPet Inc. / PT. SISTAR Indonesia") + '" target="_blank" style="color:var(--corp-wa);font-weight:800;">' + m.whatsappDisplay + '</a><br>' +
           '✉ Email: <a href="mailto:' + m.email + '" style="color:var(--corp-azure);font-weight:800;">' + m.email + '</a></p>' +
-          '<div style="padding:14px;border-radius:12px;background:var(--corp-orange-soft);border:1px solid rgba(232,93,42,0.3);margin:16px 0;">' +
-            '<strong style="display:block;font-size:12.5px;color:var(--corp-orange-dark);margin-bottom:4px;">🔥 SISTAR Fair 3-Card Portal</strong>' +
-            '<a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener" style="font-size:13px;font-weight:800;color:var(--corp-navy);">proposal.sistarcompany.com/sistar-fair/#fair-3-card ↗</a>' +
+          '<div style="padding:13px;border-radius:12px;background:var(--corp-orange-soft);border:1px solid rgba(232,93,42,0.3);margin:14px 0;">' +
+            '<strong style="display:block;font-size:12px;color:var(--corp-orange-dark);">🔥 SISTAR Fair 3-Card Portal</strong>' +
+            '<a href="' + P.fair3CardUrl + '" target="_blank" style="font-size:12.5px;font-weight:800;color:var(--corp-navy);">proposal.sistarcompany.com/sistar-fair ↗</a>' +
           '</div>' +
-          '<hr style="border:none;border-top:1px solid var(--corp-border);margin:16px 0;">' +
-          '<p style="font-size:13.5px;line-height:1.85;margin:0;"><a href="https://sispet.sistarcompany.com">sispet.sistarcompany.com</a><br>' +
+          '<p style="font-size:13px;line-height:1.8;margin:0;"><a href="https://sispet.sistarcompany.com">sispet.sistarcompany.com</a><br>' +
           '<a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><br>' +
           '<a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix.sistarcompany.com ↗</a><br>' +
           '<a href="./dazzle/index.html">sispet.sistarcompany.com/dazzle ↗</a></p>' +
         '</aside>' +
 
         '<div class="smart-panel">' +
-          '<span class="corp-kicker is-orange">WIN-WIN OFFER SHEET &amp; PROPOSAL BUILDER</span>' +
-          '<h3 style="margin:4px 0 16px;font-size:23px;color:var(--corp-navy);">' + tx("Configure Your B2B Deal &amp; Motivation Package", "Susun Paket Penawaran &amp; Insentif B2B Anda") + '</h3>' +
-
-          '<div class="smart-field"><label class="lbl">' + tx("1. Select B2B Offer Sheet / SISTAR Fair Package", "1. Pilih Paket Offer Sheet / SISTAR Fair") + '</label>' +
-            '<select id="f-offer">' + offerOptsHtml + '</select></div>' +
-
+          '<span class="corp-kicker is-orange">SMART PROPOSAL &amp; INQUIRY BUILDER</span>' +
+          '<h3 style="margin:4px 0 16px;font-size:23px;color:var(--corp-navy);">' + tx("Configure Your Deal, Brands &amp; ODM Inquiry", "Susun Paket Penawaran, Brand &amp; Kemitraan Anda") + '</h3>' +
+          '<div class="smart-field"><label class="lbl">' + tx("1. Select Offer Sheet / Partnership Package", "1. Pilih Paket Offer Sheet / Kemitraan") + '</label><select id="f-offer">' + offerOptsHtml + '</select></div>' +
           '<div class="corp-grid-2">' +
-            '<div class="smart-field"><label class="lbl">' + tx("2. Partner Business Type &amp; Target Scale", "2. Tipe Bisnis &amp; Skala Pembelian") + '</label>' +
-              '<select id="f-scale">' +
-                '<option>Priority Fair Reseller Slot (Starter Pack + Free Goods)</option>' +
-                '<option>Monthly Rolling Forecast (RPF >= IDR 5M–10M+ Cashback)</option>' +
-                '<option>Provincial Wholesaler / Container-Pallet Volume Deal</option>' +
-                '<option>Vet Clinic / Therapeutic Grooming Salon / School</option>' +
-                '<option>SISTAR SOD Non-Inventory / Influencer Mall / Custom ODM</option>' +
-              '</select></div>' +
-            '<div class="smart-field"><label class="lbl">' + tx("3. Preferred Payment / Commercial Option", "3. Preferensi Pembayaran / Termin") + '</label>' +
-              '<select id="f-pay">' +
-                '<option>Advance / COD (Unlock Extra Margin Bonus)</option>' +
-                '<option> initial Advance + 30-Day Credit Track on Repeat RPF</option>' +
-                '<option>Zero-Cost Double Income / SOD Profit-Share Model</option>' +
-              '</select></div>' +
+            '<div class="smart-field"><label class="lbl">' + tx("2. Partner Business Type &amp; Scale", "2. Tipe Bisnis &amp; Skala") + '</label><select id="f-scale"><option>Priority Fair Reseller Slot (Starter + Free Goods)</option><option>Monthly Rolling Forecast (RPF 5%–10% Cashback)</option><option>Provincial Wholesaler / Container-Pallet Volume</option><option>Vet Clinic / Therapeutic Grooming Salon / School</option><option>SISTAR SOD Non-Inventory / Custom ODM</option></select></div>' +
+            '<div class="smart-field"><label class="lbl">' + tx("3. Preferred Payment Option", "3. Opsi Pembayaran") + '</label><select id="f-pay"><option>Advance / COD (Extra Margin Bonus)</option><option>Initial Advance + 30-Day Credit on Repeat RPF</option><option>Zero-Cost Double Income / SOD Profit-Share</option></select></div>' +
           '</div>' +
-
           '<div class="corp-grid-2">' +
-            '<div class="smart-field"><label class="lbl">' + tx("4. Company / Store / Clinic Name &amp; PIC", "4. Nama Perusahaan / Toko / Klinik &amp; PIC") + '</label><input type="text" id="f-comp" placeholder="PT. ... / Pet Shop / Dr. ..."></div>' +
-            '<div class="smart-field"><label class="lbl">' + tx("5. Territory (City / Province) &amp; WhatsApp/Email", "5. Kota / Provinsi &amp; Kontak WhatsApp/Email") + '</label><input type="text" id="f-loc" placeholder="Jakarta / Surabaya / +62 812..."></div>' +
+            '<div class="smart-field"><label class="lbl">' + tx("4. Company / Store / Clinic Name &amp; PIC", "4. Nama Perusahaan / Toko / Klinik &amp; PIC") + '</label><input type="text" id="f-comp" placeholder="PT. ... / Clinic / Salon"></div>' +
+            '<div class="smart-field"><label class="lbl">' + tx("5. City / Country &amp; Your Contact", "5. Kota / Negara &amp; Kontak WA/Email") + '</label><input type="text" id="f-loc" placeholder="Jakarta / Surabaya / +62..."></div>' +
           '</div>' +
-
-          '<div class="smart-field"><label class="lbl">' + tx("6. Motivation &amp; Risk-Shield Benefits to Include", "6. Program Insentif &amp; Perlindungan yang Diinginkan") + '</label><div class="smart-chk-grid">' + motChecks + '</div></div>' +
-          '<div class="smart-field"><label class="lbl">' + tx("7. Target SISTAR Brands (8 Portfolio)", "7. Pilihan Brand SISTAR") + '</label><div class="smart-chk-grid">' + bChks + '</div></div>' +
-          '<div class="smart-field"><label class="lbl">' + tx("8. Target Product &amp; AI Solution Pillars", "8. Pilihan Kategori Produk &amp; AI") + '</label><div class="smart-chk-grid">' + cChks + '</div></div>' +
-          '<div class="smart-field"><label class="lbl">' + tx("9. Additional Notes / Monthly Forecast Idea", "9. Catatan Tambahan / Estimasi Kebutuhan") + '</label><textarea id="f-note" placeholder="Tell us your target launch date, store count, or specific SKU requests..."></textarea></div>' +
-
+          '<div class="smart-field"><label class="lbl">' + tx("6. Motivation &amp; Risk-Shield Perks", "6. Program Insentif &amp; Garansi") + '</label><div class="smart-chk-grid">' + motChecks + '</div></div>' +
+          '<div class="smart-field"><label class="lbl">' + tx("7. Target SISTAR Brands", "7. Pilihan Brand SISTAR") + '</label><div class="smart-chk-grid">' + bChks + '</div></div>' +
+          '<div class="smart-field"><label class="lbl">' + tx("8. Target Product &amp; AI Pillars", "8. Pilihan Kategori Produk &amp; AI") + '</label><div class="smart-chk-grid">' + cChks + '</div></div>' +
+          '<div class="smart-field"><label class="lbl">' + tx("9. Notes", "9. Catatan Tambahan") + '</label><textarea id="f-note"></textarea></div>' +
           '<pre class="smart-preview" id="f-prev"></pre>' +
           '<div class="corp-btn-row" style="margin-top:0;">' +
-            '<button type="button" class="corp-btn corp-btn-wa" id="f-wa">💬 ' + tx("Send Proposal Request to sisPet B2B Desk (WA)", "Kirim Permintaan Proposal ke WA B2B Desk") + '</button>' +
-            '<button type="button" class="corp-btn corp-btn-primary" id="f-mail">✉ ' + tx("Send Formal Request via Email", "Kirim Resmi via Email") + '</button>' +
+            '<button type="button" class="corp-btn corp-btn-wa" id="f-wa">💬 ' + tx("Send via WhatsApp (081 394 411 002)", "Kirim ke WhatsApp (081 394 411 002)") + '</button>' +
+            '<button type="button" class="corp-btn corp-btn-primary" id="f-mail">✉ ' + tx("Send via Official Email", "Kirim via Email Resmi") + '</button>' +
           '</div>' +
         '</div>' +
       '</div></div></section>';
@@ -689,17 +747,16 @@
       var brs  = []; el.querySelectorAll(".cb-br:checked").forEach(function (c) { brs.push(c.value); });
       var cts  = []; el.querySelectorAll(".cb-cat:checked").forEach(function (c) { cts.push(c.value); });
       var txt =
-        "[sisPet B2B Desk — SISTAR Fair & Win-Win Proposal Request]\n" +
+        "[sisPet Inc. | PT. SISTAR Indonesia — Partnership & Offer Request]\n" +
         "• Offer Package: " + document.getElementById("f-offer").value + "\n" +
         "• Partner Scale: " + document.getElementById("f-scale").value + "\n" +
         "• Payment Track: " + document.getElementById("f-pay").value + "\n" +
         "• Partner / PIC: " + (document.getElementById("f-comp").value || "(To be provided)") + "\n" +
-        "• Territory & Contact: " + (document.getElementById("f-loc").value || "-") + "\n" +
-        "• Requested Perks: " + (mots.join(" | ") || "Standard Fair Perks") + "\n" +
-        "• Target Brands: " + (brs.join(", ") || "Multi-Brand") + "\n" +
-        "• Target Pillars: " + (cts.join(", ") || "Multi-Category") + "\n" +
-        "• Notes: " + (document.getElementById("f-note").value || "-") + "\n" +
-        "• Ref: https://proposal.sistarcompany.com/sistar-fair/#fair-3-card";
+        "• City & Contact: " + (document.getElementById("f-loc").value || "-") + "\n" +
+        "• Perks: " + (mots.join(" | ") || "Standard") + "\n" +
+        "• Brands: " + (brs.join(", ") || "All") + "\n" +
+        "• Categories: " + (cts.join(", ") || "All") + "\n" +
+        "• Notes: " + (document.getElementById("f-note").value || "-");
       document.getElementById("f-prev").textContent = txt;
       return txt;
     }
@@ -708,11 +765,10 @@
       i.addEventListener("input", buildMsg); i.addEventListener("change", buildMsg);
     });
     buildMsg();
-
     document.getElementById("f-wa").addEventListener("click", function () { window.open(wa(buildMsg()), "_blank"); });
     document.getElementById("f-mail").addEventListener("click", function () {
       var comp = document.getElementById("f-comp").value || "Partner";
-      window.location.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("[sisPet B2B Desk — Offer Sheet Request] " + comp) + "&body=" + encodeURIComponent(buildMsg());
+      window.location.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("[sisPet Inc. Proposal Request] " + comp) + "&body=" + encodeURIComponent(buildMsg());
     });
   }
 
