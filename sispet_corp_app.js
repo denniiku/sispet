@@ -204,7 +204,7 @@
 
     var navs = [
       { id: "home",        href: "./index.html",       en: "Home",              idTxt: "Beranda" },
-      { id: "brands",      href: "./brands.html",      en: "Our Brands (8)",    idTxt: "Brand Kami (8)" },
+      { id: "brands",      href: "./brands.html",      en: "Our Brands (9)",    idTxt: "Brand Kami (9)" },
       { id: "solutions",   href: "./solutions.html",   en: "Products & AI",     idTxt: "Produk & AI" },
       { id: "partnership", href: "./partnership.html", en: "Partnership & ODM", idTxt: "Kemitraan & ODM" },
       { id: "about",       href: "./about.html",       en: "20-Yr Milestone",   idTxt: "20 Thn Milestone" },
@@ -227,7 +227,7 @@
     hdr.innerHTML =
       '<div class="corp-topbar"><div class="corp-topbar-inner">' +
         '<div class="corp-top-id"><span class="corp-top-badge">' + tx("20+ YRS PET HEALTHCARE", "20+ THN KESEHATAN HEWAN") + '</span>' +
-        '<span class="corp-top-entity">' + m.topIdentity + ' &nbsp;|&nbsp; <span>' + m.indonesiaEntity + '</span></span></div>' +
+        '<span class="corp-top-entity"><a class="corp-top-home-link" href="./index.html" title="sispet.sistarcompany.com">' + m.topIdentity + '</a> &nbsp;|&nbsp; <a class="corp-top-pt-link" href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">' + m.indonesiaEntity + ' ↗</a></span></div>' +
         '<div class="corp-top-links">' +
           '<a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ SISTAR Fair 3-Card ↗</a>' +
           '<a href="' + m.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com</a>' +
@@ -236,10 +236,10 @@
         '</div>' +
       '</div></div>' +
       '<div class="corp-navbar">' +
-        '<a class="corp-logo-link" href="./index.html">' +
-          '<span class="corp-logo-main"><span><span class="c-sis">sis</span>Pet Inc.</span><span class="c-sc-pill">*sc- sistar company</span></span>' +
-          '<span class="corp-logo-sub">' + m.indonesiaEntity + ' • Pet Healthcare, Multi-Brand, ODM &amp; AI Pet-Tech</span>' +
-        '</a>' +
+        '<div class="corp-logo-link">' +
+          '<a class="corp-logo-main" href="./index.html" style="text-decoration:none;"><span><span class="c-sis">sis</span>Pet Inc.</span><span class="c-sc-pill">*sc- sistar company</span></a>' +
+          '<span class="corp-logo-sub"><a class="corp-sub-pt-link" href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">' + m.indonesiaEntity + '</a> • Pet Healthcare, Multi-Brand, ODM &amp; AI Pet-Tech</span>' +
+        '</div>' +
         '<nav class="corp-nav">' + navHtml + '</nav>' +
         '<div class="corp-hdr-actions">' +
           '<div class="corp-lang-toggle">' +
@@ -284,7 +284,7 @@
           '<p style="font-size:13.5px;color:#94A3B8;line-height:1.65;">' + tx("Multi-brand pet healthcare supplier, nationwide distributor, turnkey R&D/ODM manufacturer, and AI volume trading group.", "Grup kesehatan hewan multi-brand, distributor nasional, manufaktur R&D/ODM, dan pelopor AI Volume Trading.") + '</p>' +
           '<div style="font-size:13px;"><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;text-decoration:none;font-weight:800;">★ proposal.sistarcompany.com/sistar-fair ↗</a><br><a href="' + m.domains.sistar + '" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com ↗</a> &nbsp;•&nbsp; <a href="' + m.domains.medix + '" target="_blank" style="color:#7DD3FC;text-decoration:none;font-weight:700;">sistar-medix ↗</a></div>' +
         '</div>' +
-        '<div class="corp-ftr-col"><h4>' + tx("SISTAR 8 Brands", "8 Brand SISTAR") + '</h4><ul class="corp-ftr-links">' + bLinks + '</ul></div>' +
+        '<div class="corp-ftr-col"><h4>' + tx("SISTAR 9 Brands", "9 Brand SISTAR") + '</h4><ul class="corp-ftr-links">' + bLinks + '</ul></div>' +
         '<div class="corp-ftr-col"><h4>' + tx("Products & Proposals", "Produk & Proposal") + '</h4><ul class="corp-ftr-links">' +
           '<li><a href="./proposals.html" style="color:#FDE68A;font-weight:700;">🔥 SISTAR Fair &amp; B2B Proposals</a></li>' +
           '<li><a href="./solutions.html">Vaccines, Diagnostics &amp; Petfood</a></li>' +
@@ -334,7 +334,7 @@
         '<p>' + tx(b.descEn, b.descId) + '</p>' +
         '<ul class="corp-bullet-list">' + feats + '</ul>' +
       '</div><div class="corp-card-footer">' +
-        '<a href="' + b.href + '">' + (b.id === "dazzle" ? tx("Open Live Portal ↗", "Buka Portal DAZZLE ↗") : tx("Brand Dossier", "Profil Brand")) + '</a>' +
+        '<a href="' + b.href + '">' + (b.id === "dazzle" ? tx("Open Live DAZZLE Portal ↗", "Buka Portal DAZZLE ↗") : (b.id === "ca-korea" ? tx("Open Live CA KOREA Portal ↗", "Buka Portal CA KOREA ↗") : tx("Brand Dossier", "Profil Brand"))) + '</a>' +
         '<a href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet: " + b.name) + '">' + tx("Get Offer Sheet →", "Minta Offer Sheet →") + '</a>' +
       '</div></article>'
     );
@@ -395,9 +395,9 @@
         '<div>' +
           '<span class="corp-kicker-dark">✦ SISPET INC., *SC- SISTAR COMPANY • PT. SISTAR INDONESIA</span>' +
           '<h1>' + tx("20 Years Beloved in Pet Healthcare — Scaled by <em>Multi-Brand Supply, ODM &amp; AI Pet-Tech</em>", "20 Tahun Dipercaya di Kesehatan Hewan — Diperkuat <em>Multi-Brand, ODM &amp; AI Pet-Tech</em>") + '</h1>' +
-          '<p>' + tx("Modeled on leading US multi-brand pet manufacturers and one-stop distributors, sisPet Inc. (*sc- sistar company) and PT. SISTAR Indonesia unite 8 signature brands, 9 clinical-to-lifestyle supply pillars, turnkey R&D/ODM manufacturing, and Win-Win B2B Proposals.", "Mengadopsi arsitektur produsen multi-brand & distributor one-stop terkemuka AS, sisPet Inc. (*sc- sistar company) dan PT. SISTAR Indonesia menyatukan 8 brand unggulan, 9 pilar produk/AI, manufaktur R&D/ODM, dan Proposal Win-Win.") + '</p>' +
+          '<p>' + tx("Modeled on leading US multi-brand pet manufacturers and one-stop distributors, sisPet Inc. (*sc- sistar company) and PT. SISTAR Indonesia unite 9 signature brands, 9 clinical-to-lifestyle supply pillars, turnkey R&D/ODM manufacturing, and Win-Win B2B Proposals.", "Mengadopsi arsitektur produsen multi-brand & distributor one-stop terkemuka AS, sisPet Inc. (*sc- sistar company) dan PT. SISTAR Indonesia menyatukan 9 brand unggulan, 9 pilar produk/AI, manufaktur R&D/ODM, dan Proposal Win-Win.") + '</p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="./brands.html">' + tx("Explore 8 Core Brands →", "Jelajahi 8 Brand Kami →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./brands.html">' + tx("Explore 9 Core Brands →", "Jelajahi 9 Brand Kami →") + '</a>' +
             '<a class="corp-btn corp-btn-glass" href="./proposals.html">🔥 ' + tx("SISTAR Fair B2B Proposals", "Proposal SISTAR Fair") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to discuss partnership & supply.") + '" target="_blank">💬 WhatsApp: ' + D.meta.whatsappDisplay + '</a>' +
           '</div>' +
@@ -406,7 +406,7 @@
           '<div class="hero-photo-mosaic">' +
             '<div class="hero-mosaic-main"><img src="./storage/photos/hero-vet-dog.jpg" alt="Veterinary & Pet Healthcare"><span class="hero-img-caption">20+ YRS CLINICAL &amp; PET HEALTHCARE</span></div>' +
             '<div class="hero-mosaic-stack">' +
-              '<div class="hero-mosaic-sub"><img src="./storage/photos/hero-cat-wellness.jpg" alt="Feline & Canine Nutrition"><span class="hero-img-caption">8 SIGNATURE BRANDS</span></div>' +
+              '<div class="hero-mosaic-sub"><img src="./storage/photos/hero-cat-wellness.jpg" alt="Feline & Canine Nutrition"><span class="hero-img-caption">9 SIGNATURE BRANDS</span></div>' +
               '<div class="hero-mosaic-sub"><img src="./storage/photos/hero-rnd-lab.jpg" alt="R&D and ODM Manufacturing"><span class="hero-img-caption">R&amp;D • ODM • AI TECH</span></div>' +
             '</div>' +
           '</div>' +
@@ -418,12 +418,12 @@
 
       /* 8 BRANDS WITH REAL PHOTOS + FLOATING EMBLEMS */
       '<section class="corp-section"><div class="corp-container">' +
-        '<div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("OUR BRANDS • SISTAR MULTI-BRAND PORTFOLIO", "PORTOFOLIO 8 BRAND UTAMA SISTAR") + '</span>' +
-        '<h2 class="corp-sec-title">' + tx("Eight Signature Brands Built for <em>Every Pet Healthcare Channel</em>", "Delapan Brand Spesialis untuk <em>Setiap Kanal Kesehatan Hewan</em>") + '</h2>' +
+        '<div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("OUR BRANDS • SISTAR MULTI-BRAND PORTFOLIO", "PORTOFOLIO 9 BRAND UTAMA SISTAR") + '</span>' +
+        '<h2 class="corp-sec-title">' + tx("Nine Signature Brands Built for <em>Every Pet Healthcare Channel</em>", "Sembilan Brand Spesialis untuk <em>Setiap Kanal Kesehatan Hewan</em>") + '</h2>' +
         '<p class="corp-sec-desc">' + tx("Spanning culinary feline diets, canine longevity, clinical therapeutics, Ayurvedic grooming spas, and Korean Super-Premium nutrition.", "Mencakup nutrisi kuliner kucing, vitalitas anjing, perawatan klinis dokter hewan, spa salon Ayurveda, hingga Super-Premium Korea.") + '</p></div>' +
         '<div class="corp-filter-bar">' +
-          '<button class="corp-filter-btn' + (bFilter==="all"?" is-active":"") + '" data-bf="all">' + tx("All 8 Brands", "Semua 8 Brand") + '</button>' +
-          '<button class="corp-filter-btn' + (bFilter==="nutrition"?" is-active":"") + '" data-bf="nutrition">' + tx("Pet Nutrition (3)", "Nutrisi (3)") + '</button>' +
+          '<button class="corp-filter-btn' + (bFilter==="all"?" is-active":"") + '" data-bf="all">' + tx("All 9 Brands", "Semua 9 Brand") + '</button>' +
+          '<button class="corp-filter-btn' + (bFilter==="nutrition"?" is-active":"") + '" data-bf="nutrition">' + tx("Pet Nutrition (4)", "Nutrisi (4)") + '</button>' +
           '<button class="corp-filter-btn' + (bFilter==="clinical"?" is-active":"") + '" data-bf="clinical">' + tx("Clinical & N.B.S. (2)", "Klinis & Sains (2)") + '</button>' +
           '<button class="corp-filter-btn' + (bFilter==="wellness"?" is-active":"") + '" data-bf="wellness">' + tx("Botanical & Ayurvedic (2)", "Botani & Spa (2)") + '</button>' +
           '<button class="corp-filter-btn' + (bFilter==="ecosystem"?" is-active":"") + '" data-bf="ecosystem">' + tx("IruKa Ecosystem (1)", "Ekosistem IruKa (1)") + '</button>' +
@@ -466,10 +466,11 @@
         '<div class="corp-sec-header"><span class="corp-kicker is-orange">' + tx("20-YEAR MILESTONE & CORPORATE ECOSYSTEM", "MILESTONE 20 TAHUN & EKOSISTEM GRUP SISTAR") + '</span>' +
         '<h2 class="corp-sec-title">' + tx("20 Years Dedicated to Pet Healthcare — <em>United with SISTAR &amp; Medix</em>", "20 Tahun Dedikasi Kesehatan Hewan — <em>Bersinergi dengan SISTAR &amp; Medix</em>") + '</h2></div>' +
         '<div class="corp-timeline" style="margin-bottom:32px;">' + miles + '</div>' +
-        '<div class="corp-grid-3">' +
+        '<div class="corp-grid-4">' +
           '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/hero-b2b-partnership.jpg" alt="SISTAR Fair" loading="lazy"><span class="card-photo-pill">LIVE PROPOSAL HUB</span></div><h3>SISTAR Fair Portal</h3><p>' + tx("Official interactive Supplier's Fair & 3-Card Win-Win Offer Sheet portal.", "Portal interaktif resmi Supplier's Fair & penawaran 3-Kartu Win-Win SISTAR.") + '</p></div><div class="corp-card-footer"><a href="https://proposal.sistarcompany.com/sistar-fair/#fair-3-card" target="_blank">proposal.sistarcompany.com/sistar-fair ↗</a></div></div>' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/cat-02-diagnostics.jpg" alt="SISTAR Medix" loading="lazy"><span class="card-photo-pill">CORPORATE &amp; MEDIX</span></div><h3>SISTAR &amp; SISTAR Medix</h3><p>' + tx("Parent corporate headquarters (sistarcompany.com) & medical diagnostics sister division.", "Grup induk perusahaan (sistarcompany.com) & divisi diagnostik medis (sistar-medix).") + '</p></div><div class="corp-card-footer"><a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix ↗</a></div></div>' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE Korea" loading="lazy"><span class="card-photo-pill">SUPER-PREMIUM PORTAL</span></div><h3>DAZZLE Indonesia (/dazzle/)</h3><p>' + tx("Dedicated showcase for DAZZLE 100% Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, Pork-Free).", "Portal resmi DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, 100% Pork-Free).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open DAZZLE Portal →</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/cat-02-diagnostics.jpg" alt="SISTAR Medix" loading="lazy"><span class="card-photo-pill">CORPORATE &amp; MEDIX</span></div><h3>SISTAR &amp; PT. SISTAR Indonesia</h3><p>' + tx("Parent group (sistarcompany.com), PT. SISTAR Indonesia HQ & SISTAR Medix diagnostics.", "Grup induk (sistarcompany.com), kantor pusat PT. SISTAR Indonesia & SISTAR Medix.") + '</p></div><div class="corp-card-footer"><a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank">PT. SISTAR Indonesia ↗</a><a href="https://sistar-medix.sistarcompany.com" target="_blank">Medix ↗</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE Korea" loading="lazy"><span class="card-photo-pill">SUPER-PREMIUM PORTAL</span></div><h3>DAZZLE Indonesia (/dazzle/)</h3><p>' + tx("100% Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, 100% Pork-Free).", "Portal resmi DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, 100% Pork-Free).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open DAZZLE Portal →</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-cakorea-photo.jpg" alt="CA KOREA" loading="lazy"><span class="card-photo-pill">28 KOREAN SKUS PORTAL</span></div><h3>CA KOREA (/ca-korea/)</h3><p>' + tx("28 Korean Dog, Cat & Treat SKUs: Newell Grain-Free, New Blue Cat (7–20kg), Friend & Pro Kennel.", "28 SKU Nutrisi Anjing, Kucing & Camilan Korea: Newell Grain-Free, New Blue Cat & Pro Kennel.") + '</p></div><div class="corp-card-footer"><a href="./ca-korea/index.html">Open CA KOREA Portal →</a></div></div>' +
         '</div>' +
       '</div></section>';
 
@@ -539,7 +540,7 @@
     var rows = D.brands.map(function (b) {
       var feats = (lang === "id" ? b.featId : b.featEn).map(function (f) { return '<li>' + f + '</li>'; }).join("");
       var chans = b.channels.map(function (c) { return '<span class="corp-chip" style="margin-right:5px;margin-bottom:5px;">' + c + '</span>'; }).join("");
-      var extra = b.id === "dazzle" ? '<a class="corp-btn corp-btn-navy" href="./dazzle/index.html">' + tx("Open Live DAZZLE Portal ↗", "Buka Portal DAZZLE ↗") + '</a>' : '<a class="corp-btn corp-btn-outline" href="./proposals.html">' + tx("View Fair 3-Card Perks →", "Lihat Promo SISTAR Fair →") + '</a>';
+      var extra = b.id === "dazzle" ? '<a class="corp-btn corp-btn-navy" href="./dazzle/index.html">' + tx("Open Live DAZZLE Portal ↗", "Buka Portal DAZZLE ↗") + '</a>' : (b.id === "ca-korea" ? '<a class="corp-btn corp-btn-navy" href="./ca-korea/index.html">' + tx("Open Live CA KOREA Portal ↗", "Buka Portal CA KOREA ↗") + '</a>' : '<a class="corp-btn corp-btn-outline" href="./proposals.html">' + tx("View Fair 3-Card Perks →", "Lihat Promo SISTAR Fair →") + '</a>');
       var pSrc = b.photo || "./storage/photos/cat-03-petfood.jpg";
       return (
         '<article id="' + b.id + '" class="dossier-row">' +
@@ -560,10 +561,10 @@
 
     el.innerHTML =
       '<section class="corp-hero corp-dark-surface"><div class="corp-container"><div class="corp-hero-grid">' +
-        '<div><span class="corp-kicker-dark">✦ SISTAR MULTI-BRAND PORTFOLIO (8 CORE BRANDS)</span>' +
-        '<h1>' + tx("Eight Specialized Pet Healthcare Brands for <em>Retail, Clinics, Salons &amp; ODM</em>", "Delapan Brand Kesehatan Hewan untuk <em>Ritel, Klinik, Salon &amp; ODM</em>") + '</h1>' +
+        '<div><span class="corp-kicker-dark">✦ SISTAR MULTI-BRAND PORTFOLIO (9 CORE BRANDS)</span>' +
+        '<h1>' + tx("Nine Specialized Pet Healthcare Brands for <em>Retail, Clinics, Salons &amp; ODM</em>", "Sembilan Brand Kesehatan Hewan untuk <em>Ritel, Klinik, Salon &amp; ODM</em>") + '</h1>' +
         '<p>' + tx("Structured on US multi-brand supplier/distributor portfolios and backed by SISTAR Fair Win-Win partner incentives.", "Portofolio multi-brand lengkap untuk Pet Shop, Klinik Hewan, Salon Grooming, dan Mitra ODM.") + '</p></div>' +
-        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-cat-wellness.jpg" alt="SISTAR Brand Portfolio"><span class="hero-img-caption">8 SIGNATURE BRANDS • NUTRITION TO THERAPEUTIC SPA</span></div>' +
+        '<div class="subhero-photo-frame"><img src="./storage/photos/hero-cat-wellness.jpg" alt="SISTAR Brand Portfolio"><span class="hero-img-caption">9 SIGNATURE BRANDS • NUTRITION TO THERAPEUTIC SPA</span></div>' +
       '</div></div></section>' +
       '<section class="corp-section"><div class="corp-container">' + rows + '</div></section>';
   }
@@ -715,7 +716,7 @@
           '<p style="font-size:13px;line-height:1.8;margin:0;"><a href="https://sispet.sistarcompany.com">sispet.sistarcompany.com</a><br>' +
           '<a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><br>' +
           '<a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix.sistarcompany.com ↗</a><br>' +
-          '<a href="./dazzle/index.html">sispet.sistarcompany.com/dazzle ↗</a></p>' +
+          '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank">PT. SISTAR Indonesia ↗</a><br><a href="./dazzle/index.html">sispet.sistarcompany.com/dazzle ↗</a><br><a href="./ca-korea/index.html">sispet.sistarcompany.com/ca-korea ↗</a></p>' +
         '</aside>' +
 
         '<div class="smart-panel">' +
@@ -772,6 +773,38 @@
     });
   }
 
+  function linkifyPtSistarInDom(rootEl) {
+    if (!rootEl) return;
+    var PT_URL = "https://sistarcompany.com/pt-sistar-indonesia/";
+    var walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, null, false);
+    var targets = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      var p = n.parentElement;
+      if (!p) continue;
+      if (p.closest("a, button, option, select, textarea, pre, script, style, title")) continue;
+      if (n.nodeValue && n.nodeValue.indexOf("PT. SISTAR Indonesia") !== -1) {
+        targets.push(n);
+      }
+    }
+    targets.forEach(function (textNode) {
+      var parts = textNode.nodeValue.split("PT. SISTAR Indonesia");
+      var frag = document.createDocumentFragment();
+      parts.forEach(function (part, idx) {
+        if (part) frag.appendChild(document.createTextNode(part));
+        if (idx < parts.length - 1) {
+          var a = document.createElement("a");
+          a.href = PT_URL;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.className = "pt-inline-link";
+          a.textContent = "PT. SISTAR Indonesia";
+          frag.appendChild(a);
+        }
+      });
+      if (textNode.parentNode) textNode.parentNode.replaceChild(frag, textNode);
+    });
+  }
   function boot() {
     renderShell();
     var app = document.getElementById("corp-app");
@@ -784,6 +817,7 @@
     else if (pg === "partnership") renderPartnershipPage(app);
     else if (pg === "about") renderAboutPage(app);
     else if (pg === "contact") renderContactPage(app);
+    linkifyPtSistarInDom(document.body);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);

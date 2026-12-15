@@ -480,3 +480,74 @@ body {
   .spu-fair-box { padding: 24px 18px; }
   .spu-ftr-grid { grid-template-columns: 1fr; }
 }
+
+/* === ENTITY HYPERLINK STYLES (PT. SISTAR Indonesia & sisPet Inc.) === */
+.corp-top-home-link,
+.spu-top-home-link {
+  color: #F8FAFC !important;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.corp-top-home-link:hover,
+.spu-top-home-link:hover {
+  color: #FDE68A !important;
+  text-decoration: underline;
+}
+.corp-top-pt-link,
+.spu-top-pt-link {
+  color: #93C5FD !important;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(147, 197, 253, 0.45);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+.corp-top-pt-link:hover,
+.spu-top-pt-link:hover {
+  color: #FDE68A !important;
+  text-decoration-color: #FDE68A;
+}
+.corp-sub-pt-link {
+  color: #145DA0 !important;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(20, 93, 160, 0.38);
+  text-underline-offset: 2px;
+}
+.corp-sub-pt-link:hover {
+  color: #E85D2A !important;
+  text-decoration-color: #E85D2A;
+}
+.pt-inline-link {
+  color: #145DA0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(20, 93, 160, 0.42);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+.pt-inline-link:hover {
+  color: #E85D2A;
+  text-decoration-color: #E85D2A;
+}
+.corp-dark-surface .pt-inline-link,
+.corp-hero .pt-inline-link,
+.ca-hero .pt-inline-link,
+.ca-exec-card .pt-inline-link,
+#corp-unified-footer .pt-inline-link,
+#ca-unified-footer .pt-inline-link,
+.corp-mob-card .pt-inline-link,
+.spu-mob-card .pt-inline-link {
+  color: #93C5FD !important;
+  text-decoration-color: rgba(147, 197, 253, 0.5);
+}
+.corp-dark-surface .pt-inline-link:hover,
+.corp-hero .pt-inline-link:hover,
+.ca-hero .pt-inline-link:hover,
+.ca-exec-card .pt-inline-link:hover,
+#corp-unified-footer .pt-inline-link:hover,
+#ca-unified-footer .pt-inline-link:hover {
+  color: #FDE68A !important;
+  text-decoration-color: #FDE68A;
+}

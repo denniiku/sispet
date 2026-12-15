@@ -13,7 +13,7 @@
         sistar: "https://sistarcompany.com",
         ptSistar: "https://sistarcompany.com/pt-sistar-indonesia/",
         medix: "https://sistar-medix.sistarcompany.com",
-        dazzle: "./dazzle/index.html",
+        dazzle: "./dazzle/index.html", caKorea: "./ca-korea/index.html",
         sistarFair: "https://proposal.sistarcompany.com/sistar-fair/",
         sistarFair3Card: "https://proposal.sistarcompany.com/sistar-fair/#fair-3-card"
       }
@@ -197,7 +197,7 @@
     kpis: [
       { num: "20+ YRS", en: "Beloved in Pet Healthcare", id: "Dedikasi Kesehatan Hewan", subEn: "Distribution • ODM • Nationwide Network", subId: "Distribusi • ODM • Jaringan Nasional" },
       { num: "UP TO 50%+", en: "Partner Value & 6-Mo Buy-Back", id: "Margin Mitra & Garansi Buy-Back", subEn: "SISTAR Fair 3-Card Win-Win Proposals", subId: "Paket Penawaran Win-Win SISTAR Fair" },
-      { num: "8 BRANDS", en: "SISTAR Core Brand Portfolio", id: "8 Brand Unggulan SISTAR", subEn: "9 Supply Pillars: Vaccines to Pet-Tech", subId: "9 Pilar Produk: Vaksin hingga Pet-Tech" },
+      { num: "9 BRANDS", en: "SISTAR Core Brand Portfolio", id: "9 Brand Unggulan SISTAR", subEn: "9 Supply Pillars: Vaccines to Pet-Tech", subId: "9 Pilar Produk: Vaksin hingga Pet-Tech" },
       { num: "AI + R&D", en: "IT Corp (3Y) & AI R&D (2Y)", id: "Perusahaan IT (3Th) & R&D AI (2Th)", subEn: "Volume-Wise AI Trading & ODM Mfg.", subId: "AI Volume Trading & Manufaktur ODM" }
     ],
 
@@ -289,6 +289,17 @@
         featEn: ["SAJO DONGAONE HACCP • MAFRA Health Cert • KFIA COA", "100% Pork-Free & NO AIR-HOLE tropical barrier bags", "1.50 Kg, 15.00 Kg & 70g×150EA (10.50 Kg) B2B SKUs"],
         featId: ["Sertifikasi SAJO HACCP, Karantina MAFRA & Lab COA", "100% Pork-Free & kemasan kedap udara NO AIR-HOLE", "SKU B2B 1.50 Kg, 15.00 Kg & Karton Sampel 70g×150"],
         href: "./dazzle/index.html"
+      },
+      {
+        id: "ca-korea", photo: "./storage/photos/brand-cakorea-photo.jpg", name: "CA KOREA", seg: "nutrition", img: "./storage/corp/brand-cakorea.svg",
+        channels: ["Pet Shop", "Cattery & Kennel", "Sub-Distributor", "Vet Corner"],
+        badgeEn: "100% KOREAN PORTFOLIO • LIVE PORTAL", badgeId: "PORTOFOLIO ASLI KOREA • PORTAL AKTIF",
+        tagEn: "Complete Korean Pet Nutrition — From Newell Grain-Free to 20kg Pro Kennel Scale.", tagId: "Nutrisi Hewan Korea Lengkap — Dari Newell Grain-Free hingga Bulk 20kg Profesional.",
+        descEn: "28 proven 100% Korean canine, feline, and functional treat SKUs officially imported & distributed by PT. SISTAR Indonesia—spanning Newell Hydrolyzed Grain-Free retail flagships to high-turnover New Blue Cat (7kg–20kg), Friend, Tom, and Pro Kennel bulk lines under strict Zero Public Price B2B margin protection.",
+        descId: "28 SKU nutrisi anjing, kucing, dan camilan fungsional 100% asli Korea yang diimpor & didistribusikan oleh PT. SISTAR Indonesia—mulai dari Newell Grain-Free Super-Premium hingga New Blue Cat (7kg–20kg), Friend, Tom, dan lini Pro Kennel dengan proteksi margin B2B tanpa ekspos harga publik.",
+        featEn: ["28 Korean SKUs: 20 Dog • 7 Cat • Newell 10-Variety Pet Snacks", "Newell Hydrolyzed Grain-Free (2kg–6kg) & New Blue Cat / Pro Bulk (7kg–20kg)", "Strict Zero Public Price (Zero SRP) policy protecting B2B wholesale margins"],
+        featId: ["28 SKU Asli Korea: 20 Anjing • 7 Kucing • 10 Varian Camilan Newell", "Newell Grain-Free Super-Premium (2kg–6kg) & New Blue Cat / Bulk (7kg–20kg)", "Kebijakan Tanpa Harga Publik (Zero SRP) untuk menjaga margin grosir mitra B2B"],
+        href: "./ca-korea/index.html"
       }
     ],
 
@@ -317,7 +328,7 @@
       { photo: "./storage/photos/mile-01-heritage.jpg", eraEn: "20+ YEARS FOUNDATION", eraId: "FONDASI 20+ TAHUN", en: "20 Years Beloved in Pet Healthcare", id: "20 Tahun Dipercaya di Kesehatan Hewan", descEn: "Two decades dedicated to animal healthcare, multi-brand distribution, ODM manufacturing, nationwide B2B sales networks, and online commerce.", descId: "Dua dekade dedikasi di kesehatan hewan, distribusi multi-brand, manufaktur ODM, jaringan penjualan B2B nasional, dan bisnis online.", accent: false },
       { photo: "./storage/photos/mile-02-it-company.jpg", eraEn: "3 YEARS AGO • IT SPIN-OFF", eraId: "3 TAHUN LALU • PERUSAHAAN IT", en: "Dedicated IT Company Established", id: "Pendirian Perusahaan IT Khusus", descEn: "Founded an in-house IT company to engineer sisMarket, sisMall, sisPet, sisCart O2O booking CRM, sisTV broadcasting, and EduSis e-learning.", descId: "Mendirikan perusahaan IT khusus untuk membangun platform sisMarket, sisMall, sisPet, CRM O2O sisCart, sisTV, dan e-learning EduSis.", accent: false },
       { photo: "./storage/photos/mile-03-rnd-center.jpg", eraEn: "2 YEARS AGO • AI & R&D", eraId: "2 TAHUN LALU • AI & R&D CENTER", en: "AI PetTech, Manufacturing & R&D Center", id: "Peluncuran AI PetTech, Manufaktur & R&D Center", descEn: "Full-scale launch of AI PetTech solutions, dedicated manufacturing operations, and our Pet Healthcare R&D Center (sisLab).", descId: "Peluncuran penuh solusi AI PetTech, fasilitas manufaktur mandiri, dan Pusat R&D Kesehatan Hewan (sisLab).", accent: true },
-      { photo: "./storage/photos/mile-04-global-hub.jpg", eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "SISTAR Fair & Global AI B2B Hub", id: "SISTAR Fair & Pusat B2B AI Global", descEn: "Empowering partners via SISTAR Fair Win-Win Offer Sheets, 8 signature brands, and 9 supply/tech pillars across Indonesia & global markets.", descId: "Memberdayakan mitra melalui Offer Sheet Win-Win SISTAR Fair, 8 brand utama, dan 9 pilar produk/AI di Indonesia & pasar global.", accent: true }
+      { photo: "./storage/photos/mile-04-global-hub.jpg", eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "SISTAR Fair & Global AI B2B Hub", id: "SISTAR Fair & Pusat B2B AI Global", descEn: "Empowering partners via SISTAR Fair Win-Win Offer Sheets, 9 signature brands, and 9 supply/tech pillars across Indonesia & global markets.", descId: "Memberdayakan mitra melalui Offer Sheet Win-Win SISTAR Fair, 9 brand utama, dan 9 pilar produk/AI di Indonesia & pasar global.", accent: true }
     ]
   };
 })();

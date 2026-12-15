@@ -72,7 +72,7 @@
         '<div class="spu-topbar-inner">' +
           '<div class="spu-top-id">' +
             '<span class="spu-top-badge">' + tx("20+ YRS PET HEALTHCARE", "20+ THN KESEHATAN HEWAN") + '</span>' +
-            '<a class="spu-top-entity" href="../index.html" title="sisPet Main Corporate Hub">sisPet Inc., *sc- sistar company &nbsp;|&nbsp; <span>PT. SISTAR Indonesia</span></a>' +
+            '<span class="spu-top-entity"><a class="spu-top-home-link" href="../index.html" title="https://sispet.sistarcompany.com">sisPet Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="spu-top-pt-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a></span>' +
           '</div>' +
           '<div class="spu-top-links">' +
             '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ SISTAR Fair 3-Card ↗</a>' +
@@ -86,13 +86,13 @@
 
       /* NAVIGATOR 2: Main Brand Sticky GNB */
       '<div class="spu-navbar">' +
-        '<a class="spu-logo-link" href="./index.html">' +
-          '<img class="spu-ca-logo" src="./storage/img_0006.png" alt="CA KOREA">' +
+        '<div class="spu-logo-link">' +
+          '<a href="./index.html" style="display:flex;align-items:center;"><img class="spu-ca-logo" src="./storage/img_0006.png" alt="CA KOREA"></a>' +
           '<div class="spu-logo-text">' +
-            '<span class="spu-logo-row"><span>CA KOREA <span class="c-sis">× sis</span>Pet</span><span class="spu-sc-pill">*sc- sistar company</span></span>' +
-            '<span class="spu-logo-sub">' + tx("PT. SISTAR Indonesia • 100% Korean Pet Nutrition (28 SKUs)", "PT. SISTAR Indonesia • 100% Nutrisi Hewan Korea (28 SKU)") + '</span>' +
+            '<span class="spu-logo-row"><a href="./index.html" style="color:inherit;text-decoration:none;">CA KOREA <span class="c-sis">× sis</span>Pet</a><a href="../index.html" class="spu-sc-pill" style="text-decoration:none;" title="sispet.sistarcompany.com">*sc- sistar company</a></span>' +
+            '<span class="spu-logo-sub"><a class="corp-sub-pt-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia</a> • ' + tx("100% Korean Pet Nutrition (28 SKUs)", "100% Nutrisi Hewan Korea (28 SKU)") + '</span>' +
           '</div>' +
-        '</a>' +
+        '</div>' +
 
         '<nav class="spu-nav" aria-label="CA KOREA Navigation">' +
           '<div class="spu-nav-item"><a href="./index.html" class="spu-nav-link' + (grp === "home" ? " is-active" : "") + '">' + tx("Home", "Beranda") + '</a></div>' +
@@ -223,14 +223,14 @@
               '<li><a href="./b2b-partnership.html">' + tx("CA KOREA B2B Distribution", "Program Distribusi CA KOREA") + '</a></li>' +
               '<li><a href="./introduction.html">' + tx("About CA KOREA &amp; Mfg QC", "Tentang CA KOREA &amp; Pabrik") + '</a></li>' +
               '<li><a href="../index.html">' + tx("sisPet Main Corporate Hub ↗", "Portal Utama sisPet Inc. ↗") + '</a></li>' +
-              '<li><a href="../brands.html">' + tx("SISTAR 8 Core Brands ↗", "8 Brand Utama SISTAR ↗") + '</a></li>' +
+              '<li><a href="../brands.html">' + tx("SISTAR 9 Core Brands ↗", "9 Brand Utama SISTAR ↗") + '</a></li>' +
               '<li><a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE Super-Premium Portal ↗</a></li>' +
             '</ul>' +
           '</div>' +
 
           '<div class="spu-ftr-col">' +
             '<h4>' + tx("Official B2B Contact", "Kontak Resmi B2B") + '</h4>' +
-            '<p style="font-size:13.5px;color:#FFFFFF;margin:0 0 10px;"><strong>sisPet Inc., *sc- sistar company</strong><br>PT. SISTAR Indonesia</p>' +
+            '<p style="font-size:13.5px;color:#FFFFFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFFFFF;text-decoration:none;">sisPet Inc., *sc- sistar company</a></strong><br><a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" class="pt-inline-link">PT. SISTAR Indonesia ↗</a></p>' +
             '<p style="font-size:13.5px;margin:0 0 6px;"><a href="' + waUrl(WA_MAIN.intl, "Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to request the CA KOREA B2B Offer Sheet.") + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:800;">💬 WhatsApp (Main): ' + WA_MAIN.display + '</a></p>' +
             '<p style="font-size:13px;margin:0 0 8px;"><a href="' + waUrl(WA_SUB.intl, "Hello PT. SISTAR Indonesia, I am inquiring regarding CA KOREA Pet Food B2B supply.") + '" target="_blank" style="color:#BBF7D0;text-decoration:none;font-weight:700;">💬 WhatsApp (Line 2): ' + WA_SUB.display + '</a></p>' +
             '<p style="font-size:13.5px;margin:0 0 8px;"><a href="mailto:' + EMAIL + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + EMAIL + '</a></p>' +
@@ -279,6 +279,7 @@
           lang = next;
           try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
           renderUnifiedChrome();
+          linkifyCaPtSistar();
           applyPageTranslation();
         }
       });
@@ -506,7 +507,38 @@
     }
   }
 
+  function linkifyCaPtSistar() {
+    var PT_URL = "https://sistarcompany.com/pt-sistar-indonesia/";
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      var p = n.parentElement;
+      if (!p) continue;
+      if (p.closest("a, button, option, select, textarea, pre, script, style, title")) continue;
+      if (n.nodeValue && n.nodeValue.indexOf("PT. SISTAR Indonesia") !== -1) nodes.push(n);
+    }
+    nodes.forEach(function (tn) {
+      var parts = tn.nodeValue.split("PT. SISTAR Indonesia");
+      var frag = document.createDocumentFragment();
+      parts.forEach(function (pt, idx) {
+        if (pt) frag.appendChild(document.createTextNode(pt));
+        if (idx < parts.length - 1) {
+          var a = document.createElement("a");
+          a.href = PT_URL;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.className = "pt-inline-link";
+          a.setAttribute("data-no-i18n-walk", "1");
+          a.textContent = "PT. SISTAR Indonesia";
+          frag.appendChild(a);
+        }
+      });
+      if (tn.parentNode) tn.parentNode.replaceChild(frag, tn);
+    });
+  }
   document.addEventListener("DOMContentLoaded", function () {
+    linkifyCaPtSistar();
     renderUnifiedChrome();
     applyPageTranslation();
     bindPageWidgets();
