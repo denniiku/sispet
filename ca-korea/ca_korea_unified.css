@@ -1,0 +1,482 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --sp-navy: #0B1F3A;
+  --sp-navy-mid: #13315C;
+  --sp-navy-deep: #071426;
+  --sp-azure: #145DA0;
+  --sp-azure-soft: #E6F2FA;
+  --sp-orange: #E85D2A;
+  --sp-orange-dark: #C44516;
+  --sp-orange-soft: #FFF1EB;
+  --sp-gold-bright: #FDE68A;
+  --sp-wa: #15803D;
+  --sp-wa-dark: #116630;
+  --sp-border: #D9E2EC;
+  --sp-border-strong: #BCCCDC;
+  --sp-surface-alt: #ECF1F7;
+  --sp-ink: #0F172A;
+  --sp-muted: #475569;
+  --sp-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sp-font-mono: 'JetBrains Mono', Consolas, monospace;
+  --sp-header-h: 104px;
+}
+
+/* Hide legacy header/footer immediately to prevent FOUC */
+.ca-util-bar,
+.ca-header,
+.ca-footer,
+.ca-wa-float {
+  display: none !important;
+}
+
+body {
+  padding-top: var(--sp-header-h) !important;
+  font-family: var(--sp-font-sans);
+}
+
+/* ==========================================================================
+   2-TIER UNIFIED TOP NAVIGATORS (Identical to sispet.sistarcompany.com)
+   ========================================================================== */
+#ca-unified-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 99990;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--sp-border);
+  box-shadow: 0 4px 24px rgba(11, 31, 58, 0.07);
+}
+
+/* Navigator 1: Top Corporate Utility Bar */
+.spu-topbar {
+  background: var(--sp-navy-deep);
+  color: #E2E8F0;
+  height: 34px;
+  font-size: 11.5px;
+}
+.spu-topbar-inner {
+  max-width: 1280px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.spu-top-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.spu-top-badge {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: var(--sp-orange);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.spu-top-entity {
+  color: #F8FAFC;
+  font-weight: 700;
+  text-decoration: none;
+}
+.spu-top-entity:hover { color: var(--sp-gold-bright); }
+.spu-top-entity span { color: #93C5FD; font-weight: 500; }
+.spu-top-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+}
+.spu-top-links a {
+  color: #CBD5E1;
+  text-decoration: none;
+  font-family: var(--sp-font-mono);
+  font-size: 11px;
+  transition: color 0.15s ease;
+}
+.spu-top-links a:hover { color: var(--sp-gold-bright); }
+
+/* Navigator 2: Main Brand GNB Bar */
+.spu-navbar {
+  max-width: 1280px;
+  height: 70px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.spu-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.spu-ca-logo {
+  height: 38px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+.spu-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.18;
+}
+.spu-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 17.5px;
+  font-weight: 800;
+  color: var(--sp-navy);
+  letter-spacing: -0.02em;
+}
+.spu-logo-row .c-sis { color: var(--sp-orange); }
+.spu-sc-pill {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--sp-azure-soft);
+  color: var(--sp-azure);
+  border: 1px solid rgba(20, 93, 160, 0.25);
+}
+.spu-logo-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sp-muted);
+  margin-top: 2px;
+}
+
+.spu-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.spu-nav-item {
+  position: relative;
+}
+.spu-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--sp-ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+.spu-nav-link:hover,
+.spu-nav-link.is-active {
+  background: var(--sp-surface-alt);
+  color: var(--sp-navy);
+}
+.spu-nav-link.is-active {
+  box-shadow: inset 0 -2px 0 var(--sp-orange);
+}
+
+.spu-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 235px;
+  background: #FFFFFF;
+  border: 1px solid var(--sp-border-strong);
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 18px 40px rgba(11, 31, 58, 0.16);
+  z-index: 99995;
+}
+.spu-nav-item:hover .spu-dropdown,
+.spu-nav-item:focus-within .spu-dropdown {
+  display: block;
+}
+.spu-dropdown a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: var(--sp-ink);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.spu-dropdown a:hover {
+  background: var(--sp-azure-soft);
+  color: var(--sp-azure);
+}
+.spu-cnt {
+  font-family: var(--sp-font-mono);
+  font-size: 10.5px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--sp-surface-alt);
+  color: var(--sp-navy);
+}
+
+.spu-hdr-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.spu-lang-toggle {
+  display: inline-flex;
+  background: var(--sp-surface-alt);
+  border: 1px solid var(--sp-border-strong);
+  border-radius: 8px;
+  padding: 2px;
+}
+.spu-lang-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-family: var(--sp-font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--sp-muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.spu-lang-btn.is-active {
+  background: var(--sp-navy);
+  color: #FFFFFF;
+}
+.spu-hdr-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 15px;
+  border-radius: 9px;
+  background: var(--sp-orange);
+  color: #FFFFFF !important;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(232, 93, 42, 0.26);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.spu-hdr-cta:hover {
+  background: var(--sp-orange-dark);
+  transform: translateY(-1px);
+}
+.spu-mob-btn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 9px;
+  border: 1px solid var(--sp-border-strong);
+  background: #FFFFFF;
+  color: var(--sp-navy);
+  font-size: 20px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#ca-mobile-drawer {
+  display: none;
+  position: fixed;
+  top: var(--sp-header-h);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #FFFFFF;
+  z-index: 99989;
+  padding: 18px 24px 40px;
+  overflow-y: auto;
+  border-top: 1px solid var(--sp-border);
+}
+#ca-mobile-drawer.is-open { display: block; }
+.spu-mob-nav a {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 10px;
+  border-bottom: 1px solid var(--sp-border);
+  color: var(--sp-navy);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.spu-mob-card {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--sp-navy);
+  color: #E2E8F0;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+.spu-mob-card a { color: #7DD3FC; text-decoration: none; font-weight: 700; }
+
+/* ==========================================================================
+   SISTAR FAIR 3-CARD MOTIVATION BLOCK FOR CA KOREA B2B
+   ========================================================================== */
+.spu-fair-sec {
+  padding: 56px 0;
+  background: #ECF1F7;
+  border-top: 1px solid var(--sp-border);
+}
+.spu-fair-box {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 38px 36px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #071426 0%, #0F294A 60%, #173B66 100%);
+  border: 1.5px solid rgba(253, 230, 138, 0.38);
+  color: #FFFFFF;
+  box-shadow: 0 22px 48px -14px rgba(11, 31, 58, 0.22);
+}
+.spu-fair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+.spu-fair-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.spu-fair-card.is-featured {
+  background: linear-gradient(180deg, rgba(232, 93, 42, 0.22) 0%, rgba(11, 31, 58, 0.78) 100%);
+  border: 2px solid #FDBA74;
+}
+.spu-fair-card h3 { color: #FFFFFF !important; font-size: 18px; font-weight: 800; margin: 6px 0 8px; }
+.spu-fair-card p { color: #E2E8F0 !important; font-size: 13.5px; line-height: 1.6; margin: 0 0 14px; }
+
+/* ==========================================================================
+   UNIFIED 4-COLUMN ENTERPRISE FOOTER & FLOATING WHATSAPP CONCIERGE
+   ========================================================================== */
+#ca-unified-footer {
+  background: var(--sp-navy-deep);
+  color: #CBD5E1;
+  padding: 60px 0 30px;
+  border-top: 4px solid var(--sp-orange);
+}
+.spu-ftr-container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.spu-ftr-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
+  gap: 34px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.spu-ftr-title { font-size: 20px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px; }
+.spu-ftr-title span { color: var(--sp-orange); }
+.spu-ftr-sub { font-family: var(--sp-font-mono); font-size: 11.5px; color: var(--sp-gold-bright); margin-bottom: 12px; }
+.spu-ftr-col h4 {
+  color: #FFFFFF !important;
+  font-family: var(--sp-font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 14px;
+}
+.spu-ftr-links { list-style: none; padding: 0; margin: 0; }
+.spu-ftr-links li { margin-bottom: 8px; }
+.spu-ftr-links a { color: #CBD5E1; font-size: 13.5px; text-decoration: none; }
+.spu-ftr-links a:hover { color: var(--sp-gold-bright); }
+.spu-ftr-bottom {
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #64748B;
+}
+
+#ca-wa-widget {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 99995;
+}
+.spu-wa-pop {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: 60px;
+  width: 332px;
+  background: #FFFFFF;
+  border: 1px solid var(--sp-border-strong);
+  border-radius: 16px;
+  box-shadow: 0 22px 48px rgba(11, 31, 58, 0.26);
+  overflow: hidden;
+}
+#ca-wa-widget.is-open .spu-wa-pop { display: block; }
+.spu-wa-hdr { background: var(--sp-navy); color: #FFFFFF; padding: 14px 16px; }
+.spu-wa-hdr strong { display: block; font-size: 14px; }
+.spu-wa-hdr span { font-size: 11.5px; color: var(--sp-gold-bright); }
+.spu-wa-body { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.spu-wa-opt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #14532D;
+  text-decoration: none;
+  font-size: 12.8px;
+  font-weight: 700;
+}
+.spu-wa-opt:hover { background: #DCFCE7; }
+.spu-wa-opt small { display: block; font-size: 11px; font-weight: 600; color: var(--sp-wa); }
+.spu-wa-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: none;
+  background: var(--sp-wa);
+  color: #FFFFFF;
+  font-family: var(--sp-font-sans);
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.36);
+}
+.spu-wa-fab:hover { background: var(--sp-wa-dark); }
+
+@media (max-width: 1140px) {
+  .spu-nav, .spu-hdr-cta, .spu-top-links { display: none !important; }
+  .spu-mob-btn { display: inline-flex; }
+  .spu-fair-grid { grid-template-columns: 1fr; }
+  .spu-ftr-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  :root { --sp-header-h: 94px; }
+  .spu-navbar { height: 60px; padding: 0 16px; }
+  .spu-topbar-inner { padding: 0 16px; font-size: 10.5px; }
+  .spu-fair-box { padding: 24px 18px; }
+  .spu-ftr-grid { grid-template-columns: 1fr; }
+}

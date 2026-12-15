@@ -232,7 +232,7 @@
           '<a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ SISTAR Fair 3-Card ↗</a>' +
           '<a href="' + m.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com</a>' +
           '<a href="' + m.domains.medix + '" target="_blank" rel="noopener">sistar-medix</a>' +
-          '<a href="' + m.domains.dazzle + '">DAZZLE Portal ↗</a>' +
+          '<a href="' + m.domains.dazzle + '">DAZZLE Portal ↗</a><a href="./ca-korea/index.html" style="color:#7DD3FC;font-weight:700;">CA KOREA Portal ↗</a>' +
         '</div>' +
       '</div></div>' +
       '<div class="corp-navbar">' +
@@ -254,7 +254,7 @@
 
     var drw = document.createElement("div");
     drw.id = "corp-mobile-drawer";
-    drw.innerHTML = '<nav class="corp-mob-nav">' + mobHtml + '<a href="./proposals.html" style="color:var(--corp-orange-dark);"><span>' + tx("B2B Proposals", "Proposal B2B") + '</span><span>→</span></a></nav>' +
+    drw.innerHTML = '<nav class="corp-mob-nav">' + mobHtml + '<a href="./proposals.html" style="color:var(--corp-orange-dark);"><span>' + tx("B2B Proposals", "Proposal B2B") + '</span><span>→</span></a><a href="./ca-korea/index.html" style="color:#145DA0;"><span>🇰🇷 CA KOREA Portal (28 SKUs)</span><span>↗</span></a></nav>' +
       '<div class="corp-mob-card"><strong style="color:#FDE68A;">' + m.topIdentity + '</strong><br>' + m.indonesiaEntity +
       '<br><br><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;">🔥 SISTAR Fair 3-Card Proposal ↗</a>' +
       '<br><br>WhatsApp: <a href="' + wa("Hello sisPet Inc., I would like to discuss partnership & product supply.") + '" target="_blank">' + m.whatsappDisplay + '</a>' +
@@ -291,7 +291,7 @@
           '<li><a href="./solutions.html">Hygienic, Litters &amp; General Living</a></li>' +
           '<li><a href="./solutions.html">Pet-Tech &amp; AI Volume Deals</a></li>' +
           '<li><a href="./partnership.html">6-Mo Buy-Back &amp; ODM R&amp;D</a></li>' +
-          '<li><a href="./about.html">20-Year Milestone</a></li>' +
+          '<li><a href="./ca-korea/index.html" style="color:#7DD3FC;font-weight:700;">🇰🇷 CA KOREA Portal (28 SKUs) ↗</a></li><li><a href="./about.html">20-Year Milestone</a></li>' +
         '</ul></div>' +
         '<div class="corp-ftr-col"><h4>' + tx("Direct Contact", "Kontak Resmi") + '</h4>' +
           '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong>' + m.topIdentity + '</strong><br>' + m.indonesiaEntity + '</p>' +
