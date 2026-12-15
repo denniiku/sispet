@@ -252,3 +252,42 @@
   else mountShell();
   window.addEventListener("resize", syncTopbarHeight);
 })();
+;
+/* === SC_PT_RUNTIME_LINK_START === */
+(function() {
+  var PT_URL = "https://sistarcompany.com/pt-sistar-indonesia/";
+  var PT_RE = /\bPT\.?\s+(?:SISTAR|Sistar)\s+Indonesia\b/g;
+  function linkifyPtNodes() {
+    if (!document.body || !document.createTreeWalker) return;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+    var list = [], n;
+    while ((n = walker.nextNode())) {
+      if (!n.nodeValue || n.nodeValue.indexOf("Indonesia") === -1) continue;
+      PT_RE.lastIndex = 0;
+      if (!PT_RE.test(n.nodeValue)) continue;
+      var p = n.parentElement;
+      if (!p || p.closest("script, style, button, option, textarea, svg, title, .sc-pt-sublink")) continue;
+      var anc = p.closest("a");
+      if (anc && (anc.getAttribute("href") || "").indexOf("pt-sistar-indonesia") !== -1) continue;
+      list.push({ node: n, inAnchor: !!anc });
+    }
+    list.forEach(function(item) {
+      var tn = item.node, par = tn.parentElement;
+      if (!par) return;
+      var wrap = document.createElement("span");
+      var safe = tn.nodeValue.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      wrap.innerHTML = item.inAnchor
+        ? safe.replace(PT_RE, '<span class="sc-pt-sublink notranslate" role="link" tabindex="0" style="cursor:pointer;text-decoration:underline;text-underline-offset:3px;" onclick="event.preventDefault();event.stopPropagation();window.open(\'' + PT_URL + '\',\'_blank\',\'noopener,noreferrer\');">$&</span>')
+        : safe.replace(PT_RE, '<a href="' + PT_URL + '" target="_blank" rel="noopener noreferrer" class="sc-pt-link notranslate" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">$&</a>');
+      while (wrap.firstChild) par.insertBefore(wrap.firstChild, tn);
+      par.removeChild(tn);
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function() { setTimeout(linkifyPtNodes, 80); setTimeout(linkifyPtNodes, 400); });
+  } else {
+    setTimeout(linkifyPtNodes, 80);
+  }
+  document.addEventListener("click", function() { setTimeout(linkifyPtNodes, 100); });
+})();
+/* === SC_PT_RUNTIME_LINK_END === */
