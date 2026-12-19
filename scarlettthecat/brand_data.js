@@ -8,8 +8,8 @@
     emblemLetter: "S",
     sisterName: "Forever-Young Dog",
     sisterHref: "../foreveryoungdog/index.html",
-    conceptA: "./storage/concept_pouch_a.jpg",
-    conceptB: "./storage/concept_pouch_b.jpg",
+    conceptA: "./storage/packages/stc-01.png",
+    conceptB: "./storage/packages/stc-02.png",
     heroImg1: "./storage/hero-scarlett-cat.jpg",
     heroImg2: "./storage/hero-scarlett-bowl.jpg",
     taglineEn: "Human-Grade Functional Feline Cuisine — Where Every Meal Becomes Preventative Care.",
@@ -20,7 +20,7 @@
     philosophyId: "Diproduksi di Korea menggunakan daging ayam segar tanpa tulang & salmon murni berstandar pangan manusia—tanpa tepung hasil sampingan (meat-meal), tanpa pengawet sintetis, dan diperkaya superfood fungsional N.B.S.",
     skus: [
       {
-        slug: "hairball-care", code: "STC-01", focus: "hairball", photo: "./storage/cat-sku-01-hairball.jpg",
+        slug: "hairball-care", code: "STC-01", pkgImg: "./storage/packages/stc-01.png", focus: "hairball", photo: "./storage/cat-sku-01-hairball.jpg",
         badgeEn: "HAIRBALL & DIGESTIVE FLOW", badgeId: "KONTROL HAIRBALL & CERNA",
         nameEn: "Scarlett Worriless Hairball Care", nameId: "Scarlett Perawatan Hairball & Pencernaan",
         stageEn: "All Adult & Indoor Cats", stageId: "Kucing Dewasa & Rumahan (Indoor)",
@@ -31,7 +31,7 @@
         descId: "Kombinasi serat pangan alami membantu mengeluarkan gumpalan bulu yang tertelan secara lembut melalui saluran cerna sekaligus menjaga kualitas feses sehat dan minim bau."
       },
       {
-        slug: "radiant-skin-coat", code: "STC-02", focus: "coat", photo: "./storage/cat-sku-02-skincoat.jpg",
+        slug: "radiant-skin-coat", code: "STC-02", pkgImg: "./storage/packages/stc-02.png", focus: "coat", photo: "./storage/cat-sku-02-skincoat.jpg",
         badgeEn: "OMEGA GLOW • SALMON & BLUEBERRY", badgeId: "KILAU BULU • SALMON & BLUEBERRY",
         nameEn: "Scarlett Radiant Skin & Coat (Salmon & Blueberry)", nameId: "Scarlett Kilau Kulit & Bulu (Salmon & Blueberry)",
         stageEn: "All Life Stages / Show & Longhair Cats", stageId: "Semua Usia / Kucing Bulu Panjang",
@@ -42,7 +42,7 @@
         descId: "Asam lemak Omega-3/6 dari salmon segar bersama antioksidan blueberry menutrisi lapisan kulit sensitif dan menjadikan bulu kucing halus berkilau."
       },
       {
-        slug: "no-stress-calming", code: "STC-03", focus: "calming", photo: "./storage/cat-sku-03-nostress.jpg",
+        slug: "no-stress-calming", code: "STC-03", pkgImg: "./storage/packages/stc-03.png", focus: "calming", photo: "./storage/cat-sku-03-nostress.jpg",
         badgeEn: "NO-STRESS CALMING & URINARY", badgeId: "ANTI-STRES & KESEHATAN KEMIH",
         nameEn: "Scarlett No-Stress Calming & Urinary Balance", nameId: "Scarlett Ketenangan & Keseimbangan Kemih",
         stageEn: "Sensitive & Multi-Cat Households", stageId: "Kucing Sensitif & Rumah Multi-Kucing",
@@ -53,7 +53,7 @@
         descId: "Dirancang bagi kucing indoor yang rentan stres lingkungan—memadukan L-Theanine, L-Tryptophan, dan ekstrak chamomile dengan rasio mineral penjaga pH saluran kemih."
       },
       {
-        slug: "indoor-healthy-weight", code: "STC-04", focus: "weight", photo: "./storage/cat-sku-04-weight.jpg",
+        slug: "indoor-healthy-weight", code: "STC-04", pkgImg: "./storage/packages/stc-04.png", focus: "weight", photo: "./storage/cat-sku-04-weight.jpg",
         badgeEn: "METABOLIC & STERILIZED FIT", badgeId: "BERAT IDEAL & KUCING STERIL",
         nameEn: "Scarlett Optimal Weight & Sterilized Care", nameId: "Scarlett Berat Badan Ideal & Kucing Steril",
         stageEn: "Neutered / Less-Active Indoor Cats", stageId: "Kucing Steril / Aktivitas Rendah",
@@ -64,7 +64,7 @@
         descId: "Resep tinggi protein dengan lemak terkontrol 10%, L-Karnitin, dan karbohidrat indeks glikemik rendah untuk menjaga bobot ideal pasca-steril."
       },
       {
-        slug: "kitten-solid-growth", code: "STC-05", focus: "growth", photo: "./storage/cat-sku-05-kitten.jpg",
+        slug: "kitten-solid-growth", code: "STC-05", pkgImg: "./storage/packages/stc-05.png", focus: "growth", photo: "./storage/cat-sku-05-kitten.jpg",
         badgeEn: "KITTEN & MOTHER VITAL GROWTH", badgeId: "PERTUMBUHAN ANAK KUCING & INDUK",
         nameEn: "Scarlett Solid Growth Kitten & Queen", nameId: "Scarlett Pertumbuhan Optimal Kitten & Induk",
         stageEn: "Kittens (<12 Mos) & Nursing Queens", stageId: "Anak Kucing (<12 Bln) & Induk Menyusui",
@@ -75,7 +75,7 @@
         descId: "Nutrisi padat 36% protein dan 18% lemak sehat dengan DHA, L-Lisin, serta beta-glukan untuk perkembangan otak, penglihatan, imun, dan tulang anak kucing."
       },
       {
-        slug: "active-senior-longevity", code: "STC-06", focus: "senior", photo: "./storage/cat-sku-06-senior.jpg",
+        slug: "active-senior-longevity", code: "STC-06", pkgImg: "./storage/packages/stc-06.png", focus: "senior", photo: "./storage/cat-sku-06-senior.jpg",
         badgeEn: "SENIOR 7+ RENAL & VITALITY", badgeId: "SENIOR 7+ VITALITAS & GINJAL",
         nameEn: "Scarlett Active Senior 7+ Longevity", nameId: "Scarlett Vitalitas Senior 7+ & Umur Panjang",
         stageEn: "Mature & Senior Cats (7+ Years)", stageId: "Kucing Dewasa Matang & Senior (7+ Tahun)",

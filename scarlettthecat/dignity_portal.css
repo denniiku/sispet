@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Dignity & Trust Upgrade CSS — US Packaging Archetypes, Deep PDP & Korean ODM
+   ========================================================================== */
+.dg-eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px; border-radius: 999px;
+  background: var(--ob-brand-soft); border: 1px solid rgba(15,23,42,0.12);
+  color: var(--ob-brand); font-family: var(--ob-font-mono);
+  font-size: 11px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.dg-title { font-size: clamp(24px, 2.8vw, 35px); font-weight: 800; color: var(--ob-navy); line-height: 1.22; margin: 0 0 10px; }
+.dg-title em { font-family: var(--ob-font-serif); font-style: italic; color: var(--ob-brand); font-weight: 600; }
+.dg-desc { font-size: 15px; color: var(--ob-muted); line-height: 1.7; margin: 0; max-width: 860px; }
+
+/* Hero Dual Real Package Pedestal */
+.dg-hero-pedestal {
+  background: rgba(255,255,255,0.07); border: 1.5px solid rgba(253,230,138,0.38);
+  border-radius: 22px; padding: 20px; box-shadow: 0 24px 50px rgba(0,0,0,0.35);
+}
+.dg-hero-bags { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.dg-hero-bag-box {
+  background: #EAECEF; border-radius: 14px; padding: 10px; text-align: center;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+.dg-hero-bag-box img { width: 100%; height: 265px; object-fit: contain; display: block; margin: 0 auto 6px; border-radius: 8px; }
+.dg-hero-bag-box small { display: block; font-family: var(--ob-font-mono); font-size: 10px; font-weight: 800; color: var(--ob-brand); }
+.dg-hero-bag-box strong { display: block; font-size: 12px; color: #0F172A; }
+
+/* 4 US Packaging Concept Archetypes Showcase */
+.dg-arch-card {
+  background: #FFFFFF; border: 1.5px solid var(--ob-border-strong); border-radius: 20px;
+  overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+  box-shadow: 0 12px 28px -12px rgba(11,31,58,0.1);
+}
+.dg-arch-img {
+  height: 330px; background: #ECEEF0; padding: 12px;
+  display: flex; align-items: center; justify-content: center;
+  border-bottom: 1px solid var(--ob-border); position: relative;
+}
+.dg-arch-img img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; border-radius: 8px; }
+.dg-arch-tag {
+  position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 6px;
+  background: rgba(7,20,38,0.88); color: var(--ob-gold);
+  font-family: var(--ob-font-mono); font-size: 9.8px; font-weight: 800;
+}
+.dg-arch-body { padding: 18px 20px 20px; }
+
+/* Filter & Search Bar */
+.dg-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
+.dg-fbtn {
+  padding: 8px 15px; border-radius: 999px; border: 1.5px solid var(--ob-border-strong);
+  background: #FFF; color: var(--ob-ink); font-size: 12.8px; font-weight: 700; cursor: pointer;
+}
+.dg-fbtn.is-active { background: var(--ob-brand); border-color: var(--ob-brand); color: #FFF; }
+
+.dg-ga-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 12px 0; }
+.dg-ga-box { background: var(--ob-brand-soft); border: 1px solid rgba(15,23,42,0.1); border-radius: 8px; padding: 6px; text-align: center; }
+.dg-ga-box small { display: block; font-family: var(--ob-font-mono); font-size: 9.5px; color: var(--ob-muted); }
+.dg-ga-box strong { font-family: var(--ob-font-mono); font-size: 12px; color: var(--ob-brand); font-weight: 800; }
+
+/* Deep PDP Datasheet Layout */
+.dg-pdp-grid { display: grid; grid-template-columns: 0.94fr 1.06fr; gap: 34px; align-items: start; }
+.dg-pdp-gal {
+  background: #FFF; border: 1.5px solid var(--ob-border-strong); border-radius: 22px;
+  padding: 22px; position: sticky; top: 120px;
+}
+.dg-pdp-stage {
+  height: 440px; background: linear-gradient(180deg, #ECEEF1 0%, #DFE3E8 100%);
+  border-radius: 16px; padding: 14px; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden; margin-bottom: 12px; border: 1px solid var(--ob-border);
+}
+.dg-pdp-stage img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.dg-pdp-stage img.is-photo-cover { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+.dg-pdp-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.dg-tbtn { height: 74px; border-radius: 10px; border: 2px solid var(--ob-border); background: #F8FAFC; padding: 4px; cursor: pointer; overflow: hidden; }
+.dg-tbtn.is-active { border-color: var(--ob-brand); background: var(--ob-brand-soft); }
+.dg-tbtn img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+.dg-pdp-spec { background: #FFF; border: 1.5px solid var(--ob-border-strong); border-radius: 22px; padding: 30px 32px; }
+.dg-table-wrap { background: #FFF; border: 1px solid var(--ob-border); border-radius: 18px; overflow-x: auto; }
+.dg-table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 13.3px; }
+.dg-table th { background: var(--ob-navy); color: #FFF; font-family: var(--ob-font-mono); font-size: 11px; text-transform: uppercase; padding: 13px 15px; text-align: left; }
+.dg-table td { padding: 12px 15px; border-bottom: 1px solid var(--ob-border); color: var(--ob-ink); vertical-align: top; }
+.dg-table tr:nth-child(even) td { background: #F9FBFD; }
+
+.dg-free-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 16px; }
+.dg-free-pill {
+  background: #F8FAFC; border: 1px solid var(--ob-border-strong); border-radius: 12px;
+  padding: 12px 8px; text-align: center; font-size: 11.5px; font-weight: 800; color: var(--ob-navy);
+}
+.dg-free-pill span { display: block; font-family: var(--ob-font-mono); font-size: 10px; color: var(--ob-brand); margin-bottom: 3px; }
+
+/* Korean ODM Whitepaper Blocks */
+.dg-odm-step-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.dg-odm-step {
+  background: #FFF; border: 1px solid var(--ob-border); border-top: 4px solid var(--ob-brand);
+  border-radius: 16px; padding: 18px;
+}
+.dg-odm-step small { font-family: var(--ob-font-mono); font-size: 10.5px; font-weight: 800; color: var(--ob-brand); display: block; margin-bottom: 4px; }
+.dg-odm-step h4 { margin: 0 0 6px; font-size: 15.5px; color: var(--ob-navy); }
+.dg-odm-step p { margin: 0; font-size: 12.8px; color: var(--ob-muted); line-height: 1.55; }
+
+@media (max-width: 1040px) {
+  .dg-pdp-grid { grid-template-columns: 1fr; }
+  .dg-pdp-gal { position: static; }
+  .dg-free-grid { grid-template-columns: repeat(3, 1fr); }
+  .dg-odm-step-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .dg-hero-bags, .dg-odm-step-grid { grid-template-columns: 1fr; }
+  .dg-free-grid { grid-template-columns: repeat(2, 1fr); }
+}

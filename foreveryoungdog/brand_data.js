@@ -8,8 +8,8 @@
     emblemLetter: "F",
     sisterName: "Scarlett the Cat",
     sisterHref: "../scarlettthecat/index.html",
-    conceptA: "./storage/concept_pouch_a.jpg",
-    conceptB: "./storage/concept_pouch_b.jpg",
+    conceptA: "./storage/packages/fyd-06.png",
+    conceptB: "./storage/packages/fyd-02.png",
     heroImg1: "./storage/hero-fy-dog.jpg",
     heroImg2: "./storage/hero-fy-active.jpg",
     taglineEn: "The Art of Eternal Canine Vitality — 12 Targeted Human-Grade Functional Recipes.",
@@ -20,7 +20,7 @@
     philosophyId: "Diformulasikan di Korea dengan daging bebek, ayam, domba, dan salmon segar kualitas pangan manusia—tanpa meat-meal, tanpa pengawet buatan, serta diperkaya herbal & superfood fungsional N.B.S.",
     skus: [
       {
-        slug: "strong-joint-care", code: "FYD-01", focus: "joint", photo: "./storage/dog-sku-01-joint.jpg",
+        slug: "strong-joint-care", code: "FYD-01", pkgImg: "./storage/packages/fyd-01.png", focus: "joint", photo: "./storage/dog-sku-01-joint.jpg",
         badgeEn: "JOINT & PATELLA CARE (~8MM)", badgeId: "PERAWATAN SENDI & PATELLA",
         nameEn: "Forever-Young Strong Joint & Patella Care", nameId: "Forever-Young Penguat Sendi & Patella",
         stageEn: "All Breeds / Small & Indoor Dogs", stageId: "Semua Ras / Anjing Kecil & Indoor",
@@ -31,7 +31,7 @@
         descId: "Melindungi tulang rawan lutut (patella) dan pinggul anjing menggunakan ekstrak kerang hijau, glukosamin, kondroitin, serta herbal pendukung sendi."
       },
       {
-        slug: "strong-joint-large-bite", code: "FYD-02", focus: "joint", photo: "./storage/dog-sku-02-joint-large.jpg",
+        slug: "strong-joint-large-bite", code: "FYD-02", pkgImg: "./storage/packages/fyd-02.png", focus: "joint", photo: "./storage/dog-sku-02-joint-large.jpg",
         badgeEn: "LARGE BITE (~13MM) • JOINT", badgeId: "LARGE BITE (~13MM) • SENDI",
         nameEn: "Forever-Young Strong Joint — Large Bite", nameId: "Forever-Young Penguat Sendi — Large Bite",
         stageEn: "Medium & Large Breed Dogs", stageId: "Anjing Ras Sedang & Besar",
@@ -42,7 +42,7 @@
         descId: "Ukuran kibble ~13mm mendorong kunyahan optimal pada anjing ras sedang-besar sekaligus memberikan perlindungan intensif bagi sendi penopang beban."
       },
       {
-        slug: "radiant-skin-coat", code: "FYD-03", focus: "coat", photo: "./storage/dog-sku-03-skincoat.jpg",
+        slug: "radiant-skin-coat", code: "FYD-03", pkgImg: "./storage/packages/fyd-03.png", focus: "coat", photo: "./storage/dog-sku-03-skincoat.jpg",
         badgeEn: "RADIANT SKIN & COAT", badgeId: "KESEHATAN KULIT & KILAU BULU",
         nameEn: "Forever-Young Radiant Skin & Coat", nameId: "Forever-Young Kulit Sehat & Bulu Berkilau",
         stageEn: "Adult & All-Stage Dogs (~3,330 kcal/kg)", stageId: "Anjing Dewasa & Semua Usia",
@@ -53,7 +53,7 @@
         descId: "Resep harian seimbang 24% protein & 12% lemak dengan Omega-3 laut, vitamin sea buckthorn, dan biotin untuk kulit tenang bebas kusam."
       },
       {
-        slug: "healthy-gut-microbiome", code: "FYD-04", focus: "gut", photo: "./storage/dog-sku-04-gut.jpg",
+        slug: "healthy-gut-microbiome", code: "FYD-04", pkgImg: "./storage/packages/fyd-04.png", focus: "gut", photo: "./storage/dog-sku-04-gut.jpg",
         badgeEn: "PROBIOTIC GUT & LOW ODOR", badgeId: "PENCERNAAN & PROBIOTIK USUS",
         nameEn: "Forever-Young Healthy Gut & Microbiome", nameId: "Forever-Young Pencernaan Sehat & Mikrobioma",
         stageEn: "Sensitive Stomach Dogs (All Ages)", stageId: "Anjing Pencernaan Sensitif",
@@ -64,7 +64,7 @@
         descId: "Protein terhidrolisis meringankan beban cerna sementara sinbiotik menjaga keseimbangan bakteri baik usus dan mengurangi bau kotoran."
       },
       {
-        slug: "optimal-weight-fit", code: "FYD-05", focus: "weight", photo: "./storage/dog-sku-05-weight.jpg",
+        slug: "optimal-weight-fit", code: "FYD-05", pkgImg: "./storage/packages/fyd-05.png", focus: "weight", photo: "./storage/dog-sku-05-weight.jpg",
         badgeEn: "LOW-FAT 7% WEIGHT CONTROL", badgeId: "RENDAH LEMAK 7% • BERAT IDEAL",
         nameEn: "Forever-Young Optimal Weight & Metabolic Fit", nameId: "Forever-Young Kontrol Berat Badan Ideal",
         stageEn: "Overweight / Neutered Adult Dogs", stageId: "Anjing Kelebihan Berat / Steril",
@@ -75,7 +75,7 @@
         descId: "Kadar lemak rendah 7% dengan 23% protein tanpa lemak dan L-Karnitin membantu manajemen berat badan sehat sambil menjaga rasa kenyang."
       },
       {
-        slug: "active-aging-senior", code: "FYD-06", focus: "senior", photo: "./storage/dog-sku-06-senior.jpg",
+        slug: "active-aging-senior", code: "FYD-06", pkgImg: "./storage/packages/fyd-06.png", focus: "senior", photo: "./storage/dog-sku-06-senior.jpg",
         badgeEn: "SENIOR 7+ LONGEVITY SIGNATURE", badgeId: "VITALITAS SENIOR 7+ UNGGULAN",
         nameEn: "Forever-Young Active Aging 7+ Vitality", nameId: "Forever-Young Vitalitas Penuaan Aktif 7+",
         stageEn: "Senior Dogs (7+ Years)", stageId: "Anjing Senior (7+ Tahun)",
@@ -86,7 +86,7 @@
         descId: "Formula unggulan umur panjang yang menyatukan protein mudah cerna, superfood beri, CoQ10 jantung, DHA kognitif, dan mineral ramah ginjal."
       },
       {
-        slug: "immune-defense-complex", code: "FYD-07", focus: "immune", photo: "./storage/dog-sku-07-immune.jpg",
+        slug: "immune-defense-complex", code: "FYD-07", pkgImg: "./storage/packages/fyd-07.png", focus: "immune", photo: "./storage/dog-sku-07-immune.jpg",
         badgeEn: "ORIENTAL HERB IMMUNE SHIELD", badgeId: "PERTAHANAN IMUN & HERBAL KOREA",
         nameEn: "Forever-Young Robust Immune Defense", nameId: "Forever-Young Pertahanan Sistem Imun",
         stageEn: "All Life Stages / Recovery & Vitality", stageId: "Semua Usia / Daya Tahan Tubuh",
@@ -97,7 +97,7 @@
         descId: "Terinspirasi nutrisi restoratif Korea—diperkaya saponin ginseng merah, beta-glukan, dan antioksidan alami untuk daya tahan tubuh sepanjang tahun."
       },
       {
-        slug: "puppy-solid-growth", code: "FYD-08", focus: "growth", photo: "./storage/dog-sku-08-puppy.jpg",
+        slug: "puppy-solid-growth", code: "FYD-08", pkgImg: "./storage/packages/fyd-08.png", focus: "growth", photo: "./storage/dog-sku-08-puppy.jpg",
         badgeEn: "PUPPY & MOTHER GROWTH", badgeId: "PERTUMBUHAN PUPPY & INDUK",
         nameEn: "Forever-Young Solid Growth Puppy", nameId: "Forever-Young Pertumbuhan Optimal Puppy",
         stageEn: "Puppies (<12 Mos) & Pregnant/Nursing Moms", stageId: "Anak Anjing (<12 Bln) & Induk",
@@ -108,7 +108,7 @@
         descId: "Kandungan 27% protein dan 16% lemak sehat dengan kolostrum, DHA, serta rasio kalsium:fosfor ideal untuk tulang kuat dan imunitas awal."
       },
       {
-        slug: "bright-eye-tear-care", code: "FYD-09", focus: "eye", photo: "./storage/dog-sku-09-eye.jpg",
+        slug: "bright-eye-tear-care", code: "FYD-09", pkgImg: "./storage/packages/fyd-09.png", focus: "eye", photo: "./storage/dog-sku-09-eye.jpg",
         badgeEn: "BRIGHT EYE & TEAR-STAIN CARE", badgeId: "KESEHATAN MATA & NODA AIR MATA",
         nameEn: "Forever-Young Sparkling Eye & Tear Care", nameId: "Forever-Young Mata Jernih & Kontrol Noda",
         stageEn: "Small & White-Coat Indoor Breeds", stageId: "Anjing Kecil & Berbulu Putih/Terang",
@@ -119,7 +119,7 @@
         descId: "Basis protein hipoalergenik membantu mengurangi produksi air mata berlebih sementara lutein, zeaxanthin, dan bilberry menjaga kejernihan mata."
       },
       {
-        slug: "total-wellbeing-daily", code: "FYD-10", focus: "wellbeing", photo: "./storage/dog-sku-10-wellbeing.jpg",
+        slug: "total-wellbeing-daily", code: "FYD-10", pkgImg: "./storage/packages/fyd-10.png", focus: "wellbeing", photo: "./storage/dog-sku-10-wellbeing.jpg",
         badgeEn: "6-IN-1 TOTAL WELLBEING (~8MM)", badgeId: "6-IN-1 TOTAL WELLBEING HARIAN",
         nameEn: "Forever-Young Total Wellbeing Balance", nameId: "Forever-Young Keseimbangan Total Wellbeing",
         stageEn: "All Adult & Multi-Dog Households", stageId: "Anjing Dewasa & Multi-Anjing",
@@ -130,7 +130,7 @@
         descId: "Nutrisi harian menyeluruh yang merawat pencernaan, kilau bulu, sendi, imunitas, dan kelezatan tinggi dalam satu formula praktis."
       },
       {
-        slug: "total-wellbeing-large-bite", code: "FYD-11", focus: "wellbeing", photo: "./storage/dog-sku-11-wellbeing-lg.jpg",
+        slug: "total-wellbeing-large-bite", code: "FYD-11", pkgImg: "./storage/packages/fyd-11.png", focus: "wellbeing", photo: "./storage/dog-sku-11-wellbeing-lg.jpg",
         badgeEn: "LARGE BITE (~13MM) • WELLBEING", badgeId: "LARGE BITE (~13MM) • WELLBEING",
         nameEn: "Forever-Young Total Wellbeing — Large Bite", nameId: "Forever-Young Total Wellbeing — Large Bite",
         stageEn: "Medium & Large Adult Dogs", stageId: "Anjing Dewasa Ras Sedang & Besar",
@@ -141,7 +141,7 @@
         descId: "Menghadirkan nutrisi holistik 6-in-1 Total Wellbeing dalam tekstur kibble besar ~13mm yang pas untuk anjing ras sedang dan besar."
       },
       {
-        slug: "active-mobility-plus", code: "FYD-12", focus: "joint", photo: "./storage/dog-sku-12-mobility.jpg",
+        slug: "active-mobility-plus", code: "FYD-12", pkgImg: "./storage/packages/fyd-12.png", focus: "joint", photo: "./storage/dog-sku-12-mobility.jpg",
         badgeEn: "ACTIVE MOBILITY & MUSCLE PLUS", badgeId: "MOBILITAS AKTIF & OTOT KUAT",
         nameEn: "Forever-Young Active Mobility & Muscle Plus", nameId: "Forever-Young Mobilitas Aktif & Penguat Otot",
         stageEn: "Active, Agile & Joint-Sensitive Dogs", stageId: "Anjing Aktif & Perawatan Mobilitas Intensif",
