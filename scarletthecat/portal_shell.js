@@ -173,6 +173,18 @@
         listeners.forEach(function (fn) { fn(lang); });
       });
     });
+        hdr.querySelectorAll(".ob-nav a, .ob-mob-nav a").forEach(function (a) {
+      var h = a.getAttribute("href") || "";
+      if (window.__SC_BUILT_FILES && h.indexOf("./") === 0) {
+        var targetF = h.replace("./", "").split("#")[0];
+        if (targetF && window.__SC_BUILT_FILES.indexOf(targetF) === -1) {
+          var fallbackHash = "#lineup-showcase";
+          if (targetF.indexOf("facility") !== -1) fallbackHash = "#facility-snapshot";
+          if (targetF.indexOf("odm") !== -1 || targetF.indexOf("contact") !== -1) fallbackHash = "#odm-customizer";
+          a.setAttribute("href", "./index.html" + fallbackHash);
+        }
+      }
+    });
     document.getElementById("ob-mob-btn").addEventListener("click", function () {
       var open = drw.classList.toggle("is-open");
       this.textContent = open ? "✕" : "☰";
