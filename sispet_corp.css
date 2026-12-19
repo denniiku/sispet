@@ -847,3 +847,307 @@ body.sispet-corp-body {
   color: #FDE68A !important;
   text-decoration-color: #FDE68A;
 }
+
+/* === CONTEXTUAL PORTAL DEEP-LINKS UPGRADE === */
+
+/* 1. Header Brand Dropdown */
+.corp-nav-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.corp-nav-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 280px;
+  background: #FFFFFF;
+  border: 1px solid var(--corp-border-strong);
+  border-radius: 14px;
+  padding: 9px;
+  box-shadow: 0 20px 44px rgba(11, 31, 58, 0.16);
+  z-index: 99996;
+}
+.corp-nav-item:hover .corp-nav-dropdown,
+.corp-nav-item:focus-within .corp-nav-dropdown {
+  display: block;
+}
+.corp-nav-dropdown a {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px !important;
+  border-radius: 9px !important;
+  font-size: 12.8px !important;
+  font-weight: 700 !important;
+  color: var(--corp-ink) !important;
+  text-decoration: none;
+  box-shadow: none !important;
+}
+.corp-nav-dropdown a:hover {
+  background: var(--corp-azure-soft) !important;
+  color: var(--corp-azure) !important;
+}
+.corp-nav-dropdown .dd-divider {
+  height: 1px;
+  background: var(--corp-border);
+  margin: 6px 4px;
+}
+.corp-nav-dropdown .dd-badge {
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--corp-orange-soft);
+  color: var(--corp-orange-dark);
+}
+.corp-nav-dropdown .dd-badge.is-blue {
+  background: var(--corp-azure-soft);
+  color: var(--corp-azure);
+}
+
+/* 2. Contextual Deep-Link Pills inside Cards */
+.ctx-links-box {
+  margin: 12px 0 14px;
+  padding: 11px 12px;
+  border-radius: 11px;
+  background: #F8FAFC;
+  border: 1px solid var(--corp-border);
+}
+.ctx-links-lbl {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--corp-muted);
+  margin-bottom: 7px;
+}
+.ctx-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ctx-pill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: var(--corp-azure-soft);
+  border: 1px solid rgba(20, 93, 160, 0.24);
+  color: var(--corp-azure) !important;
+  font-size: 11.8px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.ctx-pill-link:hover {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+}
+.ctx-pill-link.is-warm {
+  background: var(--corp-orange-soft);
+  border-color: rgba(232, 93, 42, 0.28);
+  color: var(--corp-orange-dark) !important;
+}
+.ctx-pill-link.is-warm:hover {
+  background: var(--corp-orange);
+  border-color: var(--corp-orange);
+  color: #FFFFFF !important;
+}
+
+/* 3. Dual Flagship Korean Portals Spotlight (DAZZLE x CA KOREA) */
+.portal-duo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+.portal-showcase-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--corp-border-strong);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--corp-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.portal-showcase-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--corp-azure);
+  box-shadow: var(--corp-shadow-lg);
+}
+.portal-sc-banner {
+  position: relative;
+  height: 205px;
+  background: var(--corp-navy);
+  overflow: hidden;
+}
+.portal-sc-banner img.sc-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+.portal-showcase-card:hover .portal-sc-banner img.sc-bg {
+  transform: scale(1.05);
+}
+.portal-sc-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7,20,38,0.12) 20%, rgba(7,20,38,0.84) 100%);
+}
+.portal-sc-domain {
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  z-index: 2;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(7, 20, 38, 0.86);
+  border: 1px solid rgba(253, 230, 138, 0.45);
+  color: #FDE68A;
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+.portal-sc-crest {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  width: 112px;
+  height: auto;
+  border-radius: 10px;
+  z-index: 2;
+  border: 1px solid rgba(255,255,255,0.35);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.portal-sc-headline {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
+  right: 140px;
+  z-index: 2;
+  color: #FFFFFF;
+}
+.portal-sc-headline small {
+  display: block;
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: #93C5FD;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.portal-sc-headline h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  line-height: 1.2;
+}
+.portal-sc-body {
+  padding: 24px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+.portal-deep-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+.portal-deep-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: var(--corp-bg);
+  border: 1px solid var(--corp-border);
+  color: var(--corp-navy) !important;
+  font-size: 12.2px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+.portal-deep-item:hover {
+  background: var(--corp-azure-soft);
+  border-color: var(--corp-azure);
+  color: var(--corp-azure) !important;
+}
+
+/* 4. Channel x Live Portal Assortment Matrix Table */
+.portal-matrix-wrap {
+  background: #FFFFFF;
+  border: 1px solid var(--corp-border);
+  border-radius: 20px;
+  overflow-x: auto;
+  box-shadow: var(--corp-shadow);
+}
+.portal-matrix-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13.3px;
+}
+.portal-matrix-table th {
+  background: var(--corp-navy);
+  color: #FFFFFF;
+  font-family: var(--corp-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 14px 16px;
+  text-align: left;
+}
+.portal-matrix-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--corp-border);
+  color: var(--corp-ink);
+  vertical-align: middle;
+}
+.portal-matrix-table tr:nth-child(even) td {
+  background: var(--corp-bg);
+}
+.portal-matrix-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Clickable Lookbook Tile Link */
+a.lookbook-tile {
+  display: block;
+  text-decoration: none;
+}
+.lookbook-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 7px;
+  font-family: var(--corp-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #7DD3FC;
+}
+
+@media (max-width: 980px) {
+  .portal-duo-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .portal-deep-grid { grid-template-columns: 1fr; }
+  .portal-sc-headline { right: 16px; }
+  .portal-sc-crest { display: none; }
+}
