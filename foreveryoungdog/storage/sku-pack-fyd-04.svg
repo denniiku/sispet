@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 330" width="260" height="330" role="img" aria-label="Forever-Young HEALTHY GUT Concept Pouch">
+  <defs>
+    <linearGradient id="g" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#0B4622"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="130" cy="308" rx="86" ry="10" fill="#000" fill-opacity="0.24"/>
+  <path d="M 46 26 Q 130 18 214 26 L 226 294 Q 130 308 34 294 Z" fill="url(#g)" stroke="#DCFCE7" stroke-opacity="0.65" stroke-width="1.8"/>
+  <line x1="46" y1="48" x2="214" y2="48" stroke="#DCFCE7" stroke-opacity="0.4" stroke-width="1.4"/>
+  <rect x="76" y="58" width="108" height="17" rx="8.5" fill="#000" fill-opacity="0.32"/>
+  <text x="130" y="70" text-anchor="middle" fill="#DCFCE7" font-family="monospace" font-size="8.5" font-weight="700">FYD-04 • CONCEPT</text>
+  <text x="130" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="16.5" font-weight="700">FOREVER-YOUNG</text>
+  <text x="130" y="121" text-anchor="middle" fill="#DCFCE7" font-family="Georgia, serif" font-style="italic" font-size="11.5">Dog • N.B.S. System</text>
+  <rect x="48" y="138" width="164" height="70" rx="11" fill="#000" fill-opacity="0.25" stroke="#DCFCE7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="130" y="164" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="800">HEALTHY GUT</text>
+  <text x="130" y="185" text-anchor="middle" fill="#DCFCE7" font-family="sans-serif" font-size="10" font-weight="600">Synbiotics & Hydrolyzed</text>
+  <rect x="62" y="222" width="62" height="22" rx="6" fill="#DCFCE7"/>
+  <text x="93" y="237" text-anchor="middle" fill="#071426" font-family="monospace" font-size="10" font-weight="800">24% CP</text>
+  <rect x="130" y="222" width="68" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="164" y="236" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.5" font-weight="700">0% MEAL</text>
+  <text x="130" y="264" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="8.5" font-weight="700">SENSITIVE ~8MM</text>
+  <text x="130" y="282" text-anchor="middle" fill="#DCFCE7" font-family="monospace" font-size="8" font-weight="700">KOREA HUMAN-GRADE • ODM</text>
+</svg>
