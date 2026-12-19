@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" role="img" aria-label="sisPet Inc. 5-Step Turnkey ODM Pipeline">
+  <rect x="2" y="2" width="676" height="176" rx="16" fill="#0B1F3A" stroke="#FDE68A" stroke-opacity="0.42" stroke-width="1.5"/>
+  <text x="24" y="30" fill="#FDE68A" font-family="monospace" font-size="11" font-weight="800">🏭 SISPET INC. (*SC- SISTAR COMPANY) — 5-STEP TURNKEY KOREAN ODM PIPELINE</text>
+  <g font-family="sans-serif">
+    <rect x="18" y="46" width="120" height="114" rx="11" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.4"/>
+    <text x="28" y="66" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">STEP 01</text>
+    <text x="28" y="86" fill="#FFFFFF" font-size="12" font-weight="800">Concept &amp; SKU</text>
+    <text x="28" y="105" fill="#CBD5E1" font-size="10">Pick Cat (6) / Dog</text>
+    <text x="28" y="120" fill="#CBD5E1" font-size="10">(12) base &amp; target</text>
+    <text x="28" y="135" fill="#FDE68A" font-size="10" font-weight="700">channel margin</text>
+
+    <rect x="148" y="46" width="120" height="114" rx="11" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.4"/>
+    <text x="158" y="66" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">STEP 02</text>
+    <text x="158" y="86" fill="#FFFFFF" font-size="12" font-weight="800">sisLab &amp; PhDs</text>
+    <text x="158" y="105" fill="#CBD5E1" font-size="10">Tune functional</text>
+    <text x="158" y="120" fill="#CBD5E1" font-size="10">actives, kibble die</text>
+    <text x="158" y="135" fill="#FDE68A" font-size="10" font-weight="700">&amp; feeding trial</text>
+
+    <rect x="278" y="46" width="124" height="114" rx="11" fill="#1A3B68" stroke="#E85D2A" stroke-width="1.6"/>
+    <text x="288" y="66" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">STEP 03</text>
+    <text x="288" y="86" fill="#FFFFFF" font-size="12" font-weight="800">Pouch &amp; Label</text>
+    <text x="288" y="105" fill="#CBD5E1" font-size="10">50g trial to 8.5kg</text>
+    <text x="288" y="120" fill="#CBD5E1" font-size="10">custom bag design</text>
+    <text x="288" y="135" fill="#86EFAC" font-size="10" font-weight="700">&amp; compliance check</text>
+
+    <rect x="412" y="46" width="120" height="114" rx="11" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.4"/>
+    <text x="422" y="66" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="700">STEP 04</text>
+    <text x="422" y="86" fill="#FFFFFF" font-size="12" font-weight="800">Cleanroom Mfg</text>
+    <text x="422" y="105" fill="#CBD5E1" font-size="10">Korean HACCP &amp;</text>
+    <text x="422" y="120" fill="#CBD5E1" font-size="10">ISO 9001 run +</text>
+    <text x="422" y="135" fill="#FDE68A" font-size="10" font-weight="700">Chain-Vey QC</text>
+
+    <rect x="542" y="46" width="120" height="114" rx="11" fill="#132F54" stroke="#86EFAC" stroke-opacity="0.5"/>
+    <text x="552" y="66" fill="#86EFAC" font-family="monospace" font-size="10" font-weight="700">STEP 05</text>
+    <text x="552" y="86" fill="#FFFFFF" font-size="12" font-weight="800">RA &amp; Delivery</text>
+    <text x="552" y="105" fill="#CBD5E1" font-size="10">Batch COA, Health</text>
+    <text x="552" y="120" fill="#CBD5E1" font-size="10">Cert, export &amp; O2O</text>
+    <text x="552" y="135" fill="#86EFAC" font-size="10" font-weight="700">sell-out launch</text>
+  </g>
+</svg>

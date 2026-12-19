@@ -85,7 +85,7 @@
         '</nav>' +
 
         '<div class="ob-hdr-actions">' +
-          '<a class="ob-odm-hdr-badge" href="' + wa(WA_MAIN.intl, odmWaMsg) + '" target="_blank" rel="noopener" title="sisPet Inc. Turnkey Private-Label / ODM">' +
+          '<a class="ob-odm-hdr-badge" href="./b2b-odm.html" title="sisPet Inc. Turnkey Private-Label / ODM">' +
             '<strong>🏭 ' + tx("ODM Production Available", "Produksi ODM Tersedia") + '</strong>' +
             '<span>' + tx("Your Brand by sisPet Inc. →", "Merek Anda via sisPet Inc. →") + '</span>' +
           '</a>' +

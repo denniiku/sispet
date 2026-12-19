@@ -1,0 +1,321 @@
+/* ==========================================================================
+   Stage 6 Shared Operations CSS (Facility, B2B & Turnkey ODM, Smart Contact)
+   Adapts automatically to Scarlett (#7A1622) & Forever-Young (#134636)
+   ========================================================================== */
+.s6-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--ob-brand-soft);
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  color: var(--ob-brand);
+  font-family: var(--ob-font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.s6-sec-title {
+  font-size: clamp(24px, 2.8vw, 35px);
+  font-weight: 800;
+  color: var(--ob-navy);
+  line-height: 1.22;
+  margin: 0 0 10px;
+}
+.s6-sec-title em {
+  font-family: var(--ob-font-serif);
+  font-style: italic;
+  color: var(--ob-brand);
+  font-weight: 600;
+}
+.s6-sec-desc {
+  font-size: 15px;
+  color: var(--ob-muted);
+  line-height: 1.7;
+  margin: 0;
+  max-width: 840px;
+}
+
+.s6-diagram-frame {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 16px 38px -14px rgba(11, 31, 58, 0.12);
+}
+.s6-diagram-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+}
+
+/* 4-Gate QC Process Strip */
+.s6-gate-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+.s6-gate-card {
+  background: #FFFFFF;
+  border: 1px solid var(--ob-border);
+  border-top: 4px solid var(--ob-brand);
+  border-radius: 16px;
+  padding: 20px 18px;
+  box-shadow: 0 10px 26px -12px rgba(11, 31, 58, 0.08);
+}
+.s6-gate-card small {
+  display: block;
+  font-family: var(--ob-font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--ob-brand);
+  margin-bottom: 5px;
+}
+.s6-gate-card h4 {
+  margin: 0 0 7px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ob-navy);
+}
+.s6-gate-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ob-muted);
+  line-height: 1.56;
+}
+
+/* Deep Facility Pillar Row Cards */
+.s6-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.s6-pillar-card {
+  background: #FFFFFF;
+  border: 1px solid var(--ob-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px -12px rgba(11, 31, 58, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+.s6-pillar-img {
+  position: relative;
+  height: 205px;
+  background: var(--ob-navy);
+  overflow: hidden;
+}
+.s6-pillar-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.s6-pillar-card:hover .s6-pillar-img img {
+  transform: scale(1.05);
+}
+.s6-pillar-body {
+  padding: 22px 24px 24px;
+  flex: 1;
+}
+.s6-check-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.s6-check-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 6px;
+  font-size: 12.8px;
+  color: var(--ob-ink);
+  font-weight: 600;
+}
+.s6-check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--ob-brand);
+  font-weight: 800;
+}
+
+/* Specification & ODM Comparison Tables */
+.s6-table-wrap {
+  background: #FFFFFF;
+  border: 1px solid var(--ob-border);
+  border-radius: 20px;
+  overflow-x: auto;
+  box-shadow: 0 12px 30px -12px rgba(11, 31, 58, 0.08);
+}
+.s6-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 13.3px;
+}
+.s6-table th {
+  background: var(--ob-navy);
+  color: #FFFFFF;
+  font-family: var(--ob-font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 14px 16px;
+  text-align: left;
+}
+.s6-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--ob-border);
+  color: var(--ob-ink);
+  vertical-align: middle;
+}
+.s6-table tr:nth-child(even) td {
+  background: #F9FBFD;
+}
+
+/* Dual B2B vs Turnkey ODM Comparison Cards */
+.s6-dual-tracks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.s6-track-panel {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 14px 34px -12px rgba(11, 31, 58, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.s6-track-panel.is-odm-highlight {
+  background: linear-gradient(155deg, var(--ob-brand-dark) 0%, var(--ob-brand) 62%, #0B1F3A 100%);
+  border-color: rgba(253, 230, 138, 0.5);
+  color: #FFFFFF;
+}
+.s6-track-panel.is-odm-highlight h3,
+.s6-track-panel.is-odm-highlight p,
+.s6-track-panel.is-odm-highlight li {
+  color: #FFFFFF !important;
+}
+.s6-track-panel.is-odm-highlight .s6-check-list li::before {
+  color: var(--ob-gold);
+}
+
+/* Smart Contact & ODM Brief Builder (contact-us.html) */
+.s6-contact-layout {
+  display: grid;
+  grid-template-columns: 0.86fr 1.34fr;
+  gap: 28px;
+  align-items: start;
+}
+.s6-side-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 14px 34px -12px rgba(11, 31, 58, 0.08);
+  position: sticky;
+  top: 120px;
+}
+.s6-form-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 32px 34px;
+  box-shadow: 0 18px 42px -14px rgba(11, 31, 58, 0.12);
+}
+.s6-field {
+  margin-bottom: 18px;
+}
+.s6-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ob-navy);
+  margin-bottom: 7px;
+}
+.s6-input,
+.s6-select,
+.s6-textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--ob-border-strong);
+  font-family: var(--ob-font-sans);
+  font-size: 14px;
+  color: var(--ob-ink);
+  background: #FFFFFF;
+}
+.s6-input:focus,
+.s6-select:focus,
+.s6-textarea:focus {
+  outline: none;
+  border-color: var(--ob-brand);
+  box-shadow: 0 0 0 3px rgba(20, 93, 160, 0.12);
+}
+.s6-textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+.s6-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.s6-chk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.s6-chk-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: var(--ob-bg);
+  border: 1px solid var(--ob-border);
+  font-size: 12.4px;
+  font-weight: 700;
+  color: var(--ob-ink);
+  cursor: pointer;
+}
+.s6-chk-item input {
+  accent-color: var(--ob-brand);
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+.s6-brief-preview {
+  background: var(--ob-navy-deep);
+  border: 1px solid rgba(253, 230, 138, 0.4);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 18px 0 20px;
+  color: #F8FAFC;
+  font-family: var(--ob-font-mono);
+  font-size: 12px;
+  line-height: 1.58;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 1040px) {
+  .s6-gate-grid, .s6-pillar-grid, .s6-dual-tracks, .s6-contact-layout {
+    grid-template-columns: 1fr;
+  }
+  .s6-side-card { position: static; }
+}
+@media (max-width: 640px) {
+  .s6-grid-2, .s6-chk-grid { grid-template-columns: 1fr; }
+  .s6-form-card, .s6-track-panel { padding: 22px 18px; }
+}
