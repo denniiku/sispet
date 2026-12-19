@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" width="420" height="520" role="img" aria-label="FOREVER-YOUNG Concept Design Pouch">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F2EC"/>
+      <stop offset="100%" stop-color="#E4E0D5"/>
+    </linearGradient>
+    <linearGradient id="bagG" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FBF7EA"/>
+      <stop offset="55%" stop-color="#EFE8D4"/>
+      <stop offset="100%" stop-color="#123D2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="520" rx="22" fill="url(#pBg)"/>
+  <ellipse cx="210" cy="472" rx="135" ry="16" fill="#000000" fill-opacity="0.22"/>
+  <path d="M 88 54 Q 210 46 332 54 L 348 452 Q 210 470 72 452 Z" fill="url(#bagG)" stroke="#123D2B" stroke-opacity="0.55" stroke-width="2"/>
+  <line x1="88" y1="84" x2="332" y2="84" stroke="#123D2B" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="148" y="24" width="124" height="24" rx="12" fill="#0B1F3A"/>
+  <text x="210" y="40" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">CONCEPT DESIGN</text>
+  <rect x="155" y="98" width="110" height="22" rx="6" fill="#FFFFFF" stroke="#123D2B" stroke-width="1"/>
+  <text x="210" y="113" text-anchor="middle" fill="#123D2B" font-family="monospace" font-size="10" font-weight="700">N.B.S. SYSTEM</text>
+  <text x="210" y="168" text-anchor="middle" fill="#103525" font-family="Georgia, serif" font-size="30" font-weight="700">FOREVER-YOUNG</text>
+  <text x="210" y="194" text-anchor="middle" fill="#123D2B" font-family="Georgia, serif" font-style="italic" font-size="17">Dog • Concept B</text>
+  <line x1="126" y1="214" x2="294" y2="214" stroke="#123D2B" stroke-opacity="0.5" stroke-width="1.2"/>
+  <circle cx="210" cy="292" r="56" fill="#FFFFFF" stroke="#123D2B" stroke-width="1.8"/>
+  <text x="210" y="286" text-anchor="middle" fill="#103525" font-family="sans-serif" font-size="13" font-weight="800">ACTIVE AGING</text>
+  <text x="210" y="306" text-anchor="middle" fill="#123D2B" font-family="sans-serif" font-size="11.5" font-weight="700">SUPERFOOD BERRIES</text>
+  <text x="210" y="382" text-anchor="middle" fill="#103525" font-family="sans-serif" font-size="13" font-weight="800">JOINT • GUT • IMMUNE • COAT</text>
+  <text x="210" y="403" text-anchor="middle" fill="#334155" font-family="monospace" font-size="10.5">1kg Concept • 2kg • 3.4kg • 8.5kg B2B</text>
+  <text x="210" y="434" text-anchor="middle" fill="#123D2B" font-family="monospace" font-size="10" font-weight="700">MADE IN KOREA • ODM BY SISPET INC.</text>
+</svg>
