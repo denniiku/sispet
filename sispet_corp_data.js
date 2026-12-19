@@ -85,7 +85,7 @@
         odmBadge: "🏭 CUSTOM ODM AVAILABLE",
         homeHref: "./scarlettthecat/index.html",
         catalogHref: "./scarlettthecat/shop.html",
-        b2bHref: "./scarlettthecat/manufacturing-facility.html#odm-turnkey",
+        b2bHref: "./scarlettthecat/b2b-odm.html",
         mfgHref: "./scarlettthecat/manufacturing-facility.html",
         contactHref: "./scarlettthecat/contact-us.html",
         photo: "./storage/photos/brand-scarlett-concept.jpg",
@@ -102,7 +102,7 @@
           { en: "Hairball & No-Stress Care", id: "Kontrol Hairball & Stres", href: "./scarlettthecat/product__no-stress-calming.html" },
           { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./scarlettthecat/shop.html" },
           { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./scarlettthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey" }
+          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/b2b-odm.html" }
         ]
       },
       foreverYoung: {
@@ -110,7 +110,7 @@
         odmBadge: "🏭 CUSTOM ODM AVAILABLE",
         homeHref: "./foreveryoungdog/index.html",
         catalogHref: "./foreveryoungdog/shop.html",
-        b2bHref: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey",
+        b2bHref: "./foreveryoungdog/b2b-odm.html",
         mfgHref: "./foreveryoungdog/manufacturing-facility.html",
         contactHref: "./foreveryoungdog/contact-us.html",
         photo: "./storage/photos/brand-foreveryoung-concept.jpg",
@@ -127,7 +127,7 @@
           { en: "Strong Joint & ~13mm Large", id: "Sendi & Large Bite ~13mm", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
           { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./foreveryoungdog/shop.html" },
           { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./foreveryoungdog/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey" }
+          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./foreveryoungdog/b2b-odm.html" }
         ]
       },
       channelMatrix: [
@@ -183,7 +183,7 @@
             { en: "New Blue Cat 20kg & Pro ↗", id: "New Blue Cat 20kg & Pro ↗", href: "./ca-korea/product__new-blue-cat-20kg.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey" },
+            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/b2b-odm.html" },
             { en: "Forever-Young 8.5kg & 13mm ↗", id: "Forever-Young 8.5kg & 13mm ↗", href: "./foreveryoungdog/product__total-wellbeing-large-bite.html" }
           ]
         },
@@ -196,8 +196,8 @@
             { en: "Korean Cleanroom Facility QC ↗", id: "Pabrik HACCP & Chain-Vey ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
           ],
           odmLinks: [
-            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey", odm: true },
-            { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey", odm: true }
+            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
+            { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
           ]
         }
       ]
@@ -395,9 +395,9 @@
           { en: "6-SKU Feline Catalog ↗", id: "Katalog 6 SKU Kucing ↗", href: "./scarlettthecat/shop.html" },
           { en: "N.B.S. Spec Matrix ↗", id: "Matriks N.B.S. ↗", href: "./scarlettthecat/shop.html" },
           { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./scarlettthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey", odm: true }
+          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/b2b-odm.html", odm: true }
         ],
-        odmHref: "./scarlettthecat/manufacturing-facility.html#odm-turnkey",
+        odmHref: "./scarlettthecat/b2b-odm.html",
         href: "./scarlettthecat/index.html"
       },
       {
@@ -413,9 +413,9 @@
           { en: "12-SKU Canine Catalog ↗", id: "Katalog 12 SKU Anjing ↗", href: "./foreveryoungdog/shop.html" },
           { en: "Large Bite ~13mm Pair ↗", id: "Varian Large Bite ~13mm ↗", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
           { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./foreveryoungdog/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey", odm: true }
+          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
         ],
-        odmHref: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey",
+        odmHref: "./foreveryoungdog/b2b-odm.html",
         href: "./foreveryoungdog/index.html"
       },
       {

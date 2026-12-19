@@ -82,7 +82,7 @@
             '<strong>' + tx("Turnkey Private-Label ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Produce your own cat food brand on this 6-SKU Korean FMIS fresh-meat line (50g–8.5kg).", "Produksi merek pakan kucing Anda sendiri di lini daging segar FMIS Korea ini (50g–8.5kg).") +
           '</div>' +
-          '<a class="odm-btn" href="./manufacturing-facility.html#odm-turnkey">' + tx("ODM Specs →", "Spesifikasi ODM →") + '</a>' +
+          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Specs →", "Spesifikasi ODM →") + '</a>' +
         '</div>' +
       '</div>'
     );
