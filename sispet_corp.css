@@ -1151,3 +1151,52 @@ a.lookbook-tile {
   .portal-sc-headline { right: 16px; }
   .portal-sc-crest { display: none; }
 }
+
+/* === STAGE 7 QUAD-PORTAL & ODM INTEGRATION === */
+.corp-top-links {
+  gap: 10px !important;
+}
+.corp-top-links a {
+  font-size: 10.5px !important;
+}
+.corp-odm-top-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #FDE68A 0%, #F59E0B 100%);
+  color: #071426 !important;
+  font-family: var(--corp-font-mono);
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+.corp-odm-top-pill:hover {
+  background: #FFFFFF;
+  color: #071426 !important;
+}
+.ctx-pill-link.is-odm {
+  background: #FEF3C7;
+  border-color: #F59E0B;
+  color: #92400E !important;
+}
+.ctx-pill-link.is-odm:hover {
+  background: #B45309;
+  border-color: #B45309;
+  color: #FFFFFF !important;
+}
+.portal-odm-ribbon {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #FDE68A 0%, #F59E0B 100%);
+  color: #071426;
+  font-family: var(--corp-font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}

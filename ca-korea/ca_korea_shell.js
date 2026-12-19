@@ -79,7 +79,7 @@
             '<a href="../index.html">sisPet Main Hub ↗</a>' +
             '<a href="https://sistarcompany.com" target="_blank" rel="noopener">sistarcompany.com</a>' +
             '<a href="https://sistar-medix.sistarcompany.com" target="_blank" rel="noopener">sistar-medix</a>' +
-            '<a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE Portal ↗</a>' +
+            '<a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE ↗</a><a href="../scarletthecat/index.html" style="color:#FCA5A5;font-weight:700;">Scarlett Cat ↗</a><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">Forever-Young ↗</a>' +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -143,7 +143,7 @@
         '<a href="./b2b-partnership.html"><span>' + tx("CA KOREA B2B Partnership", "Kemitraan B2B CA KOREA") + '</span><span>→</span></a>' +
         '<a href="./contact-us.html"><span>' + tx("Contact & SKU Offer Sheet", "Kontak & Offer Sheet") + '</span><span>→</span></a>' +
         '<a href="../proposals.html" style="color:var(--sp-orange-dark);"><span>🔥 ' + tx("B2B Proposals (SISTAR Fair)", "Proposal B2B (SISTAR Fair)") + '</span><span>→</span></a>' +
-        '<a href="../index.html" style="color:var(--sp-azure);"><span>← ' + tx("sisPet Main Corporate Hub", "Portal Utama sisPet Inc.") + '</span><span>↗</span></a>' +
+        '<a href="../scarletthecat/index.html" style="color:#7A1622;"><span>🐾 Scarlett the Cat (6 SKUs &amp; ODM)</span><span>↗</span></a><a href="../foreveryoungdog/index.html" style="color:#134636;"><span>🐾 Forever-Young Dog (12 SKUs &amp; ODM)</span><span>↗</span></a><a href="../index.html" style="color:var(--sp-azure);"><span>← ' + tx("sisPet Main Corporate Hub", "Portal Utama sisPet Inc.") + '</span><span>↗</span></a>' +
       '</nav>' +
       '<div class="spu-mob-card">' +
         '<strong style="color:#FDE68A;">sisPet Inc., *sc- sistar company</strong><br>PT. SISTAR Indonesia × CA KOREA<br><br>' +
@@ -224,7 +224,7 @@
               '<li><a href="./introduction.html">' + tx("About CA KOREA &amp; Mfg QC", "Tentang CA KOREA &amp; Pabrik") + '</a></li>' +
               '<li><a href="../index.html">' + tx("sisPet Main Corporate Hub ↗", "Portal Utama sisPet Inc. ↗") + '</a></li>' +
               '<li><a href="../brands.html">' + tx("SISTAR 9 Core Brands ↗", "9 Brand Utama SISTAR ↗") + '</a></li>' +
-              '<li><a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE Super-Premium Portal ↗</a></li>' +
+              '<li><a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">🇰🇷 DAZZLE Super-Premium Portal ↗</a></li><li><a href="../scarletthecat/index.html" style="color:#FCA5A5;font-weight:700;">🐾 Scarlett the Cat (6 SKUs &amp; ODM) ↗</a></li><li><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">🐾 Forever-Young Dog (12 SKUs &amp; ODM) ↗</a></li>' +
             '</ul>' +
           '</div>' +
 
