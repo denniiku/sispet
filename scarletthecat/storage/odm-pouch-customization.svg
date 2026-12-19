@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="sisPet Inc. Turnkey ODM Customization Options">
+  <defs>
+    <linearGradient id="oBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F0810"/>
+      <stop offset="100%" stop-color="#0B1F3A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="596" height="186" rx="16" fill="url(#oBg)" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#FDE68A" font-family="monospace" font-size="11" font-weight="800">🏭 SISPET INC. TURNKEY PRIVATE-LABEL / ODM CUSTOMIZATION SCOPE</text>
+  <g font-family="sans-serif">
+    <rect x="24" y="50" width="132" height="116" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.35"/>
+    <text x="36" y="72" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">01. FORMULA</text>
+    <text x="36" y="93" fill="#FFFFFF" font-size="12" font-weight="800">Base or Tuned</text>
+    <text x="36" y="113" fill="#CBD5E1" font-size="10.5">Use proven STC-01~06</text>
+    <text x="36" y="129" fill="#CBD5E1" font-size="10.5">or tune actives via</text>
+    <text x="36" y="145" fill="#86EFAC" font-size="10.5" font-weight="700">sisLab &amp; Korean PhDs</text>
+
+    <rect x="167" y="50" width="132" height="116" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.35"/>
+    <text x="179" y="72" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">02. KIBBLE</text>
+    <text x="179" y="93" fill="#FFFFFF" font-size="12" font-weight="800">Size &amp; Coating</text>
+    <text x="179" y="113" fill="#CBD5E1" font-size="10.5">6mm / 7.5mm / 8.5mm</text>
+    <text x="179" y="129" fill="#CBD5E1" font-size="10.5">disc or clover die +</text>
+    <text x="179" y="145" fill="#86EFAC" font-size="10.5" font-weight="700">salmon oil aroma</text>
+
+    <rect x="310" y="50" width="132" height="116" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.35"/>
+    <text x="322" y="72" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">03. PACKAGING</text>
+    <text x="322" y="93" fill="#FFFFFF" font-size="12" font-weight="800">Your Brand Bag</text>
+    <text x="322" y="113" fill="#CBD5E1" font-size="10.5">50g sachet to 8.5kg</text>
+    <text x="322" y="129" fill="#CBD5E1" font-size="10.5">matte/foil zipper &amp;</text>
+    <text x="322" y="145" fill="#86EFAC" font-size="10.5" font-weight="700">local-language label</text>
+
+    <rect x="453" y="50" width="123" height="116" rx="11" fill="#FFFFFF" fill-opacity="0.08" stroke="#FDE68A" stroke-opacity="0.35"/>
+    <text x="465" y="72" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">04. TEAM RA</text>
+    <text x="465" y="93" fill="#FFFFFF" font-size="12" font-weight="800">Export &amp; COA</text>
+    <text x="465" y="113" fill="#CBD5E1" font-size="10.5">HACCP / ISO 9001,</text>
+    <text x="465" y="129" fill="#CBD5E1" font-size="10.5">Health Cert, COA &amp;</text>
+    <text x="465" y="145" fill="#86EFAC" font-size="10.5" font-weight="700">import registration</text>
+  </g>
+</svg>

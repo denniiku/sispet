@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img" aria-label="Scarlett the Cat Precision Feline Kibble Geometry">
+  <rect x="2" y="2" width="596" height="246" rx="18" fill="#FFFDFB" stroke="#E2D5CE" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#7A1622" font-family="monospace" font-size="11" font-weight="800">PRECISION FELINE KIBBLE ENGINEERING • LOW-CRUMB POROSITY</text>
+  <line x1="28" y1="48" x2="572" y2="48" stroke="#EFE6E1" stroke-width="1.2"/>
+
+  <!-- Kitten 6mm -->
+  <rect x="28" y="64" width="168" height="162" rx="14" fill="#FDF2F3" stroke="#F5D0D6"/>
+  <circle cx="112" cy="118" r="18" fill="#6E2C1B" stroke="#4A1B0F" stroke-width="2"/>
+  <circle cx="106" cy="113" r="2.2" fill="#9C4A32"/>
+  <circle cx="117" cy="122" r="2" fill="#9C4A32"/>
+  <line x1="92" y1="148" x2="132" y2="148" stroke="#7A1622" stroke-width="1.5"/>
+  <text x="112" y="166" text-anchor="middle" fill="#7A1622" font-family="monospace" font-size="12" font-weight="800">~6.0 mm Micro</text>
+  <text x="112" y="185" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="12" font-weight="700">STC-05 Kitten &amp; Queen</text>
+  <text x="112" y="203" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="10.5">Easy weaning &amp; tiny jaws</text>
+
+  <!-- Adult / Hairball / Coat 8.0-8.5mm -->
+  <rect x="216" y="64" width="168" height="162" rx="14" fill="#FDF2F3" stroke="#7A1622" stroke-width="1.5"/>
+  <circle cx="300" cy="118" r="25" fill="#5C2314" stroke="#3D150B" stroke-width="2"/>
+  <circle cx="292" cy="110" r="2.5" fill="#8C3F2B"/>
+  <circle cx="308" cy="123" r="2.5" fill="#8C3F2B"/>
+  <circle cx="297" cy="127" r="2" fill="#8C3F2B"/>
+  <line x1="273" y1="152" x2="327" y2="152" stroke="#7A1622" stroke-width="1.5"/>
+  <text x="300" y="168" text-anchor="middle" fill="#7A1622" font-family="monospace" font-size="12" font-weight="800">~8.0 – 8.5 mm Disc</text>
+  <text x="300" y="186" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="12" font-weight="700">STC-01 / 02 / 03 / 04</text>
+  <text x="300" y="204" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="10.5">Crisp bite &amp; dental crunch</text>
+
+  <!-- Senior 7.5mm -->
+  <rect x="404" y="64" width="168" height="162" rx="14" fill="#FDF2F3" stroke="#F5D0D6"/>
+  <circle cx="488" cy="118" r="22" fill="#6B301E" stroke="#471E12" stroke-width="2" stroke-dasharray="5 2"/>
+  <circle cx="482" cy="113" r="2.5" fill="#9E4E36"/>
+  <circle cx="495" cy="122" r="2.5" fill="#9E4E36"/>
+  <line x1="464" y1="150" x2="512" y2="150" stroke="#7A1622" stroke-width="1.5"/>
+  <text x="488" y="167" text-anchor="middle" fill="#7A1622" font-family="monospace" font-size="12" font-weight="800">~7.5 mm Tender</text>
+  <text x="488" y="185" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="12" font-weight="700">STC-06 Senior 7+</text>
+  <text x="488" y="203" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="10.5">Porous texture for older teeth</text>
+</svg>

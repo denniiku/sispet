@@ -321,7 +321,7 @@
       return (
         '<tr>' +
           '<td style="font-family:var(--ob-font-mono);font-weight:800;color:var(--ob-brand);">' + s.code + '</td>' +
-          '<td style="font-weight:800;color:var(--ob-navy);">' + tx(s.nameEn, s.nameId) + '</td>' +
+          '<td style="font-weight:800;"><a href="./product__' + s.slug + '.html" style="color:var(--ob-brand);text-decoration:underline;">' + tx(s.nameEn, s.nameId) + ' →</a></td>' +
           '<td>' + tx(s.stageEn, s.stageId) + '</td>' +
           '<td style="font-family:var(--ob-font-mono);font-weight:700;">' + s.protein + '</td>' +
           '<td style="font-family:var(--ob-font-mono);">' + s.fat + '</td>' +
