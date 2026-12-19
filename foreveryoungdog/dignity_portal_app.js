@@ -395,14 +395,17 @@
     var m   = getSkuSpec(sku, idx);
     var title = tx(sku.nameEn, sku.nameId);
 
+    var altStone = (sku.code === "FYD-10") ? "./storage/packages/fyd-03.png" : "./storage/packages/fyd-10.png";
+    var altArch  = (sku.code === "FYD-12") ? "./storage/packages/fyd-07.png" : "./storage/packages/fyd-12.png";
     var slides = [
       { tag: sku.code + " • OFFICIAL STUDIO PACKAGE",       src: m.pkg, cover: false },
       { tag: "COMPANION CANINE & BREED PROFILE",            src: sku.photo, cover: true },
-      { tag: "ODM OPTION: CLINICAL WHITE (FYD-01)",         src: "./storage/packages/fyd-01.png", cover: false },
-      { tag: "ODM OPTION: ARCHITECTURAL DARK (FYD-07)",     src: "./storage/packages/fyd-07.png", cover: false }
+      { tag: "ODM ARCHETYPE: CLEAN LINEN-STONE",            src: altStone, cover: false },
+      { tag: "ODM ARCHETYPE: ARCHITECTURAL WHITE LABEL",    src: altArch, cover: false }
     ];
-    if (sku.code === "FYD-01") slides[2] = { tag: "ODM OPTION: CLEAN STONE (FYD-03)", src: "./storage/packages/fyd-03.png", cover: false };
-    if (sku.code === "FYD-07") slides[3] = { tag: "ODM OPTION: PRO SLATE-NAVY (FYD-02)", src: "./storage/packages/fyd-02.png", cover: false };
+    if (sku.slug.indexOf("large-bite") === -1) {
+      slides[3] = { tag: "ODM ARCHETYPE: PRO 13MM LARGE BITE (FYD-11)", src: "./storage/packages/fyd-11.png", cover: false };
+    }
 
     var curSlide = slides[galIndex] || slides[0];
     var thumbs = slides.map(function (sl, i) {
