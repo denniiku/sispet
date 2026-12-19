@@ -1,0 +1,204 @@
+/* ==========================================================================
+   sisPet Inc. Main Corporate Hub — 18-SKU Real Package & US ODM Gallery
+   ========================================================================== */
+#corp-18sku-showcase {
+  padding: 68px 0;
+  background: #FFFFFF;
+  border-top: 1px solid var(--corp-border);
+  border-bottom: 1px solid var(--corp-border);
+}
+.c18-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 26px;
+}
+.c18-tab {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--corp-border-strong);
+  background: var(--corp-bg);
+  color: var(--corp-ink);
+  font-family: var(--corp-font-sans);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.c18-tab:hover {
+  border-color: var(--corp-azure);
+  color: var(--corp-azure);
+}
+.c18-tab.is-active {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+  color: #FFFFFF;
+}
+.c18-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+.c18-grid.is-arch-4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.c18-card {
+  background: #FFFFFF;
+  border: 1px solid var(--corp-border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 22px -10px rgba(11, 31, 58, 0.08);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.c18-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--corp-azure);
+  box-shadow: 0 18px 36px -12px rgba(11, 31, 58, 0.16);
+}
+.c18-img-stage {
+  position: relative;
+  height: 215px;
+  background: linear-gradient(180deg, #ECEEF1 0%, #DFE3E8 100%);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  border-bottom: 1px solid var(--corp-border);
+}
+.c18-grid.is-arch-4 .c18-img-stage {
+  height: 295px;
+}
+.c18-img-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.28s ease;
+}
+.c18-card:hover .c18-img-stage img {
+  transform: scale(1.04);
+}
+.c18-code-pill {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(11, 31, 58, 0.88);
+  color: #FFFFFF;
+  font-family: var(--corp-font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+}
+.c18-code-pill.is-cat { background: #7A1622; }
+.c18-code-pill.is-dog { background: #134636; }
+.c18-kibble-pill {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--corp-border-strong);
+  color: var(--corp-navy);
+  font-family: var(--corp-font-mono);
+  font-size: 9px;
+  font-weight: 800;
+}
+.c18-zoom-pill {
+  position: absolute;
+  right: 8px;
+  bottom: 7px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(7, 20, 38, 0.75);
+  color: #FDE68A;
+  font-family: var(--corp-font-mono);
+  font-size: 9px;
+  font-weight: 700;
+}
+.c18-body {
+  padding: 12px 13px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+.c18-title {
+  font-size: 13.4px;
+  font-weight: 800;
+  color: var(--corp-navy);
+  line-height: 1.3;
+  margin: 0 0 4px;
+  text-decoration: none;
+  display: block;
+}
+.c18-title:hover { color: var(--corp-orange); }
+.c18-spec {
+  font-family: var(--corp-font-mono);
+  font-size: 10.2px;
+  color: var(--corp-muted);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.c18-foot {
+  padding-top: 8px;
+  border-top: 1px dashed var(--corp-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.2px;
+  font-weight: 800;
+}
+.c18-foot a {
+  color: var(--corp-azure);
+  text-decoration: none;
+}
+.c18-foot a:hover { text-decoration: underline; }
+
+#corp-pkg-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(7, 20, 38, 0.92);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+  cursor: zoom-out;
+}
+#corp-pkg-lightbox.is-open { display: flex; }
+#corp-pkg-lightbox img {
+  max-width: 92vw;
+  max-height: 83vh;
+  border-radius: 14px;
+  background: #ECEEF1;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+#corp-pkg-lightbox .lb-meta {
+  margin-top: 12px;
+  color: #F8FAFC;
+  font-family: var(--corp-font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 1180px) {
+  .c18-grid { grid-template-columns: repeat(4, 1fr); }
+  .c18-grid.is-arch-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 780px) {
+  .c18-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .c18-grid.is-arch-4 { grid-template-columns: 1fr; }
+}

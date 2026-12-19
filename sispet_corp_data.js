@@ -85,7 +85,7 @@
         odmBadge: "🏭 CUSTOM ODM AVAILABLE",
         homeHref: "./scarlettthecat/index.html",
         catalogHref: "./scarlettthecat/shop.html",
-        b2bHref: "./scarlettthecat/b2b-odm.html",
+        b2bHref: "./scarlettthecat/manufacturing-facility.html#odm-turnkey",
         mfgHref: "./scarlettthecat/manufacturing-facility.html",
         contactHref: "./scarlettthecat/contact-us.html",
         photo: "./storage/photos/brand-scarlett-concept.jpg",
@@ -100,9 +100,9 @@
           { en: "All 6 Feline SKUs Catalog", id: "Katalog Lengkap 6 SKU", href: "./scarlettthecat/shop.html" },
           { en: "Salmon & Blueberry Coat", id: "Salmon & Blueberry (Bulu)", href: "./scarlettthecat/product__radiant-skin-coat.html" },
           { en: "Hairball & No-Stress Care", id: "Kontrol Hairball & Stres", href: "./scarlettthecat/product__no-stress-calming.html" },
-          { en: "Concept A/B & N.B.S. Lab", id: "Lab Konsep Kemasan & N.B.S.", href: "./scarlettthecat/brand-story.html" },
+          { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./scarlettthecat/shop.html" },
           { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./scarlettthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/b2b-odm.html" }
+          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey" }
         ]
       },
       foreverYoung: {
@@ -110,7 +110,7 @@
         odmBadge: "🏭 CUSTOM ODM AVAILABLE",
         homeHref: "./foreveryoungdog/index.html",
         catalogHref: "./foreveryoungdog/shop.html",
-        b2bHref: "./foreveryoungdog/b2b-odm.html",
+        b2bHref: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey",
         mfgHref: "./foreveryoungdog/manufacturing-facility.html",
         contactHref: "./foreveryoungdog/contact-us.html",
         photo: "./storage/photos/brand-foreveryoung-concept.jpg",
@@ -125,9 +125,9 @@
           { en: "All 12 Canine SKUs Catalog", id: "Katalog Lengkap 12 SKU", href: "./foreveryoungdog/shop.html" },
           { en: "Active Aging 7+ Vitality", id: "Vitalitas Senior 7+", href: "./foreveryoungdog/product__active-aging-senior.html" },
           { en: "Strong Joint & ~13mm Large", id: "Sendi & Large Bite ~13mm", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
-          { en: "Concept A/B & N.B.S. Lab", id: "Lab Konsep Kemasan & N.B.S.", href: "./foreveryoungdog/brand-story.html" },
+          { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./foreveryoungdog/shop.html" },
           { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./foreveryoungdog/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./foreveryoungdog/b2b-odm.html" }
+          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey" }
         ]
       },
       channelMatrix: [
@@ -183,7 +183,7 @@
             { en: "New Blue Cat 20kg & Pro ↗", id: "New Blue Cat 20kg & Pro ↗", href: "./ca-korea/product__new-blue-cat-20kg.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/b2b-odm.html" },
+            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey" },
             { en: "Forever-Young 8.5kg & 13mm ↗", id: "Forever-Young 8.5kg & 13mm ↗", href: "./foreveryoungdog/product__total-wellbeing-large-bite.html" }
           ]
         },
@@ -196,8 +196,8 @@
             { en: "Korean Cleanroom Facility QC ↗", id: "Pabrik HACCP & Chain-Vey ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
           ],
           odmLinks: [
-            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
-            { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey", odm: true },
+            { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey", odm: true }
           ]
         }
       ]
@@ -393,11 +393,11 @@
         featId: ["6 SKU Fungsional Kucing (32%–36% CP) • Pratinjau Desain Konsep A & B", "Pabrik Korea HACCP & ISO 9001 • Uji NIR & Konveyor Tertutup Chain-Vey", "Opsi B2B (50g–8.5kg) + Produksi Merek Sendiri (ODM) oleh sisPet Inc."],
         quickLinks: [
           { en: "6-SKU Feline Catalog ↗", id: "Katalog 6 SKU Kucing ↗", href: "./scarlettthecat/shop.html" },
-          { en: "Concept A/B & N.B.S. ↗", id: "Konsep Kemasan & N.B.S. ↗", href: "./scarlettthecat/brand-story.html" },
+          { en: "N.B.S. Spec Matrix ↗", id: "Matriks N.B.S. ↗", href: "./scarlettthecat/shop.html" },
           { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./scarlettthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/b2b-odm.html", odm: true }
+          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/manufacturing-facility.html#odm-turnkey", odm: true }
         ],
-        odmHref: "./scarlettthecat/b2b-odm.html",
+        odmHref: "./scarlettthecat/manufacturing-facility.html#odm-turnkey",
         href: "./scarlettthecat/index.html"
       },
       {
@@ -413,9 +413,9 @@
           { en: "12-SKU Canine Catalog ↗", id: "Katalog 12 SKU Anjing ↗", href: "./foreveryoungdog/shop.html" },
           { en: "Large Bite ~13mm Pair ↗", id: "Varian Large Bite ~13mm ↗", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
           { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./foreveryoungdog/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey", odm: true }
         ],
-        odmHref: "./foreveryoungdog/b2b-odm.html",
+        odmHref: "./foreveryoungdog/manufacturing-facility.html#odm-turnkey",
         href: "./foreveryoungdog/index.html"
       },
       {
@@ -428,8 +428,8 @@
         featEn: ["Precision amino-acid & Ca:P mineral calibration (AAFCO/FEDIAF)", "3rd-generation digestive microbiome & phyto-superfood matrix", "Core R&D engine powering /scarlettthecat & /foreveryoungdog ODM"],
         featId: ["Kalibrasi presisi asam amino & rasio mineral Ca:P (AAFCO/FEDIAF)", "Sinergi mikrobioma pencernaan generasi ke-3 & superfood", "Mesin R&D utama bagi lini ODM /scarlettthecat & /foreveryoungdog"],
         quickLinks: [
-          { en: "N.B.S. Feline Lab (Scarlett) ↗", id: "Sains N.B.S. Kucing ↗", href: "./scarlettthecat/brand-story.html" },
-          { en: "N.B.S. Canine Lab (Forever-Young) ↗", id: "Sains N.B.S. Anjing ↗", href: "./foreveryoungdog/brand-story.html" }
+          { en: "N.B.S. Feline Lab (Scarlett) ↗", id: "Sains N.B.S. Kucing ↗", href: "./scarlettthecat/shop.html" },
+          { en: "N.B.S. Canine Lab (Forever-Young) ↗", id: "Sains N.B.S. Anjing ↗", href: "./foreveryoungdog/shop.html" }
         ],
         href: "./brands.html#nbs"
       },
