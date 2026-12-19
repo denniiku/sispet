@@ -95,7 +95,7 @@
                 '<th>' + tx("Key Merchandising Focus", "Fokus Utama Penjualan") + '</th>' +
                 '<th>DAZZLE (/dazzle) &amp; CA KOREA (/ca-korea)</th>' +
                 '<th>Scarlett (/scarlettthecat) &amp; Forever-Young (/foreveryoungdog)</th>' +
-              </tr></thead>' +
+              '</tr></thead>' +
               '<tbody>' + rows + '</tbody>' +
             '</table>' +
           '</div>' +
