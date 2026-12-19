@@ -111,3 +111,35 @@
   .dg-hero-bags, .dg-odm-step-grid { grid-template-columns: 1fr; }
   .dg-free-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* High-Res Studio Package Zoom Lightbox & Sibling Bite Switcher */
+.pkg-zoom-hint {
+  position: absolute; right: 12px; bottom: 10px; z-index: 2;
+  padding: 4px 9px; border-radius: 6px;
+  background: rgba(7,20,38,0.78); color: #FDE68A;
+  font-family: var(--ob-font-mono); font-size: 10px; font-weight: 700;
+  pointer-events: none;
+}
+#dg-pkg-lightbox {
+  display: none; position: fixed; inset: 0; z-index: 99999;
+  background: rgba(7, 20, 38, 0.92);
+  align-items: center; justify-content: center; flex-direction: column;
+  padding: 24px; cursor: zoom-out;
+}
+#dg-pkg-lightbox.is-open { display: flex; }
+#dg-pkg-lightbox img {
+  max-width: 92vw; max-height: 84vh; border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.6); background: #ECEEF1;
+}
+#dg-pkg-lightbox .lb-cap {
+  margin-top: 12px; color: #F8FAFC; font-family: var(--ob-font-mono);
+  font-size: 12px; font-weight: 700; text-align: center;
+}
+.dg-sibling-bar {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  padding: 11px 14px; border-radius: 11px;
+  background: #FEF7E6; border: 1.5px solid #F59E0B;
+  font-size: 12.6px; color: #78350F; margin-bottom: 14px;
+}
+.dg-sibling-bar a { color: #B45309; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.dg-sibling-bar a:hover { text-decoration: underline; }
