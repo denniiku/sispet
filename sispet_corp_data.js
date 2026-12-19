@@ -101,7 +101,7 @@
           { en: "Salmon & Blueberry Coat", id: "Salmon & Blueberry (Bulu)", href: "./scarlettthecat/product__radiant-skin-coat.html" },
           { en: "Hairball & No-Stress Care", id: "Kontrol Hairball & Stres", href: "./scarlettthecat/product__no-stress-calming.html" },
           { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./scarlettthecat/shop.html" },
-          { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./scarlettthecat/manufacturing-facility.html" },
+          { en: "Korean Facility & Test-Hold QC", id: "Fasilitas Korea & Test-Hold QC", href: "./scarlettthecat/manufacturing-facility.html" }, { en: "🖨️ Executive Spec Bulletin (PDF)", id: "🖨️ Ringkasan Eksekutif (PDF)", href: "./scarlettthecat/executive-brief.html" },
           { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/b2b-odm.html" }
         ]
       },
@@ -126,7 +126,7 @@
           { en: "Active Aging 7+ Vitality", id: "Vitalitas Senior 7+", href: "./foreveryoungdog/product__active-aging-senior.html" },
           { en: "Strong Joint & ~13mm Large", id: "Sendi & Large Bite ~13mm", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
           { en: "10-Metric N.B.S. Matrix", id: "Matriks Teknis N.B.S.", href: "./foreveryoungdog/shop.html" },
-          { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./foreveryoungdog/manufacturing-facility.html" },
+          { en: "Korean Facility & Test-Hold QC", id: "Fasilitas Korea & Test-Hold QC", href: "./foreveryoungdog/manufacturing-facility.html" }, { en: "🖨️ Executive Spec Bulletin (PDF)", id: "🖨️ Ringkasan Eksekutif (PDF)", href: "./foreveryoungdog/executive-brief.html" },
           { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./foreveryoungdog/b2b-odm.html" }
         ]
       },

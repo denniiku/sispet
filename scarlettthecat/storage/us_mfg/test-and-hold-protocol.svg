@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="5-Stage Test-and-Hold Food Safety and Positive Release Protocol">
+  <defs>
+    <linearGradient id="thBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#102A4C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="756" height="436" rx="20" fill="url(#thBg)" stroke="#2E5282" stroke-width="1.5"/>
+  <text x="30" y="36" fill="#FDE68A" font-family="Consolas, monospace" font-size="11.5" font-weight="700">US MANUFACTURER BENCHMARK • POSITIVE-RELEASE "TEST &amp; HOLD" QA PROTOCOL</text>
+  <text x="30" y="58" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12.5">Shipments remain under warehouse quarantine hold until full laboratory COA &amp; X-Ray logs clear.</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="80" width="218" height="145" rx="14" fill="#132F54" stroke="#FDBA74" stroke-width="1.4"/>
+  <text x="44" y="104" fill="#FDBA74" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STAGE 01 • PRE-UNLOAD</text>
+  <text x="44" y="127" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Inbound Raw Gate</text>
+  <text x="44" y="150" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Mycotoxin 3-Panel Screen</text>
+  <text x="44" y="170" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• NIR Proximate Nutrient Scan</text>
+  <text x="44" y="190" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Lipid AV &amp; POV Freshness</text>
+  <text x="44" y="212" fill="#86EFAC" font-family="Consolas, monospace" font-size="10">Reject Non-Conforming Lots</text>
+
+  <!-- Stage 2 -->
+  <rect x="271" y="80" width="218" height="145" rx="14" fill="#132F54" stroke="#7DD3FC" stroke-width="1.4"/>
+  <text x="287" y="104" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STAGE 02 • THERMAL CCP</text>
+  <text x="287" y="127" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">FMIS &amp; Vacuum Coat</text>
+  <text x="287" y="150" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Potable-Water Extrusion</text>
+  <text x="287" y="170" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Digital Thermal Kill-Step</text>
+  <text x="287" y="190" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Bulk Density &amp; Porosity QC</text>
+  <text x="287" y="212" fill="#86EFAC" font-family="Consolas, monospace" font-size="10">HACCP Critical Control Log</text>
+
+  <!-- Stage 3 -->
+  <rect x="514" y="80" width="218" height="145" rx="14" fill="#132F54" stroke="#7DD3FC" stroke-width="1.4"/>
+  <text x="530" y="104" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STAGE 03 • PATHOGEN &amp; Aw</text>
+  <text x="530" y="127" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Microbiology &amp; X-Ray</text>
+  <text x="530" y="150" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Salmonella &amp; Coliform Test</text>
+  <text x="530" y="170" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Water Activity (Aw &lt; 0.60)</text>
+  <text x="530" y="190" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11.5">• Metal Detector + X-Ray Scan</text>
+  <text x="530" y="212" fill="#86EFAC" font-family="Consolas, monospace" font-size="10">Tropical Shelf-Life Guard</text>
+
+  <!-- Stage 4 -->
+  <rect x="28" y="248" width="335" height="156" rx="14" fill="#162E4D" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="46" y="274" fill="#FDE68A" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STAGE 04 • 24-MONTH RETENTION ARCHIVE</text>
+  <text x="46" y="298" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Climate-Controlled Lot Traceability</text>
+  <text x="46" y="324" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12">• Reference pouches from every production lot sealed &amp; archived</text>
+  <text x="46" y="346" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12">• Barcode lot linkage from raw meat batch to export container</text>
+  <text x="46" y="368" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12">• Ongoing stability &amp; sensory verification across 18-mo shelf life</text>
+  <text x="46" y="391" fill="#93C5FD" font-family="Consolas, monospace" font-size="10.5">ISO 9001 Full Backward &amp; Forward Traceability</text>
+
+  <!-- Stage 5 -->
+  <rect x="385" y="248" width="347" height="156" rx="14" fill="#0F3A2F" stroke="#86EFAC" stroke-width="1.8"/>
+  <text x="403" y="274" fill="#86EFAC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">STAGE 05 • POSITIVE RELEASE GATE</text>
+  <text x="403" y="298" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">"Test-and-Hold" Export Clearance</text>
+  <text x="403" y="324" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="12">• Finished goods held until QA Director signs off Batch COA</text>
+  <text x="403" y="346" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="12">• Korean MAFRA Veterinary Quarantine Health Cert issued</text>
+  <text x="403" y="368" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="12">• Team RA export/import dossier delivered to B2B/ODM buyer</text>
+  <text x="403" y="391" fill="#FDE68A" font-family="Consolas, monospace" font-size="10.5">Cleared for Global FCL / LCL Dispatch</text>
+</svg>

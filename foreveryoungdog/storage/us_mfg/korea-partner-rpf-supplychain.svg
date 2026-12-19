@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Korea to Partner Clean Supply Chain and Rolling Purchasing Forecast Continuity">
+  <rect x="2" y="2" width="756" height="416" rx="20" fill="#0B1F3A" stroke="#334E75" stroke-width="1.6"/>
+  <text x="28" y="36" fill="#FDE68A" font-family="Consolas, monospace" font-size="11.5" font-weight="700">SIMMONS SUPPLY-CONTINUITY BENCHMARK • KOREA-TO-PARTNER LOGISTICS &amp; RPF BUFFER</text>
+  <text x="28" y="58" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="13.5">Structured export-import pipeline paired with 3–6 Month Rolling Forecasts (RPF) to prevent retail stockouts.</text>
+
+  <!-- 5 Sequential Nodes -->
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="22" y="84" width="134" height="170" rx="12" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.5"/>
+    <text x="34" y="108" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">NODE 01</text>
+    <text x="34" y="130" fill="#FFFFFF" font-size="13.5" font-weight="800">Korean Plant</text>
+    <text x="34" y="152" fill="#CBD5E1" font-size="11">• FMIS Fresh Run</text>
+    <text x="34" y="170" fill="#CBD5E1" font-size="11">• NO AIR-HOLE Bag</text>
+    <text x="34" y="188" fill="#CBD5E1" font-size="11">• Test &amp; Hold COA</text>
+    <text x="34" y="234" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">Freshness Locked</text>
+
+    <rect x="167" y="84" width="134" height="170" rx="12" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.5"/>
+    <text x="179" y="108" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">NODE 02</text>
+    <text x="179" y="130" fill="#FFFFFF" font-size="13.5" font-weight="800">Export RA</text>
+    <text x="179" y="152" fill="#CBD5E1" font-size="11">• Korean MAFRA</text>
+    <text x="179" y="170" fill="#CBD5E1" font-size="11">  Health Cert</text>
+    <text x="179" y="188" fill="#CBD5E1" font-size="11">• Origin &amp; Free Sale</text>
+    <text x="179" y="234" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">Busan / Incheon</text>
+
+    <rect x="312" y="84" width="134" height="170" rx="12" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.5"/>
+    <text x="324" y="108" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">NODE 03</text>
+    <text x="324" y="130" fill="#FFFFFF" font-size="13.5" font-weight="800">Ocean FCL/LCL</text>
+    <text x="324" y="152" fill="#CBD5E1" font-size="11">• High-Barrier Film</text>
+    <text x="324" y="170" fill="#CBD5E1" font-size="11">  Shields Humidity</text>
+    <text x="324" y="188" fill="#CBD5E1" font-size="11">• FOB / CIF Options</text>
+    <text x="324" y="234" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">18-Mo Shelf Spec</text>
+
+    <rect x="457" y="84" width="134" height="170" rx="12" fill="#132F54" stroke="#7DD3FC" stroke-opacity="0.5"/>
+    <text x="469" y="108" fill="#7DD3FC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">NODE 04</text>
+    <text x="469" y="130" fill="#FFFFFF" font-size="13.5" font-weight="800">Destination Hub</text>
+    <text x="469" y="152" fill="#CBD5E1" font-size="11">• PT. SISTAR ID</text>
+    <text x="469" y="170" fill="#CBD5E1" font-size="11">  Team RA Clearance</text>
+    <text x="469" y="188" fill="#CBD5E1" font-size="11">• Regional Buffer</text>
+    <text x="469" y="234" fill="#86EFAC" font-family="Consolas, monospace" font-size="10">Customs Cleared</text>
+
+    <rect x="602" y="84" width="136" height="170" rx="12" fill="#0F3A2F" stroke="#86EFAC" stroke-width="1.8"/>
+    <text x="614" y="108" fill="#86EFAC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">NODE 05</text>
+    <text x="614" y="130" fill="#FFFFFF" font-size="13.5" font-weight="800">Partner Shelf</text>
+    <text x="614" y="152" fill="#E2E8F0" font-size="11">• Scheduled Zone</text>
+    <text x="614" y="170" fill="#E2E8F0" font-size="11">  RPF Delivery</text>
+    <text x="614" y="188" fill="#E2E8F0" font-size="11">• 50g Trial + O2O</text>
+    <text x="614" y="234" fill="#FDE68A" font-family="Consolas, monospace" font-size="10">5–10% RPF Rebate</text>
+  </g>
+
+  <!-- Bottom RPF Continuity Callout Bar -->
+  <rect x="22" y="276" width="716" height="118" rx="14" fill="#162A47" stroke="#FDE68A" stroke-opacity="0.45"/>
+  <text x="42" y="303" fill="#FDE68A" font-family="Consolas, monospace" font-size="11" font-weight="700">★ ROLLING PURCHASING FORECAST (RPF) ADVANTAGE FOR DISTRIBUTORS &amp; ODM CLIENTS</text>
+  <text x="42" y="328" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">1. Predictable Production Slots: Reserved monthly extruder &amp; packaging capacity in Korea.</text>
+  <text x="42" y="351" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12.5">2. Working-Capital Efficiency: Staggered monthly call-offs + 6-month slow-SKU exchange support on core lines.</text>
+  <text x="42" y="374" fill="#86EFAC" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">3. Margin Stack: Unlocks 5%–10% monthly RPF cashback rebates + complimentary regular zone delivery.</text>
+</svg>

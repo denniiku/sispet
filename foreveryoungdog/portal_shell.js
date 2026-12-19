@@ -150,7 +150,7 @@
           '<li><a href="./shop.html">' + tx("Formulas (" + skuCount + ")", "Formula (" + skuCount + ")") + '</a></li>' +
           '<li><a href="./manufacturing-facility.html">' + tx("Korean Facility", "Fasilitas Korea") + '</a></li>' +
           '<li><a href="./contact-us.html">' + tx("Inquiry", "Kontak") + '</a></li>' +
-          '<li><a href="./b2b-odm.html" style="color:#FDE68A;font-weight:700;">ODM (Private-Label by sisPet Inc.)</a></li>' +
+          '<li><a href="./b2b-odm.html" style="color:#FDE68A;font-weight:700;">ODM (Private-Label by sisPet Inc.)</a></li><li><a href="./executive-brief.html" style="color:#93C5FD;font-weight:700;">🖨️ Printable Executive Spec &amp; PDF</a></li>' +
           '<li><a href="' + B.sisterHref + '" style="color:#86EFAC;font-weight:700;">🐾 ' + B.sisterName + ' ↗</a></li>' +
         '</ul></div>' +
         '<div class="ob-ftr-col"><h4>' + tx("Direct Desk", "Kontak Resmi") + '</h4>' +

@@ -1,0 +1,130 @@
+/* ==========================================================================
+   sisPet Inc. — US Pet Food Manufacturer Benchmark Non-Destructive Add-On CSS
+   ========================================================================== */
+.usm-section {
+  padding: 58px 0;
+  border-top: 1px solid var(--ob-border);
+}
+.usm-section.is-alt {
+  background: #F8FAFC;
+}
+.usm-section.is-white {
+  background: #FFFFFF;
+}
+.usm-diagram-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 42px -14px rgba(11, 31, 58, 0.14);
+}
+.usm-diagram-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.usm-diagram-cap {
+  padding: 11px 16px;
+  background: var(--ob-navy);
+  color: #F8FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.usm-diagram-cap span {
+  font-family: var(--ob-font-mono);
+  font-size: 10.5px;
+  color: var(--ob-gold);
+}
+.usm-bulletin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--ob-navy);
+  color: #FFFFFF !important;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1.5px solid var(--ob-navy);
+  transition: all 0.16s ease;
+}
+.usm-bulletin-btn:hover {
+  background: var(--ob-brand);
+  border-color: var(--ob-brand);
+}
+.usm-pdp-strip {
+  margin-top: 32px;
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 12px 30px -14px rgba(11, 31, 58, 0.08);
+}
+
+/* Printable Executive Bulletin Page (executive-brief.html) */
+.exb-toolbar {
+  background: var(--ob-navy);
+  color: #FFFFFF;
+  padding: 14px 0;
+  border-bottom: 3px solid var(--ob-gold);
+}
+.exb-sheet {
+  max-width: 1120px;
+  margin: 28px auto 60px;
+  background: #FFFFFF;
+  border: 1px solid var(--ob-border-strong);
+  border-radius: 18px;
+  padding: 40px 44px;
+  box-shadow: 0 20px 50px -18px rgba(11, 31, 58, 0.16);
+}
+.exb-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid var(--ob-brand);
+  margin-bottom: 26px;
+}
+.exb-block {
+  margin-bottom: 30px;
+}
+.exb-block h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ob-navy);
+  margin: 0 0 10px;
+  padding-left: 10px;
+  border-left: 4px solid var(--ob-brand);
+}
+
+@media print {
+  body {
+    padding-top: 0 !important;
+    background: #FFFFFF !important;
+  }
+  #ob-unified-header,
+  #ob-mobile-drawer,
+  #ob-unified-footer,
+  #ob-wa-widget,
+  .exb-toolbar {
+    display: none !important;
+  }
+  .exb-sheet {
+    margin: 0 !important;
+    padding: 12px 16px !important;
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+  }
+  .exb-block, tr, article {
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Traceable Global and Korean Functional Ingredient Sourcing Architecture">
+  <defs>
+    <linearGradient id="srcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="756" height="436" rx="20" fill="url(#srcBg)" stroke="#BCCCDC" stroke-width="1.8"/>
+  <text x="30" y="36" fill="#145DA0" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ALPHIA &amp; OPEN-PANTRY BENCHMARK • TRACEABLE RAW-INGREDIENT SOURCING MATRIX</text>
+  <text x="30" y="58" fill="#0B1F3A" font-family="Segoe UI, sans-serif" font-size="17" font-weight="800">Qualified Human-Grade Meats, Marine Lipids &amp; Standardized Functional Bio-Actives</text>
+
+  <!-- Center Korean Hub -->
+  <rect x="255" y="168" width="250" height="114" rx="16" fill="#0B1F3A" stroke="#F59E0B" stroke-width="2.2"/>
+  <text x="380" y="196" text-anchor="middle" fill="#FDE68A" font-family="Consolas, monospace" font-size="11" font-weight="700">SOUTH KOREA CLEANROOM HUB</text>
+  <text x="380" y="222" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">sisPet Inc. × sisLab R&amp;D</text>
+  <text x="380" y="245" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11.5">NIR Gate • FMIS Extrusion • Vacuum Coat</text>
+  <text x="380" y="266" text-anchor="middle" fill="#86EFAC" font-family="Consolas, monospace" font-size="10.5">HACCP • ISO 9001 • MAFRA Health Cert</text>
+
+  <!-- Origin 1: Korea Fresh Poultry & Red Ginseng -->
+  <rect x="26" y="82" width="205" height="132" rx="13" fill="#FFFFFF" stroke="#145DA0" stroke-width="1.5"/>
+  <text x="40" y="105" fill="#145DA0" font-family="Consolas, monospace" font-size="10.5" font-weight="700">SOUTH KOREA ORIGIN</text>
+  <text x="40" y="127" fill="#0B1F3A" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800">Chilled Poultry &amp; Ginseng</text>
+  <text x="40" y="149" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Fresh Deboned Chicken &amp; Duck</text>
+  <text x="40" y="169" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• 6-Yr Korean Red Ginseng</text>
+  <text x="40" y="189" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Shiitake Beta-Glucans</text>
+
+  <!-- Origin 2: Marine Salmon & EPA/DHA -->
+  <rect x="529" y="82" width="205" height="132" rx="13" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="543" y="105" fill="#0F766E" font-family="Consolas, monospace" font-size="10.5" font-weight="700">COLD-WATER MARINE CHAIN</text>
+  <text x="543" y="127" fill="#0B1F3A" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800">Raw Salmon &amp; EPA/DHA</text>
+  <text x="543" y="149" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Food-Grade Raw Salmon Fillet</text>
+  <text x="543" y="169" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Hydrolyzed Marine Peptides</text>
+  <text x="543" y="189" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Purified Omega-3 Fish Oil</text>
+
+  <!-- Origin 3: Oceania / New Zealand -->
+  <rect x="26" y="256" width="205" height="148" rx="13" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="40" y="279" fill="#0F766E" font-family="Consolas, monospace" font-size="10.5" font-weight="700">OCEANIA / NEW ZEALAND</text>
+  <text x="40" y="301" fill="#0B1F3A" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800">Pasture Lamb &amp; Mussel</text>
+  <text x="40" y="323" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Prime Pasture-Raised Lamb</text>
+  <text x="40" y="343" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• NZ Green-Lipped Mussel</text>
+  <text x="40" y="363" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Bovine Colostrum Bio-Actives</text>
+  <text x="40" y="386" fill="#0F766E" font-family="Consolas, monospace" font-size="10" font-weight="700">Joint &amp; Senior Longevity Core</text>
+
+  <!-- Origin 4: North America & Europe Clinical Premixes -->
+  <rect x="529" y="256" width="205" height="148" rx="13" fill="#FFFFFF" stroke="#7A1622" stroke-width="1.5"/>
+  <text x="543" y="279" fill="#7A1622" font-family="Consolas, monospace" font-size="10.5" font-weight="700">N. AMERICA &amp; EUROPE SPEC</text>
+  <text x="543" y="301" fill="#0B1F3A" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800">Clinical Micro-Actives</text>
+  <text x="543" y="323" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Whole Blueberries &amp; Cranberries</text>
+  <text x="543" y="343" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Chelated Minerals &amp; L-Carnitine</text>
+  <text x="543" y="363" fill="#475569" font-family="Segoe UI, sans-serif" font-size="11.5">• Marigold Lutein, CoQ10 &amp; FOS</text>
+  <text x="543" y="386" fill="#7A1622" font-family="Consolas, monospace" font-size="10" font-weight="700">AAFCO / FEDIAF Premix Grade</text>
+
+  <!-- Connector Lines -->
+  <line x1="231" y1="155" x2="255" y2="195" stroke="#145DA0" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="529" y1="155" x2="505" y2="195" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="231" y1="315" x2="255" y2="258" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="529" y1="315" x2="505" y2="258" stroke="#7A1622" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>
