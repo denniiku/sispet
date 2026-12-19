@@ -351,7 +351,7 @@
         '</div>' +
         '<div class="dg-table-wrap">' +
           '<table class="dg-table">' +
-            '<thead><tr><th>Code</th><th>Formula</th><th>Kibble Geometry</th><th>Protein</th><th>Fat</th><th>Ca : P</th><th>Omega 6 : 3</th><th>ME</th><th>Signature Actives</th></tr></thead>' +
+            '<thead><tr><th>Code</th><th>Formula</th><th>Kibble Geometry</th><th>Protein</th><th>Fat</th><th>Ca : P</th><th>Omega 6 : 3</th><th>ME</th><th>' + tx("Signature Actives", "Bahan Aktif Utama") + '</th></tr></thead>' +
             '<tbody>' + matrixRows + '</tbody>' +
           '</table>' +
         '</div>' +
@@ -567,7 +567,7 @@
           '<div>' +
             '<span class="dg-eyebrow">' + tx("4-LAYER FUNCTIONAL INGREDIENT ARCHITECTURE", "4 LAPISAN KOMPOSISI FUNGSIONAL") + '</span>' +
             '<h3 style="margin:0 0 12px;font-size:21px;color:var(--ob-navy);">' + tx("Ingredient Transparency &amp; Physiological Role", "Transparansi Bahan Segar &amp; Peran Fisiologis") + '</h3>' +
-            '<div class="dg-table-wrap"><table class="dg-table" style="min-width:100%;"><thead><tr><th>Functional Layer</th><th>Key Inputs</th><th>Clinical / Nutritional Mechanism</th></tr></thead><tbody>' + ingRows + '</tbody></table></div>' +
+            '<div class="dg-table-wrap"><table class="dg-table" style="min-width:100%;"><thead><tr><th>' + tx("Functional Layer", "Lapisan Fungsional") + '</th><th>' + tx("Key Inputs", "Bahan Utama") + '</th><th>' + tx("Clinical / Nutritional Mechanism", "Mekanisme Klinis &amp; Nutrisi") + '</th></tr></thead><tbody>' + ingRows + '</tbody></table></div>' +
           '</div>' +
           '<div>' +
             '<span class="dg-eyebrow">' + tx("PRECISION DAILY FEEDING SCHEDULE", "TABEL TAKARAN PEMBERIAN HARIAN") + '</span>' +

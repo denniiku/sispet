@@ -1,10 +1,5 @@
 /* ==========================================================================
-   sisPet Inc. — Dedicated Views for [Korean Facility] vs [ODM]
-   1) manufacturing-facility.html (#dg-facility-view) -> Korean Cleanroom,
-      FMIS Extrusion, Vacuum Coater, Chain-Vey, 3-Zone HVAC & NIR Lab QC
-   2) b2b-odm.html (#dg-odm-view) -> Turnkey Private-Label ODM by sisPet Inc.,
-      5 Pouch Formats (50g–8.5kg) & Kibble Caliper, 6/12 Base Formulas,
-      4 US Packaging Systems, 3 Contract Models, 7-Step Roadmap & ODM FAQ
+   sisPet Inc. — Bilingual (EN / ID) Views for [Korean Facility] vs [ODM]
    ========================================================================== */
 (function () {
   "use strict";
@@ -31,9 +26,7 @@
     );
   }
 
-  /* ========================================================================
-     PAGE A: KOREAN FACILITY (manufacturing-facility.html)
-     ======================================================================== */
+  /* PAGE A: KOREAN FACILITY (manufacturing-facility.html) */
   function renderKoreanFacilityPage(root) {
     var tx = P.tx;
 
@@ -77,12 +70,36 @@
     }).join("");
 
     var qcGates = [
-      ["GATE 01 • INBOUND RAW QC", "NIR + Mycotoxin + AV/POV Scan", "Inbound raw meats and produce undergo Near-Infrared (NIR) nutrient scanning, rapid mycotoxin screening, and Acid/Peroxide Value (AV/POV) lipid freshness verification."],
-      ["GATE 02 • COLD & THAW ROOMS", "Dedicated Temperature Control", "Approved human-grade raw meats are stored in dedicated cold/thawing chambers prior to FMIS emulsification to preserve freshness."],
-      ["GATE 03 • TWO-BOWL VALIDATION", "Palatability & Fecal Score QC", "First-choice & intake-ratio Two-Bowl feeding trials paired with stool firmness and digestibility monitoring verify real-world performance."],
-      ["GATE 04 • EXPORT COA & MAFRA", "Batch Release & Quarantine", "Water-activity (Aw) checks, batch Certificate of Analysis (COA) issuance, and Korean MAFRA Veterinary Export Health Certificate processing."]
+      [
+        "GATE 01 • INBOUND RAW QC",
+        "NIR + Mycotoxin + AV/POV Scan",
+        "Pemindaian NIR, Mikotoksin & AV/POV",
+        "Inbound raw meats and produce undergo Near-Infrared (NIR) nutrient scanning, rapid mycotoxin screening, and Acid/Peroxide Value (AV/POV) lipid freshness verification.",
+        "Bahan baku daging segar dan sayuran melewati pemindaian nutrisi NIR, skrining cepat mikotoksin, serta uji kesegaran lemak (AV/POV) sebelum masuk ruang penyimpanan."
+      ],
+      [
+        "GATE 02 • COLD & THAW ROOMS",
+        "Dedicated Temperature Control",
+        "Kontrol Ruang Dingin & Pencairan",
+        "Approved human-grade raw meats are stored in dedicated cold/thawing chambers prior to FMIS emulsification to preserve freshness.",
+        "Daging segar kualitas pangan disimpan di ruang pendingin dan ruang pencairan (thawing) khusus sebelum proses emulsifikasi FMIS."
+      ],
+      [
+        "GATE 03 • TWO-BOWL VALIDATION",
+        "Palatability & Fecal Score QC",
+        "Uji Makan Two-Bowl & Skor Feses",
+        "First-choice & intake-ratio Two-Bowl feeding trials paired with stool firmness and digestibility monitoring verify real-world performance.",
+        "Uji rasio konsumsi Two-Bowl serta pemantauan kepadatan feses dan daya cerna memastikan performa nyata produk."
+      ],
+      [
+        "GATE 04 • EXPORT COA & MAFRA",
+        "Batch Release & Quarantine",
+        "Rilis COA Batch & Karantina Ekspor",
+        "Water-activity (Aw) checks, batch Certificate of Analysis (COA) issuance, and Korean MAFRA Veterinary Export Health Certificate processing.",
+        "Pemeriksaan aktivitas air (Aw), penerbitan COA resmi setiap batch, serta pengurusan Sertifikat Kesehatan Ekspor Pemerintah Korea (MAFRA)."
+      ]
     ].map(function (g) {
-      return '<div class="dg-odm-step"><small>' + g[0] + '</small><h4>' + g[1] + '</h4><p>' + g[2] + '</p></div>';
+      return '<div class="dg-odm-step"><small>' + g[0] + '</small><h4>' + tx(g[1], g[2]) + '</h4><p>' + tx(g[3], g[4]) + '</p></div>';
     }).join("");
 
     root.innerHTML =
@@ -105,13 +122,12 @@
         '</div>' +
       '</div></section>' +
 
-      /* NIR LAB & 3-ZONE AIRFLOW SPLIT */
       '<section class="ob-section is-white"><div class="ob-container">' +
         '<div class="mp-ed-split" style="margin-bottom:44px;">' +
           '<div>' +
             '<span class="dg-eyebrow">SISLAB &amp; IN-PLANT QUALITY ASSURANCE LABORATORY</span>' +
             '<h2 class="dg-title">' + tx("NIR Spectrometer Nutrient Scans &amp; <em>Kibble Porosity Microscopy</em>", "Analisis Nutrisi Spektrometer NIR &amp; <em>Mikroskopi Pori Kibble</em>") + '</h2>' +
-            '<p class="dg-desc" style="margin-bottom:16px;">' + tx("In collaboration with veterinarians and PhD animal nutritionists, every production batch is tested across inbound raw ingredients, in-process extrusion density, and finished barrier pouches—verifying AAFCO/FEDIAF macro/micronutrient alignment and zero hazardous residues.", "Melalui kolaborasi dokter hewan dan doktor nutrisi hewan, setiap batch produksi diuji sejak bahan baku tiba, kepadatan ekstrusi, hingga produk akhir untuk menjamin kepatuhan standar AAFCO/FEDIAF.") + '</p>' +
+            '<p class="dg-desc" style="margin-bottom:16px;">' + tx("In collaboration with veterinarians and PhD animal nutritionists, every production batch is tested across inbound raw ingredients, in-process extrusion density, and finished barrier pouches—verifying AAFCO/FEDIAF macro/micronutrient alignment and clean safety profiles.", "Melalui kolaborasi dokter hewan dan doktor nutrisi hewan, setiap batch produksi diuji sejak bahan baku tiba, kepadatan ekstrusi, hingga produk akhir untuk memastikan kesesuaian standar AAFCO/FEDIAF.") + '</p>' +
             '<div class="dg-odm-step-grid" style="grid-template-columns:1fr 1fr;">' + qcGates + '</div>' +
           '</div>' +
           '<div class="mp-ed-photo-large">' +
@@ -125,11 +141,10 @@
         '</div>' +
       '</div></section>' +
 
-      /* 4 CORE CLEANROOM HARDWARE CARDS */
       '<section id="cleanroom-systems" class="ob-section"><div class="ob-container">' +
         '<div style="margin-bottom:26px;">' +
           '<span class="dg-eyebrow">4 CORE MANUFACTURING HARDWARE PILLARS</span>' +
-          '<h2 class="dg-title">' + tx("Engineered for Digestibility, Bio-Active Potency &amp; <em>Zero Cross-Contamination</em>", "Dirancang untuk Daya Cerna Tinggi, Potensi Bahan Aktif &amp; <em>Higienitas Ruang Bersih</em>") + '</h2>' +
+          '<h2 class="dg-title">' + tx("Engineered for Digestibility, Bio-Active Potency &amp; <em>Cleanroom Hygiene</em>", "Dirancang untuk Daya Cerna Tinggi, Potensi Bahan Aktif &amp; <em>Higienitas Ruang Bersih</em>") + '</h2>' +
         '</div>' +
         '<div class="ob-grid-2">' + hardwareCards + '</div>' +
         '<div class="ob-btn-row" style="margin-top:28px;">' +
@@ -142,9 +157,7 @@
     if (heroEl) heroEl.setAttribute("data-mp-wide-ready", "1");
   }
 
-  /* ========================================================================
-     PAGE B: DEDICATED ODM PROGRAM (b2b-odm.html)
-     ======================================================================== */
+  /* PAGE B: DEDICATED ODM PROGRAM (b2b-odm.html) */
   function renderDedicatedOdmPage(root) {
     var tx = P.tx;
 
@@ -162,16 +175,61 @@
       );
     }).join("");
 
+    var kibbleListEn = isCat ? "6.0mm Kitten, 7.5mm Senior, 8.0–8.5mm Adult" : "6.5mm Puppy, 7.5mm Small, 8.0mm Regular, 13.0mm Large Bite";
+    var kibbleListId = isCat ? "6.0mm Kitten, 7.5mm Senior, 8.0–8.5mm Dewasa" : "6.5mm Puppy, 7.5mm Ras Kecil, 8.0mm Reguler, 13.0mm Large Bite";
+
     var roadmapSteps = [
-      ["STEP 01", "Brand Positioning & Margin Target", "Define your target retail/clinic channel, landed cost structure, and preferred US packaging architecture (Clinical White / Clean Stone / Architectural Dark / Pro Navy)."],
-      ["STEP 02", "Select Proven Base or Custom R&D", "Fast-track using our " + B.skus.length + " pre-validated Korean human-grade bases or fine-tune functional actives with sisLab vets & PhD nutritionists."],
-      ["STEP 03", "Kibble Die & Two-Bowl Trial", "Choose kibble geometry (" + (isCat ? "6.0mm Kitten, 7.5mm Senior, 8.0–8.5mm Adult" : "6.5mm Puppy, 7.5mm Small, 8.0mm Regular, 13.0mm Large Bite") + ") and evaluate pilot samples."],
-      ["STEP 04", "Barrier Pouch & 12-Item Label QC", "Engineer 50g trial sachets, 1.0kg / 2.0kg / 3.4kg Flat-Bottom 8-Side Seal zipper pouches, or 8.5kg Quad-Seal sacks + mandatory regulatory label audit."],
-      ["STEP 05", "Korean Cleanroom Mass Production", "Manufacture at our partnered Korean HACCP & ISO 9001 facility with FMIS fresh-meat extrusion, vacuum coating, and enclosed Chain-Vey hygiene."],
-      ["STEP 06", "Batch COA & MAFRA Health Cert", "Issue accredited batch COA, Korean MAFRA Veterinary Export Health Certificate, Certificate of Origin, and FCL/LCL shipping docs."],
-      ["STEP 07", "Team RA Import & Market Launch", "PT. SISTAR Indonesia Team RA supports destination import registration alongside optional O2O sell-out collaboration."]
+      [
+        "STEP 01",
+        "Brand Positioning & Margin Target",
+        "Posisi Merek & Target Margin",
+        "Define your target retail/clinic channel, landed cost structure, and preferred US packaging architecture (Clinical White / Clean Stone / Architectural Dark / Pro Navy).",
+        "Tentukan segmen pasar ritel/klinik, struktur harga modal, serta sistem desain kemasan AS pilihan Anda (Putih Klinis / Linen-Stone / Matte Gelap / Pro Navy)."
+      ],
+      [
+        "STEP 02",
+        "Select Proven Base or Custom R&D",
+        "Pilih Basis Formula atau R&D Kustom",
+        "Fast-track using our " + B.skus.length + " pre-validated Korean human-grade bases or fine-tune functional actives with sisLab vets & PhD nutritionists.",
+        "Percepat peluncuran memakai " + B.skus.length + " basis formula human-grade Korea teruji kami atau kustomisasi bahan aktif bersama tim dokter hewan & PhD sisLab."
+      ],
+      [
+        "STEP 03",
+        "Kibble Die & Two-Bowl Trial",
+        "Cetakan Kibble & Uji Makan Sampel",
+        "Choose kibble geometry (" + kibbleListEn + ") and evaluate pilot samples.",
+        "Pilih ukuran cetakan kibble (" + kibbleListId + ") dan evaluasi sampel uji palatabilitas."
+      ],
+      [
+        "STEP 04",
+        "Barrier Pouch & 12-Item Label QC",
+        "Kemasan Kedap & Audit Label 12 Poin",
+        "Engineer 50g trial sachets, 1.0kg / 2.0kg / 3.4kg Flat-Bottom 8-Side Seal zipper pouches, or 8.5kg Quad-Seal sacks + mandatory regulatory label audit.",
+        "Siapkan sachet sampel 50g, pouch zipper Flat-Bottom 1.0kg / 2.0kg / 3.4kg, atau karung Quad-Seal 8.5kg beserta pemeriksaan kepatuhan label wajib."
+      ],
+      [
+        "STEP 05",
+        "Korean Cleanroom Mass Production",
+        "Produksi Massal Ruang Bersih Korea",
+        "Manufacture at our partnered Korean HACCP & ISO 9001 facility with FMIS fresh-meat extrusion, vacuum coating, and enclosed Chain-Vey hygiene.",
+        "Produksi di pabrik mitra Korea bersertifikat HACCP & ISO 9001 dengan ekstrusi daging segar FMIS, vacuum coating, dan konveyor tertutup Chain-Vey."
+      ],
+      [
+        "STEP 06",
+        "Batch COA & MAFRA Health Cert",
+        "Penerbitan COA & Sertifikat MAFRA",
+        "Issue accredited batch COA, Korean MAFRA Veterinary Export Health Certificate, Certificate of Origin, and FCL/LCL shipping docs.",
+        "Penerbitan COA resmi per batch, Sertifikat Kesehatan Karantina Ekspor Pemerintah Korea (MAFRA), SKA, dan dokumen pengapalan FCL/LCL."
+      ],
+      [
+        "STEP 07",
+        "Team RA Import & Market Launch",
+        "Izin Impor Team RA & Peluncuran",
+        "PT. SISTAR Indonesia Team RA supports destination import registration alongside optional O2O sell-out collaboration.",
+        "Team RA PT. SISTAR Indonesia mendampingi proses registrasi impor negara tujuan beserta opsi kolaborasi pemasaran O2O."
+      ]
     ].map(function (st) {
-      return '<div class="dg-odm-step"><small>' + st[0] + '</small><h4>' + st[1] + '</h4><p>' + st[2] + '</p></div>';
+      return '<div class="dg-odm-step"><small>' + st[0] + '</small><h4>' + tx(st[1], st[2]) + '</h4><p>' + tx(st[3], st[4]) + '</p></div>';
     }).join("");
 
     root.innerHTML =
@@ -194,36 +252,34 @@
         '</div>' +
       '</div></section>' +
 
-      /* 3 COMMERCIAL CONTRACT MODELS (BRAND vs HYBRID vs FULL ODM) */
       '<section class="ob-section is-white"><div class="ob-container">' +
-        '<span class="dg-eyebrow">3 FLEXIBLE PARTNERSHIP &amp; ODM STRUCTURES</span>' +
+        '<span class="dg-eyebrow">' + tx("3 FLEXIBLE PARTNERSHIP &amp; ODM STRUCTURES", "3 SKEMA KEMITRAAN &amp; KONTRAK ODM FLEKSIBEL") + '</span>' +
         '<h2 class="dg-title">' + tx("Choose Pure ODM — Or Combine <em>Immediate Brand Distribution + Exclusive Private Label</em>", "Pilih Murni ODM — Atau Kombinasikan <em>Distribusi Langsung + Merek Eksklusif Anda</em>") + '</h2>' +
         '<div class="mp-deal-models" style="margin-bottom:44px;">' +
-          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 01 • READY BRAND</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Official Brand Distribution", "Distribusi Resmi " + B.brandName) + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Stock " + B.brandName + " (" + B.skus.length + " SKUs) immediately with zero R&amp;D wait time, 50g trial sachets, and protected territory margins.", "Pasarkan " + B.brandName + " (" + B.skus.length + " SKU) segera tanpa menunggu waktu pengembangan, lengkap dukungan sampel 50g &amp; proteksi margin.") + '</p></div><a class="ob-btn ob-btn-outline" style="margin-top:16px;" href="./contact-us.html?mode=b2b">' + tx("Request Wholesale Terms →", "Minta Offer Sheet B2B →") + '</a></div>' +
-          '<div class="mp-model-card is-hybrid-featured"><div><span class="ob-kicker" style="margin-bottom:8px;">★ MODEL 02 • MOST POPULAR FOR KEY ACCOUNTS</span><h3 style="margin:4px 0 8px;font-size:21px;">' + tx("Hybrid Deal: Ready Brand + Your Private-Label ODM", "Kontrak Hibrida: Distribusi Brand + Merek ODM Anda") + '</h3><p style="font-size:13.6px;opacity:0.94;">' + tx("Generate immediate revenue and verify local flavor demand with our ready SKUs today, while sisPet Inc. simultaneously develops and manufactures your exclusive private-label line.", "Raih omzet langsung hari ini dengan lini siap jual kami sembari sisPet Inc. memproduksi merek eksklusif (Private-Label) perusahaan Anda secara paralel.") + '</p></div><a class="ob-btn ob-btn-gold" style="margin-top:16px;" href="./contact-us.html?mode=both">' + tx("Configure Hybrid Contract →", "Susun Kontrak Hibrida →") + '</a></div>' +
-          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 03 • DEDICATED PRIVATE LABEL</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("100% Custom Turnkey ODM", "Manufaktur Penuh Merek Sendiri") + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Build your standalone brand from our " + B.skus.length + " proven human-grade bases or custom sisLab recipes with tailored pouch artwork and Team RA licensing.", "Bangun merek mandiri Anda dari " + B.skus.length + " basis formula teruji kami lengkap desain kemasan khusus dan dokumen ekspor-impor Team RA.") + '</p></div><a class="ob-btn ob-btn-orange" style="margin-top:16px;" href="./contact-us.html?mode=odm">' + tx("Configure ODM Project →", "Susun Proyek ODM →") + '</a></div>' +
+          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 01 • READY BRAND</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Official Brand Distribution", "Distribusi Resmi " + B.brandName) + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Stock " + B.brandName + " (" + B.skus.length + " SKUs) immediately with minimal R&amp;D lead time, 50g trial sachets, and protected territory margins.", "Pasarkan " + B.brandName + " (" + B.skus.length + " SKU) segera tanpa menunggu waktu pengembangan, lengkap dukungan sampel 50g &amp; proteksi margin.") + '</p></div><a class="ob-btn ob-btn-outline" style="margin-top:16px;" href="./contact-us.html?mode=b2b">' + tx("Request Wholesale Terms →", "Minta Offer Sheet B2B →") + '</a></div>' +
+          '<div class="mp-model-card is-hybrid-featured"><div><span class="ob-kicker" style="margin-bottom:8px;">★ MODEL 02 • RECOMMENDED FOR KEY PARTNERS</span><h3 style="margin:4px 0 8px;font-size:21px;">' + tx("Hybrid Deal: Ready Brand + Your Private-Label ODM", "Kontrak Hibrida: Distribusi Brand + Merek ODM Anda") + '</h3><p style="font-size:13.6px;opacity:0.94;">' + tx("Generate immediate revenue and verify local flavor demand with our ready SKUs today, while sisPet Inc. simultaneously develops and manufactures your exclusive private-label line.", "Raih omzet langsung hari ini dengan lini siap jual kami sembari sisPet Inc. memproduksi merek eksklusif (Private-Label) perusahaan Anda secara paralel.") + '</p></div><a class="ob-btn ob-btn-gold" style="margin-top:16px;" href="./contact-us.html?mode=both">' + tx("Configure Hybrid Contract →", "Susun Kontrak Hibrida →") + '</a></div>' +
+          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 03 • DEDICATED PRIVATE LABEL</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Custom Turnkey ODM", "Manufaktur Penuh Merek Sendiri") + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Build your standalone brand from our " + B.skus.length + " proven human-grade bases or custom sisLab recipes with tailored pouch artwork and Team RA licensing.", "Bangun merek mandiri Anda dari " + B.skus.length + " basis formula teruji kami lengkap desain kemasan khusus dan dokumen ekspor-impor Team RA.") + '</p></div><a class="ob-btn ob-btn-orange" style="margin-top:16px;" href="./contact-us.html?mode=odm">' + tx("Configure ODM Project →", "Susun Proyek ODM →") + '</a></div>' +
         '</div>' +
 
-        '<span class="dg-eyebrow">' + B.skus.length + ' PRE-VALIDATED HUMAN-GRADE ODM BASE RECIPES</span>' +
+        '<span class="dg-eyebrow">' + B.skus.length + ' ' + tx("PRE-VALIDATED HUMAN-GRADE ODM BASE RECIPES", "BASIS RESEP HUMAN-GRADE SIAP PAKAI UNTUK ODM") + '</span>' +
         '<h3 style="margin:0 0 14px;font-size:22px;font-weight:800;color:var(--ob-navy);">' + tx("Select Any Proven Base Formula Below to Fast-Track Your Private-Label Launch", "Pilih Basis Formula Teruji di Bawah Ini untuk Mempercepat Peluncuran Merek Anda") + '</h3>' +
         '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;">' + baseCards + '</div>' +
       '</div></section>' +
 
-      /* 7-STEP TURNKEY ROADMAP & 12-ITEM REGULATORY PACKAGING TABLE */
       '<section class="ob-section"><div class="ob-container">' +
-        '<span class="dg-eyebrow">7-STEP TURNKEY EXECUTION &amp; PACKAGING COMPLIANCE</span>' +
+        '<span class="dg-eyebrow">' + tx("7-STEP TURNKEY EXECUTION &amp; PACKAGING COMPLIANCE", "7 TAHAP EKSEKUSI TURNKEY &amp; STANDAR REGULASI KEMASAN") + '</span>' +
         '<h2 class="dg-title">' + tx("From Brand Brief to Export Containers — <em>Managed End-to-End by sisPet Inc.</em>", "Dari Konsep Merek hingga Pengapalan Kontainer — <em>Dikelola Penuh oleh sisPet Inc.</em>") + '</h2>' +
         '<p class="dg-desc" style="margin-bottom:22px;">' + tx("Batch tonnage, digital vs. rotogravure film MOQs, and registration schedules below reflect typical Korean ODM planning benchmarks and adjust per final contract scope.", "Skala batch produksi, MOQ cetak film kemasan, dan jadwal registrasi di bawah mencerminkan standar perencanaan umum industri ODM Korea dan menyesuaikan ruang lingkup kontrak akhir.") + '</p>' +
         '<div class="dg-odm-step-grid" style="margin-bottom:28px;">' + roadmapSteps + '</div>' +
 
         '<div class="dg-table-wrap">' +
           '<table class="dg-table">' +
-            '<thead><tr><th>ODM Module</th><th>Industrial Options</th><th>sisPet Inc. &amp; Regulatory Deliverable</th></tr></thead>' +
+            '<thead><tr><th>' + tx("ODM Module", "Modul ODM") + '</th><th>' + tx("Industrial Options", "Pilihan Spesifikasi Industri") + '</th><th>' + tx("sisPet Inc. &amp; Regulatory Deliverable", "Dukungan Teknis sisPet Inc. &amp; Regulasi") + '</th></tr></thead>' +
             '<tbody>' +
-              '<tr><td><strong>1. Pouch Structures</strong></td><td>• <strong>50 g</strong> Nitrogen-Flushed 3-Side Trial Sachet<br>• <strong>1.0 / 2.0 / 3.4 kg</strong> Flat-Bottom 8-Side Seal Box Zipper Pouch<br>• <strong>8.5 – 15 kg</strong> Heavy-Duty Quad-Seal Breeder/Cattery Sack</td><td>Multi-layer aluminum/VMPET high-barrier laminate engineered against tropical humidity &amp; lipid oxidation (NO AIR-HOLE integrity).</td></tr>' +
-              '<tr><td><strong>2. US Design Systems</strong></td><td>• Archetype A: Clinical White Grid<br>• Archetype B: Clean Human-Grade Linen-Stone<br>• Archetype C: Matte Dark + White Spec Label<br>• Archetype D: Pro Slate-Navy + Kibble Scale</td><td>Adaptable to your private-label brand identity with digital print pilot options or full rotogravure cylinder production.</td></tr>' +
-              '<tr><td><strong>3. 12 Mandatory Label Items</strong></td><td>1) Product &amp; Feed Class &nbsp;2) Net Wt &nbsp;3) Guaranteed Analysis &nbsp;4) Descending Ingredient List &nbsp;5) Target Species/Stage &nbsp;6) Feeding &amp; Transition Guide</td><td>7) Mfg/Exp Date &amp; Lot &nbsp;8) Storage Guide &nbsp;9) Manufacturer &amp; Brand Owner &nbsp;10) AAFCO Statement &nbsp;11) Barcode/Origin &nbsp;12) Import Reg. No. (Team RA).</td></tr>' +
-              '<tr><td><strong>4. Export &amp; Team RA</strong></td><td>FOB Korean Port / CIF Destination / Indonesia Direct Import</td><td>Batch COA, Korean MAFRA Veterinary Health Certificate, Free Sale Certificate &amp; PT. SISTAR Indonesia import licensing support.</td></tr>' +
+              '<tr><td><strong>1. ' + tx("Pouch Structures", "Struktur Kemasan") + '</strong></td><td>' + tx("• <strong>50 g</strong> Nitrogen-Flushed 3-Side Trial Sachet<br>• <strong>1.0 / 2.0 / 3.4 kg</strong> Flat-Bottom 8-Side Seal Box Zipper Pouch<br>• <strong>8.5 – 15 kg</strong> Heavy-Duty Quad-Seal Breeder/Cattery Sack", "• <strong>50 g</strong> Sachet Sampel 3-Sisi Injeksi Nitrogen<br>• <strong>1.0 / 2.0 / 3.4 kg</strong> Pouch Zipper Flat-Bottom 8-Sisi<br>• <strong>8.5 – 15 kg</strong> Karung Quad-Seal Breeder/Cattery") + '</td><td>' + tx("Multi-layer aluminum/VMPET high-barrier laminate engineered against tropical humidity &amp; lipid oxidation (NO AIR-HOLE integrity).", "Laminasi multi-lapis aluminium/VMPET kedap udara untuk menahan kelembapan tropis &amp; oksidasi lemak (desain NO AIR-HOLE).") + '</td></tr>' +
+              '<tr><td><strong>2. ' + tx("US Design Systems", "4 Sistem Desain AS") + '</strong></td><td>' + tx("• Archetype A: Clinical White Grid<br>• Archetype B: Clean Human-Grade Linen-Stone<br>• Archetype C: Matte Dark + White Spec Label<br>• Archetype D: Pro Slate-Navy + Kibble Scale", "• Arsitektur A: Putih Klinis Veteriner<br>• Arsitektur B: Linen-Stone Human-Grade<br>• Arsitektur C: Matte Gelap + Label Putih<br>• Arsitektur D: Pro Slate-Navy + Skala Kibble") + '</td><td>' + tx("Adaptable to your private-label brand identity with digital print pilot options or full rotogravure cylinder production.", "Dapat disesuaikan penuh dengan identitas merek Anda melalui cetak digital awal maupun cetak silinder rotogravure skala volume.") + '</td></tr>' +
+              '<tr><td><strong>3. ' + tx("12 Mandatory Label Items", "12 Poin Wajib Label") + '</strong></td><td>' + tx("1) Product &amp; Feed Class &nbsp;2) Net Wt &nbsp;3) Guaranteed Analysis &nbsp;4) Descending Ingredient List &nbsp;5) Target Species/Stage &nbsp;6) Feeding &amp; Transition Guide", "1) Nama &amp; Klasifikasi Pakan &nbsp;2) Berat Bersih &nbsp;3) Analisis Nutrisi &nbsp;4) Urutan Komposisi Bahan &nbsp;5) Target Hewan/Usia &nbsp;6) Tabel Takaran &amp; Transisi") + '</td><td>' + tx("7) Mfg/Exp Date &amp; Lot &nbsp;8) Storage Guide &nbsp;9) Manufacturer &amp; Brand Owner &nbsp;10) AAFCO Statement &nbsp;11) Barcode/Origin &nbsp;12) Import Reg. No. (Team RA).", "7) Tanggal Produksi/Kedaluwarsa &amp; Lot &nbsp;8) Petunjuk Simpan &nbsp;9) Produsen &amp; Pemilik Merek &nbsp;10) Klaim AAFCO &nbsp;11) Barcode/Asal &nbsp;12) Nomor Izin Impor (Team RA).") + '</td></tr>' +
+              '<tr><td><strong>4. ' + tx("Export &amp; Team RA", "Ekspor &amp; Team RA") + '</strong></td><td>' + tx("FOB Korean Port / CIF Destination / Indonesia Direct Import", "FOB Pelabuhan Korea / CIF Negara Tujuan / Impor Langsung Indonesia") + '</td><td>' + tx("Batch COA, Korean MAFRA Veterinary Health Certificate, Free Sale Certificate &amp; PT. SISTAR Indonesia import licensing support.", "Dokumen COA per batch, Sertifikat Kesehatan Karantina Korea (MAFRA), Free Sale Certificate &amp; pendampingan izin impor PT. SISTAR Indonesia.") + '</td></tr>' +
             '</tbody>' +
           '</table>' +
         '</div>' +
