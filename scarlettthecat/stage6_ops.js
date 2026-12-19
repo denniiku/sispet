@@ -365,7 +365,7 @@
 
           /* LEFT SIDEBAR REGISTRY */
           '<aside class="s6-side-card">' +
-            '<img src="./storage/s6-vet-retail-channel.jpg" alt="sisPet B2B and ODM Desk" style="width:100%;height:165px;object-fit:cover;border-radius:14px;margin-bottom:16px;display:block;">' +
+            '<img src="./storage/s6-vet-retail-channel.jpg?v=20261220_own_shelf" alt="sisPet B2B and ODM Desk" style="width:100%;height:195px;object-fit:cover;border-radius:14px;margin-bottom:16px;display:block;">' +
             '<span class="s6-eyebrow">OFFICIAL CORPORATE &amp; ODM DESK</span>' +
             '<h3 style="margin:4px 0 10px;font-size:20px;color:var(--ob-navy);">sisPet Inc., *sc- sistar company</h3>' +
             '<p style="font-size:13.5px;color:var(--ob-muted);margin:0 0 14px;">' +
