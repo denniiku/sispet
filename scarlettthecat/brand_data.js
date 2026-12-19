@@ -3,7 +3,7 @@
   window.ODM_BRAND_DATA = {
     brandId: "scarlett",
     theme: "cat",
-    folder: "scarletthecat",
+    folder: "scarlettthecat",
     brandName: "Scarlett the Cat",
     emblemLetter: "S",
     sisterName: "Forever-Young Dog",

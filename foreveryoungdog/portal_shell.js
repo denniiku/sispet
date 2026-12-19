@@ -1,6 +1,6 @@
 /* ==========================================================================
    sisPet Inc. (*sc- sistar company) — ODM Brand Sub-Portal Unified Shell
-   - Powers both /scarletthecat/ (6 SKUs) and /foreveryoungdog/ (12 SKUs)
+   - Powers both /scarlettthecat/ (6 SKUs) and /foreveryoungdog/ (12 SKUs)
    - Top-Right ODM Production Callout by sisPet Inc.
    - Unified 2-Tier Header, 4-Col Footer, Dual WhatsApp & Instant EN/ID Toggle
    ========================================================================== */

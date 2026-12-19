@@ -7,7 +7,7 @@
     brandName: "Forever-Young Dog",
     emblemLetter: "F",
     sisterName: "Scarlett the Cat",
-    sisterHref: "../scarletthecat/index.html",
+    sisterHref: "../scarlettthecat/index.html",
     conceptA: "./storage/concept_pouch_a.jpg",
     conceptB: "./storage/concept_pouch_b.jpg",
     heroImg1: "./storage/hero-fy-dog.jpg",

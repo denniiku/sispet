@@ -1,5 +1,6 @@
-/scarlett-the-cat/* /scarletthecat/:splat 301
-/scarlet-the-cat/* /scarletthecat/:splat 301
+/scarletthecat/* /scarlettthecat/:splat 301
+/scarlett-the-cat/* /scarlettthecat/:splat 301
+/scarlet-the-cat/* /scarlettthecat/:splat 301
+/scarlett/* /scarlettthecat/:splat 301
 /forever-young-dog/* /foreveryoungdog/:splat 301
-/scarlett/* /scarletthecat/:splat 301
 /foreveryoung/* /foreveryoungdog/:splat 301

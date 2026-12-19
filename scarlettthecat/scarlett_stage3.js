@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Scarlett the Cat (/scarletthecat/) — Stage 3 Catalog & 6-SKU PDP Engine
+   Scarlett the Cat (/scarlettthecat/) — Stage 3 Catalog & 6-SKU PDP Engine
    - Renders shop.html (Search, Health Filter, Multi-SKU B2B/ODM Inquiry Tray)
    - Renders all 6 product__<slug>.html pages (Concept Switcher, Feeding Calc,
      B2B/ODM Pack Configurator, Nutritional Bars, VadeMecum Counseling & ODM QC)

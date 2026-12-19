@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Scarlett the Cat (/scarletthecat/) — Stage 2 Flagship Home & Brand Story
+   Scarlett the Cat (/scarlettthecat/) — Stage 2 Flagship Home & Brand Story
    - Bilingual EN / ID Instant Rendering synced with ODM_PORTAL
    - Top-Right sisPet Inc. Custom ODM Callout + Concept Design A/B Switcher
    ========================================================================== */

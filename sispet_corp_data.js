@@ -15,7 +15,7 @@
         medix: "https://sistar-medix.sistarcompany.com",
         dazzle: "./dazzle/index.html",
         caKorea: "./ca-korea/index.html",
-        scarlett: "./scarletthecat/index.html",
+        scarlett: "./scarlettthecat/index.html",
         foreverYoung: "./foreveryoungdog/index.html",
         sistarFair: "https://proposal.sistarcompany.com/sistar-fair/",
         sistarFair3Card: "https://proposal.sistarcompany.com/sistar-fair/#fair-3-card"
@@ -26,7 +26,7 @@
        4 LIVE KOREAN BRAND & TURNKEY ODM SUB-PORTALS ARCHITECTURE
        1) /dazzle          — SAJO DONGAONE HACCP Super-Premium
        2) /ca-korea        — 28-SKU Grain-Free to 20kg Commercial Bulk
-       3) /scarletthecat   — 6-SKU Human-Grade Feline Cuisine & Custom ODM
+       3) /scarlettthecat   — 6-SKU Human-Grade Feline Cuisine & Custom ODM
        4) /foreveryoungdog — 12-SKU Human-Grade Canine Longevity & Custom ODM
        ====================================================================== */
     livePortals: {
@@ -81,13 +81,13 @@
         ]
       },
       scarlett: {
-        domainLabel: "sispet.sistarcompany.com/scarletthecat",
+        domainLabel: "sispet.sistarcompany.com/scarlettthecat",
         odmBadge: "🏭 CUSTOM ODM AVAILABLE",
-        homeHref: "./scarletthecat/index.html",
-        catalogHref: "./scarletthecat/shop.html",
-        b2bHref: "./scarletthecat/b2b-odm.html",
-        mfgHref: "./scarletthecat/manufacturing-facility.html",
-        contactHref: "./scarletthecat/contact-us.html",
+        homeHref: "./scarlettthecat/index.html",
+        catalogHref: "./scarlettthecat/shop.html",
+        b2bHref: "./scarlettthecat/b2b-odm.html",
+        mfgHref: "./scarlettthecat/manufacturing-facility.html",
+        contactHref: "./scarlettthecat/contact-us.html",
         photo: "./storage/photos/brand-scarlett-concept.jpg",
         crest: "./storage/corp/brand-scarlett.svg",
         kickerEn: "6 HUMAN-GRADE FELINE SKUS • CONCEPT & TURNKEY ODM",
@@ -97,12 +97,12 @@
         descEn: "6 Korean human-grade functional dry cat food recipes (Hairball, Salmon & Blueberry Coat, No-Stress Calming, Sterilized Weight, Kitten, Senior 7+) crafted with fresh chicken & raw salmon (0% meat-meal). Available in 50g–8.5kg B2B packs—or commission your own private-label ODM brand via sisPet Inc.",
         descId: "6 resep kering fungsional kucing human-grade Korea (Hairball, Salmon & Blueberry Coat, Anti-Stres, Berat Ideal Steril, Kitten, Senior 7+) dari ayam segar & salmon murni (0% meat-meal). Tersedia dalam ukuran 50g–8.5kg B2B atau produksi merek sendiri (ODM) via sisPet Inc.",
         deepLinks: [
-          { en: "All 6 Feline SKUs Catalog", id: "Katalog Lengkap 6 SKU", href: "./scarletthecat/shop.html" },
-          { en: "Salmon & Blueberry Coat", id: "Salmon & Blueberry (Bulu)", href: "./scarletthecat/product__radiant-skin-coat.html" },
-          { en: "Hairball & No-Stress Care", id: "Kontrol Hairball & Stres", href: "./scarletthecat/product__no-stress-calming.html" },
-          { en: "Concept A/B & N.B.S. Lab", id: "Lab Konsep Kemasan & N.B.S.", href: "./scarletthecat/brand-story.html" },
-          { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./scarletthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarletthecat/b2b-odm.html" }
+          { en: "All 6 Feline SKUs Catalog", id: "Katalog Lengkap 6 SKU", href: "./scarlettthecat/shop.html" },
+          { en: "Salmon & Blueberry Coat", id: "Salmon & Blueberry (Bulu)", href: "./scarlettthecat/product__radiant-skin-coat.html" },
+          { en: "Hairball & No-Stress Care", id: "Kontrol Hairball & Stres", href: "./scarlettthecat/product__no-stress-calming.html" },
+          { en: "Concept A/B & N.B.S. Lab", id: "Lab Konsep Kemasan & N.B.S.", href: "./scarlettthecat/brand-story.html" },
+          { en: "Korean Chain-Vey & HVAC QC", id: "Pabrik Ruang Bersih Korea", href: "./scarlettthecat/manufacturing-facility.html" },
+          { en: "🏭 Custom ODM by sisPet Inc.", id: "🏭 Produksi ODM sisPet Inc.", href: "./scarlettthecat/b2b-odm.html" }
         ]
       },
       foreverYoung: {
@@ -141,7 +141,7 @@
             { en: "CA KOREA Newell Grain-Free ↗", id: "Newell Grain-Free ↗", href: "./ca-korea/product__newell-grainfree-cat.html" }
           ],
           odmLinks: [
-            { en: "Scarlett No-Stress & Senior 7+ ↗", id: "Scarlett Anti-Stres & 7+ ↗", href: "./scarletthecat/product__no-stress-calming.html" },
+            { en: "Scarlett No-Stress & Senior 7+ ↗", id: "Scarlett Anti-Stres & 7+ ↗", href: "./scarlettthecat/product__no-stress-calming.html" },
             { en: "Forever-Young Gut, Joint & 7+ ↗", id: "Forever-Young Usus & Sendi ↗", href: "./foreveryoungdog/product__healthy-gut-microbiome.html" }
           ]
         },
@@ -155,7 +155,7 @@
             { en: "CA KOREA 28-SKU Retail ↗", id: "28 SKU Ritel CA KOREA ↗", href: "./ca-korea/shop.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 6-SKU Retail (1–3.4kg) ↗", id: "Scarlett 6 SKU (1–3.4kg) ↗", href: "./scarletthecat/shop.html" },
+            { en: "Scarlett 6-SKU Retail (1–3.4kg) ↗", id: "Scarlett 6 SKU (1–3.4kg) ↗", href: "./scarlettthecat/shop.html" },
             { en: "Forever-Young 12-SKU Retail ↗", id: "Forever-Young 12 SKU ↗", href: "./foreveryoungdog/shop.html" }
           ]
         },
@@ -169,7 +169,7 @@
             { en: "Newell 10-in-1 Pet Snacks ↗", id: "10 Varian Newell Snack ↗", href: "./ca-korea/product__newell-pet-snack-10.html" }
           ],
           odmLinks: [
-            { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Salmon & Blueberry ↗", href: "./scarletthecat/product__radiant-skin-coat.html" },
+            { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Salmon & Blueberry ↗", href: "./scarlettthecat/product__radiant-skin-coat.html" },
             { en: "Forever-Young Bright Eye & Coat ↗", id: "Forever-Young Mata & Bulu ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html" }
           ]
         },
@@ -183,7 +183,7 @@
             { en: "New Blue Cat 20kg & Pro ↗", id: "New Blue Cat 20kg & Pro ↗", href: "./ca-korea/product__new-blue-cat-20kg.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarletthecat/b2b-odm.html" },
+            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/b2b-odm.html" },
             { en: "Forever-Young 8.5kg & 13mm ↗", id: "Forever-Young 8.5kg & 13mm ↗", href: "./foreveryoungdog/product__total-wellbeing-large-bite.html" }
           ]
         },
@@ -196,7 +196,7 @@
             { en: "Korean Cleanroom Facility QC ↗", id: "Pabrik HACCP & Chain-Vey ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
           ],
           odmLinks: [
-            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarletthecat/b2b-odm.html", odm: true },
+            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
             { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
           ]
         }
@@ -219,12 +219,12 @@
           descId: "Menggabungkan diskon dasar, diskon tambahan Fair, dan bonus produk gratis untuk lini DAZZLE, CA KOREA, Scarlett the Cat, Forever-Young Dog, dan SISTAR.",
           bulletsEn: [
             "Stacked Reseller + Special Fair Promo Discount + High-Velocity Free Goods",
-            "Applicable across all 4 live Korean portals (/dazzle, /ca-korea, /scarletthecat, /foreveryoungdog)",
+            "Applicable across all 4 live Korean portals (/dazzle, /ca-korea, /scarlettthecat, /foreveryoungdog)",
             "Priority allocation for limited partner slots (#1–#10 per territory)"
           ],
           bulletsId: [
             "Kombinasi Diskon Reseller + Diskon Ekstra Fair + Produk Gratis (Free Goods)",
-            "Berlaku lintas 4 portal aktif Korea (/dazzle, /ca-korea, /scarletthecat, /foreveryoungdog)",
+            "Berlaku lintas 4 portal aktif Korea (/dazzle, /ca-korea, /scarlettthecat, /foreveryoungdog)",
             "Alokasi prioritas terbatas (Slot Mitra #1–#10 per wilayah)"
           ],
           offerCode: "SISTAR Fair Card 01 — Max Margin & Free-Goods Offer"
@@ -392,13 +392,13 @@
         featEn: ["6 Targeted Feline SKUs (32%–36% CP) • Concept Design A & B Preview", "Korean HACCP & ISO 9001 Facility • NIR QC & Enclosed Chain-Vey", "B2B (50g / 1kg / 2kg / 3.4kg / 8.5kg) + Turnkey Custom ODM by sisPet Inc."],
         featId: ["6 SKU Fungsional Kucing (32%–36% CP) • Pratinjau Desain Konsep A & B", "Pabrik Korea HACCP & ISO 9001 • Uji NIR & Konveyor Tertutup Chain-Vey", "Opsi B2B (50g–8.5kg) + Produksi Merek Sendiri (ODM) oleh sisPet Inc."],
         quickLinks: [
-          { en: "6-SKU Feline Catalog ↗", id: "Katalog 6 SKU Kucing ↗", href: "./scarletthecat/shop.html" },
-          { en: "Concept A/B & N.B.S. ↗", id: "Konsep Kemasan & N.B.S. ↗", href: "./scarletthecat/brand-story.html" },
-          { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./scarletthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarletthecat/b2b-odm.html", odm: true }
+          { en: "6-SKU Feline Catalog ↗", id: "Katalog 6 SKU Kucing ↗", href: "./scarlettthecat/shop.html" },
+          { en: "Concept A/B & N.B.S. ↗", id: "Konsep Kemasan & N.B.S. ↗", href: "./scarlettthecat/brand-story.html" },
+          { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./scarlettthecat/manufacturing-facility.html" },
+          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/b2b-odm.html", odm: true }
         ],
-        odmHref: "./scarletthecat/b2b-odm.html",
-        href: "./scarletthecat/index.html"
+        odmHref: "./scarlettthecat/b2b-odm.html",
+        href: "./scarlettthecat/index.html"
       },
       {
         id: "forever-young", photo: "./storage/photos/brand-foreveryoung-concept.jpg", name: "Forever-Young Dog", seg: "nutrition", img: "./storage/corp/brand-forever-young.svg",
@@ -425,10 +425,10 @@
         tagEn: "The Science Behind Their Vibrant Life.", tagId: "Sains Presisi di Balik Kehidupan Hewan yang Prima.",
         descEn: "SISTAR's core nutritional science platform calibrating amino acids, chelated Ca:P minerals, vitamins, and 3rd-gen microbiome synbiotics—powering Scarlett the Cat, Forever-Young Dog, and custom ODM partner lines.",
         descId: "Fondasi sains nutrisi inti SISTAR yang mengkalibrasi asam amino, mineral khelat Ca:P, vitamin, dan sinbiotik generasi ke-3 di balik lini Scarlett the Cat, Forever-Young Dog, serta proyek ODM mitra.",
-        featEn: ["Precision amino-acid & Ca:P mineral calibration (AAFCO/FEDIAF)", "3rd-generation digestive microbiome & phyto-superfood matrix", "Core R&D engine powering /scarletthecat & /foreveryoungdog ODM"],
-        featId: ["Kalibrasi presisi asam amino & rasio mineral Ca:P (AAFCO/FEDIAF)", "Sinergi mikrobioma pencernaan generasi ke-3 & superfood", "Mesin R&D utama bagi lini ODM /scarletthecat & /foreveryoungdog"],
+        featEn: ["Precision amino-acid & Ca:P mineral calibration (AAFCO/FEDIAF)", "3rd-generation digestive microbiome & phyto-superfood matrix", "Core R&D engine powering /scarlettthecat & /foreveryoungdog ODM"],
+        featId: ["Kalibrasi presisi asam amino & rasio mineral Ca:P (AAFCO/FEDIAF)", "Sinergi mikrobioma pencernaan generasi ke-3 & superfood", "Mesin R&D utama bagi lini ODM /scarlettthecat & /foreveryoungdog"],
         quickLinks: [
-          { en: "N.B.S. Feline Lab (Scarlett) ↗", id: "Sains N.B.S. Kucing ↗", href: "./scarletthecat/brand-story.html" },
+          { en: "N.B.S. Feline Lab (Scarlett) ↗", id: "Sains N.B.S. Kucing ↗", href: "./scarlettthecat/brand-story.html" },
           { en: "N.B.S. Canine Lab (Forever-Young) ↗", id: "Sains N.B.S. Anjing ↗", href: "./foreveryoungdog/brand-story.html" }
         ],
         href: "./brands.html#nbs"
@@ -522,7 +522,7 @@
         descId: "Spektrum lengkap pakan Korea & ODM melalui 4 portal khusus: Scarlett the Cat (6 SKU kucing human-grade), Forever-Young Dog (12 SKU anjing human-grade), DAZZLE Super-Premium, dan CA KOREA (27 SKU kering hingga bulk 20kg).",
         itemsEn: "Scarlett (6) • Forever-Young (12) • DAZZLE • CA KOREA (27) • ODM", itemsId: "Scarlett (6) • Forever-Young (12) • DAZZLE • CA KOREA (27) • ODM",
         contextLinks: [
-          { en: "Scarlett Cat (6 SKUs & ODM) ↗", id: "Scarlett Cat (6 SKU & ODM) ↗", href: "./scarletthecat/shop.html", odm: true },
+          { en: "Scarlett Cat (6 SKUs & ODM) ↗", id: "Scarlett Cat (6 SKU & ODM) ↗", href: "./scarlettthecat/shop.html", odm: true },
           { en: "Forever-Young Dog (12 SKUs & ODM) ↗", id: "Forever-Young (12 SKU & ODM) ↗", href: "./foreveryoungdog/shop.html", odm: true },
           { en: "DAZZLE Super-Premium ↗", id: "Portal DAZZLE ↗", href: "./dazzle/index.html", warm: true },
           { en: "CA KOREA (2kg–20kg Bulk) ↗", id: "CA KOREA (2kg–20kg) ↗", href: "./ca-korea/shop.html" }
@@ -535,7 +535,7 @@
         itemsEn: "Red Ginseng & Mussel • L-Theanine • Soft Gen-2 • Newell Treats", itemsId: "Ginseng & Kerang Hijau • L-Theanine • Soft Gen-2 • Camilan Newell",
         contextLinks: [
           { en: "Forever-Young Joint & Ginseng ↗", id: "Forever-Young Sendi & Ginseng ↗", href: "./foreveryoungdog/product__immune-defense-complex.html", odm: true },
-          { en: "Scarlett No-Stress & Hairball ↗", id: "Scarlett Anti-Stres & Hairball ↗", href: "./scarletthecat/product__no-stress-calming.html", odm: true },
+          { en: "Scarlett No-Stress & Hairball ↗", id: "Scarlett Anti-Stres & Hairball ↗", href: "./scarlettthecat/product__no-stress-calming.html", odm: true },
           { en: "DAZZLE Soft Gen-2 ↗", id: "DAZZLE Soft Gen-2 ↗", href: "./dazzle/product-category__soft-food-gen-2.html", warm: true },
           { en: "Newell 10-in-1 Snacks ↗", id: "10 Varian Newell Snack ↗", href: "./ca-korea/category-treats.html" }
         ]
@@ -549,7 +549,7 @@
         itemsEn: "Therapeutic Spa Baths • Pro Tools • Salon Checkout Coat/Eye Diets", itemsId: "Sampo Spa Terapeutik • Alat Pro • Nutrisi Bulu/Mata Kasir Salon",
         contextLinks: [
           { en: "Forever-Young Bright Eye ↗", id: "Forever-Young Mata & Noda ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true },
-          { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Kilau Bulu ↗", href: "./scarletthecat/product__radiant-skin-coat.html", odm: true },
+          { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Kilau Bulu ↗", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
           { en: "DAZZLE Soft Tear-Stain ↗", id: "DAZZLE Soft Tear-Stain ↗", href: "./dazzle/product__soft-dog-food-dazzle-tear-stain.html", warm: true }
         ]
       },
@@ -570,7 +570,7 @@
       { photo: "./storage/photos/mile-01-heritage.jpg", eraEn: "20+ YEARS FOUNDATION", eraId: "FONDASI 20+ TAHUN", en: "20 Years Beloved in Pet Healthcare", id: "20 Tahun Dipercaya di Kesehatan Hewan", descEn: "Two decades dedicated to animal healthcare, Korean & global brand distribution, ODM manufacturing, nationwide B2B sales networks, and online commerce.", descId: "Dua dekade dedikasi di kesehatan hewan, distribusi multi-brand Korea & global, manufaktur ODM, jaringan penjualan B2B nasional, dan bisnis online.", accent: false },
       { photo: "./storage/photos/mile-02-it-company.jpg", eraEn: "3 YEARS AGO • IT SPIN-OFF", eraId: "3 TAHUN LALU • PERUSAHAAN IT", en: "Dedicated IT Company Established", id: "Pendirian Perusahaan IT Khusus", descEn: "Founded an in-house IT company to engineer sisMarket, sisMall, sisPet, sisCart O2O booking CRM, sisTV broadcasting, and EduSis e-learning.", descId: "Mendirikan perusahaan IT khusus untuk membangun platform sisMarket, sisMall, sisPet, CRM O2O sisCart, sisTV, dan e-learning EduSis.", accent: false },
       { photo: "./storage/photos/mile-03-rnd-center.jpg", eraEn: "2 YEARS AGO • AI & R&D", eraId: "2 TAHUN LALU • AI & R&D CENTER", en: "AI PetTech, Manufacturing & R&D Center", id: "Peluncuran AI PetTech, Manufaktur & R&D Center", descEn: "Full-scale launch of AI PetTech solutions, dedicated manufacturing operations, and our Pet Healthcare R&D Center (sisLab).", descId: "Peluncuran penuh solusi AI PetTech, fasilitas manufaktur mandiri, dan Pusat R&D Kesehatan Hewan (sisLab).", accent: true },
-      { photo: "./storage/photos/mile-04-global-hub.jpg", eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "4 Live Korean Brand & ODM Portals", id: "4 Portal Aktif Brand & Turnkey ODM Korea", descEn: "Operating 4 interconnected Korean B2B & turnkey ODM portals (/dazzle, /ca-korea, /scarletthecat & /foreveryoungdog) alongside 9 supply pillars.", descId: "Mengoperasikan 4 portal terpadu B2B & turnkey ODM Korea (/dazzle, /ca-korea, /scarletthecat & /foreveryoungdog) bersama 9 pilar suplai.", accent: true }
+      { photo: "./storage/photos/mile-04-global-hub.jpg", eraEn: "2026 & GLOBAL HORIZON", eraId: "2026 & EKSPANSI GLOBAL", en: "4 Live Korean Brand & ODM Portals", id: "4 Portal Aktif Brand & Turnkey ODM Korea", descEn: "Operating 4 interconnected Korean B2B & turnkey ODM portals (/dazzle, /ca-korea, /scarlettthecat & /foreveryoungdog) alongside 9 supply pillars.", descId: "Mengoperasikan 4 portal terpadu B2B & turnkey ODM Korea (/dazzle, /ca-korea, /scarlettthecat & /foreveryoungdog) bersama 9 pilar suplai.", accent: true }
     ]
   };
 })();

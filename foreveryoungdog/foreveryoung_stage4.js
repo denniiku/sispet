@@ -265,7 +265,7 @@
           '<div class="ob-btn-row">' +
             '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">🏭 ' + tx("Request Custom ODM Proposal (WhatsApp)", "Minta Proposal Produksi ODM (WA)") + '</a>' +
             '<a class="ob-btn ob-btn-wa" href="' + P.waMain(b2bMsg) + '" target="_blank" rel="noopener">💬 ' + tx("Request Forever-Young B2B Offer Sheet", "Minta Offer Sheet B2B Forever-Young") + '</a>' +
-            '<a class="ob-btn ob-btn-glass" href="../scarletthecat/index.html">🐾 ' + tx("Sister Brand: Scarlett the Cat ↗", "Brand Saudara: Scarlett the Cat ↗") + '</a>' +
+            '<a class="ob-btn ob-btn-glass" href="../scarlettthecat/index.html">🐾 ' + tx("Sister Brand: Scarlett the Cat ↗", "Brand Saudara: Scarlett the Cat ↗") + '</a>' +
           '</div>' +
         '</div>' +
       '</div></section>' +

@@ -1,7 +1,7 @@
 /* ==========================================================================
    sisPet Inc. (*sc- sistar company) — Stage 6 Shared Operations Engine
    Powers manufacturing-facility.html, b2b-odm.html & contact-us.html
-   for BOTH /scarletthecat/ (6 SKUs) and /foreveryoungdog/ (12 SKUs)
+   for BOTH /scarlettthecat/ (6 SKUs) and /foreveryoungdog/ (12 SKUs)
    ========================================================================== */
 (function () {
   "use strict";
