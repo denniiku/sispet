@@ -1,0 +1,429 @@
+/* ==========================================================================
+   Forever-Young Dog — Stage 5 Master Catalog (shop.html) & 12 Canine PDPs CSS
+   ========================================================================== */
+
+/* Catalog Search & Filter Toolbar */
+.fy5-toolbar {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 30px -12px rgba(11, 31, 58, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.fy5-search-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.fy5-search-input {
+  flex: 1;
+  min-width: 250px;
+  height: 44px;
+  padding: 0 15px;
+  border-radius: 10px;
+  border: 1px solid var(--ob-border-strong);
+  font-family: var(--ob-font-sans);
+  font-size: 14px;
+  color: var(--ob-ink);
+  background: var(--ob-bg);
+}
+.fy5-search-input:focus {
+  outline: none;
+  border-color: var(--ob-brand);
+  background: #FFFFFF;
+}
+
+/* Multi-SKU B2B & ODM Quote Builder Tray */
+.fy5-quote-tray {
+  background: linear-gradient(135deg, #071F18 0%, #134636 55%, #0B1F3A 100%);
+  border: 1.5px solid rgba(253, 230, 138, 0.45);
+  border-radius: 20px;
+  padding: 24px 26px;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+  box-shadow: 0 18px 40px -14px rgba(11, 31, 58, 0.25);
+}
+.fy5-preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+.fy5-preset-btn {
+  padding: 5px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(253, 230, 138, 0.4);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FDE68A;
+  font-family: var(--ob-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.fy5-preset-btn:hover {
+  background: var(--ob-gold);
+  color: #071426;
+}
+.fy5-tray-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr 1fr;
+  gap: 16px;
+  margin-top: 14px;
+  align-items: end;
+}
+.fy5-tray-select {
+  width: 100%;
+  height: 43px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(7, 20, 38, 0.72);
+  color: #FFFFFF;
+  padding: 0 12px;
+  font-family: var(--ob-font-sans);
+  font-size: 13.2px;
+  font-weight: 700;
+}
+.fy5-sku-check-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  background: var(--ob-brand-soft);
+  border: 1px solid rgba(19, 70, 54, 0.28);
+  color: var(--ob-brand);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.fy5-sku-check-lbl input {
+  accent-color: var(--ob-brand);
+  width: 15px;
+  height: 15px;
+}
+
+/* PDP Breadcrumb & 2-Column Main Stage */
+.pdp-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12.8px;
+  font-weight: 700;
+  color: #CBD5E1;
+  margin-bottom: 14px;
+}
+.pdp-breadcrumb a {
+  color: var(--ob-gold);
+  text-decoration: none;
+}
+.pdp-breadcrumb a:hover { text-decoration: underline; }
+
+.pdp-main-grid {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  gap: 34px;
+  align-items: start;
+}
+
+.pdp-gallery-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 16px 38px -14px rgba(11, 31, 58, 0.12);
+  position: sticky;
+  top: 122px;
+}
+.pdp-stage-box {
+  position: relative;
+  height: 370px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #F2F7F5 0%, #DCE7E2 100%);
+  border: 1px solid var(--ob-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+.pdp-stage-box img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.pdp-stage-box img.is-cover-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pdp-stage-box img.is-front-crop {
+  width: 196%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+}
+.pdp-stage-tag {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 3;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(7, 20, 38, 0.85);
+  color: var(--ob-gold);
+  font-family: var(--ob-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.pdp-thumbs-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.pdp-thumb-btn {
+  height: 68px;
+  border-radius: 10px;
+  border: 2px solid var(--ob-border);
+  background: #F8FAFC;
+  padding: 4px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.15s ease;
+}
+.pdp-thumb-btn.is-active {
+  border-color: var(--ob-brand);
+  background: var(--ob-brand-soft);
+  transform: translateY(-2px);
+}
+.pdp-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* Right Executive B2B & ODM Configurator */
+.pdp-info-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 22px;
+  padding: 30px 32px;
+  box-shadow: 0 16px 38px -14px rgba(11, 31, 58, 0.1);
+}
+.pdp-code-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.pdp-zero-srp {
+  font-family: var(--ob-font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #065F46;
+}
+.pdp-title {
+  font-size: clamp(23px, 2.6vw, 32px);
+  font-weight: 800;
+  color: var(--ob-navy);
+  line-height: 1.22;
+  margin: 0 0 8px;
+}
+.pdp-stage-sub {
+  font-family: var(--ob-font-serif);
+  font-style: italic;
+  font-size: 15.5px;
+  color: var(--ob-brand);
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.pdp-sibling-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 11px;
+  background: #FEF7E6;
+  border: 1px solid #FDE68A;
+  font-size: 12.6px;
+  color: #78350F;
+  margin-bottom: 14px;
+}
+.pdp-sibling-callout a {
+  font-weight: 800;
+  color: #B45309;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.pdp-sibling-callout a:hover { text-decoration: underline; }
+
+.pdp-mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 16px 0;
+}
+.pdp-mode-btn {
+  padding: 11px 12px;
+  border-radius: 11px;
+  border: 1.5px solid var(--ob-border-strong);
+  background: var(--ob-bg);
+  color: var(--ob-navy);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.pdp-mode-btn.is-active {
+  background: var(--ob-brand);
+  border-color: var(--ob-brand);
+  color: #FFFFFF;
+}
+.pdp-mode-btn small {
+  display: block;
+  font-family: var(--ob-font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  opacity: 0.85;
+}
+.pdp-mode-btn strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  margin-top: 2px;
+}
+
+.pdp-pack-selector {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+  margin-bottom: 18px;
+}
+.pdp-pack-btn {
+  padding: 9px 6px;
+  border-radius: 10px;
+  border: 1.5px solid var(--ob-border-strong);
+  background: #FFFFFF;
+  color: var(--ob-ink);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.pdp-pack-btn.is-active {
+  border-color: var(--ob-navy);
+  background: var(--ob-navy);
+  color: #FFFFFF;
+}
+.pdp-pack-btn strong {
+  display: block;
+  font-family: var(--ob-font-mono);
+  font-size: 13px;
+}
+.pdp-pack-btn span {
+  display: block;
+  font-size: 10px;
+  opacity: 0.82;
+  margin-top: 2px;
+}
+
+/* Nutrient Progress Bars & Metabolic Canine Feeding Calculator */
+.pdp-ga-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.pdp-bar-item {
+  background: #F8FAFC;
+  border: 1px solid var(--ob-border);
+  border-radius: 11px;
+  padding: 10px 14px;
+}
+.pdp-bar-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ob-navy);
+  margin-bottom: 6px;
+}
+.pdp-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  overflow: hidden;
+}
+.pdp-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ob-brand) 0%, #E85D2A 100%);
+}
+
+.pdp-feed-calc {
+  background: #FFFFFF;
+  border: 1.5px solid var(--ob-border-strong);
+  border-radius: 18px;
+  padding: 24px;
+}
+.pdp-weight-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+.pdp-wbtn {
+  padding: 8px 13px;
+  border-radius: 9px;
+  border: 1.5px solid var(--ob-border-strong);
+  background: var(--ob-bg);
+  font-family: var(--ob-font-mono);
+  font-size: 12.2px;
+  font-weight: 800;
+  color: var(--ob-navy);
+  cursor: pointer;
+}
+.pdp-wbtn.is-active {
+  background: var(--ob-brand);
+  border-color: var(--ob-brand);
+  color: #FFFFFF;
+}
+.pdp-feed-result {
+  background: var(--ob-brand-soft);
+  border: 1px solid rgba(19, 70, 54, 0.24);
+  border-radius: 13px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 1040px) {
+  .pdp-main-grid, .fy5-tray-grid { grid-template-columns: 1fr; }
+  .pdp-gallery-card { position: static; }
+}
+@media (max-width: 640px) {
+  .pdp-pack-selector { grid-template-columns: repeat(2, 1fr); }
+  .pdp-info-card { padding: 22px 18px; }
+  .pdp-stage-box { height: 280px; }
+}
