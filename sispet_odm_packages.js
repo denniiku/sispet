@@ -180,7 +180,7 @@
   function mountIfNeeded() {
     if (mounting) return;
     var pg = document.body.getAttribute("data-corp-page") || "home";
-    if (pg !== "home" && pg !== "brands" && pg !== "partnership" && pg !== "solutions") return;
+    if (pg !== "home") return;
     var app = document.getElementById("corp-app");
     if (!app || app.children.length === 0) return;
     if (document.getElementById("corp-18sku-showcase")) return;

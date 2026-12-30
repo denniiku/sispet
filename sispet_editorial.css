@@ -406,3 +406,41 @@ footer,
     padding: 22px 20px !important;
   }
 }
+
+/* === STEP 3 GLOBAL MINIMALISM === */
+/* Quiet the dark top utility bar — hide noisy promo pills and redundant right link clusters */
+.corp-topbar .corp-top-badge,
+.corp-topbar [class*="badge"],
+.ed-top-dropdown {
+  display: none !important;
+}
+.corp-topbar {
+  height: 30px !important;
+  background: #0F172A !important;
+  font-size: 11.5px !important;
+  color: #94A3B8 !important;
+}
+
+/* Remove overlapping floating SVG emblems & loud corner stickers on card photos */
+.brand-floating-crest,
+.portal-sc-crest,
+.dossier-crest,
+.corp-card-badge-float {
+  display: none !important;
+}
+
+/* Soften kickers to quiet, clean Swiss monospace labels without loud pill borders */
+.corp-kicker,
+.ed-sci-kicker {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  color: #0284C7 !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+}
+.corp-hero .corp-kicker {
+  color: #38BDF8 !important;
+}
+/* === END STEP 3 GLOBAL MINIMALISM === */
