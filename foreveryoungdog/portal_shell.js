@@ -74,7 +74,7 @@
       '<div class="ob-topbar"><div class="ob-topbar-inner">' +
         '<div class="ob-top-left">' +
           '<span class="ob-top-badge">' + tx("KOREAN HUMAN-GRADE NUTRITION", "NUTRISI HUMAN-GRADE KOREA") + '</span>' +
-          '<span><a class="ob-top-home" href="../index.html">sisPet Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="ob-top-pt" href="' + PT_URL + '" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a></span>' +
+          '<span><a class="ob-top-home" href="../index.html"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="ob-top-pt" href="' + PT_URL + '" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a></span>' +
         '</div>' +
         '<div class="ob-top-right">' +
           '<a href="' + B.sisterHref + '" style="color:#FDE68A;font-weight:700;">' + B.sisterName + ' ↗</a>' +
@@ -154,7 +154,7 @@
           '<li><a href="' + B.sisterHref + '" style="color:#86EFAC;font-weight:700;">🐾 ' + B.sisterName + ' ↗</a></li>' +
         '</ul></div>' +
         '<div class="ob-ftr-col"><h4>' + tx("Direct Desk", "Kontak Resmi") + '</h4>' +
-          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFF;text-decoration:none;">sisPet Inc., *sc- sistar company</a></strong><br><a href="' + PT_URL + '" target="_blank" style="color:#93C5FD;">PT. SISTAR Indonesia ↗</a></p>' +
+          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFF;text-decoration:none;"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a></strong><br><a href="' + PT_URL + '" target="_blank" style="color:#93C5FD;">PT. SISTAR Indonesia ↗</a></p>' +
           '<p style="font-size:13.5px;margin:0 0 6px;"><a href="' + wa(WA_MAIN.intl, odmWaMsg) + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:800;">💬 WhatsApp (Main): ' + WA_MAIN.display + '</a></p>' +
           '<p style="font-size:13px;margin:0 0 8px;"><a href="' + wa(WA_SUB.intl, odmWaMsg) + '" target="_blank" style="color:#BBF7D0;text-decoration:none;font-weight:700;">💬 WhatsApp (Line 2): ' + WA_SUB.display + '</a></p>' +
           '<p style="font-size:13.5px;margin:0;"><a href="mailto:' + EMAIL + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + EMAIL + '</a></p>' +

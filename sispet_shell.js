@@ -611,3 +611,29 @@
     init();
   }
 })();
+
+/* === SISPET PURE TYPO WORDMARK === */
+(function () {
+  function syncDazzleSispetMark() {
+    var hdr = document.querySelector("header");
+    if (!hdr || hdr.getAttribute("data-dz-wm") === "1") return;
+    var sub = hdr.querySelector(".sp-brand-sub");
+    if (sub) {
+      sub.textContent = "pet healthcare";
+      sub.style.color = "#64748B";
+      sub.style.fontWeight = "500";
+    }
+    var titleEl = hdr.querySelector(".sp-brand-title");
+    if (titleEl) {
+      var badge = titleEl.querySelector(".sp-dazzle-tag");
+      var badgeHtml = badge ? " " + badge.outerHTML : "";
+      if ((titleEl.textContent || "").indexOf("sisPet") !== -1) {
+        titleEl.innerHTML = '<span style="font-weight:800;letter-spacing:-0.02em;"><span style="color:#FF7A00;">sis</span><span style="color:#0EA5E9;">Pet</span></span>' + badgeHtml;
+      }
+    }
+    hdr.setAttribute("data-dz-wm", "1");
+  }
+  window.addEventListener("DOMContentLoaded", syncDazzleSispetMark);
+  setTimeout(syncDazzleSispetMark, 150);
+})();
+/* === END SISPET PURE TYPO WORDMARK === */

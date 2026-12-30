@@ -583,3 +583,20 @@
   document.addEventListener("click", function() { setTimeout(linkifyPtNodes, 100); });
 })();
 /* === SC_PT_RUNTIME_LINK_END === */
+
+/* === SISPET PURE TYPO WORDMARK === */
+(function () {
+  function syncCaSispetMark() {
+    var hdr = document.querySelector("header");
+    if (!hdr || hdr.getAttribute("data-ca-wm") === "1") return;
+    hdr.querySelectorAll("a, span, strong, div").forEach(function (el) {
+      if (el.children.length === 0 && (el.textContent || "").trim() === "sisPet") {
+        el.innerHTML = '<span style="color:#FF7A00;font-weight:800;">sis</span><span style="color:#0EA5E9;font-weight:800;">Pet</span>';
+      }
+    });
+    hdr.setAttribute("data-ca-wm", "1");
+  }
+  window.addEventListener("DOMContentLoaded", syncCaSispetMark);
+  setTimeout(syncCaSispetMark, 120);
+})();
+/* === END SISPET PURE TYPO WORDMARK === */

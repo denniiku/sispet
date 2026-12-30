@@ -1,63 +1,108 @@
-# PRD (Product Requirements Document) — sisPet x DAZZLE Super-Premium Indonesia
+# project_sispet_dazzle — PRD (Product & Project Requirements Document)
 
-> **문서 지위 (Supreme Business Constitution):** 본 문서는 `sispet.sistarcompany.com/dazzle` 포털의 비즈니스 전략, 영양학적 등급, 절대 금기 사항(가격 비노출), 제품 SKU 체계, B2B2C 전환 구조를 규정하는 최상위 헌법이다.
-
----
-
-## 1. 핵심 포지셔닝 및 비즈니스 목적
-
-* **영양학적 등급 (Nutritional Tier):** **100% Korean SUPER PREMIUM Holistic & Functional Pet Nutrition** (일반 커머셜·베이직 프리미엄 사료를 뛰어넘는 임상 기능성 슈퍼 프리미엄 등급)
-* **타겟 국가:** 인도네시아 전역 (Indonesia Nationwide — 자카르타/자보데타벡, 반둥, 수라바야, 스마랑, 메단, 발리, 술라웨시 등 주요 거점)
-* **비즈니스 투트랙 목표 (B2B Primary + Consumer Quality Reference):**
-  1. **B2B 파트너 영입 (Primary):** 온·오프라인 펫샵(Pet Shop), 동물병원(Vet Clinic), 그루밍 살롱(Pet Salon), 브리더 및 지역 서브 디스트리뷰터가 웹사이트만 보고도 **제조사 신뢰도(사조동아원 HACCP)·차별화된 제품력·매장 회전(70g 샘플링 & 상권 가격 보호)**을 확신하고 즉시 거래 문의(WhatsApp / Email)를 보내게 한다.
-  2. **최종 소비자 품질 검증 (Secondary):** 인도네시아 반려인이 DAZZLE의 Super-Premium 원료, 무돈육(`100% PORK FREE`), 소형견 전용 5mm 정밀 설계, 기능성 영양 성분을 깊이 이해하고 안심 소비로 이어지게 하는 공식 레퍼런스 허브 역할을 수행한다.
+- **Project Code:** `project_sispet_dazzle`
+- **Calendar Tag Format:** `[project_sispet_dazzle] day1` ~ `[project_sispet_dazzle] day30`
+- **Parent Ecosystem Identity:** **sisPet Inc., *sc- sistar company** (`https://sispet.sistarcompany.com` · `https://sistarcompany.com`)
+- **Principal / Operating Importer (Indonesia):** **PT. SISTAR Indonesia** (`https://sistarcompany.com/pt-sistar-indonesia/`, Bandung, Indonesia — Director: Mr. Ku Dae Hyun / Denny Ku)
+- **Manufacturer (Korea):** **SAJO DONGAONE** (Dangjin Plant, South Korea — 20+ years pet nutrition manufacturing)
+- **Target Live Domain:** `https://sispet.sistarcompany.com/dazzle`
+- **Related Portals:** `https://sistar-medix.sistarcompany.com` · `https://proposal.sistarcompany.com/sistar-fair` · `https://mgnt.sistarcompany.com`
+- **Official B2B Desk:** WhatsApp `081 394 411 002` · Email `sispet@sistarcompany.com`
+- **Supported Languages:** English (`EN` — Primary) & Bahasa Indonesia (`ID` — Full Bilingual Parity)
 
 ---
 
-## 2. 절대 불변 비즈니스 원칙 (Non-Negotiable Mandates)
+## 1. Executive Summary & Core Idea (`ttidddd` Baseline)
 
-1. **절대 가격 비노출 원칙 (STRICT ZERO-PRICE & ZERO-SRP POLICY):**
-   * 웹사이트 내 어떠한 페이지, 표, 브로셔, 데이터 파일에도 **소비자 권장가(SRP), 도매 단가, 할인율(%), 루피아(`Rp`)·달러(`$`)·원화(`₩`) 등 가격 숫자를 절대 노출하지 않는다.**
-   * 모든 가격 및 거래 조건 상담은 공식 B2B 파트너 검증 후 WhatsApp 비즈니스 데스크 또는 공식 이메일을 통해서만 개별 안내한다.
-2. **기존 웹페이지 100% 보존 및 비파괴 증강 (Non-Destructive Augmentation):**
-   * 기존 웹페이지들의 원본 사진, 감성 배너, 제품 갤러리, 기존 설명 콘텐츠를 삭제하거나 폐기하지 않는다.
-   * 기존 콘텐츠를 고급 디자인 스킨으로 정돈한 뒤, 부족한 Super-Premium 영양 과학·제조사 권위·B2B 파트너십 섹션을 추가로 보강(Augment)한다.
-3. **단일 브랜드 주관 체계 (Single Corporate Host):**
-   * 헤더, 풋터, 컨택트의 공식 주체는 오직 **`sisPet Animal healthCare` (`PT. SISTAR Indonesia`, `*SC- sistarcompany`)** 하나로 통일한다.
-   * 공식 도메인: `sispet.sistarcompany.com/dazzle` | `sispet.sistarcompany.com` | `sistarcompany.com`
-   * 공식 WhatsApp: `0857-2218-1825` (`+62 857-2218-1825`) / `081 394 411 002` (`+62 813-9441-1002`)
-   * 공식 이메일: `sispet@sistarcompany.com`
-   * 언어 정책: **영어(`EN`) 메인 기본값** + **인도네시아어(`ID`) 원클릭 토글**
+`project_sispet_dazzle` standardizes and automates the B2B web portal (`sispet.sistarcompany.com/dazzle`), distributor acquisition pipeline, Rolling Purchase Forecast (RPF) supply model, and nationwide 30-day sell-out execution for **DAZZLE** in Indonesia.
+
+1. **Market Sweet Spot (Indonesia):** Indonesia's pet care market ($3.07B in 2026 estimate, ~9.5% CAGR, ~60% pet food share) is heavily cat-led (74.6% cat food dominance; 85% dry kibble) and concentrated around Java (57% economic core) with rapid outer-island e-commerce growth.
+2. **Value Proposition:** 100% Pork-Free Korean functional nutrition (lamb, chicken, and salmon recipes), proven Korean market satisfaction (4.9/5 rating, 92% repurchase benchmark), and highly competitive SRP positioning (Rp 115k–133k/kg target range, ~25–45% below comparable peer imports) paired with direct Korean factory supply.
+3. **B2B Portal Purpose:** Operate `sispet.sistarcompany.com/dazzle` strictly as an institutional **Zero Public Price B2B Portal** serving national/regional distributors, retail pet shops, veterinary clinics, grooming salons/breeders, and SISTAR Fair partners—converting traffic into structured SKU/container inquiries rather than single-bag D2C checkout.
 
 ---
 
-## 3. Super-Premium 영양 과학 & 제조사 신뢰 기둥 (6 Pillars of Trust)
+## 2. `ttidddd` Infrastructure Binding
 
-1. **제조사 권위 (SAJO DONGAONE Manufacturing Excellence):** 70년 이상 역사의 대한민국 대표 식품·사료 기업 **사조동아원(주) 당진사료공장** HACCP 인증 라인 생산, 자체 실험실 일일 분석 및 **한국단미사료협회 사료연구소 공인 사료검정증명서(COA)** 검증.
-2. **인도네시아 정식 수출·검역 완비:** 대한민국 농림축산식품부(MAFRA) 인도네시아향 축산물 검역증명서(Health Certificate), 자유판매증명서(CFS), 원산지증명서(COO), `DAZZLE Co., Ltd. ↔ PT. SISTAR Indonesia` 공식 MOU 체결.
-3. **99.15% 순수 동물성 오일 & `DAZZLE PREMIX` 감칠맛 과학:** 시중 71.4% 사료가 동일한 범용 기호성제를 쓸 때, 천연 글루탐산(Umami) 기반 독자 `DAZZLE PREMIX`와 99.15% 동물성 지방으로 저나트륨 상태에서 3~4배 높은 기호성과 자연 음수량을 구현.
-4. **임상 기능성 뉴트라슈티컬 배합:** 위산 생존 **3세대 3종 신바이오틱스**(*L. paracasei, B. bifidum, B. longum*), 관절·연골 **보스웰리아 + MSM**, 구강 **프로폴리스**, 대사 **L-카르니틴**, 고양이 **FLUTD 예방 약산성 요 pH + 크랜베리·블루베리·타우린**, 실내 변냄새 저감 **북미산 유카 추출물**.
-5. **인도네시아 맞춤형 클린 라벨 & 열대기후 패키징:** **`100% PORK FREE GUARANTEED`**, 무항생제, 무성장호르몬, Non-GMO 지향, 그리고 고온다습한 인도네시아 창고·매장에서 산패와 해충 유입을 원천 차단하는 **`NO AIR-HOLE` 완전 밀폐 패키지**.
-6. **Small Breed(소형견) 전용 정밀 영양 설계:** 인도네시아 도심 실내견 주류인 소형견·토이견 및 자견의 높은 기초대사량과 작은 구강 구조에 최적화된 **5mm 마이크로 키블** 전용 라인업 보유.
+| Framework Node | Binding for `project_sispet_dazzle` |
+| :--- | :--- |
+| **Targets** | 5 tracked KPI targets (`T-DAZ-01` ~ `T-DAZ-05`) synced to the Project Google Sheet (`Targets_KPI` tab) |
+| **Timeline** | Import quota confirmation & inaugural 20ft FCL shipment window -> Q1 2027 Base Net Price validity (through 31 Mar 2027) -> June 2027 Bekasi Pet Expo Launching Event -> 30-Day Execution Loop |
+| **Idea** | 100% Pork-Free Korean functional kibble + 20ft FCL (10-pallet) cost advantage + 3-month Fresh-Batch RPF + AI/B2B co-marketing |
+| **Domain** | `https://sispet.sistarcompany.com/dazzle` (Local repo path: `C:\projects\sispet\dazzle`) |
+| **DF (Data Factory)** | Automated capture of Smart Inquiry Builder leads (`contact-us.html`), WhatsApp B2B inquiries, distributor RPF sheets, and Shopee/Tokopedia/TikTok category price benchmarks |
+| **Drive** | Dedicated Google Drive folder (`*SC Drive / sispet / project_sispet_dazzle`) converging proposals, V4 bilingual agreements, SKU specs, pricing sheets, and `storage/kr-detail/` visuals first -> feeding **Gemini LM (NotebookLM)** and auto-syncing to **Dify Knowledge** |
+| **Dashboard** | 4-tab Project Google Sheet exposed via GAS (`clasp`) `doGet()` JSON endpoint to `mgnt.sistarcompany.com/01_projects` & `02_dashboard` |
 
 ---
 
-## 4. 공식 수입 라인업 및 3-Tier B2B 포장 규격 (가격 비노출)
+## 3. Nutritional Science & 5-Line SKU Specification
 
-### A. Super-Premium Extruded Dry Food (3대 주력 포뮬러 × 3단 포장 규격 = 9 Core SKUs)
-1. **DAZZLE DOG Lamb & Rice — Small Breed Dedicated (5mm Micro-Kibble | 조단백 28% · 조지방 15%)**
-   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
-   * `15.00 Kg` (Professional / Breeder Bulk Sack)
-   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
-2. **DAZZLE DOG Lamb & Rice — All Life Stage (7mm Dental-Crunch Kibble | 조단백 28% · 조지방 15%)**
-   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
-   * `15.00 Kg` (Professional / Breeder Bulk Sack)
-   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
-3. **DAZZLE CAT Chicken & Salmon — All Life Stage (Triangular Kibble · FLUTD Care | 조단백 32% · 조지방 12%)**
-   * `1.50 Kg` (Retail Zipper Bag — NO AIR-HOLE)
-   * `15.00 Kg` (Professional / Breeder Bulk Sack)
-   * `70g × 150 EA (10.50 Kg)` (B2B Trial & Sell-Out Sample Master Box)
+### 3.1 Four Proprietary Nutritional Pillars
+1. **DAZZLE Palatability Premix:** 99.15% animal-oil-based palatability engineering delivering 2–4x higher intake rates.
+2. **3rd-Gen Synbiotics:** Probiotics + prebiotics engineered for >85% verified digestibility.
+3. **Boswellia + MSM Complex:** Dual joint and cartilage protection across daily diets.
+4. **60% North American Yucca + 100% Pork-Free:** Stool odor reduction combined with clean lamb, chicken, and salmon proteins suited for Indonesian households.
 
-### B. 2nd-Generation Functional Soft Hand-Cook Dog Food (저온 슬로우 베이킹 기능성 소프트 라인)
-4. **DAZZLE DOG Soft Hand Cook — Tear Stains (눈물자국·간 해독 케어: 서양민들레 타락사스테롤 & 히알루론산)**
-5. **DAZZLE DOG Soft Hand Cook — Bronchi (기관지·호흡기 케어: 배 루테올린 & 양배추 추출물)**
+### 3.2 Standardized Product & Packaging Matrix (18-Month Shelf Life)
+
+| Line Type | Product Name | Commercial & Trial SKUs | Packaging & Pallet Loading Spec | B2B Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dry Core 1** | **DAZZLE CAT Chicken & Salmon** (FLUTD / Urinary Care) | `1.50 Kg` · `15.00 Kg` · `70g` Sample | `1.50 Kg` Zipper Bag (10 EA/box, 36 boxes = 360/pallet) · `15.00 Kg` Air-Valve No Air-Hole (60/pallet) · `70g` (`150 pcs/box = 10.50 Kg`, 36 boxes = 5,400 pcs/pallet) | Active Import Quota / Annex A Core |
+| **Dry Core 2** | **DAZZLE DOG Lamb & Rice, Small Breed** (5mm Kibble) | `1.50 Kg` · `15.00 Kg` · `70g` Sample | Same pallet architecture (`360` / `60` / `5,400` per pallet) | Active Import Quota / Annex A Core |
+| **Dry Core 3** | **DAZZLE DOG Lamb & Rice** (All-Stage 7mm Kibble) | `1.50 Kg` · `15.00 Kg` · `70g` Sample | Same pallet architecture (`360` / `60` / `5,400` per pallet) | Active Import Quota / Annex A Core |
+| **2nd-Gen Soft 1** | **DAZZLE DOG Soft Hand Cook — Tear Stains** | `40g` (`0.04 Kg`) · `800g` (`0.80 Kg`) | `40g` (200 EA/box, 7,200/pallet) · `800g` (`200g x 4` inner packs, 12 EA/box, 432/pallet) | Functional Showcase / Future SKU Expansion (Art. 2.2) |
+| **2nd-Gen Soft 2** | **DAZZLE DOG Soft Hand Cook — Bronchi** | `40g` (`0.04 Kg`) · `800g` (`0.80 Kg`) | `40g` (200 EA/box, 7,200/pallet) · `800g` (`200g x 4` inner packs, 12 EA/box, 432/pallet) | Functional Showcase / Future SKU Expansion (Art. 2.2) |
+
+---
+
+## 4. B2B Commercial Model, Container Economics & Governance
+
+### 4.1 Strict Separation: Public Web vs. Confidential B2B Desk
+- **Zero Public Price Policy (Public Web):** Never display wholesale net prices, discount percentages, or fixed retail price tags on `sispet.sistarcompany.com/dazzle`. All product cards and detail pages route buyers to the Smart Inquiry Builder (`contact-us.html`), WhatsApp B2B Desk (`081 394 411 002`), or `sispet@sistarcompany.com`.
+- **Confidential B2B Commercial Baseline (Internal Proposals & Annex A Agreements Only):**
+  - **Price Term & Validity:** **DDP Jakarta Port** (excluding local inland transport from Jakarta Port to distributor warehouse unless agreed in writing), valid through **Q1 2027 (31 March 2027)**.
+  - **Annex A Base Net Prices (Dry Core):** `1.50 Kg` = **Rp 109,450 / bag**; `15.00 Kg` = **Rp 949,300 / bag**; `70g` Sample = **Rp 6,050 / pc** (**Rp 907,500 / box** of 150 pcs = `10.50 Kg`).
+  - **FX Adjustment Clause:** Review and negotiate in good faith if **IDR/USD fluctuates by ±2% or more** from the agreed signing reference rate.
+  - **Payment & Goods Release:** **50% advance** upon Order Confirmation to initiate production; **50% balance** upon arrival at PT. SISTAR Indonesia warehouse. **100% full payment confirmation required prior to warehouse goods release.**
+
+### 4.2 Shipment Scale Economics & 30-Day Nationwide Sell-Out Simulation
+- **Option A (1/2 of 20ft Container — Discussion Baseline):** ~4.33–5 pallets, 1,010 commercial bags, 0 free trial samples, base 45% off SRP, 33.7 bags/day target.
+- **Option B (Recommended Full 20ft FCL — 10 Pallets):** 2,040 commercial bags + **5,400 pcs of 70g trial samples (1 full pallet)**, up to 50% off SRP + up to 5% RPF promotional support.
+  - **30-Day Nationwide Sell-Out Benchmark:** **68 bags/day** (42 Cat + 26 Dog) across 6 regional provinces = **Rp 415.9M monthly net invoice** (Rp 831.8M retail value).
+  - **Target Channel Mix:** **70% Offline** (`40%` Pet Shops = 816 bags / 27.2 per day; `15%` Vet Clinics = 306 bags / 10.2 per day; `15%` Breeders & Spas = 306 bags / 10.2 per day) + **30% Online Marketplace** (612 bags / 20.4 per day across Shopee, Tokopedia, TikTok).
+
+### 4.3 Fresh-Batch RPF, Import Permits & All-Inclusive 5% Promo Cap
+- **Import Quota Alignment:** Active import permits (`14058/PI.500/F/08/2026` and `14054/PI.500/F/08/2026`, valid through end of January 2027) require timely order confirmation and rolling replenishment planning.
+- **3-Month Lead-Time Fresh-Batch RPF:** Order-based manufacturing with zero stale factory stock; minimum 3-month production/delivery lead time governed by mutually agreed Rolling Purchase Forecasts (RPF).
+- **All-Inclusive Promotional Cap (Max 5%):** Subject to agreed RPF, PT. SISTAR Indonesia allocates up to **5% of net invoiced value (net of taxes)** in the launch year. All sample allocations (including 70g packs), online campaigns, and the **Bekasi Pet Expo (June 2027)** launch event count inside this 5% cap and require prior written mutual approval.
+- **SISTAR Fair & AI Commerce Synergy:** Link eligible RPF partners to `proposal.sistarcompany.com/sistar-fair` programs (Volume-wise Deal, Buy-Back, Zone-Delivery, Loyalty Credit, Korea Business Tour, and SISTAR AI Commerce support).
+
+---
+
+## 5. Portal Audit & Remediation Requirements (`sispet.sistarcompany.com/dazzle`)
+
+1. **Legacy Footer & E-Commerce Clutter Removal:** Strip legacy scraped text (`© 2025, Dazzle Petfoods Korea, Inc.`, `Copyright 2026 © Flatsome Theme`, retail credit-card/payment icons) and remove misplaced `Beauty` business category links.
+2. **Unified B2B Contact Routing:** Consolidate split phone numbers (`0857-2218-1825` vs `081 394 411 002`) under the primary sisPet B2B Desk (`081 394 411 002` + `sispet@sistarcompany.com`), or explicitly label secondary regional support only if authorized.
+3. **Corporate Hierarchy Alignment:** Maintain consistent attribution across header, hero, catalog, and footer: **sisPet Inc., *sc- sistar company** (Ecosystem Hub) and **PT. SISTAR Indonesia** (Official Principal & Importer in Indonesia, linked to `https://sistarcompany.com/pt-sistar-indonesia/`).
+4. **Bilingual (`EN` / `ID`) & Asset Integrity:** Verify all `*.html` and `id__*.html` routes, Smart Inquiry Builder SKU payloads (`1.50 Kg`, `15.00 Kg`, `70g x 150`), `storage/kr-detail/` product imagery, `<link rel="canonical">`, and `/dazzle/sitemap.xml`.
+
+---
+
+## 6. `ppdmcccpp` Operational Deliverable Matrix & Google Sheet Schema
+
+### 6.1 `ppdmcccpp` Scope
+- **Pipeline:** Web/WhatsApp Lead -> Smart Inquiry Cart -> GAS Sheet Log -> Offer Sheet / V4 Agreement -> RPF Lock -> DDP Jakarta Port Delivery.
+- **Project:** `project_sispet_dazzle` bounded unit under `C:\projects\sispet\dazzle` and `mgnt_sistar`.
+- **Development:** Static EN/ID B2B portal + GAS (`clasp`) Lead/RPF/20ft-FCL Simulator & Dashboard JSON API.
+- **Management:** 4-tab Google Sheet KPI tracking + `[project_sispet_dazzle] day1`~`day30` Google Calendar sync.
+- **Content:** `storage/kr-detail/` localized infographics, Google Flow / Pomelli B2B visuals, Shopee/TikTok co-marketing kits.
+- **Curriculum:** 5,400-pack `70g` palatability trial conversion SOP for pet shops & clinical nutritional brief for vet clinics.
+- **Platforms:** `sispet.sistarcompany.com/dazzle`, `sispet.sistarcompany.com`, `mgnt.sistarcompany.com`, Indonesian marketplaces.
+- **Proposals:** Executive ID/EN 20ft FCL Distribution Proposal, Bilingual Distribution Agreement V4, SISTAR Fair B2B Promo Suite.
+
+### 6.2 Standardized 4-Tab Project Google Sheet (`mgnt.sistarcompany.com/02_dashboard` Backend)
+- **`Project_Meta`:** `project_code`, `project_name`, `status`, `phase`, `start_date`, `target_end_date`, `current_day`, `total_days`, `overall_progress_pct`, `automation_pct`, `data_infra_ready`, `owner`, `sheet_url`, `drive_url`, `lm_url`, `domain_url`, `last_updated`
+- **`Targets_KPI`:** `target_id` (`T-DAZ-01` Portal Clean-up & QA, `T-DAZ-02` 20ft FCL Order & Quota Execution, `T-DAZ-03` 68 Bags/Day Channel Rollout, `T-DAZ-04` 3-Month RPF & 5% Promo Governance, `T-DAZ-05` Drive-LM-Dify & GAS/Muse/Aside Automation), `category`, `target_title`, `kpi_metric`, `target_value`, `current_value`, `progress_pct`, `due_date`, `status`, `blocker`, `next_action`, `updated_at`
+- **`Action_Plan_30D`:** `day_num`, `scheduled_date`, `calendar_title` (`[project_sispet_dazzle] day?`), `category` (`Data Infra` / `Automation` / `ppdmcccpp`), `task_title`, `status`, `linked_target_id`, `calendar_event_id`, `output_drive_url`
+- **`Daily_Logs`:** `date`, `day_tag`, `summary`, `linked_target_ids`, `deliverable_link`, `automation_gain`

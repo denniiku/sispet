@@ -1159,3 +1159,57 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
+
+/* === SISPET PURE TYPO WORDMARK === */
+(function () {
+  "use strict";
+  var WM_HTML =
+    '<span class="sp-nav-wm-top"><span class="sp-wm-sis">sis</span><span class="sp-wm-pet">Pet</span></span>' +
+    '<span class="sp-nav-wm-sub">pet healthcare</span>';
+
+  function applyMainNavigatorWordmark() {
+    var hdr = document.querySelector("header");
+    if (!hdr) return;
+    var nav = hdr.querySelector("nav");
+    var navbar = hdr.querySelector(".corp-navbar") || (nav ? nav.parentElement : null);
+    if (navbar && !navbar.querySelector("[data-sp-wm-ready='1']")) {
+      var slot = navbar.querySelector(".corp-logo-wrap, .corp-brand, .corp-logo") || navbar.firstElementChild;
+      if (slot && slot !== nav) {
+        if (slot.tagName === "A") {
+          slot.className = "sp-nav-wordmark";
+          slot.setAttribute("href", "./index.html");
+          slot.setAttribute("aria-label", "sisPet pet healthcare");
+          slot.setAttribute("data-sp-wm-ready", "1");
+          slot.innerHTML = WM_HTML;
+        } else {
+          slot.className = "sp-nav-wordmark-wrap";
+          slot.setAttribute("data-sp-wm-ready", "1");
+          slot.innerHTML = '<a href="./index.html" class="sp-nav-wordmark" aria-label="sisPet pet healthcare">' + WM_HTML + '</a>';
+        }
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", applyMainNavigatorWordmark);
+  } else {
+    applyMainNavigatorWordmark();
+  }
+
+  if (window.MutationObserver) {
+    var obs = new MutationObserver(function () {
+      var hdr = document.querySelector("header");
+      if (hdr && !hdr.querySelector("[data-sp-wm-ready='1']")) {
+        applyMainNavigatorWordmark();
+      }
+    });
+    if (document.body) {
+      obs.observe(document.body, { childList: true });
+    } else {
+      document.addEventListener("DOMContentLoaded", function () {
+        obs.observe(document.body, { childList: true });
+      });
+    }
+  }
+})();
+/* === END SISPET PURE TYPO WORDMARK === */
