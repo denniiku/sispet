@@ -1,0 +1,408 @@
+/* ==========================================================================
+   sisPet Inc. — Swiss Clinical & Nordic Editorial Minimal System (Step 1)
+   - Expands whitespace, card padding, grid gaps & paragraph breathing room
+   - Tames multi-button clutter via clean Quick-Link Drawers
+   - Prepares Nutrient Science & 10-Visual Bento Gallery components (Steps 2-9)
+   ========================================================================== */
+
+:root {
+  --ed-bg-white: #FFFFFF;
+  --ed-bg-mist: #F8FAFC;
+  --ed-bg-soft: #F1F5F9;
+  --ed-border: #E2E8F0;
+  --ed-border-hover: #94A3B8;
+  --ed-navy: #0F172A;
+  --ed-slate: #334155;
+  --ed-muted: #64748B;
+  --ed-sis-orange: #FF7A00;
+  --ed-pet-sky: #0EA5E9;
+  --ed-teal: #0D9488;
+  --ed-radius-lg: 22px;
+  --ed-radius-md: 16px;
+  --ed-shadow-calm: 0 12px 34px -14px rgba(15, 23, 42, 0.07);
+  --ed-shadow-hover: 0 20px 44px -16px rgba(15, 23, 42, 0.13);
+}
+
+/* 1. Breathable Container & Vertical Section Rhythm */
+body.sispet-corp-body {
+  background-color: var(--ed-bg-mist);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.006em;
+}
+
+.corp-container {
+  max-width: 1280px !important;
+  padding-left: 32px !important;
+  padding-right: 32px !important;
+}
+
+main#corp-app > section,
+.corp-section,
+#corp-18sku-showcase,
+.ed-sci-section {
+  padding-top: 92px !important;
+  padding-bottom: 92px !important;
+}
+
+main#corp-app > section.corp-hero {
+  padding-top: 76px !important;
+  padding-bottom: 88px !important;
+}
+
+/* Allow dropdowns inside topbar/header without clipping */
+header,
+#corp-header,
+.corp-header,
+.corp-topbar,
+.corp-topbar-inner {
+  overflow: visible !important;
+}
+
+/* 2. Typography & Paragraph Breathing Room */
+.corp-kicker {
+  margin-bottom: 14px !important;
+  letter-spacing: 0.06em !important;
+}
+
+.corp-sec-title {
+  line-height: 1.24 !important;
+  letter-spacing: -0.022em !important;
+  margin-bottom: 16px !important;
+}
+
+.corp-sec-desc {
+  font-size: 16px !important;
+  line-height: 1.82 !important;
+  max-width: 70ch !important;
+  margin-bottom: 36px !important;
+}
+
+main#corp-app p {
+  line-height: 1.82 !important;
+}
+
+.ed-para-seg {
+  display: block;
+}
+.ed-para-seg + .ed-para-seg {
+  margin-top: 11px;
+}
+.ed-para-rich {
+  line-height: 1.84 !important;
+  margin-bottom: 16px !important;
+}
+
+/* 3. Spacious Grids & Minimalist Card Surfaces */
+[class*="corp-grid"],
+.portal-sc-grid,
+.brands-dossier-grid,
+.sol-cat-grid {
+  gap: 30px !important;
+}
+
+.corp-card,
+.portal-sc-card,
+.brand-dossier-card,
+.sol-dossier-card {
+  border-radius: var(--ed-radius-lg) !important;
+  border: 1px solid var(--ed-border) !important;
+  box-shadow: var(--ed-shadow-calm) !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease !important;
+}
+
+.corp-card:hover,
+.portal-sc-card:hover,
+.brand-dossier-card:hover,
+.sol-dossier-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--ed-shadow-hover) !important;
+  border-color: #CBD5E1 !important;
+}
+
+.corp-card {
+  padding: 30px !important;
+}
+
+.portal-sc-body,
+.brand-dossier-body {
+  padding: 28px 30px 30px !important;
+}
+
+/* Calm Down Over-Saturated Outlines & Pill Tags Inside Cards */
+.corp-btn {
+  border-radius: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.005em !important;
+  transition: all 0.18s ease !important;
+}
+
+/* 4. Topbar Ecosystem Dropdown (Replaces Long Cluttered Link Strings) */
+.ed-top-eco-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+details.ed-top-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+details.ed-top-dropdown > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #F8FAFC;
+  font-size: 11.5px;
+  font-weight: 700;
+  user-select: none;
+  transition: background 0.16s ease;
+}
+details.ed-top-dropdown > summary::-webkit-details-marker { display: none; }
+details.ed-top-dropdown > summary:hover,
+details.ed-top-dropdown[open] > summary {
+  background: rgba(14, 165, 233, 0.25);
+  border-color: #38BDF8;
+}
+
+.ed-top-menu-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 245px;
+  background: #0F172A;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 20px 44px rgba(2, 6, 23, 0.48);
+  z-index: 99998;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ed-top-menu-panel a {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 11px !important;
+  border-radius: 8px;
+  color: #E2E8F0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+.ed-top-menu-panel a:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #38BDF8 !important;
+}
+
+/* 5. Card Multi-Link Declutter Drawer ("1 Primary CTA + Clean Quick Links") */
+.ed-clean-actions {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  margin-top: 18px !important;
+  padding-top: 16px !important;
+  border-top: 1px solid var(--ed-border) !important;
+}
+
+details.ed-links-drawer {
+  position: relative;
+  display: inline-block;
+}
+
+details.ed-links-drawer > summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 10px;
+  background: var(--ed-bg-mist);
+  border: 1px solid #CBD5E1;
+  color: var(--ed-slate);
+  font-size: 12.8px;
+  font-weight: 700;
+  user-select: none;
+  transition: all 0.16s ease;
+}
+details.ed-links-drawer > summary::-webkit-details-marker { display: none; }
+details.ed-links-drawer > summary:hover,
+details.ed-links-drawer[open] > summary {
+  background: #FFFFFF;
+  border-color: var(--ed-pet-sky);
+  color: var(--ed-navy);
+}
+
+.ed-links-popover {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 14px;
+  box-shadow: 0 16px 36px -10px rgba(15, 23, 42, 0.14);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 6px 12px;
+  width: 100%;
+}
+
+.ed-drawer-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 7px 9px !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: var(--ed-slate) !important;
+  font-size: 12.6px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  line-height: 1.35 !important;
+}
+.ed-drawer-item::before {
+  content: "→";
+  color: var(--ed-pet-sky);
+  font-weight: 800;
+  font-size: 12px;
+}
+.ed-drawer-item:hover {
+  background: var(--ed-bg-mist) !important;
+  color: var(--ed-sis-orange) !important;
+}
+
+/* Footer Air & Calmness */
+footer,
+#corp-footer,
+.corp-footer {
+  padding-top: 72px !important;
+  padding-bottom: 52px !important;
+}
+
+/* 6. Nutrient Science & 10-Visual Editorial Components (Ready for Steps 2-9) */
+.ed-sci-section {
+  background: #FFFFFF;
+  border-top: 1px solid var(--ed-border);
+  border-bottom: 1px solid var(--ed-border);
+}
+.ed-sci-section.is-mist {
+  background: var(--ed-bg-mist);
+}
+.ed-sci-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #EFF6FF;
+  border: 1px solid #BAE6FD;
+  color: #0369A1;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.ed-sci-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+.ed-sci-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.ed-sci-card {
+  background: #FFFFFF;
+  border: 1px solid var(--ed-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--ed-shadow-calm);
+  display: flex;
+  flex-direction: column;
+}
+.ed-sci-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #F1F5F9;
+  border-bottom: 1px solid var(--ed-border);
+}
+.ed-sci-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.ed-sci-card:hover .ed-sci-card-img img {
+  transform: scale(1.03);
+}
+.ed-sci-card-body {
+  padding: 28px 30px 32px;
+  flex: 1;
+}
+.ed-sci-card-body h3 {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ed-navy);
+  line-height: 1.32;
+}
+.ed-sci-card-body p {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  color: var(--ed-slate);
+  line-height: 1.82;
+}
+.ed-sci-meta-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 7px;
+  background: var(--ed-bg-mist);
+  border: 1px solid var(--ed-border);
+  color: #0F766E;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .ed-sci-grid-2,
+  .ed-sci-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .corp-container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  main#corp-app > section,
+  .corp-section,
+  #corp-18sku-showcase,
+  .ed-sci-section {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+  .corp-card,
+  .portal-sc-body,
+  .brand-dossier-body,
+  .ed-sci-card-body {
+    padding: 22px 20px !important;
+  }
+}
