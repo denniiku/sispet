@@ -1,0 +1,309 @@
+/* ==========================================================================
+   sisPet Inc. — Global Bright Sky-Blue Theme & High-Contrast Typography Guard
+   - Converts ALL dark navy backgrounds (topbar, heroes, footers, table headers,
+     dark callout bands, caption bars) into luminous Bright Sky-Blue (#E0F2FE ~ #BAE6FD)
+   - Enforces crisp deep-slate/ocean ink (#0F172A, #1E3A5F, #0369A1) on all light
+     and sky-blue surfaces so ZERO light-colored text ever disappears or collides
+   ========================================================================== */
+
+:root {
+  --sky-surface-1: #F0F9FF;
+  --sky-surface-2: #E0F2FE;
+  --sky-surface-3: #BAE6FD;
+  --sky-border: #7DD3FC;
+  --sky-accent: #0EA5E9;
+  --sky-accent-deep: #0284C7;
+  --sky-ink-strong: #0F172A;
+  --sky-ink-body: #1E3A5F;
+  --sky-ink-muted: #475569;
+}
+
+/* 1. Top Utility Bar: Dark Navy -> Bright Pastel Sky-Blue */
+.corp-topbar,
+header .corp-topbar,
+#corp-header .corp-topbar {
+  background: linear-gradient(90deg, #E0F2FE 0%, #BAE6FD 100%) !important;
+  border-bottom: 1px solid #7DD3FC !important;
+  color: #0C4A6E !important;
+}
+
+.corp-topbar *,
+.corp-topbar a,
+.corp-topbar span,
+.corp-topbar strong {
+  color: #0C4A6E !important;
+}
+
+.corp-topbar a:hover {
+  color: #EA580C !important;
+}
+
+/* 2. Primary Navigator Bar: Crisp White + Sky-Blue Active States */
+header,
+#corp-header,
+.corp-header {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border-bottom: 1px solid #BAE6FD !important;
+  box-shadow: 0 6px 22px -10px rgba(2, 132, 199, 0.14) !important;
+}
+
+.corp-nav a,
+header nav a {
+  color: #0F172A !important;
+}
+
+.corp-nav a:hover,
+.corp-nav a.is-active,
+header nav a:hover,
+header nav a.is-active {
+  background: #E0F2FE !important;
+  color: #0369A1 !important;
+}
+
+.corp-lang-toggle {
+  background: #F0F9FF !important;
+  border: 1px solid #7DD3FC !important;
+}
+
+.corp-lang-btn,
+[data-corp-lang] {
+  color: #334155 !important;
+}
+
+.corp-lang-btn.is-active,
+[data-corp-lang].is-active {
+  background: #0EA5E9 !important;
+  color: #FFFFFF !important;
+}
+
+/* Keep sisPet navigator wordmark exact colors */
+.sp-wm-sis { color: #FF7A00 !important; }
+.sp-wm-pet { color: #0EA5E9 !important; }
+.sp-nav-wm-sub { color: #64748B !important; }
+
+/* 3. All Hero Banners Across All Pages: Dark Navy -> Luminous Bright Sky-Blue */
+.corp-hero,
+section.corp-hero,
+main#corp-app > section.corp-hero {
+  background: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 52%, #F0F9FF 100%) !important;
+  border-bottom: 1px solid #7DD3FC !important;
+  color: #0F172A !important;
+}
+
+.corp-hero::before,
+.corp-hero::after {
+  background: none !important;
+  opacity: 0 !important;
+}
+
+.corp-hero h1,
+.corp-hero h2,
+.corp-hero h3,
+.corp-hero h4 {
+  color: #0F172A !important;
+  text-shadow: none !important;
+}
+
+.corp-hero h1 em,
+.corp-hero h2 em,
+.corp-hero h1 span:not(.sp-wm-sis):not(.sp-wm-pet),
+.corp-hero .corp-gold,
+.corp-hero [style*="#FDE68A"],
+.corp-hero [style*="fde68a"] {
+  color: #0284C7 !important;
+}
+
+.corp-hero p,
+.corp-hero li,
+.corp-hero-desc,
+.corp-hero-sub {
+  color: #1E3A5F !important;
+}
+
+.corp-hero .corp-kicker {
+  color: #0369A1 !important;
+}
+
+/* Hero Internal Stat / Feature Cards: Crisp White Glass with Deep Readable Ink */
+.corp-hero-card,
+.corp-stat-box,
+.corp-stat-card,
+.hero-stat,
+.corp-hero [class*="card"],
+.corp-hero [class*="stat"],
+.corp-hero [class*="panel"],
+.corp-hero [class*="metric"] {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid #7DD3FC !important;
+  color: #0F172A !important;
+  box-shadow: 0 12px 28px -14px rgba(2, 132, 199, 0.18) !important;
+}
+
+.corp-hero [class*="card"] strong,
+.corp-hero [class*="stat"] strong,
+.corp-hero [class*="stat"] b,
+.corp-hero [class*="metric"] strong {
+  color: #0284C7 !important;
+}
+
+.corp-hero [class*="card"] span,
+.corp-hero [class*="card"] p,
+.corp-hero [class*="card"] small,
+.corp-hero [class*="stat"] span,
+.corp-hero [class*="stat"] small {
+  color: #334155 !important;
+}
+
+/* Hero & Page Buttons: Crisp Contrast Guaranteed */
+.corp-btn-primary,
+a.corp-btn-primary,
+button.corp-btn-primary {
+  background: #0284C7 !important;
+  border: 1.5px solid #0284C7 !important;
+  color: #FFFFFF !important;
+}
+
+.corp-btn-primary:hover,
+a.corp-btn-primary:hover {
+  background: #0369A1 !important;
+  border-color: #0369A1 !important;
+  color: #FFFFFF !important;
+}
+
+.corp-btn-orange,
+a.corp-btn-orange {
+  background: #FF7A00 !important;
+  border: 1.5px solid #FF7A00 !important;
+  color: #FFFFFF !important;
+}
+
+.corp-btn-outline,
+.corp-btn-glass,
+.corp-hero .corp-btn-outline,
+.corp-hero .corp-btn-glass,
+.corp-hero a[data-h2-sci-jump] {
+  background: #FFFFFF !important;
+  border: 1.5px solid #38BDF8 !important;
+  color: #0369A1 !important;
+}
+
+.corp-btn-outline:hover,
+.corp-hero .corp-btn-outline:hover,
+.corp-hero a[data-h2-sci-jump]:hover {
+  background: #F0F9FF !important;
+  border-color: #0284C7 !important;
+  color: #0F172A !important;
+}
+
+/* 4. Dark Navy Sections, Banners, Caption Bars & Tables -> Bright Sky-Blue */
+.corp-dark-sec,
+.corp-navy-sec,
+.corp-cta-band,
+.corp-cta-banner,
+.corp-callout-dark,
+.h2-ultra-banner,
+.h2-ultra-caption,
+.h2-matrix-head,
+.h2-Fecal-bar {
+  background: #E0F2FE !important;
+  border-color: #7DD3FC !important;
+  color: #0F172A !important;
+}
+
+.h2-ultra-caption strong {
+  color: #0369A1 !important;
+}
+
+.h2-ultra-caption span {
+  color: #1E3A5F !important;
+}
+
+.h2-ultra-caption a {
+  color: #0284C7 !important;
+}
+
+.h2-ch-img,
+.portal-sc-banner,
+.brand-photo-header {
+  background: #E0F2FE !important;
+}
+
+/* All Table Headers: Dark Navy -> Bright Sky-Blue with Deep Ocean Ink */
+main table th,
+.h2-sci-table th,
+.b3-table th,
+.s4-table th,
+.corp-table th {
+  background: #E0F2FE !important;
+  color: #0C4A6E !important;
+  border-bottom: 2px solid #7DD3FC !important;
+}
+
+/* 18-SKU Package Tabs & Badges on Home Page */
+.c18-tab.is-active {
+  background: #0EA5E9 !important;
+  border-color: #0EA5E9 !important;
+  color: #FFFFFF !important;
+}
+
+.c18-code-pill {
+  background: #0284C7 !important;
+  color: #FFFFFF !important;
+}
+.c18-code-pill.is-cat { background: #0369A1 !important; }
+.c18-code-pill.is-dog { background: #0D9488 !important; }
+
+.c18-kibble-pill {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #7DD3FC !important;
+}
+
+.c18-zoom-pill {
+  background: rgba(224, 242, 254, 0.95) !important;
+  color: #0369A1 !important;
+  border: 1px solid #7DD3FC !important;
+}
+
+/* 5. Footer: Dark Navy -> Refreshing Bright Sky-Blue Gradient */
+footer,
+#corp-footer,
+.corp-footer {
+  background: linear-gradient(180deg, #E0F2FE 0%, #BAE6FD 100%) !important;
+  border-top: 2px solid #38BDF8 !important;
+  color: #1E3A5F !important;
+}
+
+footer h2,
+footer h3,
+footer h4,
+footer strong,
+#corp-footer h3,
+#corp-footer h4,
+.corp-ftr-title {
+  color: #0F172A !important;
+}
+
+footer p,
+footer li,
+footer span:not(.sp-wm-sis):not(.sp-wm-pet),
+footer small,
+#corp-footer p,
+#corp-footer li,
+.corp-ftr-bottom {
+  color: #1E3A5F !important;
+}
+
+footer a,
+#corp-footer a {
+  color: #0369A1 !important;
+}
+
+footer a:hover,
+#corp-footer a:hover {
+  color: #EA580C !important;
+}
+
+.corp-ftr-bottom {
+  border-top: 1px solid rgba(2, 132, 199, 0.22) !important;
+}

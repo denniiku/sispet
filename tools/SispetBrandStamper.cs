@@ -6,7 +6,7 @@ using System.Drawing.Imaging;
 using System.Drawing.Text;
 using System.Runtime.InteropServices;
 
-public static class SispetBrandStamper
+public static class SispetSkyStamper
 {
     private static double GetLuma(byte[] buf, int stride, int w, int h, int x, int y)
     {
@@ -37,9 +37,7 @@ public static class SispetBrandStamper
                     cnt++;
                 }
             }
-            double r = rSum / cnt;
-            double g = gSum / cnt;
-            double b = bSum / cnt;
+            double r = rSum / cnt, g = gSum / cnt, b = bSum / cnt;
             return new double[] { r, g, b, (r + g + b) / 3.0, bmp.Width, bmp.Height };
         }
     }
@@ -52,8 +50,7 @@ public static class SispetBrandStamper
         using (MemoryStream ms = new MemoryStream(raw))
         using (Bitmap src = new Bitmap(ms))
         {
-            w = src.Width;
-            h = src.Height;
+            w = src.Width; h = src.Height;
             work = new Bitmap(w, h, PixelFormat.Format32bppArgb);
             using (Graphics g0 = Graphics.FromImage(work))
             {
@@ -109,24 +106,17 @@ public static class SispetBrandStamper
                     double diff = (0.55 * lCenter + 0.45 * lArms) - lDiag;
                     if (diff > 1.8 && diff > bestScore)
                     {
-                        bestScore = diff;
-                        bestCx = cx;
-                        bestCy = cy;
-                        bestR = r;
+                        bestScore = diff; bestCx = cx; bestCy = cy; bestR = r;
                     }
                 }
             }
         }
 
-        /* Step A: Neutralize any outer vertical/horizontal diamond tips before stamping pill */
         int cleanPad = (int)Math.Ceiling(bestR * 1.65);
-        int x0 = Math.Max(2, bestCx - cleanPad);
-        int y0 = Math.Max(2, bestCy - cleanPad);
-        int x1 = Math.Min(w - 3, bestCx + cleanPad);
-        int y1 = Math.Min(h - 3, bestCy + cleanPad);
+        int x0 = Math.Max(2, bestCx - cleanPad), y0 = Math.Max(2, bestCy - cleanPad);
+        int x1 = Math.Min(w - 3, bestCx + cleanPad), y1 = Math.Min(h - 3, bestCy + cleanPad);
 
-        double sumR = 0, sumG = 0, sumB = 0;
-        int ringCnt = 0;
+        double sumR = 0, sumG = 0, sumB = 0; int ringCnt = 0;
         for (int py = y0; py <= y1; py++)
         {
             for (int px = x0; px <= x1; px++)
@@ -135,8 +125,7 @@ public static class SispetBrandStamper
                 if (dist >= 1.25 && dist <= 1.65)
                 {
                     int idx = py * stride + px * 4;
-                    sumB += buf[idx]; sumG += buf[idx + 1]; sumR += buf[idx + 2];
-                    ringCnt++;
+                    sumB += buf[idx]; sumG += buf[idx + 1]; sumR += buf[idx + 2]; ringCnt++;
                 }
             }
         }
@@ -167,7 +156,7 @@ public static class SispetBrandStamper
         Marshal.Copy(buf, 0, bd.Scan0, buf.Length);
         work.UnlockBits(bd);
 
-        /* Step B: Draw sleek opaque rounded capsule with "sis" (#FF7A00) + "Pet" (#0EA5E9) right over (bestCx, bestCy) */
+        /* Bright Sky-Blue Capsule (#E0F2FE) + Sky Border (#38BDF8) + Bold sis (#EA580C) Pet (#0284C7) */
         using (Graphics g = Graphics.FromImage(work))
         {
             g.SmoothingMode = SmoothingMode.AntiAlias;
@@ -201,11 +190,11 @@ public static class SispetBrandStamper
                     path.AddArc(pillX + pillW - rad, pillY, rad, rad, 270f, 180f);
                     path.CloseFigure();
 
-                    using (SolidBrush bgBrush = new SolidBrush(Color.FromArgb(250, 15, 23, 42)))
+                    using (SolidBrush bgBrush = new SolidBrush(Color.FromArgb(248, 224, 242, 254)))
                     {
                         g.FillPath(bgBrush, path);
                     }
-                    using (Pen borderPen = new Pen(Color.FromArgb(120, 148, 163, 184), 1.3f))
+                    using (Pen borderPen = new Pen(Color.FromArgb(210, 56, 189, 248), 1.4f))
                     {
                         g.DrawPath(borderPen, path);
                     }
@@ -214,8 +203,8 @@ public static class SispetBrandStamper
                 float txStart = pillX + (pillW - textW) / 2f;
                 float tyStart = pillY + (pillH - textH) / 2f - 0.5f;
 
-                using (SolidBrush sisBrush = new SolidBrush(Color.FromArgb(255, 255, 122, 0)))
-                using (SolidBrush petBrush = new SolidBrush(Color.FromArgb(255, 14, 165, 233)))
+                using (SolidBrush sisBrush = new SolidBrush(Color.FromArgb(255, 249, 115, 22)))
+                using (SolidBrush petBrush = new SolidBrush(Color.FromArgb(255, 2, 132, 199)))
                 {
                     g.DrawString("sis", font, sisBrush, txStart, tyStart, sf);
                     g.DrawString("Pet", font, petBrush, txStart + szSis.Width, tyStart, sf);
