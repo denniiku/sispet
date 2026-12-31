@@ -1662,3 +1662,41 @@ body.dz-clinical-upgraded span.woocommerce-Price-amount {
 @media (max-width: 540px) {
   .dz-s8-mkt-ribbon { grid-template-columns: 1fr; }
 }
+
+/* === STAGE 9 2ND-GEN SOFT FUNCTIONAL PDP EXTENSIONS === */
+.dz-s9-companion-banner {
+  background: var(--dz-bg-white);
+  border: 1.5px solid var(--dz-border-strong);
+  border-radius: var(--dz-radius-lg);
+  padding: 36px 38px;
+  box-shadow: var(--dz-shadow);
+}
+.dz-s9-regimen-tabs {
+  display: inline-flex;
+  background: var(--dz-bg-porcelain);
+  border: 1px solid var(--dz-border-strong);
+  border-radius: 999px;
+  padding: 4px;
+  margin-bottom: 18px;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.dz-s9-regimen-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: var(--dz-font-sans);
+  font-size: 12.8px;
+  font-weight: 800;
+  color: var(--dz-muted);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.dz-s9-regimen-btn.is-active {
+  background: var(--dz-forest);
+  color: #FFFFFF;
+}
+@media (max-width: 640px) {
+  .dz-s9-companion-banner { padding: 24px 20px; }
+}

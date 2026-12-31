@@ -167,7 +167,7 @@
             '<li><a href="' + route("product__dazzle-small-breed-dog-food.html") + '">Dog Small Breed Lamb &amp; Rice (5mm)</a></li>' +
             '<li><a href="' + route("product__dazzle-lamb-rice-dog-food.html") + '">Dog All-Stage Lamb &amp; Rice (7mm)</a></li>' +
             '<li><a href="' + route("product__dry-food-cat-dazzle-all-life-stages.html") + '">Cat Chicken &amp; Salmon (32% CP FLUTD)</a></li>' +
-            '<li><a href="' + route("shop.html") + '">2nd-Gen Soft — Tear Stains &amp; Bronchi</a></li>' +
+            '<li><a href="' + route("product__soft-dog-food-dazzle-tear-stain.html") + '">2nd-Gen Soft — Tear Stains (18% Moist)</a></li><li><a href="' + route("product__soft-dog-food-lamb-rice-all-life-stages.html") + '">2nd-Gen Soft — Bronchi (Korean Pear)</a></li>' +
             '<li><a href="' + route("brochure.html") + '">' + tx("Technical Digital Brochure", "Brosur Teknis Digital") + '</a></li>' +
           '</ul>' +
         '</div>' +
