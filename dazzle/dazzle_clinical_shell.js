@@ -1,8 +1,8 @@
 /* ==========================================================================
-   DAZZLE × sisPet Inc. (*sc- sistar company) — Stabilized Single Header & Footer
-   - ZERO auto-redirects (never changes window.location on page load)
-   - Restores Flatsome lazy-load (data-src / data-bg) & data-animate hidden images
-   - Runtime broken-image fallback shield so no broken icon ever renders
+   DAZZLE × sisPet Inc. (*sc- sistar company) — Clean Single Header & Footer Shell
+   - Renders ONE clean 6-tab navigation bar & ONE unified PT. SISTAR Indonesia footer
+   - Repairs legacy broken links (auto-draft, beauty, dead #cart) inside <main>
+     WITHOUT deleting or altering any existing substantive text
    ========================================================================== */
 (function () {
   "use strict";
@@ -15,22 +15,10 @@
   var PT_URL       = "https://sistarcompany.com/pt-sistar-indonesia/";
   var FAIR_URL     = "https://proposal.sistarcompany.com/sistar-fair/";
 
-  /* Runtime Image Error Fallback Shield */
-  window.addEventListener("error", function (ev) {
-    var t = ev.target;
-    if (t && t.tagName === "IMG" && !t.getAttribute("data-dz-fallback")) {
-      t.setAttribute("data-dz-fallback", "1");
-      t.src = "./storage/stage01/s1-01-hero-clinical-duo.jpg";
-    }
-  }, true);
-
-  var rawSeg = (window.location.pathname.replace(/\/+$/, "").split("/").pop() || "index.html");
-  if (rawSeg === "dazzle" || rawSeg === "") rawSeg = "index.html";
-  if (rawSeg.indexOf(".html") === -1) rawSeg = rawSeg + ".html";
-
-  var isId = (rawSeg.indexOf("id__") === 0) || (document.documentElement.lang === "id");
-  var baseFile = isId ? rawSeg.replace(/^id__/, "") : rawSeg;
-  if (!baseFile || baseFile === "dazzle.html") baseFile = "index.html";
+  var pathName = (window.location.pathname.split("/").pop() || "index.html");
+  var isId = (pathName.indexOf("id__") === 0) || (document.documentElement.lang === "id");
+  var baseFile = isId ? pathName.replace(/^id__/, "") : pathName;
+  if (!baseFile) baseFile = "index.html";
 
   function tx(en, id) { return isId ? id : en; }
   function route(file) { return isId ? ("./id__" + file) : ("./" + file); }
@@ -38,7 +26,7 @@
 
   function detectActiveTab() {
     if (baseFile === "index.html") return "overview";
-    if (baseFile.indexOf("vision") !== -1 || baseFile.indexOf("about") !== -1 || baseFile.indexOf("ceo-message") !== -1 || baseFile.indexOf("introduction") !== -1 || baseFile.indexOf("auto-draft") !== -1) return "vision";
+    if (baseFile.indexOf("vision") !== -1 || baseFile.indexOf("about") !== -1 || baseFile.indexOf("ceo") !== -1 || baseFile.indexOf("auto-draft") !== -1 || baseFile.indexOf("introduction") !== -1) return "vision";
     if (baseFile.indexOf("pet-food") !== -1) return "science";
     if (baseFile.indexOf("manufacturing") !== -1) return "facility";
     if (baseFile.indexOf("shop") !== -1 || baseFile.indexOf("product") === 0 || baseFile.indexOf("brochure") !== -1) return "formulas";
@@ -46,32 +34,20 @@
     return "overview";
   }
 
-  function restoreOriginalImagesAndLinks() {
+  function cleanLegacyArtifactsNonDestructively() {
     document.body.classList.add("dz-clinical-upgraded");
 
+    /* Remove any previously injected duplicate widgets/footers outside <main> */
+    document.querySelectorAll("body > div, body > aside").forEach(function (el) {
+      if (el.id === "wrapper" || el.id === "dz-wa-float" || el.id === "dz-clean-drawer") return;
+      var txt = (el.textContent || "").trim();
+      if (txt.indexOf("No products in the cart") !== -1 || txt.indexOf("Flatsome Theme") !== -1) {
+        el.style.display = "none";
+      }
+    });
+
+    /* Repair legacy broken hrefs inside <main> without modifying text content */
     var mainEl = document.querySelector("main") || document.getElementById("main") || document.body;
-
-    /* 1. Un-lazyload all original Flatsome images & background banners inside <main> */
-    mainEl.querySelectorAll("img").forEach(function (img) {
-      var realSrc = img.getAttribute("data-src") || img.getAttribute("data-lazy-src");
-      if (realSrc && (img.src.indexOf("data:image") === 0 || !img.getAttribute("src"))) {
-        img.setAttribute("src", realSrc);
-      }
-      var realSet = img.getAttribute("data-srcset") || img.getAttribute("data-lazy-srcset");
-      if (realSet && !img.getAttribute("srcset")) {
-        img.setAttribute("srcset", realSet);
-      }
-      img.classList.remove("lazy-load");
-      img.style.opacity = "1";
-    });
-
-    mainEl.querySelectorAll("[data-bg]").forEach(function (bgEl) {
-      var bgUrl = bgEl.getAttribute("data-bg");
-      if (bgUrl) bgEl.style.backgroundImage = "url('" + bgUrl + "')";
-      bgEl.classList.remove("lazy-load");
-    });
-
-    /* 2. Repair legacy external dazzlepetfood.com / auto-draft / beauty links non-destructively */
     mainEl.querySelectorAll("a[href]").forEach(function (a) {
       var h = a.getAttribute("href") || "";
       if (h.indexOf("auto-draft") !== -1) {
@@ -80,14 +56,12 @@
         a.setAttribute("href", route("shop.html"));
       } else if (h.indexOf("?add-to-cart=") !== -1 || h === "#cart") {
         a.setAttribute("href", route("contact-us.html"));
-      } else if (h.indexOf("https://dazzlepetfood.com") === 0) {
-        a.setAttribute("href", route("shop.html"));
       }
     });
   }
 
   function mountShell() {
-    restoreOriginalImagesAndLinks();
+    cleanLegacyArtifactsNonDestructively();
     var active = detectActiveTab();
     var enHref = "./" + baseFile;
     var idHref = "./id__" + baseFile;
@@ -96,10 +70,14 @@
       "Halo PT. SISTAR Indonesia (sisPet B2B Desk), kami ingin meminta informasi kemitraan B2B & paket sampel 70g DAZZLE."
     );
 
-    ["dz-clean-header", "dz-clean-drawer", "dz-clean-footer", "dz-wa-float"].forEach(function (id) {
-      var old = document.getElementById(id);
-      if (old) old.remove();
-    });
+    var oldHdr = document.getElementById("dz-clean-header");
+    if (oldHdr) oldHdr.remove();
+    var oldDrw = document.getElementById("dz-clean-drawer");
+    if (oldDrw) oldDrw.remove();
+    var oldFtr = document.getElementById("dz-clean-footer");
+    if (oldFtr) oldFtr.remove();
+    var oldWa  = document.getElementById("dz-wa-float");
+    if (oldWa) oldWa.remove();
 
     var hdr = document.createElement("header");
     hdr.id = "dz-clean-header";
@@ -112,7 +90,7 @@
           '<a href="' + PT_URL + '" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a>' +
         '</div>' +
         '<div class="dz-corp-right">' +
-          '<a href="../scarlettthecat/index.html">Scarlett the Cat ↗</a>' +
+          '<a href="../scarletthecat/index.html">Scarlett the Cat ↗</a>' +
           '<a href="../foreveryoungdog/index.html">Forever-Young Dog ↗</a>' +
           '<a href="../ca-korea/index.html">CA KOREA ↗</a>' +
           '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#F3DCAA;">★ SISTAR Fair ↗</a>' +
@@ -178,7 +156,7 @@
           '<div class="dz-ftr-sub">*sc- sistar company • PT. SISTAR Indonesia</div>' +
           '<p style="font-size:13.8px;line-height:1.78;color:#B8C7BF;margin:0 0 14px;">' +
             tx(
-              "Korean functional pet nutrition manufactured at SAJO DONGAONE Dangjin Plant (100% Pork-Free, 3rd-Gen Synbiotics, Boswellia + MSM, NO AIR-HOLE barrier packaging). Officially imported & distributed in Indonesia by PT. SISTAR Indonesia under a Zero Public Price B2B policy.",
+              "Korean functional pet nutrition manufactured at SAJO DONGAONE Dangjin Plant (100% Pork-Free, 3rd-Gen Synbiotics, Boswellia + MSM, NO AIR-HOLE barrier packaging). Officially imported & distributed in Indonesia by PT. SISTAR Indonesia under a strict Zero Public Price B2B policy.",
               "Nutrisi fungsional hewan peliharaan Korea dari pabrik SAJO DONGAONE Dangjin (100% Bebas Babi, Sinbiotik Generasi ke-3, Boswellia + MSM, kemasan NO AIR-HOLE). Diimpor & didistribusikan secara resmi di Indonesia oleh PT. SISTAR Indonesia dengan kebijakan harga khusus mitra B2B."
             ) +
           '</p>' +
@@ -189,8 +167,7 @@
             '<li><a href="' + route("product__dazzle-small-breed-dog-food.html") + '">Dog Small Breed Lamb &amp; Rice (5mm)</a></li>' +
             '<li><a href="' + route("product__dazzle-lamb-rice-dog-food.html") + '">Dog All-Stage Lamb &amp; Rice (7mm)</a></li>' +
             '<li><a href="' + route("product__dry-food-cat-dazzle-all-life-stages.html") + '">Cat Chicken &amp; Salmon (32% CP FLUTD)</a></li>' +
-            '<li><a href="' + route("product__soft-dog-food-dazzle-tear-stain.html") + '">2nd-Gen Soft — Tear Stains (18% Moist)</a></li>' +
-            '<li><a href="' + route("product__soft-dog-food-lamb-rice-all-life-stages.html") + '">2nd-Gen Soft — Bronchi (Korean Pear)</a></li>' +
+            '<li><a href="' + route("shop.html") + '">2nd-Gen Soft — Tear Stains &amp; Bronchi</a></li>' +
             '<li><a href="' + route("brochure.html") + '">' + tx("Technical Digital Brochure", "Brosur Teknis Digital") + '</a></li>' +
           '</ul>' +
         '</div>' +

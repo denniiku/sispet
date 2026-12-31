@@ -69,7 +69,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-01-vision-editorial-hero.jpg" alt="DAZZLE Preventive Lifespan Veterinary Nutrition Lounge">' +
+              '<img src="./storage/stage04/s4-01-vision-editorial-hero.png" alt="DAZZLE Preventive Lifespan Veterinary Nutrition Lounge">' +
               '<div class="dz-s1-caption">' +
                 '<strong>VISION • HEALTHSPAN OVER LIFESPAN</strong>' +
                 '<span>' + tx("sisPet Inc. × PT. SISTAR Indonesia • SAJO DONGAONE Korea", "sisPet Inc. × PT. SISTAR Indonesia • SAJO DONGAONE Korea") + '</span>' +
@@ -107,7 +107,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:88px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-02-korean-clinical-rd-heritage.jpg" alt="Korean Veterinary Apothecary and Preventive Nutrition Research" loading="lazy">' +
+              '<img src="./storage/stage04/s4-02-korean-clinical-rd-heritage.png" alt="Korean Veterinary Apothecary and Preventive Nutrition Research" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>ORGAN-RESERVE NUTRITION PHILOSOPHY</strong>' +
                 '<span>' + tx("Renal • Urinary • Articular • Enteric • Dermal Homeostasis", "Homeostasis Ginjal • Kemih • Sendi • Usus • Kulit") + '</span>' +
@@ -153,7 +153,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-03-cellular-oxidative-longevity.jpg" alt="Mitochondrial Antioxidant Halo Deflecting Free Radicals" loading="lazy">' +
+              '<img src="./storage/stage04/s4-03-cellular-oxidative-longevity.png" alt="Mitochondrial Antioxidant Halo Deflecting Free Radicals" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CELLULAR BIOGERONTOLOGY</strong>' +
                 '<span>' + tx("Phospholipid Bilayer Shield &amp; Clean ATP Metabolism", "Perlindungan Membran Sel &amp; Metabolisme Energi Bersih") + '</span>' +
@@ -182,7 +182,7 @@
 
           '<div class="dz-s4-tri-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-04-korea-vet-clinic-counseling.jpg" alt="Veterinary Clinic Nutritional Counseling" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-04-korea-vet-clinic-counseling.png" alt="Veterinary Clinic Nutritional Counseling" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">01 • VETERINARY CONSULTATION TRUST</span>' +
@@ -198,7 +198,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-05-neuro-gut-vitality-axis.jpg" alt="Gut-Brain-Immune Vagus Axis Illustration" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-05-neuro-gut-vitality-axis.png" alt="Gut-Brain-Immune Vagus Axis Illustration" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">02 • GUT–BRAIN–IMMUNE BIOCHEMISTRY</span>' +
@@ -214,7 +214,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-06-therapeutic-salon-k9-trust.jpg" alt="Therapeutic Pet Grooming Salon Coat and Eye Clarity" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage04/s4-06-therapeutic-salon-k9-trust.png" alt="Therapeutic Pet Grooming Salon Coat and Eye Clarity" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">03 • SALON &amp; DERMAL BIOMARKERS</span>' +
@@ -245,7 +245,7 @@
 
           '<div class="dz-s1-split" style="margin-top:40px;margin-bottom:76px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-07-zero-public-price-b2b-shield.jpg" alt="Brass Balance Scale Kibble Equilibrium and B2B Portfolio" loading="lazy">' +
+              '<img src="./storage/stage04/s4-07-zero-public-price-b2b-shield.png" alt="Brass Balance Scale Kibble Equilibrium and B2B Portfolio" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CHARTER 01 • ZERO PUBLIC PRICE POLICY</strong>' +
                 '<span>' + tx("70% Offline (Pet Shop • Clinic • Breeder/Spa) + 30% Curated Online", "70% Luring (Pet Shop • Klinik • Breeder/Spa) + 30% Daring Terkendali") + '</span>' +
@@ -282,7 +282,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-08-trial-70g-palatability-ritual.jpg" alt="70g Single-Serve Trial Sachet Tasting by Calico Cat" loading="lazy">' +
+              '<img src="./storage/stage04/s4-08-trial-70g-palatability-ritual.png" alt="70g Single-Serve Trial Sachet Tasting by Calico Cat" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CHARTER 02 • SENSORY CONVERSION ENGINE</strong>' +
                 '<span>' + tx("Countertop Trial-to-1.50 Kg Retail Conversion", "Konversi Cepat dari Sampel Kasir ke Kemasan 1,50 Kg") + '</span>' +
@@ -332,7 +332,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage04/s4-09-ceo-executive-stewardship.jpg" alt="Executive Stewardship Fountain Pen Compass and Kibble Sample" loading="lazy">' +
+              '<img src="./storage/stage04/s4-09-ceo-executive-stewardship.png" alt="Executive Stewardship Fountain Pen Compass and Kibble Sample" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>GOODWILL &amp; SUPPLY STEWARDSHIP</strong>' +
                 '<span>' + tx("Factory Supply Guarantee • 3-Mo Fresh-Batch RPF • AI Backing", "Jaminan Pasokan Pabrik • RPF Batch Segar 3 Bulan • Dukungan AI") + '</span>' +
@@ -360,7 +360,7 @@
           '</p>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:32px;">' +
-            '<img src="./storage/stage04/s4-10-korea-indonesia-corridor-pano.jpg" alt="Korea to Indonesia Executive Pet Healthcare Distribution Corridor" loading="lazy">' +
+            '<img src="./storage/stage04/s4-10-korea-indonesia-corridor-pano.png" alt="Korea to Indonesia Executive Pet Healthcare Distribution Corridor" loading="lazy">' +
             '<div class="dz-s2-zero-grid">' +
               '<div class="dz-s2-zero-item"><strong>DANGJIN, KOREA</strong><span>' + tx("SAJO DONGAONE HACCP extrusion &amp; KFIA COA release", "Pabrik ekstrusi HACCP SAJO DONGAONE &amp; rilis COA KFIA") + '</span></div>' +
               '<div class="dz-s2-zero-item"><strong>JAKARTA PORT DDP</strong><span>' + tx("Official quota import &amp; quarantine clearance", "Impor resmi berkuota &amp; kepatuhan karantina") + '</span></div>' +

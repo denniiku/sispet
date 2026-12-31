@@ -197,19 +197,19 @@
     var homeId = SISPET_CONFIG.idFileMap["index.html"] || (SISPET_CONFIG.idPrefix + "index.html");
 
     if (!inDazzleFolder) {
-/* [DISABLED AUTO-REDIRECT]       window.location.href = targetLang === "id" ? "/dazzle/" + homeId : "/dazzle/index.html"; */
+      window.location.href = targetLang === "id" ? "/dazzle/" + homeId : "/dazzle/index.html";
       return;
     }
     var baseEn = getBaseEnFile(currentFile);
     if (targetLang === "id") {
       var mapped = SISPET_CONFIG.idFileMap[baseEn];
       if (mapped) {
-/* [DISABLED AUTO-REDIRECT]         window.location.href = "./" + mapped + (qStr ? "?" + qStr : ""); */
+        window.location.href = "./" + mapped + (qStr ? "?" + qStr : "");
       } else {
-/* [DISABLED AUTO-REDIRECT]         window.location.href = "./" + baseEn + "?lang=id" + (qStr ? "&" + qStr : ""); */
+        window.location.href = "./" + baseEn + "?lang=id" + (qStr ? "&" + qStr : "");
       }
     } else {
-/* [DISABLED AUTO-REDIRECT]       window.location.href = "./" + baseEn + (qStr ? "?" + qStr : ""); */
+      window.location.href = "./" + baseEn + (qStr ? "?" + qStr : "");
     }
   }
 
