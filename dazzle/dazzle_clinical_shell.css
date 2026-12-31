@@ -1700,3 +1700,185 @@ body.dz-clinical-upgraded span.woocommerce-Price-amount {
 @media (max-width: 640px) {
   .dz-s9-companion-banner { padding: 24px 20px; }
 }
+
+/* === STAGE 10 B2B PARTNERSHIP & SMART INQUIRY EXTENSIONS === */
+.dz-s10-contact-grid {
+  display: grid;
+  grid-template-columns: 0.84fr 1.36fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.dz-s10-desk-card {
+  background: var(--dz-bg-white);
+  border: 1px solid var(--dz-border-strong);
+  border-radius: var(--dz-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--dz-shadow);
+  position: sticky;
+  top: 108px;
+}
+
+.dz-s10-desk-body {
+  padding: 30px 30px 34px;
+}
+
+.dz-s10-builder-card {
+  background: var(--dz-bg-white);
+  border: 1.5px solid var(--dz-border-strong);
+  border-radius: var(--dz-radius-lg);
+  padding: 40px 42px;
+  box-shadow: var(--dz-shadow);
+}
+
+.dz-s10-form-grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.dz-s10-field label {
+  display: block;
+  font-family: var(--dz-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dz-forest);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.dz-s10-field input,
+.dz-s10-field select,
+.dz-s10-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--dz-border-strong);
+  background: var(--dz-bg-porcelain);
+  font-family: var(--dz-font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dz-ink);
+}
+
+.dz-s10-field input:focus,
+.dz-s10-field select:focus,
+.dz-s10-field textarea:focus {
+  outline: none;
+  border-color: var(--dz-forest);
+  background: #FFFFFF;
+}
+
+.dz-s10-sku-matrix {
+  border: 1px solid var(--dz-border);
+  border-radius: 16px;
+  overflow-x: auto;
+  margin: 18px 0 22px;
+}
+
+.dz-s10-sku-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.dz-s10-sku-table th {
+  background: var(--dz-forest);
+  color: #FFFFFF;
+  font-family: var(--dz-font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  padding: 12px 12px;
+  text-align: left;
+}
+
+.dz-s10-sku-table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--dz-border);
+  vertical-align: middle;
+}
+
+.dz-s10-sku-table tr:last-child td {
+  border-bottom: none;
+}
+
+.dz-s10-qty-in {
+  width: 72px !important;
+  padding: 7px 8px !important;
+  border-radius: 8px !important;
+  border: 1.5px solid var(--dz-border-strong) !important;
+  background: #FFFFFF !important;
+  font-family: var(--dz-font-mono) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-align: center;
+}
+
+.dz-s10-brief-box {
+  background: var(--dz-forest-deep);
+  color: #EBF2EE;
+  border: 1px solid rgba(217, 184, 120, 0.42);
+  border-radius: 16px;
+  padding: 18px 20px;
+  font-family: var(--dz-font-mono);
+  font-size: 12px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 18px 0 22px;
+}
+
+.dz-s10-gallery-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 34px;
+}
+
+.dz-s10-mini-card {
+  background: var(--dz-bg-white);
+  border: 1px solid var(--dz-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--dz-shadow);
+}
+
+.dz-s10-mini-card img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  display: block;
+}
+
+.dz-s10-mini-card div {
+  padding: 15px 16px 18px;
+}
+
+.dz-s10-mini-card strong {
+  display: block;
+  font-size: 14px;
+  color: var(--dz-forest);
+  margin-bottom: 4px;
+}
+
+.dz-s10-mini-card span {
+  display: block;
+  font-size: 12.4px;
+  line-height: 1.6;
+  color: var(--dz-muted);
+}
+
+@media (max-width: 1060px) {
+  .dz-s10-contact-grid { grid-template-columns: 1fr; }
+  .dz-s10-desk-card { position: static; }
+  .dz-s10-gallery-strip { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .dz-s10-builder-card { padding: 26px 20px; }
+  .dz-s10-form-grid2, .dz-s10-gallery-strip { grid-template-columns: 1fr; }
+}
