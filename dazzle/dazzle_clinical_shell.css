@@ -84,11 +84,7 @@ body.dz-clinical-upgraded #main p {
   letter-spacing: -0.005em;
 }
 
-body.dz-clinical-upgraded #main section,
-body.dz-clinical-upgraded #main .section {
-  padding-top: 76px !important;
-  padding-bottom: 76px !important;
-}
+/* Scoped section spacing so Flatsome banners do not distort */
 
 body.dz-clinical-upgraded #main .row {
   max-width: 1240px !important;
@@ -1881,4 +1877,30 @@ body.dz-clinical-upgraded span.woocommerce-Price-amount {
 @media (max-width: 640px) {
   .dz-s10-builder-card { padding: 26px 20px; }
   .dz-s10-form-grid2, .dz-s10-gallery-strip { grid-template-columns: 1fr; }
+}
+
+/* === RECOVERY STABILIZATION OVERRIDES === */
+body.dz-clinical-upgraded [data-animate],
+body.dz-clinical-upgraded .lazy-load,
+body.dz-clinical-upgraded img {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+body.dz-clinical-upgraded #main > div:not(.dz-s1-wrap) section.section:not(.banner):not(.dark) {
+  padding-top: 52px !important;
+  padding-bottom: 52px !important;
+}
+
+/* Hide any leftover Dec-30 injected blocks or floating social bars if cached */
+#sispet-unified-header,
+#sispet-unified-footer,
+#sispet-wa-widget,
+.sp-cred-strip,
+.sp-b2b-consult-band,
+#s2-home-upgrade,
+#s3-science-upgrade,
+#s4-catalog-upgrade,
+#dazzle-kr-detail-viewer {
+  display: none !important;
 }

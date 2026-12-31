@@ -52,7 +52,7 @@
 
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-02-tearstain-dandelion-hyaluronic-bright.png" alt="Western Dandelion Root Flowers Hyaluronic Acid Droplet and Omega-3 Oil" loading="lazy">' +
+              '<img src="./storage/stage09/s9-02-tearstain-dandelion-hyaluronic-bright.jpg" alt="Western Dandelion Root Flowers Hyaluronic Acid Droplet and Omega-3 Oil" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>DANDELION TARAXASTEROL + HYALURONIC ACID</strong>' +
                 '<span>' + tx("Hepatic Porphyrin Metabolism • Tear-Film Mucin Hydration • L-Lysine", "Metabolisme Hati Porfirin • Hidrasi Lapisan Air Mata • L-Lysine") + '</span>' +
@@ -89,7 +89,7 @@
                 : '<div class="dz-s2-chip-row"><span class="dz-s2-chip">Taraxacum Taraxasterol</span><span class="dz-s2-chip">Hyaluronic Acid + L-Lysine</span><span class="dz-s2-chip">White-Coat Grooming Synergy</span></div>') +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-03-porphyrin-lacrimal-oxidation-dark.png" alt="3D Ocular Tear Film Neutralizing Reddish-Brown Iron Porphyrin Particles" loading="lazy">' +
+              '<img src="./storage/stage09/s9-03-porphyrin-lacrimal-oxidation-dark.jpg" alt="3D Ocular Tear Film Neutralizing Reddish-Brown Iron Porphyrin Particles" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>PORPHYRIN OXIDATION &amp; EPIPHORA CARE</strong>' +
                 '<span>' + tx("Ideal for Maltese • Bichon • Toy Poodle • Shih Tzu • Pomeranian", "Ideal untuk Maltese • Bichon • Toy Poodle • Shih Tzu • Pomeranian") + '</span>' +
@@ -125,7 +125,7 @@
 
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-04-bronchi-korean-pear-cabbage-bright.png" alt="Golden Korean Pear Slices Fresh Green Cabbage Lamb and Pear Extract" loading="lazy">' +
+              '<img src="./storage/stage09/s9-04-bronchi-korean-pear-cabbage-bright.jpg" alt="Golden Korean Pear Slices Fresh Green Cabbage Lamb and Pear Extract" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>KOREAN PEAR (PYRUS PYRIFOLIA) + CABBAGE VITAMIN U</strong>' +
                 '<span>' + tx("Luteolin Polyphenols • S-Methylmethionine • Pork-Free Lamb Base", "Polifenol Luteolin • S-Methylmethionine • Basis Domba Bebas Babi") + '</span>' +
@@ -162,7 +162,7 @@
                 : '<div class="dz-s2-chip-row"><span class="dz-s2-chip">Korean Pear Luteolin</span><span class="dz-s2-chip">Cabbage Vitamin U</span><span class="dz-s2-chip">Zero Airborne Kibble Dust</span></div>') +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-05-tracheal-luteolin-airway-calm-dark.png" alt="3D Canine Trachea and Bronchial Rings Soothed by Golden Luteolin Spheres" loading="lazy">' +
+              '<img src="./storage/stage09/s9-05-tracheal-luteolin-airway-calm-dark.jpg" alt="3D Canine Trachea and Bronchial Rings Soothed by Golden Luteolin Spheres" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>TRACHEAL &amp; BRONCHIAL MUCOSAL CALM</strong>' +
                 '<span>' + tx("Ideal for Pomeranian • Yorkshire • Chihuahua • Pug • Senior 7+", "Ideal untuk Pomeranian • Yorkshire • Chihuahua • Pug • Senior 7+") + '</span>' +
@@ -253,7 +253,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-01-soft-dual-white-toy-dogs-hero.png" alt="White Bichon Frise and White Pomeranian with Tender 2nd-Gen Soft Cubes">' +
+              '<img src="./storage/stage09/s9-01-soft-dual-white-toy-dogs-hero.jpg" alt="White Bichon Frise and White Pomeranian with Tender 2nd-Gen Soft Cubes">' +
               '<div class="dz-s1-caption">' +
                 '<strong>2ND-GEN HAND-COOK SOFT • PORK-FREE</strong>' +
                 '<span>' + tx("40g × 200 Trial Box • 800g (200g × 4 Hermetic Inner Pouches)", "Boks Sampel 40g × 200 • Ritel 800g (4 × 200g Kemasan Dalam)") + '</span>' +
@@ -289,7 +289,7 @@
 
           '<div class="dz-s1-split" style="margin-top:40px;margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-06-senior-gentle-bite-18pct-soft-bright.png" alt="Tender 18% Moisture Soft Cube Yielding Gently Under Laboratory Spatula" loading="lazy">' +
+              '<img src="./storage/stage09/s9-06-senior-gentle-bite-18pct-soft-bright.jpg" alt="Tender 18% Moisture Soft Cube Yielding Gently Under Laboratory Spatula" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>LOW-SHEAR DENTAL COMPRESSION (≤18% MOISTURE)</strong>' +
                 '<span>' + tx("No Added Sugar • No Synthetic Humectants • Zero Crumbly Dust", "Tanpa Gula Tambahan • Tanpa Humektan Sintetis • Bebas Remah Debu") + '</span>' +
@@ -326,7 +326,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-07-low-kda-peptide-ige-evasion-dark.png" alt="3D Low-Molecular Hydrolyzed Peptides Gliding Past Mast-Cell IgE Receptors" loading="lazy">' +
+              '<img src="./storage/stage09/s9-07-low-kda-peptide-ige-evasion-dark.jpg" alt="3D Low-Molecular Hydrolyzed Peptides Gliding Past Mast-Cell IgE Receptors" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>HYPOALLERGENIC MAST-CELL CALM</strong>' +
                 '<span>' + tx("Reduces Dietary Pruritus, Allergic Tearing &amp; Mucosal Reactivity", "Membantu Menekan Gatal Kulit, Mata Berair Alergi &amp; Sensitivitas Pencernaan") + '</span>' +
@@ -376,7 +376,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-08-topper-5050-dry-soft-synergy-bright.png" alt="50:50 Mixed Feeding Bowl with 5mm Dry Micro-Kibbles and Tender Soft Cubes" loading="lazy">' +
+              '<img src="./storage/stage09/s9-08-topper-5050-dry-soft-synergy-bright.jpg" alt="50:50 Mixed Feeding Bowl with 5mm Dry Micro-Kibbles and Tender Soft Cubes" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CLINICAL 50:50 TOPPER SYNERGY</strong>' +
                 '<span>' + tx("Pair Small-Breed 5mm Crunch with Tear-Stain or Bronchi Soft Cubes", "Padukan Kerenyahan 5mm dengan Kubus Fungsional Mata atau Napas") + '</span>' +
@@ -386,7 +386,7 @@
 
           '<div class="dz-s1-split is-reverse">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage09/s9-09-four-200g-inner-pouches-aw-lock-dark.png" alt="Four Individually Sealed 200g Inner Freshness Pouches Beside Soft Cubes" loading="lazy">' +
+              '<img src="./storage/stage09/s9-09-four-200g-inner-pouches-aw-lock-dark.jpg" alt="Four Individually Sealed 200g Inner Freshness Pouches Beside Soft Cubes" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>800G = 4 × 200G HERMETIC INNER POUCHES</strong>' +
                 '<span>' + tx("Finished in ~2–4 Days per Pouch • Prevents Tropical Drying &amp; Mold", "Habis Segar ~2–4 Hari per Pouch • Cegah Keras &amp; Jamur di Iklim Tropis") + '</span>' +
@@ -455,7 +455,7 @@
           '</div>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:28px;">' +
-            '<img src="./storage/stage09/s9-10-soft-40g-800g-4pack-b2b-pano.png" alt="2nd-Gen Soft Functional 40g Trial Counter Boxes and 800g Retail Lineup" loading="lazy">' +
+            '<img src="./storage/stage09/s9-10-soft-40g-800g-4pack-b2b-pano.jpg" alt="2nd-Gen Soft Functional 40g Trial Counter Boxes and 800g Retail Lineup" loading="lazy">' +
           '</div>' +
 
           '<h3 style="font-size:22px;font-weight:800;color:var(--dz-forest);margin:0 0 8px;">' +

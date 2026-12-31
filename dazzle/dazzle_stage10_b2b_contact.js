@@ -83,7 +83,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage10/s10-01-b2b-partnership-executive-hero.png" alt="PT. SISTAR Indonesia B2B Partnership Showroom Consultation">' +
+              '<img src="./storage/stage10/s10-01-b2b-partnership-executive-hero.jpg" alt="PT. SISTAR Indonesia B2B Partnership Showroom Consultation">' +
               '<div class="dz-s1-caption">' +
                 '<strong>ZERO PUBLIC PRICE • MARGIN PROTECTION</strong>' +
                 '<span>' + tx("DDP Jakarta Port Container Program &amp; Regional Dealerships", "Program Kontainer DDP Pelabuhan Jakarta &amp; Mitra Wilayah") + '</span>' +
@@ -116,7 +116,7 @@
 
           '<div class="dz-s4-tri-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-02-petshop-70g-countertop-conversion.png" alt="Pet Shop Countertop 70g Trial Sachet Handover" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-02-petshop-70g-countertop-conversion.jpg" alt="Pet Shop Countertop 70g Trial Sachet Handover" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">40% MIX • RETAIL PET SHOPS (~27.2 BAGS/DAY)</span>' +
@@ -127,7 +127,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-04-vet-clinic-clinical-nutrition-shelf.png" alt="Veterinary Clinic Clinical Nutrition Shelf and Stethoscope" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-04-vet-clinic-clinical-nutrition-shelf.jpg" alt="Veterinary Clinic Clinical Nutrition Shelf and Stethoscope" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">15% MIX • VETERINARY CLINICS (~10.2 BAGS/DAY)</span>' +
@@ -138,7 +138,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-06-salon-breeder-15kg-bulk-station.png" alt="Grooming Salon and Breeder 15kg One-Way Air-Valve Bulk Station" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-06-salon-breeder-15kg-bulk-station.jpg" alt="Grooming Salon and Breeder 15kg One-Way Air-Valve Bulk Station" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">15% BREEDER/SPA + 30% CURATED E-COMMERCE</span>' +
@@ -156,7 +156,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage10/s10-03-fresh-batch-rpf-lipid-clock-dark.png" alt="Fresh-Batch Tocopherol Lipid Shield and Brass Hourglass" loading="lazy">' +
+              '<img src="./storage/stage10/s10-03-fresh-batch-rpf-lipid-clock-dark.jpg" alt="Fresh-Batch Tocopherol Lipid Shield and Brass Hourglass" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>LIPID INDUCTION-PERIOD SCIENCE</strong>' +
                 '<span>' + tx("Minimum 3-Month Lead-Time Fresh-Batch RPF • Zero Stale Factory Stock", "Produksi Segar RPF Lead-Time Min. 3 Bulan • Tanpa Stok Lama") + '</span>' +
@@ -204,7 +204,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage10/s10-05-20ft-fcl-10pallet-container-dark.png" alt="20ft FCL Cutaway Container with 9 Commercial Pallets and 1 Golden Trial Pallet" loading="lazy">' +
+              '<img src="./storage/stage10/s10-05-20ft-fcl-10pallet-container-dark.jpg" alt="20ft FCL Cutaway Container with 9 Commercial Pallets and 1 Golden Trial Pallet" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>RECOMMENDED FULL 20FT FCL (10 PALLETS)</strong>' +
                 '<span>' + tx("9 Commercial Pallets + 1 Full Pallet (36 Cartons = 5,400 × 70g Trials)", "9 Palet Komersial + 1 Palet Penuh (36 Karton = 5.400 Sachet 70g)") + '</span>' +
@@ -224,7 +224,7 @@
 
           '<div class="dz-s4-tri-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-07-supply-guarantee-seal-vault-dark.png" alt="Factory Supply Guarantee Portfolio with Gold Seal and Sample Vials" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-07-supply-guarantee-seal-vault-dark.jpg" alt="Factory Supply Guarantee Portfolio with Gold Seal and Sample Vials" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">SAFEGUARD 01 • TRANSPARENT CONTRACT TERMS</span>' +
@@ -235,7 +235,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-09-sistar-fair-ai-o2o-commerce-dark.png" alt="SISTAR Fair O2O Network Connecting Vet Clinic Pet Shop and Warehouse" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-09-sistar-fair-ai-o2o-commerce-dark.jpg" alt="SISTAR Fair O2O Network Connecting Vet Clinic Pet Shop and Warehouse" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">SAFEGUARD 02 • SISTAR FAIR &amp; AI COMMERCE</span>' +
@@ -247,7 +247,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-08-bandung-b2b-consultation-desk.png" alt="Bandung B2B Consultation Desk with 5 Formula Samples" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:4/3;"><img src="./storage/stage10/s10-08-bandung-b2b-consultation-desk.jpg" alt="Bandung B2B Consultation Desk with 5 Formula Samples" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body" style="padding:28px 28px 32px;">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">SAFEGUARD 03 • DIRECT EXECUTIVE ACCESS</span>' +
@@ -270,7 +270,7 @@
           '</h2>' +
 
           '<div class="dz-s2-pano-card" style="margin-top:26px;margin-bottom:32px;">' +
-            '<img src="./storage/stage10/s10-10-six-region-indonesia-logistics-pano.png" alt="Southeast Asia Container Terminal and Clean Pet Nutrition Distribution Hub" loading="lazy">' +
+            '<img src="./storage/stage10/s10-10-six-region-indonesia-logistics-pano.jpg" alt="Southeast Asia Container Terminal and Clean Pet Nutrition Distribution Hub" loading="lazy">' +
             '<div class="dz-s2-zero-grid">' +
               '<div class="dz-s2-zero-item"><strong>01 • JABODETABEK</strong><span>' + tx("Metro retail, vet hospitals &amp; flagship pet boutiques", "Pusat pet shop modern &amp; rumah sakit hewan") + '</span></div>' +
               '<div class="dz-s2-zero-item"><strong>02 • WEST JAVA</strong><span>' + tx("Bandung PT. SISTAR HQ &amp; Priangan clinical network", "Kantor pusat Bandung &amp; jaringan klinik Jabar") + '</span></div>' +
@@ -381,7 +381,7 @@
           '<div class="dz-s10-contact-grid">' +
             /* LEFT STICKY OFFICIAL B2B DESK CARD (IMAGES 08 & 01) */
             '<aside class="dz-s10-desk-card">' +
-              '<img src="./storage/stage10/s10-08-bandung-b2b-consultation-desk.png" alt="PT. SISTAR Indonesia Bandung Official B2B Consultation Desk" style="width:100%;height:240px;object-fit:cover;display:block;">' +
+              '<img src="./storage/stage10/s10-08-bandung-b2b-consultation-desk.jpg" alt="PT. SISTAR Indonesia Bandung Official B2B Consultation Desk" style="width:100%;height:240px;object-fit:cover;display:block;">' +
               '<div class="dz-s10-desk-body">' +
                 '<span class="dz-s1-eyebrow" style="margin-bottom:10px;">' + tx("INDONESIA OFFICIAL B2B DESK", "MEJA RESMI B2B INDONESIA") + '</span>' +
                 '<h2 style="font-size:22px;font-weight:800;color:var(--dz-forest);margin:0 0 6px;">PT. SISTAR Indonesia</h2>' +
@@ -402,7 +402,7 @@
                   '<a href="mailto:' + EMAIL + '" style="color:var(--dz-accent);font-weight:800;text-decoration:none;">' + EMAIL + '</a>' +
                 '</div>' +
 
-                '<img src="./storage/stage10/s10-01-b2b-partnership-executive-hero.png" alt="Executive B2B Showroom Meeting" style="width:100%;height:145px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px;" loading="lazy">' +
+                '<img src="./storage/stage10/s10-01-b2b-partnership-executive-hero.jpg" alt="Executive B2B Showroom Meeting" style="width:100%;height:145px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px;" loading="lazy">' +
                 '<small style="display:block;font-size:12px;color:var(--dz-muted);line-height:1.6;">' +
                   tx("Confidential Annex A DDP Jakarta Port wholesale schedules &amp; 70g trial allocations are shared directly with verified business partners.", "Daftar harga grosir resmi DDP Jakarta &amp; alokasi sampel 70g dibagikan langsung secara tertutup kepada mitra bisnis terverifikasi.") +
                 '</small>' +
@@ -508,14 +508,14 @@
           '</h2>' +
 
           '<div class="dz-s10-gallery-strip">' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-02-petshop-70g-countertop-conversion.png" alt="70g Countertop Trial Conversion" loading="lazy"><div><strong>01 • 70g × 150 Trial Engine</strong><span>' + tx("Countertop single-serve palatability conversion boxes for pet shops.", "Karton sampel 70g pendorong konversi cepat di kasir pet shop.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-04-vet-clinic-clinical-nutrition-shelf.png" alt="Vet Clinic Clinical Dossiers" loading="lazy"><div><strong>02 • Clinical Vet Dossiers</strong><span>' + tx("Evidence-based urinary pH, patella &amp; digestibility counseling kits.", "Materi edukasi klinis kemih FLUTD, sendi patella &amp; daya cerna.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-06-salon-breeder-15kg-bulk-station.png" alt="15kg Air-Valve Breeder Bulk" loading="lazy"><div><strong>03 • 15.00 Kg Valve Bulk</strong><span>' + tx("Zero pin-hole one-way air-valve sacks for catteries, kennels &amp; spas.", "Sak 15,00 Kg berkatup satu arah tahan lembap untuk breeder &amp; salon.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-05-20ft-fcl-10pallet-container-dark.png" alt="20ft FCL 10-Pallet Economics" loading="lazy"><div><strong>04 • 10-Pallet 20ft FCL</strong><span>' + tx("Optimized 9 commercial + 1 full trial pallet container architecture.", "Muatan optimal 9 palet produk + 1 palet penuh sampel uji coba.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-03-fresh-batch-rpf-lipid-clock-dark.png" alt="3-Month Fresh-Batch RPF" loading="lazy"><div><strong>05 • 3-Mo Fresh-Batch RPF</strong><span>' + tx("Made-to-order Korean extrusion maximizing 18-month tropical shelf life.", "Produksi segar sesuai pesanan menjaga umur simpan 18 bulan.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-07-supply-guarantee-seal-vault-dark.png" alt="Factory Supply Guarantee and KFIA COA" loading="lazy"><div><strong>06 • Supply &amp; KFIA COA</strong><span>' + tx("Factory supply assurance, MAFRA health certs &amp; independent KFIA COAs.", "Jaminan pasokan pabrik, karantina MAFRA &amp; sertifikat uji KFIA.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-09-sistar-fair-ai-o2o-commerce-dark.png" alt="SISTAR Fair and AI O2O Commerce" loading="lazy"><div><strong>07 • SISTAR Fair &amp; AI O2O</strong><span>' + tx("Connected to SISTAR Fair rebates, sisMarket.id &amp; sisPet.id O2O traffic.", "Terhubung dengan program SISTAR Fair &amp; platform digital O2O.") + '</span></div></div>' +
-            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-10-six-region-indonesia-logistics-pano.png" alt="DDP Jakarta Port and 6 Regions" loading="lazy"><div><strong>08 • DDP Jakarta &amp; 6 Hubs</strong><span>' + tx("Official quota import into Jakarta Port serving 6 national territories.", "Impor resmi berkuota ke Pelabuhan Jakarta melayani 6 kawasan RI.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-02-petshop-70g-countertop-conversion.jpg" alt="70g Countertop Trial Conversion" loading="lazy"><div><strong>01 • 70g × 150 Trial Engine</strong><span>' + tx("Countertop single-serve palatability conversion boxes for pet shops.", "Karton sampel 70g pendorong konversi cepat di kasir pet shop.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-04-vet-clinic-clinical-nutrition-shelf.jpg" alt="Vet Clinic Clinical Dossiers" loading="lazy"><div><strong>02 • Clinical Vet Dossiers</strong><span>' + tx("Evidence-based urinary pH, patella &amp; digestibility counseling kits.", "Materi edukasi klinis kemih FLUTD, sendi patella &amp; daya cerna.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-06-salon-breeder-15kg-bulk-station.jpg" alt="15kg Air-Valve Breeder Bulk" loading="lazy"><div><strong>03 • 15.00 Kg Valve Bulk</strong><span>' + tx("Zero pin-hole one-way air-valve sacks for catteries, kennels &amp; spas.", "Sak 15,00 Kg berkatup satu arah tahan lembap untuk breeder &amp; salon.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-05-20ft-fcl-10pallet-container-dark.jpg" alt="20ft FCL 10-Pallet Economics" loading="lazy"><div><strong>04 • 10-Pallet 20ft FCL</strong><span>' + tx("Optimized 9 commercial + 1 full trial pallet container architecture.", "Muatan optimal 9 palet produk + 1 palet penuh sampel uji coba.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-03-fresh-batch-rpf-lipid-clock-dark.jpg" alt="3-Month Fresh-Batch RPF" loading="lazy"><div><strong>05 • 3-Mo Fresh-Batch RPF</strong><span>' + tx("Made-to-order Korean extrusion maximizing 18-month tropical shelf life.", "Produksi segar sesuai pesanan menjaga umur simpan 18 bulan.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-07-supply-guarantee-seal-vault-dark.jpg" alt="Factory Supply Guarantee and KFIA COA" loading="lazy"><div><strong>06 • Supply &amp; KFIA COA</strong><span>' + tx("Factory supply assurance, MAFRA health certs &amp; independent KFIA COAs.", "Jaminan pasokan pabrik, karantina MAFRA &amp; sertifikat uji KFIA.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-09-sistar-fair-ai-o2o-commerce-dark.jpg" alt="SISTAR Fair and AI O2O Commerce" loading="lazy"><div><strong>07 • SISTAR Fair &amp; AI O2O</strong><span>' + tx("Connected to SISTAR Fair rebates, sisMarket.id &amp; sisPet.id O2O traffic.", "Terhubung dengan program SISTAR Fair &amp; platform digital O2O.") + '</span></div></div>' +
+            '<div class="dz-s10-mini-card"><img src="./storage/stage10/s10-10-six-region-indonesia-logistics-pano.jpg" alt="DDP Jakarta Port and 6 Regions" loading="lazy"><div><strong>08 • DDP Jakarta &amp; 6 Hubs</strong><span>' + tx("Official quota import into Jakarta Port serving 6 national territories.", "Impor resmi berkuota ke Pelabuhan Jakarta melayani 6 kawasan RI.") + '</span></div></div>' +
           '</div>' +
         '</div>' +
       '</section>' +

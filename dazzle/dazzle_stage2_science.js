@@ -157,7 +157,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-01-veterinary-nutrition-lab-hero.png" alt="Veterinary Nutritional Biochemistry Laboratory">' +
+              '<img src="./storage/stage02/s2-01-veterinary-nutrition-lab-hero.jpg" alt="Veterinary Nutritional Biochemistry Laboratory">' +
               '<div class="dz-s1-caption">' +
                 '<strong>KFIA ACCREDITED PROXIMATE &amp; BIO-ASSAY</strong>' +
                 '<span>' + tx("AAFCO / FEDIAF Aligned Daily Functional Diets", "Nutrisi Harian Selaras Standar AAFCO / FEDIAF") + '</span>' +
@@ -195,7 +195,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-02-amino-acid-pept1-absorption.png" alt="Brush-Border Microvilli PEPT1 Amino Acid Transport" loading="lazy">' +
+              '<img src="./storage/stage02/s2-02-amino-acid-pept1-absorption.jpg" alt="Brush-Border Microvilli PEPT1 Amino Acid Transport" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>MODULE 01 • BRUSH-BORDER PEPT1 TRANSPORT</strong>' +
                 '<span>' + tx("Charmfre Low-VBN Protein + Daesang PROTAM L-Amino Complex", "Protein Rendah VBN Charmfre + Asam Amino Fermentasi Daesang PROTAM") + '</span>' +
@@ -265,7 +265,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-03-umami-t1r1-t1r3-taste-receptor.png" alt="T1R1 T1R3 Umami Taste Receptor Activation" loading="lazy">' +
+              '<img src="./storage/stage02/s2-03-umami-t1r1-t1r3-taste-receptor.jpg" alt="T1R1 T1R3 Umami Taste Receptor Activation" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>MODULE 02 • T1R1/T1R3 UMAMI RECEPTOR DOCKING</strong>' +
                 '<span>' + tx("DAZZLE PREMIX • 2–4x Voluntary Intake Benchmark", "DAZZLE PREMIX • Tolok Ukur Nafsu Makan 2–4x") + '</span>' +
@@ -281,7 +281,7 @@
           '<div class="dz-s1-pillar-grid">' +
             /* Module 03 Card */
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:5/4;"><img src="./storage/stage02/s2-04-scfa-butyrate-colonocyte-axis.png" alt="Bifidobacteria SCFA Butyrate and Epithelial Tight Junctions" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:5/4;"><img src="./storage/stage02/s2-04-scfa-butyrate-colonocyte-axis.jpg" alt="Bifidobacteria SCFA Butyrate and Epithelial Tight Junctions" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">MODULE 03 • DIET–MICROBIOTA–COLONOCYTE AXIS</span>' +
@@ -302,7 +302,7 @@
 
             /* Module 04 Card */
             '<article id="s2-joint-flutd" class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:5/4;"><img src="./storage/stage02/s2-05-akba-5lox-chondrocyte-shield.png" alt="Boswellia AKBA and MSM Sulfur Disulfide Collagen Matrix" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:5/4;"><img src="./storage/stage02/s2-05-akba-5lox-chondrocyte-shield.jpg" alt="Boswellia AKBA and MSM Sulfur Disulfide Collagen Matrix" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">MODULE 04 • SYNOVIAL 5-LOX &amp; GAG DISULFIDE MATRIX</span>' +
@@ -329,7 +329,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-06-feline-flutd-urinary-ph-cranberry.png" alt="Feline FLUTD Cranberry Blueberry Beet and Salmon Oil Science" loading="lazy">' +
+              '<img src="./storage/stage02/s2-06-feline-flutd-urinary-ph-cranberry.jpg" alt="Feline FLUTD Cranberry Blueberry Beet and Salmon Oil Science" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>MODULE 05 • FELINE FLUTD &amp; TAURINE PHYSIOLOGY</strong>' +
                 '<span>' + tx("32% CP (35.6% DM) • Target Urinary pH 6.2–6.4 • Cranberry PACs", "32% CP (35,6% DM) • Target pH Urin 6,2–6,4 • PAC Cranberry") + '</span>' +
@@ -384,7 +384,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-07-yucca-ammonia-chelation-science.png" alt="Botanical Saponin Ring Structures Capturing Ammonia Molecules" loading="lazy">' +
+              '<img src="./storage/stage02/s2-07-yucca-ammonia-chelation-science.jpg" alt="Botanical Saponin Ring Structures Capturing Ammonia Molecules" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>MODULE 06 • STEROIDAL SAPONIN GAS CHELATION</strong>' +
                 '<span>' + tx("Indoor Air-Quality Engineering for Tropical Homes", "Rekayasa Kualitas Udara Ruang untuk Hunian Modern") + '</span>' +
@@ -413,7 +413,7 @@
 
           '<div class="dz-s1-split" style="margin-bottom:76px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-08-hydrolyzed-low-kda-peptide-baking.png" alt="Slow-Baked 18% Moist Soft Cubes and Hydrolyzed Peptide Powder" loading="lazy">' +
+              '<img src="./storage/stage02/s2-08-hydrolyzed-low-kda-peptide-baking.jpg" alt="Slow-Baked 18% Moist Soft Cubes and Hydrolyzed Peptide Powder" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>LOW-kDa PEPTIDE &amp; 18% MOISTURE LOCK</strong>' +
                 '<span>' + tx("Zero Kibble Dust • Zero Added Sugar • 200g × 4 Inner Pouches", "Tanpa Debu Remah • Tanpa Gula Tambahan • Kemasan Dalam 200g × 4") + '</span>' +
@@ -462,7 +462,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage02/s2-09-korean-pear-dandelion-cabbage-actives.png" alt="Korean Pear Luteolin, Dandelion Taraxasterol and Cabbage Vitamin U" loading="lazy">' +
+              '<img src="./storage/stage02/s2-09-korean-pear-dandelion-cabbage-actives.jpg" alt="Korean Pear Luteolin, Dandelion Taraxasterol and Cabbage Vitamin U" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>KOREAN PHYTOCHEMICAL APOTHECARY</strong>' +
                 '<span>' + tx("Dandelion Taraxasterol • Korean Pear Luteolin • Cabbage Vitamin U", "Taraxasterol Dandelion • Luteolin Pir Korea • Vitamin U Kubis") + '</span>' +
@@ -490,7 +490,7 @@
           '</p>' +
 
           '<div class="dz-s2-pano-card">' +
-            '<img src="./storage/stage02/s2-10-five-zero-clean-label-matrix.png" alt="5-Zero Clean Label Whole Ingredients Apothecary Jars" loading="lazy">' +
+            '<img src="./storage/stage02/s2-10-five-zero-clean-label-matrix.jpg" alt="5-Zero Clean Label Whole Ingredients Apothecary Jars" loading="lazy">' +
             '<div class="dz-s2-zero-grid">' +
               '<div class="dz-s2-zero-item"><strong>01 • PORK-FREE</strong><span>' + tx("Clean lamb, poultry &amp; salmon proteins suited for Indonesia", "Protein domba, unggas &amp; salmon bersih ramah Indonesia") + '</span></div>' +
               '<div class="dz-s2-zero-item"><strong>02 • NO ANTIBIOTICS</strong><span>' + tx("Screened clean raw inputs without antibiotic residues", "Bahan baku teruji tanpa residu antibiotik") + '</span></div>' +

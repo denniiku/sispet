@@ -26,7 +26,7 @@
       badgeEn: "CANINE DRY • TOY & SMALL BREED",
       badgeId: "KIBBLE ANJING • RAS MUNGIL & KECIL",
       kibble: "5mm Micro (+40% SA/V)",
-      img: "./storage/stage05/s5-02-5mm-micro-kibble-caliper-macro.png",
+      img: "./storage/stage05/s5-02-5mm-micro-kibble-caliper-macro.jpg",
       titleEn: "DAZZLE Dog Small Breed — Lamb & Rice (5mm)",
       titleId: "DAZZLE Anjing Ras Kecil — Domba & Beras (5mm)",
       descEn: "Pork-Free Australian lamb & Charmfre poultry meal engineered in a 5mm micro-kibble (+40% enzyme surface-to-volume vs. 7mm) with Boswellia AKBA + MSM patella support and 3rd-gen synbiotics.",
@@ -44,7 +44,7 @@
       badgeEn: "CANINE DRY • ALL LIFE STAGES",
       badgeId: "KIBBLE ANJING • SEMUA USIA",
       kibble: "7mm Dental Shear",
-      img: "./storage/stage05/s5-03-7mm-dental-shear-porosity-macro.png",
+      img: "./storage/stage05/s5-03-7mm-dental-shear-porosity-macro.jpg",
       titleEn: "DAZZLE Dog All-Stage — Lamb & Rice (7mm)",
       titleId: "DAZZLE Anjing Semua Usia — Domba & Beras (7mm)",
       descEn: "Honeycomb 7mm dental-crunch kibble offering mechanical plaque shear, 1.10:1 Ca:P skeletal balance, L-Carnitine mitochondrial lipid shuttle, oral Propolis, and 99.15% animal-oil vacuum infusion.",
@@ -62,7 +62,7 @@
       badgeEn: "FELINE DRY • FLUTD URINARY CARE",
       badgeId: "KIBBLE KUCING • PROTEKSI KEMIH FLUTD",
       kibble: "3-Lobe Feline Triangle",
-      img: "./storage/stage05/s5-04-feline-triangle-kibble-pickup.png",
+      img: "./storage/stage05/s5-04-feline-triangle-kibble-pickup.jpg",
       titleEn: "DAZZLE Cat All-Stage — Chicken & Salmon (32% CP)",
       titleId: "DAZZLE Kucing Semua Usia — Ayam & Salmon (32% CP)",
       descEn: "32.0% As-Fed (35.6% DM) obligate-carnivore protein with essential Taurine, controlled Magnesium for target urinary pH 6.2–6.4, Cranberry PACs, Salmon EPA/DHA, and gentle hairball cellulose.",
@@ -80,7 +80,7 @@
       badgeEn: "2ND-GEN SOFT • OCULAR & EPIPHORA",
       badgeId: "SOFT GEN-2 • NODA AIR MATA",
       kibble: "18% Moist Soft Cube",
-      img: "./storage/stage05/s5-05-soft-18pct-moisture-cube-macro.png",
+      img: "./storage/stage05/s5-05-soft-18pct-moisture-cube-macro.jpg",
       titleEn: "DAZZLE Soft Hand Cook — Tear Stains",
       titleId: "DAZZLE Soft Hand Cook — Tear Stains (Mata Bersih)",
       descEn: "Slow-baked 18%-moisture tender cubes formulated with low-kDa hydrolyzed peptides (mast-cell IgE evasion), Dandelion taraxasterol supporting porphyrin tear pigment care, Hyaluronic Acid, and L-Lysine.",
@@ -98,7 +98,7 @@
       badgeEn: "2ND-GEN SOFT • AIRWAY & MUCOSA",
       badgeId: "SOFT GEN-2 • SALURAN NAPAS",
       kibble: "18% Moist Soft Cube",
-      img: "./storage/stage05/s5-01-catalog-lineup-editorial-hero.png",
+      img: "./storage/stage05/s5-01-catalog-lineup-editorial-hero.jpg",
       titleEn: "DAZZLE Soft Hand Cook — Bronchi",
       titleId: "DAZZLE Soft Hand Cook — Bronchi (Pernapasan)",
       descEn: "Hypoallergenic hydrolyzed peptide soft diet enriched with Korean Pear (Pyrus pyrifolia) flavonoid Luteolin for tracheal mucosal calm plus fresh Cabbage Vitamin U (S-methylmethionine); zero dust or added sugar.",
@@ -213,7 +213,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage05/s5-01-catalog-lineup-editorial-hero.png" alt="DAZZLE Complete 5-Formula B2B Packaging and Kibble Showroom">' +
+              '<img src="./storage/stage05/s5-01-catalog-lineup-editorial-hero.jpg" alt="DAZZLE Complete 5-Formula B2B Packaging and Kibble Showroom">' +
               '<div class="dz-s1-caption">' +
                 '<strong>5 FORMULAS • 3 B2B DRY TIERS + 2 SOFT TIERS</strong>' +
                 '<span>' + tx("18-Month Tropical Barrier Shelf Life", "Umur Simpan Kemasan Kedap Tropis 18 Bulan") + '</span>' +
@@ -256,7 +256,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-02-5mm-micro-kibble-caliper-macro.png" alt="5mm Micro-Kibble Caliper Measurement" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-02-5mm-micro-kibble-caliper-macro.jpg" alt="5mm Micro-Kibble Caliper Measurement" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GEOMETRY 01 • 5.0 MM TOY-BREED MICRO-SPHERE</span>' +
@@ -267,7 +267,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-03-7mm-dental-shear-porosity-macro.png" alt="7mm Dental Shear Honeycomb Cross-Section" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-03-7mm-dental-shear-porosity-macro.jpg" alt="7mm Dental Shear Honeycomb Cross-Section" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GEOMETRY 02 • 7.0 MM HONEYCOMB DENTAL CRUNCH</span>' +
@@ -278,7 +278,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-04-feline-triangle-kibble-pickup.png" alt="Feline 3-Lobe Triangular Kibble and Cranberries" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-04-feline-triangle-kibble-pickup.jpg" alt="Feline 3-Lobe Triangular Kibble and Cranberries" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GEOMETRY 03 • FELINE SUBLINGUAL 3-LOBE TRIANGLE</span>' +
@@ -289,7 +289,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-05-soft-18pct-moisture-cube-macro.png" alt="18% Moisture Hand-Cut Soft Cubes and 4 Inner Pouches" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage05/s5-05-soft-18pct-moisture-cube-macro.jpg" alt="18% Moisture Hand-Cut Soft Cubes and 4 Inner Pouches" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GEOMETRY 04 • 18% MOISTURE SLOW-BAKED SOFT CUBE</span>' +
@@ -350,7 +350,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage05/s5-06-metabolic-rer-feeding-scale.png" alt="Precision Digital Gram Scale Weighing Pet Kibble" loading="lazy">' +
+              '<img src="./storage/stage05/s5-06-metabolic-rer-feeding-scale.jpg" alt="Precision Digital Gram Scale Weighing Pet Kibble" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>PRECISION GRAM FEEDING DISCIPLINE</strong>' +
                 '<span>' + tx("Prevents Overfeeding Obesity &amp; Protects Joint / Urinary Health", "Mencegah Obesitas &amp; Menjaga Kesehatan Sendi / Saluran Kemih") + '</span>' +
@@ -360,7 +360,7 @@
 
           '<div id="s5-sku-transition" class="dz-s1-split is-reverse">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage05/s5-07-three-tier-sku-architecture.png" alt="3-Tier Packaging Architecture: 70g Sachet, 1.50 Kg Zipper, 15.00 Kg Air-Valve Sack" loading="lazy">' +
+              '<img src="./storage/stage05/s5-07-three-tier-sku-architecture.jpg" alt="3-Tier Packaging Architecture: 70g Sachet, 1.50 Kg Zipper, 15.00 Kg Air-Valve Sack" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>3-TIER DRY COMMERCIAL ARCHITECTURE</strong>' +
                 '<span>70g × 150 Carton (10.50 Kg) • 1.50 Kg Zipper • 15.00 Kg Air-Valve</span>' +
@@ -387,7 +387,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-pillar-grid" style="margin-top:0;">' +
             '<article class="dz-s1-pillar-card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.16);">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage05/s5-08-7day-microbiome-transition-bowls.png" alt="7-Day Microbiome Diet Transition Bowls" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage05/s5-08-7day-microbiome-transition-bowls.jpg" alt="7-Day Microbiome Diet Transition Bowls" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag" style="color:#F3DCAA;">SECTION 04B • ENTERIC ENZYME &amp; MICROBIOTA ADAPTATION</span>' +
@@ -404,7 +404,7 @@
             '</article>' +
 
             '<article id="s5-brochure-planogram" class="dz-s1-pillar-card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.16);">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage05/s5-09-executive-print-brochure-desk.png" alt="Executive Print Technical Brochure Lookbook" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage05/s5-09-executive-print-brochure-desk.jpg" alt="Executive Print Technical Brochure Lookbook" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag" style="color:#F3DCAA;">SECTION 05A • EXECUTIVE B2B SALES TOOLKIT</span>' +
@@ -436,7 +436,7 @@
           '</p>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:32px;">' +
-            '<img src="./storage/stage05/s5-10-b2b-shelf-planogram-panorama.png" alt="5-Bay Veterinary Dispensary and Premium Pet Shop Shelf Planogram" loading="lazy">' +
+            '<img src="./storage/stage05/s5-10-b2b-shelf-planogram-panorama.jpg" alt="5-Bay Veterinary Dispensary and Premium Pet Shop Shelf Planogram" loading="lazy">' +
             '<div class="dz-s2-zero-grid">' +
               '<div class="dz-s2-zero-item"><strong>BAY 01 • TOY 5MM</strong><span>' + tx("Small-breed patella &amp; high-SA/V digestion", "Ras kecil: sendi patella &amp; cerna cepat") + '</span></div>' +
               '<div class="dz-s2-zero-item"><strong>BAY 02 • DOG 7MM</strong><span>' + tx("All-stage dental crunch &amp; 15 Kg breeder base", "Semua usia: plak gigi &amp; sak 15 Kg") + '</span></div>' +

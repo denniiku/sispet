@@ -58,7 +58,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage03/s3-01-sajo-dangjin-haccp-cleanroom.png" alt="SAJO DONGAONE Dangjin HACCP Pet Nutrition Cleanroom">' +
+              '<img src="./storage/stage03/s3-01-sajo-dangjin-haccp-cleanroom.jpg" alt="SAJO DONGAONE Dangjin HACCP Pet Nutrition Cleanroom">' +
               '<div class="dz-s1-caption">' +
                 '<strong>DANGJIN HACCP EXTRUSION &amp; DRYING HALL</strong>' +
                 '<span>' + tx("100% Pork-Free Ingredient Segregation • Order-Based Fresh Batches", "Pemisahan Bahan 100% Bebas Babi • Produksi Segar Berbasis Pesanan") + '</span>' +
@@ -97,7 +97,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage03/s3-02-nir-spectrometer-raw-intake.png" alt="Near-Infrared NIR Spectrometer Raw Feed Ingredient Screening" loading="lazy">' +
+              '<img src="./storage/stage03/s3-02-nir-spectrometer-raw-intake.jpg" alt="Near-Infrared NIR Spectrometer Raw Feed Ingredient Screening" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>GATE 01 • OPTICAL NIR &amp; BIOCHEMICAL INTAKE</strong>' +
                 '<span>' + tx("Moisture • Crude Protein • Ash • VBN • Aflatoxin Control", "Kadar Air • Protein Kasar • Abu • VBN • Kontrol Aflatoksin") + '</span>' +
@@ -152,7 +152,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage03/s3-03-twin-screw-extrusion-gelatinization.png" alt="Stainless Steel Twin-Screw Extruder Thermal Gelatinization" loading="lazy">' +
+              '<img src="./storage/stage03/s3-03-twin-screw-extrusion-gelatinization.jpg" alt="Stainless Steel Twin-Screw Extruder Thermal Gelatinization" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>GATE 02 • INTERLOCKING TWIN-SCREW SHEAR</strong>' +
                 '<span>' + tx("Uniform Micro-Porous Matrix Ready for Vacuum Infusion", "Struktur Pori Mikro Seragam Siap untuk Infusi Vakum") + '</span>' +
@@ -181,7 +181,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage03/s3-04-rotary-vacuum-lipid-coater.png" alt="Stainless Steel Rotary Vacuum Lipid Coater Drum" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage03/s3-04-rotary-vacuum-lipid-coater.jpg" alt="Stainless Steel Rotary Vacuum Lipid Coater Drum" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">STAGE 03A • NEGATIVE-PRESSURE CORE INFUSION</span>' +
@@ -201,7 +201,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage03/s3-05-post-cooling-synbiotic-microcapsule.png" alt="Protective Microcapsules Housing Triple Probiotic Strains" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage03/s3-05-post-cooling-synbiotic-microcapsule.jpg" alt="Protective Microcapsules Housing Triple Probiotic Strains" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">STAGE 03B • POST-COOLING THERMAL PROTECTION</span>' +
@@ -242,7 +242,7 @@
 
           '<div class="dz-s1-split" style="margin-bottom:76px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage03/s3-06-tocopherol-rosemary-lipid-shield.png" alt="Natural Mixed Tocopherols Vitamin E and Rosemary Extract" loading="lazy">' +
+              '<img src="./storage/stage03/s3-06-tocopherol-rosemary-lipid-shield.jpg" alt="Natural Mixed Tocopherols Vitamin E and Rosemary Extract" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>INTERNAL LIPID RADICAL QUENCHING</strong>' +
                 '<span>' + tx("Mixed Tocopherols (Vitamin E) + Rosemary Extract • 0% BHA / BHT / Ethoxyquin", "Tokoferol Campuran (Vit E) + Ekstrak Rosemary • 0% BHA / BHT / Ethoxyquin") + '</span>' +
@@ -280,7 +280,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage03/s3-07-four-layer-no-airhole-laminate.png" alt="4-Layer Metallic Barrier Packaging Deflecting Water Vapor and Oxygen" loading="lazy">' +
+              '<img src="./storage/stage03/s3-07-four-layer-no-airhole-laminate.jpg" alt="4-Layer Metallic Barrier Packaging Deflecting Water Vapor and Oxygen" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>4-LAYER OTR / WVTR TROPICAL SHIELD</strong>' +
                 '<span>' + tx("Blocks Ambient Humidity, Oxygen &amp; Warehouse Pests", "Menangkal Uap Lembap, Oksigen &amp; Serangga Gudang") + '</span>' +
@@ -309,7 +309,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage03/s3-08-xray-metal-seal-inspection.png" alt="Inline X-Ray and Metal Foreign Body Pouch Inspection" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage03/s3-08-xray-metal-seal-inspection.jpg" alt="Inline X-Ray and Metal Foreign Body Pouch Inspection" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GATE 04A • AUTOMATED PHYSICAL SAFETY</span>' +
@@ -329,7 +329,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage03/s3-09-kfia-coa-mafra-lot-archive.png" alt="KFIA Certificate of Analysis Dossier and 24-Month Retained Lot Vials" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img" style="aspect-ratio:1/1;"><img src="./storage/stage03/s3-09-kfia-coa-mafra-lot-archive.jpg" alt="KFIA Certificate of Analysis Dossier and 24-Month Retained Lot Vials" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">GATE 04B • REGULATORY &amp; COA GOVERNANCE</span>' +
@@ -369,7 +369,7 @@
           '</p>' +
 
           '<div class="dz-s2-pano-card">' +
-            '<img src="./storage/stage03/s3-10-fresh-batch-20ft-fcl-loading.png" alt="10 Export Pallets Ready for 20ft FCL Container Loading" loading="lazy">' +
+            '<img src="./storage/stage03/s3-10-fresh-batch-20ft-fcl-loading.jpg" alt="10 Export Pallets Ready for 20ft FCL Container Loading" loading="lazy">' +
             '<div class="dz-s2-zero-grid">' +
               '<div class="dz-s2-zero-item"><strong>MADE-TO-ORDER</strong><span>' + tx("Fresh Korean extrusion per confirmed export batch", "Produksi segar pabrik Korea sesuai pesanan") + '</span></div>' +
               '<div class="dz-s2-zero-item"><strong>3-MO RPF LEAD</strong><span>' + tx("Scheduled raw-material &amp; line slot optimization", "Penjadwalan bahan segar &amp; efisiensi lini pabrik") + '</span></div>' +

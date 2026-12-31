@@ -83,7 +83,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-01-small-breed-5mm-hero-editorial.png" alt="DAZZLE Small Breed 5mm Maltese and Toy Poodle Clinical Portrait">' +
+              '<img src="./storage/stage06/s6-01-small-breed-5mm-hero-editorial.jpg" alt="DAZZLE Small Breed 5mm Maltese and Toy Poodle Clinical Portrait">' +
               '<div class="dz-s1-caption">' +
                 '<strong>5.0 MM MICRO-SPHERE • ANNEX A ACTIVE QUOTA</strong>' +
                 '<span>' + tx("70g × 150 Trial • 1.50 Kg Zipper • 15.00 Kg Air-Valve", "Sampel 70g × 150 • Zipper 1,50 Kg • Katup Udara 15,00 Kg") + '</span>' +
@@ -108,7 +108,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-02-toy-jaw-5mm-micro-ergonomics.png" alt="Small-Breed Canine Jaw Dental Model and 5mm Micro-Kibbles" loading="lazy">' +
+              '<img src="./storage/stage06/s6-02-toy-jaw-5mm-micro-ergonomics.jpg" alt="Small-Breed Canine Jaw Dental Model and 5mm Micro-Kibbles" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>TOY-BREED MANDIBULAR ERGONOMICS</strong>' +
                 '<span>' + tx("65.4 mm³ Particle Volume (2.74× Smaller Than 7mm Sphere)", "Volume Butir ~65,4 mm³ (2,74× Lebih Mungil dari Kibble 7mm)") + '</span>' +
@@ -153,7 +153,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-03-gastric-enzyme-sav40-penetration.png" alt="Golden Digestive Enzymes Penetrating Porous 5mm Micro-Kibble" loading="lazy">' +
+              '<img src="./storage/stage06/s6-03-gastric-enzyme-sav40-penetration.jpg" alt="Golden Digestive Enzymes Penetrating Porous 5mm Micro-Kibble" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>+40.0% SPECIFIC SURFACE AREA (SA/V)</strong>' +
                 '<span>' + tx("Micro-Porous Core Hydrolysis in Short Toy-Breed GI Tracts", "Hidrolisis Inti Berpori untuk Pencernaan Anjing Ras Kecil") + '</span>' +
@@ -176,7 +176,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage06/s6-04-australian-lamb-rice-hypoallergenic.png" alt="Pork-Free Australian Lamb Tenderloin White Rice and Flaxseed Oil" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage06/s6-04-australian-lamb-rice-hypoallergenic.jpg" alt="Pork-Free Australian Lamb Tenderloin White Rice and Flaxseed Oil" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">DERMAL &amp; ENTERIC • PORK-FREE LAMB &amp; RICE</span>' +
@@ -196,7 +196,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage06/s6-05-patella-akba-msm-trochlear-care.png" alt="Toy-Breed Canine Knee Patella Boswellia AKBA and MSM Illustration" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage06/s6-05-patella-akba-msm-trochlear-care.jpg" alt="Toy-Breed Canine Knee Patella Boswellia AKBA and MSM Illustration" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">ORTHOPEDIC • MEDIAL PATELLAR LUXATION (MPL) CARE</span>' +
@@ -223,7 +223,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-06-picky-toy-dog-premix-palatability.png" alt="Cream Chihuahua Eating 5mm Micro-Kibbles Beside Fresh Water" loading="lazy">' +
+              '<img src="./storage/stage06/s6-06-picky-toy-dog-premix-palatability.jpg" alt="Cream Chihuahua Eating 5mm Micro-Kibbles Beside Fresh Water" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>99.15% ANIMAL-OIL VACUUM INFUSION</strong>' +
                 '<span>' + tx("2–4× Intake Benchmark on Picky Toy Breeds • Renal-Safe Sodium", "Tingkat Lahap 2–4× pada Anjing Mungil Pemilih • Aman tanpa Garam Berlebih") + '</span>' +
@@ -268,7 +268,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-07-allometric-energy-density-lipid.png" alt="Small-Breed Cellular ATP Lipid and Amino Acid Energy Metabolism" loading="lazy">' +
+              '<img src="./storage/stage06/s6-07-allometric-energy-density-lipid.jpg" alt="Small-Breed Cellular ATP Lipid and Amino Acid Energy Metabolism" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>COMPACT CALORIC DENSITY (~3.45 KCAL/G)</strong>' +
                 '<span>' + tx("28.4% Protein ME • 37.0% Lipid ME • 34.5% Digestible NFE ME", "Distribusi Kalori Seimbang untuk Stamina Ras Kecil") + '</span>' +
@@ -283,7 +283,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:88px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-08-indoor-pad-synbiotic-yucca-hygiene.png" alt="White Bichon Frise in Clean Sunlit Apartment Beside Indoor Yucca" loading="lazy">' +
+              '<img src="./storage/stage06/s6-08-indoor-pad-synbiotic-yucca-hygiene.jpg" alt="White Bichon Frise in Clean Sunlit Apartment Beside Indoor Yucca" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>INDOOR PAD &amp; APARTMENT HYGIENE</strong>' +
                 '<span>' + tx("Triple Synbiotics (Butyrate Stool Firmness) + 60% Yucca Saponins", "Sinbiotik 3 Galur (Feses Padat) + Saponin Yucca 60% Anti-Bau") + '</span>' +
@@ -341,7 +341,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage06/s6-09-precision-toy-portion-1500g-zipper.png" alt="1.50 Kg NO AIR-HOLE Resealable Zipper Pouch and Brass Scoop" loading="lazy">' +
+              '<img src="./storage/stage06/s6-09-precision-toy-portion-1500g-zipper.jpg" alt="1.50 Kg NO AIR-HOLE Resealable Zipper Pouch and Brass Scoop" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>4-LAYER NO AIR-HOLE RESEALABLE ZIPPER</strong>' +
                 '<span>' + tx("Protects Aroma &amp; Lipid Freshness Across 15–36 Days of Toy-Breed Feeding", "Menjaga Kesegaran Aroma selama 15–36 Hari Pemakaian Anjing Kecil") + '</span>' +
@@ -393,7 +393,7 @@
           '</div>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:28px;">' +
-            '<img src="./storage/stage06/s6-10-small-breed-b2b-sku-trio-pano.png" alt="Small Breed 5mm B2B Packaging Trio: 70g Trial Box, 1.50 Kg Zipper, 15.00 Kg Sack" loading="lazy">' +
+            '<img src="./storage/stage06/s6-10-small-breed-b2b-sku-trio-pano.jpg" alt="Small Breed 5mm B2B Packaging Trio: 70g Trial Box, 1.50 Kg Zipper, 15.00 Kg Sack" loading="lazy">' +
           '</div>' +
 
           '<h3 style="font-size:22px;font-weight:800;color:var(--dz-forest);margin:0 0 8px;">' +

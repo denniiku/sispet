@@ -85,7 +85,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-01-cat-chicken-salmon-hero-duo.png" alt="DAZZLE Cat Chicken and Salmon British Shorthair and White Persian Cats">' +
+              '<img src="./storage/stage08/s8-01-cat-chicken-salmon-hero-duo.jpg" alt="DAZZLE Cat Chicken and Salmon British Shorthair and White Persian Cats">' +
               '<div class="dz-s1-caption">' +
                 '<strong>3-LOBE FELINE TRIANGLE • ANNEX A HERO SKU</strong>' +
                 '<span>' + tx("70g × 150 Trial • 1.50 Kg Zipper • 15.00 Kg Cattery Valve", "Sampel 70g × 150 • Zipper 1,50 Kg • Katup Cattery 15,00 Kg") + '</span>' +
@@ -118,7 +118,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-02-feline-sublingual-3lobe-triangle.png" alt="Feline Skull Jaw Model and 3-Lobe Triangular Dry Cat Kibbles" loading="lazy">' +
+              '<img src="./storage/stage08/s8-02-feline-sublingual-3lobe-triangle.jpg" alt="Feline Skull Jaw Model and 3-Lobe Triangular Dry Cat Kibbles" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>SUBLINGUAL &amp; DORSAL TONGUE PICKUP</strong>' +
                 '<span>' + tx("Precision 3-Lobe Triangle • Easy Prehension for Persian &amp; Shorthair Jaws", "Kibble Segitiga 3-Sisi • Mudah Diambil Lidah Kucing Persia &amp; Domestik") + '</span>' +
@@ -163,7 +163,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-03-flutd-struvite-ph62-undersaturation.png" alt="3D Urological Struvite Crystal Dissolution in Slightly Acidic Fluid" loading="lazy">' +
+              '<img src="./storage/stage08/s8-03-flutd-struvite-ph62-undersaturation.jpg" alt="3D Urological Struvite Crystal Dissolution in Slightly Acidic Fluid" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>STRUVITE UNDERSATURATION ZONE (pH 6.2–6.4)</strong>' +
                 '<span>' + tx("Daily Preventive Urinary Balance for Indoor Male &amp; Female Cats", "Keseimbangan Mineral Kemih Harian bagi Kucing Jantan &amp; Betina") + '</span>' +
@@ -186,7 +186,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage08/s8-04-salmon-poultry-porkfree-carnivore.png" alt="Pork-Free Fresh Atlantic Salmon Chicken Tenderloins Omega Oil and Rice" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage08/s8-04-salmon-poultry-porkfree-carnivore.jpg" alt="Pork-Free Fresh Atlantic Salmon Chicken Tenderloins Omega Oil and Rice" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">CARNIVORE METABOLISM • 100% PORK-FREE CHICKEN &amp; SALMON</span>' +
@@ -206,7 +206,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage08/s8-05-taurine-retinal-myocardial-science.png" alt="Essential Taurine Molecules Streaming to Feline Retina and Myocardium" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage08/s8-05-taurine-retinal-myocardial-science.jpg" alt="Essential Taurine Molecules Streaming to Feline Retina and Myocardium" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">ESSENTIAL SULFONIC AMINO ACID • RETINA, HEART &amp; BILE</span>' +
@@ -233,7 +233,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-06-cranberry-berry-phyto-urology.png" alt="Fresh Cranberries Blueberries Red Beet and Cherry Tomatoes" loading="lazy">' +
+              '<img src="./storage/stage08/s8-06-cranberry-berry-phyto-urology.jpg" alt="Fresh Cranberries Blueberries Red Beet and Cherry Tomatoes" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CRANBERRY TYPE-A PACs + VITAMINS A–E</strong>' +
                 '<span>' + tx("Cranberry • Blueberry • Red Beet • Tomato Phytonutrient Complex", "Kompleks Fitonutrien Cranberry • Blueberry • Bit Merah • Tomat") + '</span>' +
@@ -278,7 +278,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-07-cellulose-hairball-peristalsis.png" alt="Plant Cellulose Fibers Guiding Hair Strands Along Digestive Lumen" loading="lazy">' +
+              '<img src="./storage/stage08/s8-07-cellulose-hairball-peristalsis.jpg" alt="Plant Cellulose Fibers Guiding Hair Strands Along Digestive Lumen" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>NATURAL PERISTALTIC HAIRBALL TRANSIT</strong>' +
                 '<span>' + tx("Reduces Hairball Regurgitation &amp; Supports Smooth GI Motility", "Mengurangi Muntah Bulu &amp; Menjaga Kelancaran Gerak Peristaltik Usus") + '</span>' +
@@ -293,7 +293,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:88px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-08-indoor-litterbox-yucca-synbiotic.png" alt="Scottish Fold Cat Beside Clean Covered Litter Box and Indoor Yucca Plant" loading="lazy">' +
+              '<img src="./storage/stage08/s8-08-indoor-litterbox-yucca-synbiotic.jpg" alt="Scottish Fold Cat Beside Clean Covered Litter Box and Indoor Yucca Plant" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>INDOOR LITTER-BOX AMMONIA &amp; STOOL CARE</strong>' +
                 '<span>' + tx("Triple Synbiotics (L. paracasei • B. bifidum • B. longum) + 60% Yucca", "Sinbiotik 3 Galur (Feses Padat Mudah Diserok) + Saponin Yucca 60%") + '</span>' +
@@ -355,7 +355,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage08/s8-09-cattery-15kg-airvalve-1500g-pouch.png" alt="1.50 Kg Zipper Pouch and 15.00 Kg One-Way Air-Valve Cattery Sack" loading="lazy">' +
+              '<img src="./storage/stage08/s8-09-cattery-15kg-airvalve-1500g-pouch.jpg" alt="1.50 Kg Zipper Pouch and 15.00 Kg One-Way Air-Valve Cattery Sack" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>NO AIR-HOLE BARRIER • 1.50 KG &amp; 15.00 KG</strong>' +
                 '<span>' + tx("Preserves Crispy Salmon-Chicken Aroma Against Tropical Humidity", "Menjaga Kerenyahan &amp; Aroma Salmon-Ayam dari Lembap Tropis") + '</span>' +
@@ -407,7 +407,7 @@
           '</div>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:28px;">' +
-            '<img src="./storage/stage08/s8-10-feline-cattery-b2b-sku-trio-pano.png" alt="DAZZLE Cat Chicken and Salmon Indonesia B2B Packaging Trio" loading="lazy">' +
+            '<img src="./storage/stage08/s8-10-feline-cattery-b2b-sku-trio-pano.jpg" alt="DAZZLE Cat Chicken and Salmon Indonesia B2B Packaging Trio" loading="lazy">' +
           '</div>' +
 
           '<h3 style="font-size:22px;font-weight:800;color:var(--dz-forest);margin:0 0 8px;">' +

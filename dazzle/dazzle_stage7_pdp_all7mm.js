@@ -84,7 +84,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-01-allstage-7mm-hero-multidog.png" alt="DAZZLE All-Stage 7mm Golden Retriever Welsh Corgi and Border Collie">' +
+              '<img src="./storage/stage07/s7-01-allstage-7mm-hero-multidog.jpg" alt="DAZZLE All-Stage 7mm Golden Retriever Welsh Corgi and Border Collie">' +
               '<div class="dz-s1-caption">' +
                 '<strong>7.0 MM DENTAL CRUNCH • ANNEX A ACTIVE QUOTA</strong>' +
                 '<span>' + tx("70g × 150 Trial • 1.50 Kg Zipper • 15.00 Kg Air-Valve", "Sampel 70g × 150 • Zipper 1,50 Kg • Katup Udara 15,00 Kg") + '</span>' +
@@ -109,7 +109,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:92px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-02-carnassial-7mm-dental-shear-model.png" alt="Canine Carnassial Molar Model and 7mm Dental Crunch Kibbles" loading="lazy">' +
+              '<img src="./storage/stage07/s7-02-carnassial-7mm-dental-shear-model.jpg" alt="Canine Carnassial Molar Model and 7mm Dental Crunch Kibbles" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CARNASSIAL TOOTH PENETRATION (~179.6 MM³)</strong>' +
                 '<span>' + tx("2.74× Volume &amp; 1.96× Cross-Section Plane vs. 5mm Micro-Kibble", "Volume 2,74× &amp; Bidang Kontak Gigi 1,96× dibanding Kibble 5mm") + '</span>' +
@@ -154,7 +154,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-03-propolis-flavonoid-gingival-shield.png" alt="Raw Bee Propolis Resin Extract Droplet and Honeycomb" loading="lazy">' +
+              '<img src="./storage/stage07/s7-03-propolis-flavonoid-gingival-shield.jpg" alt="Raw Bee Propolis Resin Extract Droplet and Honeycomb" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>DUAL MECHANICAL + BIOCHEMICAL ORAL CARE</strong>' +
                 '<span>' + tx("7mm Shear Matrix + Natural Bee Propolis Extract", "Sinergi Tekstur Renyah 7mm + Ekstrak Propolis Alami") + '</span>' +
@@ -177,7 +177,7 @@
 
           '<div class="dz-s1-pillar-grid">' +
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage07/s7-04-lamb-rice-allstage-amino-pantry.png" alt="Pork-Free Lamb Rib Chops Steamed White Rice and Fermented Amino Acids" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage07/s7-04-lamb-rice-allstage-amino-pantry.jpg" alt="Pork-Free Lamb Rib Chops Steamed White Rice and Fermented Amino Acids" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">PROTEIN &amp; STARCH • PORK-FREE ALL-STAGE DIGESTIBILITY</span>' +
@@ -197,7 +197,7 @@
             '</article>' +
 
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage07/s7-05-lcarnitine-mitochondria-beta-ox.png" alt="L-Carnitine Mitochondrial Membrane Fatty Acid Beta-Oxidation" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage07/s7-05-lcarnitine-mitochondria-beta-ox.jpg" alt="L-Carnitine Mitochondrial Membrane Fatty Acid Beta-Oxidation" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">LIPID METABOLISM • CPT-I MITOCHONDRIAL SHUTTLE</span>' +
@@ -224,7 +224,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-06-balanced-cap110-skeletal-growth.png" alt="Calcium and Phosphorus Mineral Dishes Beside Canine Forelimb Bone Model" loading="lazy">' +
+              '<img src="./storage/stage07/s7-06-balanced-cap110-skeletal-growth.jpg" alt="Calcium and Phosphorus Mineral Dishes Beside Canine Forelimb Bone Model" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>PRECISION 1.10 : 1 CALCIUM-TO-PHOSPHORUS RATIO</strong>' +
                 '<span>' + tx("Calcium ≥ 1.1% • Phosphorus ≥ 1.0% • Safe for Growing &amp; Adult Skeletons", "Kalsium ≥ 1,1% • Fosfor ≥ 1,0% • Aman bagi Pertumbuhan &amp; Dewasa") + '</span>' +
@@ -269,7 +269,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-07-hip-stifle-boswellia-msm-mobility.png" alt="Canine Hip Ball-and-Socket Joint Protected by Boswellia and MSM" loading="lazy">' +
+              '<img src="./storage/stage07/s7-07-hip-stifle-boswellia-msm-mobility.jpg" alt="Canine Hip Ball-and-Socket Joint Protected by Boswellia and MSM" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>COXOFEMORAL &amp; STIFLE MOBILITY MATRIX</strong>' +
                 '<span>' + tx("Daily Preventive Joint Nutrition Without Separate Pill Hassle", "Nutrisi Sendi Harian Praktis Langsung di Dalam Mangkuk Pakan") + '</span>' +
@@ -284,7 +284,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:88px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-08-multidog-synbiotic-yucca-lawn.png" alt="Beagle and Shiba Inu on Clean Sunlit Patio Beside Yucca Plant" loading="lazy">' +
+              '<img src="./storage/stage07/s7-08-multidog-synbiotic-yucca-lawn.jpg" alt="Beagle and Shiba Inu on Clean Sunlit Patio Beside Yucca Plant" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>MULTI-DOG &amp; KENNEL STOOL HYGIENE</strong>' +
                 '<span>' + tx("Triple Synbiotics + ≤4.5% Balanced Fiber + 60% Yucca Saponins", "Sinbiotik 3 Galur + Serat Seimbang ≤4,5% + Saponin Yucca 60%") + '</span>' +
@@ -346,7 +346,7 @@
             '</div>' +
 
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage07/s7-09-breeder-15kg-airvalve-fresh-scoop.png" alt="15.00 Kg NO AIR-HOLE One-Way Degassing Valve Breeder Sack and Scoop" loading="lazy">' +
+              '<img src="./storage/stage07/s7-09-breeder-15kg-airvalve-fresh-scoop.jpg" alt="15.00 Kg NO AIR-HOLE One-Way Degassing Valve Breeder Sack and Scoop" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>15.00 KG ONE-WAY AIR-VALVE BREEDER SACK</strong>' +
                 '<span>' + tx("Zero Pin-Holes • Blocks Tropical 75–90% Humidity, Mold &amp; Mites", "Tanpa Lubang Jarum • Menangkal Lembap Tropis, Jamur &amp; Kutu") + '</span>' +
@@ -398,7 +398,7 @@
           '</div>' +
 
           '<div class="dz-s2-pano-card" style="margin-bottom:28px;">' +
-            '<img src="./storage/stage07/s7-10-allstage-7mm-kennel-sku-trio-pano.png" alt="All-Stage 7mm B2B Packaging Trio: 70g Trial Box, 1.50 Kg Zipper, 15.00 Kg Breeder Sacks" loading="lazy">' +
+            '<img src="./storage/stage07/s7-10-allstage-7mm-kennel-sku-trio-pano.jpg" alt="All-Stage 7mm B2B Packaging Trio: 70g Trial Box, 1.50 Kg Zipper, 15.00 Kg Breeder Sacks" loading="lazy">' +
           '</div>' +
 
           '<h3 style="font-size:22px;font-weight:800;color:var(--dz-forest);margin:0 0 8px;">' +

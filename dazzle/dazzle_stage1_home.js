@@ -45,7 +45,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-01-hero-clinical-duo.png" alt="DAZZLE Clinical Canine and Feline Nutrition">' +
+              '<img src="./storage/stage01/s1-01-hero-clinical-duo.jpg" alt="DAZZLE Clinical Canine and Feline Nutrition">' +
               '<div class="dz-s1-caption">' +
                 '<strong>SAJO DONGAONE × PT. SISTAR INDONESIA</strong>' +
                 '<span>' + tx("Zero Public Price Policy • B2B Margin Protection", "Kebijakan Tanpa Harga Publik • Proteksi Margin Mitra") + '</span>' +
@@ -83,7 +83,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-02-sajo-dangjin-aerial.png" alt="SAJO DONGAONE Korean Pet Food Plant" loading="lazy">' +
+              '<img src="./storage/stage01/s1-02-sajo-dangjin-aerial.jpg" alt="SAJO DONGAONE Korean Pet Food Plant" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>DANGJIN HACCP PLANT • SOUTH KOREA</strong>' +
                 '<span>' + tx("KFIA Accredited COA &amp; MAFRA Export Quarantine", "COA Terakreditasi KFIA &amp; Karantina Ekspor MAFRA") + '</span>' +
@@ -126,7 +126,7 @@
               '</p>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-03-porkfree-raw-proteins.png" alt="100% Pork-Free Raw Salmon, Chicken, Lamb and Rice" loading="lazy">' +
+              '<img src="./storage/stage01/s1-03-porkfree-raw-proteins.jpg" alt="100% Pork-Free Raw Salmon, Chicken, Lamb and Rice" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>CLEAN PROTEIN ANATOMY</strong>' +
                 '<span>' + tx("0% Pork • Controlled Low-Ash &amp; Low-VBN Raw Inputs", "0% Babi • Bahan Baku Rendah Abu &amp; Kesegaran VBN Terjaga") + '</span>' +
@@ -156,7 +156,7 @@
           '<div class="dz-s1-pillar-grid">' +
             /* Pillar 1 */
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-04-premix-vacuum-oil-infusion.png" alt="DAZZLE Premix 99.15% Animal Oil Vacuum Infusion" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-04-premix-vacuum-oil-infusion.jpg" alt="DAZZLE Premix 99.15% Animal Oil Vacuum Infusion" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">PILLAR 01 • UMAMI &amp; LIPID PHYSIOLOGY</span>' +
@@ -177,7 +177,7 @@
 
             /* Pillar 2 */
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-05-triple-synbiotics-gut-barrier.png" alt="3rd-Gen Triple Synbiotics and Gut Tight Junctions" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-05-triple-synbiotics-gut-barrier.jpg" alt="3rd-Gen Triple Synbiotics and Gut Tight Junctions" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">PILLAR 02 • MICROBIOME &amp; SCFA ENTEROCYTE CARE</span>' +
@@ -198,7 +198,7 @@
 
             /* Pillar 3 */
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-06-boswellia-msm-joint-matrix.png" alt="Boswellia Serrata Resin and MSM Joint Cartilage Science" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-06-boswellia-msm-joint-matrix.jpg" alt="Boswellia Serrata Resin and MSM Joint Cartilage Science" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">PILLAR 03 • CHONDROCYTE &amp; SYNOVIAL BIOCHEMISTRY</span>' +
@@ -219,7 +219,7 @@
 
             /* Pillar 4 */
             '<article class="dz-s1-pillar-card">' +
-              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-07-yucca-saponin-odor-control.png" alt="North American Yucca Schidigera Saponin Odor Control" loading="lazy"></div>' +
+              '<div class="dz-s1-pillar-img"><img src="./storage/stage01/s1-07-yucca-saponin-odor-control.jpg" alt="North American Yucca Schidigera Saponin Odor Control" loading="lazy"></div>' +
               '<div class="dz-s1-pillar-body">' +
                 '<div>' +
                   '<span class="dz-s1-pillar-tag">PILLAR 04 • UREASE INHIBITION &amp; INDOOR HYGIENE</span>' +
@@ -264,7 +264,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-08-four-kibble-geometry-scale.png" alt="4 Kibble Geometries: 5mm, 7mm, Cat Triangle, Soft Cube" loading="lazy">' +
+              '<img src="./storage/stage01/s1-08-four-kibble-geometry-scale.jpg" alt="4 Kibble Geometries: 5mm, 7mm, Cat Triangle, Soft Cube" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>4 ENGINEERED KIBBLE ARCHITECTURES</strong>' +
                 '<span>5mm Micro • 7mm Dental • Feline Triangle • 18% Moist Soft Cube</span>' +
@@ -302,7 +302,7 @@
         '<div class="dz-s1-container">' +
           '<div class="dz-s1-split" style="margin-bottom:84px;">' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-09-no-airhole-tropical-barrier.png" alt="NO AIR-HOLE Tropical Barrier Valve Packaging" loading="lazy">' +
+              '<img src="./storage/stage01/s1-09-no-airhole-tropical-barrier.jpg" alt="NO AIR-HOLE Tropical Barrier Valve Packaging" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>TROPICAL LIPID OXIDATION SHIELD</strong>' +
                 '<span>' + tx("1.50 Kg Zipper Bag • 15.00 Kg One-Way Air-Valve Sack", "Zipper 1,50 Kg • Sak Katup Udara Satu Arah 15,00 Kg") + '</span>' +
@@ -346,7 +346,7 @@
               '</div>' +
             '</div>' +
             '<div class="dz-s1-media-card">' +
-              '<img src="./storage/stage01/s1-10-indonesia-b2b-vet-petshop.png" alt="Indonesia Veterinary Clinic and Premium Pet Shop B2B Display" loading="lazy">' +
+              '<img src="./storage/stage01/s1-10-indonesia-b2b-vet-petshop.jpg" alt="Indonesia Veterinary Clinic and Premium Pet Shop B2B Display" loading="lazy">' +
               '<div class="dz-s1-caption">' +
                 '<strong>OMNICHANNEL B2B SELL-OUT ENGINE</strong>' +
                 '<span>' + tx("Pet Shops • Vet Clinics • Breeders &amp; Spas • Regional Distributors", "Pet Shop • Klinik Hewan • Breeder &amp; Spa • Distributor Regional") + '</span>' +
