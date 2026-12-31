@@ -171,7 +171,7 @@
 
   function simplifyCardActions() {
     var page = document.body.getAttribute("data-corp-page") || "";
-    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership" || page === "about" || page === "contact") return;
+    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership" || page === "about" || page === "contact" || page === "brochure") return;
     var app = document.getElementById("corp-app");
     if (!app) return;
     var boxes = app.querySelectorAll("div");
@@ -255,4 +255,29 @@
     var attach = function () { if (document.body) obs.observe(document.body, { childList: true, subtree: true }); };
     if (document.body) attach(); else document.addEventListener("DOMContentLoaded", attach);
   }
+})();
+
+/* Quietly ensure ./brochure.html is accessible from the corporate footer without touching the top nav */
+(function () {
+  function ensureFooterBrochureLink() {
+    var ftr = document.getElementById("corp-footer") || document.querySelector("footer");
+    if (!ftr || ftr.querySelector("a[href*='brochure.html']")) return;
+    var firstUl = ftr.querySelector("ul");
+    if (firstUl) {
+      var isId = (document.documentElement.getAttribute("lang") || "").toLowerCase() === "id";
+      var li = document.createElement("li");
+      li.setAttribute("data-ed-brochure-ftr", "1");
+      li.innerHTML = '<a href="./brochure.html">' + (isId ? "Kompendium & Brosur (PDF)" : "Executive Compendium (PDF)") + '</a>';
+      firstUl.appendChild(li);
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(ensureFooterBrochureLink, 90); });
+  } else {
+    setTimeout(ensureFooterBrochureLink, 90);
+  }
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("[data-corp-lang], .corp-lang-btn") : null;
+    if (btn) setTimeout(ensureFooterBrochureLink, 110);
+  });
 })();
