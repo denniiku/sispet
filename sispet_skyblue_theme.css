@@ -307,3 +307,82 @@ footer a:hover,
 .corp-ftr-bottom {
   border-top: 1px solid rgba(2, 132, 199, 0.22) !important;
 }
+
+/* === STEP 6 PURE IMAGE ONLY GUARD === */
+/* 1. 18-SKU Package Grid: Hide STC-01 / FYD-01 code pills, 8.0mm kibble pills & zoom icons */
+.c18-code-pill,
+.c18-kibble-pill,
+.c18-zoom-pill,
+.pkg-code-badge,
+.pkg-kibble-badge,
+.pkg-zoom-hint {
+  display: none !important;
+}
+
+/* Simplify 18-SKU card footer: hide secondary ODM link so each card stays clean & minimal */
+.c18-links a:nth-child(n+2),
+.c18-actions a:nth-child(n+2) {
+  display: none !important;
+}
+
+/* 2. Portal Showcase & Generic Photo Banners: Remove top tags, bottom gradients & overlaid text */
+.portal-sc-banner::before,
+.portal-sc-banner::after,
+.brand-photo-header::before,
+.brand-photo-header::after,
+.corp-card-photo::before,
+.corp-card-photo::after,
+.corp-photo-wrap::before,
+.corp-photo-wrap::after,
+.kf-photo::before,
+.kf-photo::after,
+.cat-photo::before,
+.cat-photo::after,
+.ms-photo::before,
+.ms-photo::after {
+  display: none !important;
+  background: none !important;
+  content: none !important;
+  opacity: 0 !important;
+}
+
+/* Hide any non-IMG overlay elements inside photo banners (titles are relocated below by JS) */
+.portal-sc-banner > *:not(img),
+.brand-photo-header > *:not(img),
+.corp-card-photo > *:not(img),
+.corp-photo-wrap > *:not(img),
+.kf-photo > *:not(img),
+.cat-photo > *:not(img),
+.ms-photo > *:not(img) {
+  display: none !important;
+}
+
+/* Hide Step 2 attached photo caption bars so photos stand clean & pure */
+.h2-sci-media-bar,
+.h2-ultra-caption {
+  display: none !important;
+}
+.h2-ultra-banner {
+  background: transparent !important;
+}
+
+/* Convert boxed pill tags above headings into quiet, clean minimal text (or hide redundant pills) */
+.ed-sci-meta-tag {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  color: #0284C7 !important;
+  font-size: 11px !important;
+  letter-spacing: 0.07em !important;
+}
+
+/* Clean relocated card title inside white card body */
+.ed-relocated-card-title {
+  margin: 0 0 10px 0 !important;
+  font-size: 20.5px !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.015em !important;
+}
+/* === END STEP 6 PURE IMAGE ONLY GUARD === */

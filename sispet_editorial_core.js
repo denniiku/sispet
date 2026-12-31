@@ -1,9 +1,10 @@
 /* ==========================================================================
-   sisPet Inc. — Minimalist Editorial Core + Sky-Blue Contrast Guard (Step 4)
-   1) Converts any remaining inline dark-navy backgrounds to Bright Sky-Blue
-   2) Audits text-vs-background luminance across header, main & footer so ZERO
-      white/yellow/pale text ever blends into bright sky-blue or white surfaces
-   3) Strips decorative emojis outside body paragraphs & keeps calm breathing
+   sisPet Inc. — Minimalist Editorial Core + Pure-Image & Sky-Blue Guard (Step 6)
+   1) Strips ALL floating tags, URL pills, code/mm badges, overlaid text, and
+      dark gradients sitting on top of images across EVERY page
+   2) Relocates any card title previously painted on top of a photo banner into
+      the white card body below the image so zero context is lost
+   3) Enforces Bright Sky-Blue surfaces & high-contrast readable typography
    ========================================================================== */
 (function () {
   "use strict";
@@ -13,17 +14,10 @@
     if (!str) return null;
     var m = str.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)(?:\s*,\s*([0-9.]+))?\s*\)/i);
     if (!m) return null;
-    return {
-      r: parseInt(m[1], 10),
-      g: parseInt(m[2], 10),
-      b: parseInt(m[3], 10),
-      a: m[4] !== undefined ? parseFloat(m[4]) : 1.0
-    };
+    return { r: parseInt(m[1], 10), g: parseInt(m[2], 10), b: parseInt(m[3], 10), a: m[4] !== undefined ? parseFloat(m[4]) : 1.0 };
   }
 
-  function luma(c) {
-    return 0.299 * c.r + 0.587 * c.g + 0.114 * c.b;
-  }
+  function luma(c) { return 0.299 * c.r + 0.587 * c.g + 0.114 * c.b; }
 
   function getEffectiveBg(el) {
     var cur = el;
@@ -32,7 +26,6 @@
       var bg = parseRgb(cs.backgroundColor);
       if (bg && bg.a >= 0.65) return bg;
       if (cs.backgroundImage && cs.backgroundImage !== "none" && cs.backgroundImage.indexOf("gradient") !== -1) {
-        /* All our theme gradients are now bright sky-blue (#E0F2FE ~ #BAE6FD) */
         if (cs.backgroundImage.indexOf("15, 23, 42") !== -1 || cs.backgroundImage.indexOf("11, 31, 58") !== -1 || cs.backgroundImage.indexOf("7, 20, 38") !== -1) {
           return { r: 12, g: 26, b: 48, a: 1 };
         }
@@ -41,6 +34,61 @@
       cur = cur.parentElement;
     }
     return { r: 248, g: 250, b: 252, a: 1 };
+  }
+
+  /* Universal Pure-Image Cleaner: strips overlays, pills, captions & gradients over photos */
+  function purifyAllImageContainers() {
+    var app = document.getElementById("corp-app");
+    if (!app) return;
+
+    var imgs = app.querySelectorAll("img");
+    for (var i = 0; i < imgs.length; i++) {
+      var img = imgs[i];
+      var frame = img.parentElement;
+      if (!frame || frame.tagName === "BODY" || frame.tagName === "MAIN" || frame.tagName === "SECTION") continue;
+
+      /* Only treat tight photo wrappers (where the image fills/anchors the wrapper, not a wide 2-col row) */
+      var directBlocks = 0;
+      for (var c = 0; c < frame.children.length; c++) {
+        var ch = frame.children[c];
+        if (ch !== img && (ch.tagName === "P" || ch.tagName === "TABLE" || ch.tagName === "UL" || ch.tagName === "FORM")) {
+          directBlocks++;
+        }
+      }
+      if (directBlocks > 0) continue;
+
+      /* Remove inline gradient overlays on the photo wrapper */
+      if (frame.style && frame.style.backgroundImage && frame.style.backgroundImage.indexOf("gradient") !== -1) {
+        frame.style.backgroundImage = "none";
+      }
+
+      /* Inspect sibling elements inside the photo frame */
+      var siblings = Array.prototype.slice.call(frame.children);
+      for (var s = 0; s < siblings.length; s++) {
+        var sib = siblings[s];
+        if (sib === img || sib.tagName === "PICTURE" || sib.tagName === "SOURCE") continue;
+
+        /* Check if this overlay holds the card's primary heading (e.g. Scarlett the Cat in .portal-sc-banner) */
+        var headingInside = (sib.tagName === "H2" || sib.tagName === "H3" || sib.tagName === "H4")
+          ? sib
+          : (sib.querySelector ? sib.querySelector("h2, h3, h4") : null);
+
+        if (headingInside && frame.nextElementSibling) {
+          var cardBody = frame.nextElementSibling;
+          if (!cardBody.querySelector("h2, h3, h4, .ed-relocated-card-title")) {
+            var cleanH3 = document.createElement("h3");
+            cleanH3.className = "ed-relocated-card-title";
+            cleanH3.textContent = (headingInside.textContent || "").replace(/\s+/g, " ").trim();
+            if (cleanH3.textContent) {
+              cardBody.insertBefore(cleanH3, cardBody.firstChild);
+            }
+          }
+        }
+
+        /* Hide all tags, pills, overlaid text, zoom icons & gradient scrim divs inside the image frame */
+        sib.style.setProperty("display", "none", "important");
+      }
+    }
   }
 
   function enforceSkyBlueAndContrast() {
@@ -54,6 +102,8 @@
         if (el.id === "corp-pkg-lightbox" || el.closest("#corp-pkg-lightbox")) continue;
 
         var cs = window.getComputedStyle(el);
+        if (cs.display === "none") continue;
+
         var bg = parseRgb(cs.backgroundColor);
         var hasDarkGrad = cs.backgroundImage && (
           cs.backgroundImage.indexOf("11, 31, 58") !== -1 ||
@@ -61,7 +111,6 @@
           cs.backgroundImage.indexOf("15, 23, 42") !== -1
         );
 
-        /* A. Convert any remaining dark-navy background block into Bright Sky-Blue */
         var isDarkNavyBg = hasDarkGrad || (bg && bg.a >= 0.7 && bg.r < 42 && bg.g < 65 && bg.b < 110 && luma(bg) < 62);
         if (isDarkNavyBg) {
           var isSmallControl = (tag === "BUTTON" || tag === "A" || el.offsetHeight < 50) && el.offsetWidth < 340;
@@ -77,7 +126,6 @@
           }
         }
 
-        /* B. Prevent light-on-light unreadable text anywhere on bright sky-blue or white surfaces */
         if (el.classList.contains("sp-wm-sis") || el.classList.contains("sp-wm-pet")) continue;
 
         var effBg = getEffectiveBg(el);
@@ -86,7 +134,6 @@
         if (!fg) continue;
         var fgL = luma(fg);
 
-        /* If surface is light/bright sky-blue (bgL > 165) and text is pale/white/yellow (fgL > 132) */
         if (bgL > 165 && fgL > 132) {
           if (tag === "A" || tag === "SMALL" || tag === "CODE") {
             el.style.setProperty("color", "#0369A1", "important");
@@ -102,12 +149,12 @@
 
   function simplifyTopbar() {
     var topbar = document.querySelector(".corp-topbar");
-    if (!topbar || topbar.getAttribute("data-ed-top4") === "1") return;
+    if (!topbar || topbar.getAttribute("data-ed-top6") === "1") return;
     var inner = topbar.querySelector(".corp-topbar-inner") || topbar.firstElementChild;
     if (inner && inner.children.length >= 2) {
       inner.children[1].innerHTML = '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" style="color:#0369A1;font-weight:700;text-decoration:none;font-size:11.5px;">PT. SISTAR Indonesia ↗</a>';
     }
-    topbar.setAttribute("data-ed-top4", "1");
+    topbar.setAttribute("data-ed-top6", "1");
   }
 
   function stripDecorativeEmojis() {
@@ -124,13 +171,13 @@
 
   function simplifyCardActions() {
     var page = document.body.getAttribute("data-corp-page") || "";
-    if (page === "brands" || page === "solutions" || page === "proposals") return;
+    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership") return;
     var app = document.getElementById("corp-app");
     if (!app) return;
     var boxes = app.querySelectorAll("div");
     for (var i = 0; i < boxes.length; i++) {
       var box = boxes[i];
-      if (box.getAttribute("data-ed-act4") === "1") continue;
+      if (box.getAttribute("data-ed-act6") === "1") continue;
       if (box.closest("nav, header, footer, form, table, .c18-tabs, .corp-hero")) continue;
       var kids = box.children;
       if (kids.length < 3) continue;
@@ -142,14 +189,14 @@
       if (!allA) continue;
       if (hashCnt === kids.length) {
         box.style.display = "none";
-        box.setAttribute("data-ed-act4", "1");
+        box.setAttribute("data-ed-act6", "1");
         continue;
       }
       var primary = kids[0].cloneNode(true);
       box.innerHTML = "";
       box.className = "ed-clean-actions";
       box.appendChild(primary);
-      box.setAttribute("data-ed-act4", "1");
+      box.setAttribute("data-ed-act6", "1");
     }
   }
 
@@ -187,6 +234,7 @@
     busy = true;
     try {
       simplifyTopbar();
+      purifyAllImageContainers();
       stripDecorativeEmojis();
       simplifyCardActions();
       enhanceParagraphBreathing();
@@ -197,13 +245,13 @@
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setTimeout(runPass, 50); });
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(runPass, 45); });
   } else {
-    setTimeout(runPass, 50);
+    setTimeout(runPass, 45);
   }
 
   if (window.MutationObserver) {
-    var obs = new MutationObserver(function () { if (!busy) setTimeout(runPass, 55); });
+    var obs = new MutationObserver(function () { if (!busy) setTimeout(runPass, 50); });
     var attach = function () { if (document.body) obs.observe(document.body, { childList: true, subtree: true }); };
     if (document.body) attach(); else document.addEventListener("DOMContentLoaded", attach);
   }
