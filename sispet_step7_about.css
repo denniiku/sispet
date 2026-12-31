@@ -1,0 +1,395 @@
+/* ==========================================================================
+   sisPet Inc. — Step 7 Minimalist About, 20-Yr Milestone & sisLab Governance CSS
+   - Pure unobstructed images (zero tags, zero overlaid text, zero gradients)
+   - Bright sky-blue (#E0F2FE ~ #BAE6FD) & crisp white surfaces with readable ink
+   ========================================================================== */
+
+body[data-corp-page="about"] main#corp-app {
+  background: #FFFFFF;
+}
+
+.ab7-hero {
+  padding: 72px 0 60px !important;
+  background: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 52%, #F0F9FF 100%) !important;
+  border-bottom: 1px solid #7DD3FC !important;
+}
+
+.ab7-eyebrow {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0369A1 !important;
+  margin-bottom: 14px;
+}
+
+.ab7-hero-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.ab7-hero h1 {
+  font-size: clamp(30px, 3.3vw, 44px);
+  font-weight: 800;
+  color: #0F172A !important;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin: 0 0 16px;
+  max-width: 25ch;
+}
+
+.ab7-hero p {
+  font-size: 16.2px;
+  line-height: 1.82 !important;
+  color: #1E3A5F !important;
+  max-width: 66ch;
+  margin: 0;
+}
+
+.ab7-panorama {
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #BAE6FD;
+  background: #FFFFFF;
+  box-shadow: 0 18px 42px -18px rgba(2, 132, 199, 0.18);
+}
+
+.ab7-panorama img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+/* Section 1: 20-Year Milestone Trajectory (Pure Photos 02 ~ 04) */
+.ab7-milestone-sec {
+  padding: 88px 0 !important;
+  background: #F0F9FF;
+}
+
+.ab7-era-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  margin-top: 34px;
+}
+
+.ab7-era-row {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  gap: 48px;
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 10px 30px -16px rgba(2, 132, 199, 0.09);
+}
+
+.ab7-era-row:nth-child(even) .ab7-era-photo {
+  order: 2;
+}
+
+.ab7-era-photo {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #F8FAFC;
+}
+
+.ab7-era-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.38s ease;
+}
+
+.ab7-era-row:hover .ab7-era-photo img {
+  transform: scale(1.022);
+}
+
+.ab7-era-step {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0284C7 !important;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.ab7-era-body h2 {
+  font-size: clamp(22px, 2.3vw, 27px);
+  font-weight: 800;
+  color: #0F172A !important;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+  line-height: 1.26;
+}
+
+.ab7-era-desc {
+  font-size: 15px;
+  line-height: 1.84 !important;
+  color: #334155 !important;
+  margin: 0 0 18px;
+}
+
+.ab7-sci-note {
+  padding: 15px 18px;
+  border-radius: 13px;
+  background: #F0F9FF;
+  border-left: 3.5px solid #0EA5E9;
+  margin: 0;
+}
+
+.ab7-sci-note p {
+  margin: 0 !important;
+  font-size: 13.8px !important;
+  line-height: 1.74 !important;
+  color: #1E3A5F !important;
+}
+
+/* Section 2: sisLab WSAVA-Aligned Nutritional & Analytical Governance (Pure Photos 05 ~ 07) */
+.ab7-lab-sec {
+  padding: 88px 0 !important;
+  background: #FFFFFF;
+  border-top: 1px solid #BAE6FD;
+  border-bottom: 1px solid #BAE6FD;
+}
+
+.ab7-lab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 34px;
+}
+
+.ab7-lab-card {
+  background: #F8FAFC;
+  border: 1px solid #BAE6FD;
+  border-radius: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ab7-lab-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.ab7-lab-body {
+  padding: 26px 28px 30px;
+  flex: 1;
+}
+
+.ab7-lab-body h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 8px 0 12px;
+  line-height: 1.32;
+}
+
+.ab7-lab-body p {
+  font-size: 14.3px;
+  line-height: 1.8 !important;
+  color: #334155 !important;
+  margin: 0;
+}
+
+/* Section 3: Translational Medical & Cross-Border Ecosystem (Pure Photos 08 ~ 10, 1 Quiet Link Each) */
+.ab7-eco-sec {
+  padding: 88px 0 !important;
+  background: #F0F9FF;
+}
+
+.ab7-eco-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 34px;
+}
+
+.ab7-eco-card {
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px -16px rgba(2, 132, 199, 0.08);
+}
+
+.ab7-eco-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.ab7-eco-body {
+  padding: 28px 30px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.ab7-eco-body h3 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 8px 0 12px;
+  line-height: 1.3;
+}
+
+.ab7-eco-body p {
+  font-size: 14.6px;
+  line-height: 1.82 !important;
+  color: #334155 !important;
+  margin: 0 0 20px;
+}
+
+.ab7-single-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.8px;
+  font-weight: 800;
+  color: #0369A1 !important;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 1.5px solid #38BDF8;
+  align-self: flex-start;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.ab7-single-link:hover {
+  color: #EA580C !important;
+  border-color: #EA580C;
+}
+
+/* One-Health Preventive Longevity Feature Split (Image 10 — 1:1 Square) */
+.ab7-onehealth-card {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 44px;
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: 0 10px 30px -16px rgba(2, 132, 199, 0.08);
+}
+
+.ab7-onehealth-photo {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #F0F9FF;
+}
+
+.ab7-onehealth-photo img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.ab7-onehealth-body h3 {
+  font-size: clamp(21px, 2.2vw, 26px);
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 8px 0 14px;
+  line-height: 1.28;
+}
+
+.ab7-onehealth-body p {
+  font-size: 15px;
+  line-height: 1.84 !important;
+  color: #334155 !important;
+  margin: 0 0 20px;
+}
+
+/* Section 4: Clean Scientific & Corporate Governance Matrix */
+.ab7-matrix-sec {
+  padding: 84px 0 96px !important;
+  background: #FFFFFF;
+  border-top: 1px solid #BAE6FD;
+}
+
+.ab7-table-wrap {
+  margin-top: 26px;
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 18px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ab7-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13.6px;
+}
+
+.ab7-table th {
+  text-align: left;
+  padding: 15px 20px;
+  background: #E0F2FE !important;
+  border-bottom: 2px solid #7DD3FC !important;
+  color: #0C4A6E !important;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ab7-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #F1F5F9;
+  color: #334155 !important;
+  line-height: 1.66;
+  vertical-align: top;
+}
+
+.ab7-table tr:last-child td {
+  border-bottom: none;
+}
+
+.ab7-table td:first-child {
+  font-weight: 800;
+  color: #0F172A !important;
+  width: 22%;
+}
+
+@media (max-width: 1024px) {
+  .ab7-era-row,
+  .ab7-lab-grid,
+  .ab7-eco-duo,
+  .ab7-onehealth-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .ab7-era-row:nth-child(even) .ab7-era-photo {
+    order: 0;
+  }
+  .ab7-era-row,
+  .ab7-onehealth-card {
+    padding: 22px;
+  }
+  .ab7-panorama img {
+    aspect-ratio: 16 / 9;
+  }
+}

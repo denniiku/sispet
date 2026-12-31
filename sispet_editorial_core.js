@@ -171,7 +171,7 @@
 
   function simplifyCardActions() {
     var page = document.body.getAttribute("data-corp-page") || "";
-    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership") return;
+    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership" || page === "about") return;
     var app = document.getElementById("corp-app");
     if (!app) return;
     var boxes = app.querySelectorAll("div");
