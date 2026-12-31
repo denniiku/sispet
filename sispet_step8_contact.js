@@ -42,6 +42,26 @@
     "AI & Smart Supply"
   ];
 
+  var CAT_I18N = {
+    "Vaccines":               { en: "Vaccines",               id: "Vaksin Veteriner" },
+    "Diagnostics":            { en: "Diagnostics",            id: "Diagnostik Klinis" },
+    "Petfood":                { en: "Petfood",                id: "Pakan Hewan (Petfood)" },
+    "Nutrients":              { en: "Nutrients",              id: "Nutrisi & Suplemen" },
+    "Hygienic Items":         { en: "Hygienic Items",         id: "Produk Higienitas" },
+    "Litters":                { en: "Litters",                id: "Pasir Kucing (Litters)" },
+    "General & Derma Living": { en: "General & Derma Living", id: "Grooming Derma & Living" },
+    "Pet-Tech":               { en: "Pet-Tech",               id: "Perangkat Pintar Pet-Tech" },
+    "AI & Smart Supply":      { en: "AI & Smart Supply",      id: "AI & Rantai Pasok RPF" }
+  };
+
+  var SCALE_OPTIONS = [
+    { key: "Pallet / Regional Assortment", en: "Pallet / sisMarket Regional Wholesale & RPF", id: "Palet / Grosir Wilayah sisMarket & Kontrak RPF" },
+    { key: "FCL Full Container",           en: "FCL Full Container (Direct Export / Regional Master)", id: "Kontainer Penuh FCL (Ekspor Langsung / Master Wilayah)" },
+    { key: "Clinic / Store / Salon Starter", en: "Vet Clinic / Pet Shop / Salon Starter + 50g Trial Kit", id: "Paket Awal Klinik / Pet Shop / Salon + Kit Sampel 50g" },
+    { key: "Turnkey Korean ODM",           en: "Turnkey Korean Private-Label ODM (50g to 8.5kg)", id: "Produksi Merek Sendiri Turnkey ODM Korea (50g–8.5kg)" },
+    { key: "Hybrid Brand + ODM",           en: "Hybrid Deal (Immediate Brand Supply + Custom ODM)", id: "Kontrak Hibrida (Pasokan Brand Langsung + Merek ODM)" },
+    { key: "O2O / AI Co-Development",      en: "O2O Reseller / AI Pet-Tech Co-Development", id: "Reseller O2O / Kolaborasi Pengembangan AI Pet-Tech" }
+  ];
   var TRACK_OPTIONS = [
     { key: "distribution", en: "B2B Wholesale & Regional Distribution", id: "Distribusi Grosir B2B & Wilayah" },
     { key: "trichannel",   en: "Tri-Channel (Vet Clinic / Pet Shop / Salon)", id: "Tri-Channel (Klinik / Pet Shop / Salon)" },
@@ -73,7 +93,8 @@
     notes: ""
   };
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}
@@ -164,9 +185,9 @@
       state.offerNote ? ("• " + tx("Selected Proposal: ", "Program Proposal: ") + state.offerNote) : null,
       "• " + tx("Organization: ", "Perusahaan / Klinik: ") + (state.company || tx("(To advise)", "(Akan diinformasikan)")),
       "• " + tx("Contact & City/Country: ", "Kontak & Kota/Negara: ") + (state.person || "-") + " / " + (state.region || "-"),
-      "• " + tx("Target Order Structure: ", "Skala Transaksi: ") + state.scale,
+      "• " + tx("Target Order Structure: ", "Skala Transaksi: ") + (function(){ for (var si=0; si<SCALE_OPTIONS.length; si++) { if (SCALE_OPTIONS[si].key === state.scale) return tx(SCALE_OPTIONS[si].en, SCALE_OPTIONS[si].id); } return state.scale; })(),
       "• " + tx("Brands of Interest: ", "Brand Pilihan: ") + (state.brands.length ? state.brands.join(", ") : tx("Open Consultation", "Konsultasi Terbuka")),
-      "• " + tx("Healthcare Categories: ", "Kategori Produk: ") + (state.cats.length ? state.cats.join(", ") : tx("Full Portfolio", "Portofolio Lengkap")),
+      "• " + tx("Healthcare Categories: ", "Kategori Produk: ") + (state.cats.length ? state.cats.map(function(ck){ return CAT_I18N[ck] ? tx(CAT_I18N[ck].en, CAT_I18N[ck].id) : ck; }).join(", ") : tx("Full Portfolio", "Portofolio Lengkap")),
       "• " + tx("Requested Scientific / RA Dossiers: ", "Dokumen Teknis & Sampel: ") + (dossierNames.length ? dossierNames.join("; ") : "-"),
       state.notes ? ("• " + tx("Notes: ", "Catatan Tambahan: ") + state.notes) : null
     ];
@@ -212,17 +233,7 @@
         return '<option value="' + t.key + '"' + (state.track === t.key ? ' selected' : '') + '>' + tx(t.en, t.id) + '</option>';
       }).join("");
 
-      var scales = [
-        "FCL Full Container (Direct Export / Regional Master)",
-        "Pallet / sisMarket Regional Wholesale & RPF",
-        "Vet Clinic / Pet Shop / Salon Starter + 50g Trial Kit",
-        "Turnkey Korean Private-Label ODM (50g to 8.5kg)",
-        "Hybrid Deal (Immediate Brand Supply + Custom ODM)",
-        "O2O Reseller / AI Pet-Tech Co-Development"
-      ];
-      var scaleOptsHtml = scales.map(function (sc) {
-        return '<option value="' + sc + '"' + (state.scale === sc ? ' selected' : '') + '>' + sc + '</option>';
-      }).join("");
+      var scaleOptsHtml = SCALE_OPTIONS.map(function (sc) { return '<option value="' + sc.key + '"' + (state.scale === sc.key ? ' selected' : '') + '>' + tx(sc.en, sc.id) + '</option>'; }).join("");
 
       var brandChipsHtml = BRANDS_9.map(function (b) {
         var on = state.brands.indexOf(b) !== -1;
@@ -231,7 +242,7 @@
 
       var catChipsHtml = CATS_9.map(function (c) {
         var on = state.cats.indexOf(c) !== -1;
-        return '<button type="button" class="ct8-chip' + (on ? ' is-on' : '') + '" data-ct8-cat="' + c + '">' + c + '</button>';
+        var lbl = CAT_I18N[c] ? tx(CAT_I18N[c].en, CAT_I18N[c].id) : c; return '<button type="button" class="ct8-chip' + (on ? ' is-on' : '') + '" data-ct8-cat="' + c + '">' + lbl + '</button>';
       }).join("");
 
       var dossierChipsHtml = DOSSIER_CHECKS.map(function (d) {

@@ -14,7 +14,8 @@
   var IMG_BASE = "./storage/page_home/";
   var VER_TAG  = "?v=20261231_step2_home";
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}
@@ -30,7 +31,7 @@
       '<div class="corp-container">' +
         /* Header with generous editorial breathing room */
         '<div style="max-width:820px;margin-bottom:40px;">' +
-          '<span class="ed-sci-kicker">🔬 NUTRIENT &amp; VETERINARY SCIENCE ARCHITECTURE • SISLAB R&amp;D</span>' +
+          '<span class="ed-sci-kicker">' + tx('NUTRIENT &amp; VETERINARY SCIENCE ARCHITECTURE · SISLAB R&amp;D', 'ARSITEKTUR SAINS NUTRISI &amp; VETERINER · SISLAB R&amp;D') + '</span>' +
           '<h2 class="corp-sec-title">' +
             tx(
               "Evidence-Guided Companion Animal Nutrition &amp; <em>Clinical Bio-Engineering</em>",
@@ -325,7 +326,7 @@
     return (
       '<div class="corp-container">' +
         '<div style="max-width:800px;">' +
-          '<span class="ed-sci-kicker">🌐 APPLIED HEALTHCARE ECOSYSTEM • FROM LAB BENCH TO PARTNER SHELF</span>' +
+          '<span class="ed-sci-kicker">' + tx('APPLIED HEALTHCARE ECOSYSTEM · FROM LAB BENCH TO PARTNER SHELF', 'EKOSISTEM KESEHATAN TERAPAN · DARI LABORATORIUM KE RAK MITRA') + '</span>' +
           '<h2 class="corp-sec-title">' +
             tx(
               "Where Nutritional Science Meets <em>Clinical Practice, Derma Care &amp; B2B Commerce</em>",

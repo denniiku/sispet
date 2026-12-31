@@ -15,7 +15,8 @@
   var VER_TAG  = "?v=20261231_step7_about";
   var rendering = false;
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}
@@ -163,7 +164,7 @@
                     "Dibangun di atas dua dekade distribusi kesehatan hewan dan manufaktur ODM Korea, sisPet Inc. menyatukan tata kelola formulasi veteriner (sisLab), disiplin medis translasional (sistar-medix), serta eksekusi lintas negara melalui PT. SISTAR Indonesia."
                   ) +
                 '</p>' +
-              </div>' +
+              '</div>' +
               '<div>' +
                 '<a class="corp-btn corp-btn-primary" href="./contact.html">' + tx("Connect with Corporate Desk →", "Hubungi Meja Korporat →") + '</a>' +
               '</div>' +

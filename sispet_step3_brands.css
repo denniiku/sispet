@@ -9,9 +9,9 @@ body[data-corp-page="brands"] main#corp-app {
 }
 
 .b3-hero {
-  padding: 72px 0 56px !important;
-  background: #FFFFFF;
-  border-bottom: 1px solid #F1F5F9;
+  padding: 72px 0 60px !important;
+  background: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 52%, #F0F9FF 100%) !important;
+  border-bottom: 1px solid #7DD3FC !important;
 }
 
 .b3-eyebrow {
@@ -38,7 +38,7 @@ body[data-corp-page="brands"] main#corp-app {
 .b3-hero p {
   font-size: 16.5px;
   line-height: 1.82 !important;
-  color: #475569;
+  color: #1E3A5F !important;
   max-width: 66ch;
   margin: 0 0 40px;
 }

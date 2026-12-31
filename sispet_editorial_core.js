@@ -281,3 +281,52 @@
     if (btn) setTimeout(ensureFooterBrochureLink, 110);
   });
 })();
+
+/* === GLOBAL ACTIVE LANG HELPER === */
+(function () {
+  window.__SISPET_GET_LANG = function () {
+    var act = document.querySelector("[data-corp-lang].is-active, .corp-lang-btn.is-active");
+    if (act) {
+      var code = (act.getAttribute("data-corp-lang") || act.textContent || "").trim().toLowerCase();
+      if (code === "id") return "id";
+      if (code === "en") return "en";
+    }
+    try {
+      var saved = (localStorage.getItem("sispet_corp_lang") || localStorage.getItem("sispet_lang") || "").toLowerCase();
+      if (saved === "id") return "id";
+      if (saved === "en") return "en";
+    } catch (e) {}
+    var hl = (document.documentElement.getAttribute("lang") || "").toLowerCase();
+    return hl === "id" ? "id" : "en";
+  };
+
+  function syncFooterBrochureLabel() {
+    var ftr = document.getElementById("corp-footer") || document.querySelector("footer");
+    if (!ftr) return;
+    var isId = window.__SISPET_GET_LANG() === "id";
+    var label = isId ? "Kompendium & Brosur (PDF)" : "Executive Compendium (PDF)";
+    var existing = ftr.querySelector("a[href*='brochure.html']");
+    if (existing) {
+      existing.textContent = label;
+    } else {
+      var firstUl = ftr.querySelector("ul");
+      if (firstUl) {
+        var li = document.createElement("li");
+        li.setAttribute("data-ed-brochure-ftr", "1");
+        li.innerHTML = '<a href="./brochure.html">' + label + '</a>';
+        firstUl.appendChild(li);
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(syncFooterBrochureLabel, 95); });
+  } else {
+    setTimeout(syncFooterBrochureLabel, 95);
+  }
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("[data-corp-lang], .corp-lang-btn") : null;
+    if (btn) setTimeout(syncFooterBrochureLabel, 115);
+  });
+})();
+/* === END GLOBAL ACTIVE LANG HELPER === */

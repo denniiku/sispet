@@ -15,7 +15,8 @@
   var rendering = false;
   var selectedCats = ["Petfood", "Nutrients"];
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}

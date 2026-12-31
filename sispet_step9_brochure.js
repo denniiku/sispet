@@ -13,7 +13,8 @@
   var VER_TAG  = "?v=20261231_step9_brochure";
   var rendering = false;
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}
@@ -319,7 +320,7 @@
                     '<tr><td>5. Clinical Edition</td><td>' + tx("Veterinary Nutraceuticals", "Nutraseutikal Pendamping Klinis") + '</td><td>' + tx("Measured oral dosing across renal, hepatic, urinary & GI synbiotic recovery", "Dosis terukur pendukung fungsi ginjal, hati, saluran kemih & pemulihan usus") + '</td><td>' + tx("Vet Hospital & Vet Corner Exclusive", "Klinik Hewan & Vet Corner") + '</td></tr>' +
                     '<tr><td>6. Ayurvedic Therapy</td><td>' + tx("Holistic Herbal Spa Care", "Terapi Spa Herbal Holistik") + '</td><td>' + tx("Curcuminoids, neem limonoids & ashwagandha soothing humid-climate pruritus", "Kurkuminoid kunyit, neem & ashwagandha penenang kulit iklim tropis") + '</td><td>' + tx("Therapeutic Grooming & Spa Programs", "Program Spa & Grooming Terapeutik") + '</td></tr>' +
                     '<tr><td>7. IruKa is Back</td><td>' + tx("Clinic, Salon & EduSis Academy", "Klinik, Salon & Akademi EduSis") + '</td><td>' + tx("Certified derma-grooming training, low-stress handling & clinical nutrition retail", "Sertifikasi grooming dermatologis, penanganan minim stres & konseling nutrisi") + '</td><td>' + tx("Tri-Channel & Academy Collaboration", "Kolaborasi Tri-Channel & Akademi") + '</td></tr>' +
-                    '<tr><td>8. DAZZLE</td><td>' + tx("Korean Dual-Texture Super-Premium", "Super-Premium Tekstur Ganda Korea") + '</td><td>' + tx("5mm micro dry & moist-tender soft kibble with lamb, Korean pear & synbiotics", "Kibble mikro 5mm & soft kibble lembut dengan domba, pir Korea & sinbiotik") + '</td><td>70g×150 · 1.2–1.5kg · 15kg (B2B Wholesale)</td></tr>' +
+                    '<tr><td>8. DAZZLE</td><td>' + tx("Korean Dual-Texture Super-Premium", "Super-Premium Tekstur Ganda Korea") + '</td><td>' + tx("5mm micro dry & moist-tender soft kibble with lamb, Korean pear & synbiotics", "Kibble mikro 5mm & soft kibble lembut dengan domba, pir Korea & sinbiotik") + '</td><td>70g×150 · 1.2–1.5kg · 15kg (' + tx("B2B Wholesale", "Grosir B2B") + ')</td></tr>' +
                     '<tr><td>9. CA KOREA</td><td>' + tx("Multi-Format Korean Line (28 SKUs)", "Lini Multi-Format Korea (28 SKU)") + '</td><td>' + tx("Grain-free hydrolyzed kibble, oven-dried meat jerky treats & pro breeder formulas", "Kibble grain-free terhidrolisis, camilan jerky daging & formula breeder") + '</td><td>' + tx("Retail Zippers to 15–20kg Breeder & ODM", "Kemasan Ritel hingga Bulk Breeder & ODM") + '</td></tr>' +
                   '</tbody>' +
                 '</table>' +

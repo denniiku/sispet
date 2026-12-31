@@ -14,7 +14,8 @@
   var VER_TAG  = "?v=20261231_step6_pureimg";
   var rendering = false;
 
-  function getLang() {
+    function getLang() {
+    if (window.__SISPET_GET_LANG) return window.__SISPET_GET_LANG();
     var l = (document.documentElement.getAttribute("lang") || "").toLowerCase();
     if (l === "id") return "id";
     try { if (localStorage.getItem("sispet_corp_lang") === "id") return "id"; } catch (e) {}
@@ -39,7 +40,7 @@
       titleId: "Distribusi Grosir B2B Regional & Nasional",
       descEn: "Structured FCL container, LCL pallet, and provincial sub-distributor supply programs across our Korean pet nutrition, clinical supplement, vaccine, diagnostic, litter, and hygiene lines—protected by disciplined wholesale margin policies.",
       descId: "Program pasokan kontainer FCL, palet LCL, dan sub-distributor provinsi untuk rangkaian pakan Korea, suplemen klinis, vaksin, diagnostik, pasir kucing, dan produk higienitas—dilindungi kebijakan margin grosir yang disiplin.",
-      sciEn: " synchronized with 3–6 month Rolling Purchasing Forecasts (RPF) and multi-layer NO AIR-HOLE barrier packaging so freshly extruded batches maintain crisp lipid and vitamin stability through tropical ocean and inland transit.",
+      sciEn: "Synchronized with 3–6 month Rolling Purchasing Forecasts (RPF) and multi-layer NO AIR-HOLE barrier packaging so freshly extruded batches maintain crisp lipid and vitamin stability through tropical ocean and inland transit.",
       sciId: "Diselaraskan dengan Rolling Purchasing Forecast (RPF) 3–6 bulan dan kemasan berlapis kedap udara (NO AIR-HOLE) agar batch segar tetap menjaga stabilitas lipid serta vitamin selama pengiriman laut dan darat beriklim tropis.",
       linkEn: "Inquire for Wholesale Distribution →",
       linkId: "Konsultasi Distribusi Grosir →"

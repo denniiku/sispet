@@ -386,3 +386,19 @@ footer a:hover,
   letter-spacing: -0.015em !important;
 }
 /* === END STEP 6 PURE IMAGE ONLY GUARD === */
+
+/* === STEP 10 FINAL HERO & IMAGE POLISH === */
+/* Remove dark caption overlays sitting on top of index.html right-hand hero thumbnail cards */
+.corp-hero a > span,
+.corp-hero a > div:not(:has(img)),
+.corp-hero [class*="thumb"] > span,
+.corp-hero [class*="thumb"] > div:not(:has(img)) {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+}
+/* Ensure clean spacing on index.html hero action buttons */
+.corp-hero .ed-links-drawer,
+.corp-hero .ed-links-popover {
+  display: none !important;
+}
+/* === END STEP 10 FINAL HERO & IMAGE POLISH === */
