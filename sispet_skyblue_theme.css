@@ -225,7 +225,7 @@ a.corp-btn-orange {
 .h2-ch-img,
 .portal-sc-banner,
 .brand-photo-header {
-  background: #E0F2FE !important;
+  background-color: #E0F2FE;
 }
 
 /* All Table Headers: Dark Navy -> Bright Sky-Blue with Deep Ocean Ink */
@@ -308,24 +308,28 @@ footer a:hover,
   border-top: 1px solid rgba(2, 132, 199, 0.22) !important;
 }
 
-/* === STEP 6 PURE IMAGE ONLY GUARD === */
-/* 1. 18-SKU Package Grid: Hide STC-01 / FYD-01 code pills, 8.0mm kibble pills & zoom icons */
+/* === SAFE PURE IMAGE VISIBILITY GUARD === */
+/* 1. Hide ONLY specific floating badge/pill classes — NEVER hide <div> or <a> wrappers holding images! */
 .c18-code-pill,
 .c18-kibble-pill,
 .c18-zoom-pill,
 .pkg-code-badge,
 .pkg-kibble-badge,
-.pkg-zoom-hint {
+.pkg-zoom-hint,
+.brand-floating-crest,
+.portal-sc-crest,
+.dossier-crest,
+.corp-card-badge-float,
+.portal-sc-url,
+.portal-sc-odm-pill,
+.portal-sc-top,
+.portal-sc-badges,
+.h2-sci-media-bar,
+.h2-ultra-caption {
   display: none !important;
 }
 
-/* Simplify 18-SKU card footer: hide secondary ODM link so each card stays clean & minimal */
-.c18-links a:nth-child(n+2),
-.c18-actions a:nth-child(n+2) {
-  display: none !important;
-}
-
-/* 2. Portal Showcase & Generic Photo Banners: Remove top tags, bottom gradients & overlaid text */
+/* 2. Remove dark pseudo-element gradient scrims over photo banners while keeping actual images intact */
 .portal-sc-banner::before,
 .portal-sc-banner::after,
 .brand-photo-header::before,
@@ -340,33 +344,29 @@ footer a:hover,
 .cat-photo::after,
 .ms-photo::before,
 .ms-photo::after {
-  display: none !important;
   background: none !important;
   content: none !important;
   opacity: 0 !important;
 }
 
-/* Hide any non-IMG overlay elements inside photo banners (titles are relocated below by JS) */
-.portal-sc-banner > *:not(img),
-.brand-photo-header > *:not(img),
-.corp-card-photo > *:not(img),
-.corp-photo-wrap > *:not(img),
-.kf-photo > *:not(img),
-.cat-photo > *:not(img),
-.ms-photo > *:not(img) {
-  display: none !important;
+/* 3. Guarantee 100% visibility for all <img> elements & image strips inside banners and cards */
+.portal-sc-banner img,
+.brand-photo-header img,
+.corp-card-photo img,
+.corp-photo-wrap img,
+.kf-photo img,
+.cat-photo img,
+.ms-photo img,
+.c18-stage img,
+.corp-hero img {
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
-/* Hide Step 2 attached photo caption bars so photos stand clean & pure */
-.h2-sci-media-bar,
-.h2-ultra-caption {
-  display: none !important;
-}
 .h2-ultra-banner {
-  background: transparent !important;
+  background-color: transparent !important;
 }
 
-/* Convert boxed pill tags above headings into quiet, clean minimal text (or hide redundant pills) */
 .ed-sci-meta-tag {
   background: transparent !important;
   border: none !important;
@@ -376,7 +376,6 @@ footer a:hover,
   letter-spacing: 0.07em !important;
 }
 
-/* Clean relocated card title inside white card body */
 .ed-relocated-card-title {
   margin: 0 0 10px 0 !important;
   font-size: 20.5px !important;
@@ -385,20 +384,9 @@ footer a:hover,
   line-height: 1.3 !important;
   letter-spacing: -0.015em !important;
 }
-/* === END STEP 6 PURE IMAGE ONLY GUARD === */
 
-/* === STEP 10 FINAL HERO & IMAGE POLISH === */
-/* Remove dark caption overlays sitting on top of index.html right-hand hero thumbnail cards */
-.corp-hero a > span,
-.corp-hero a > div:not(:has(img)),
-.corp-hero [class*="thumb"] > span,
-.corp-hero [class*="thumb"] > div:not(:has(img)) {
-  background: #FFFFFF !important;
-  color: #0F172A !important;
-}
-/* Ensure clean spacing on index.html hero action buttons */
 .corp-hero .ed-links-drawer,
 .corp-hero .ed-links-popover {
   display: none !important;
 }
-/* === END STEP 10 FINAL HERO & IMAGE POLISH === */
+/* === END SAFE PURE IMAGE VISIBILITY GUARD === */

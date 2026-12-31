@@ -1,14 +1,31 @@
 /* ==========================================================================
-   sisPet Inc. — Minimalist Editorial Core + Pure-Image & Sky-Blue Guard (Step 6)
-   1) Strips ALL floating tags, URL pills, code/mm badges, overlaid text, and
-      dark gradients sitting on top of images across EVERY page
-   2) Relocates any card title previously painted on top of a photo banner into
-      the white card body below the image so zero context is lost
-   3) Enforces Bright Sky-Blue surfaces & high-contrast readable typography
+   sisPet Inc. — Editorial Core + Safe Image & Sky-Blue Contrast Guard (Hotfix)
+   1) NEVER hides <img>, <picture>, <svg>, or any wrapper containing an image
+      or CSS background-image: url(...)
+   2) Strips ONLY dark gradient layers from background-image while preserving
+      the underlying url(...) photo 100% intact
+   3) Lossless paragraph breathing (never drops decimal numbers like 50g–8.5kg)
+   4) Consistent #0284C7 blue styling on all primary CTA buttons of any width
    ========================================================================== */
 (function () {
   "use strict";
   var busy = false;
+
+  window.__SISPET_GET_LANG = function () {
+    var act = document.querySelector("[data-corp-lang].is-active, .corp-lang-btn.is-active");
+    if (act) {
+      var code = (act.getAttribute("data-corp-lang") || act.textContent || "").trim().toLowerCase();
+      if (code === "id") return "id";
+      if (code === "en") return "en";
+    }
+    try {
+      var saved = (localStorage.getItem("sispet_corp_lang") || localStorage.getItem("sispet_lang") || "").toLowerCase();
+      if (saved === "id") return "id";
+      if (saved === "en") return "en";
+    } catch (e) {}
+    var hl = (document.documentElement.getAttribute("lang") || "").toLowerCase();
+    return hl === "id" ? "id" : "en";
+  };
 
   function parseRgb(str) {
     if (!str) return null;
@@ -19,13 +36,117 @@
 
   function luma(c) { return 0.299 * c.r + 0.587 * c.g + 0.114 * c.b; }
 
+  /* Extract clean url(...) from a CSS background-image string if present */
+  function extractCssUrl(bgStr) {
+    if (!bgStr || bgStr === "none") return null;
+    var matches = bgStr.match(/url\([^)]+\)/gi);
+    if (!matches || matches.length === 0) return null;
+    return matches[matches.length - 1];
+  }
+
+  function nodeHasBgUrl(node) {
+    if (!node || node.nodeType !== 1) return false;
+    var inl = (node.style && (node.style.backgroundImage || node.style.background)) || "";
+    if (inl.indexOf("url(") !== -1) return true;
+    var cs = window.getComputedStyle(node);
+    return !!(cs && cs.backgroundImage && cs.backgroundImage.indexOf("url(") !== -1);
+  }
+
+  /* Returns true if node IS a visual media element OR contains any descendant image / bg-url */
+  function containsVisualMedia(node) {
+    if (!node || node.nodeType !== 1) return false;
+    var t = node.tagName;
+    if (t === "IMG" || t === "PICTURE" || t === "SOURCE" || t === "SVG" || t === "CANVAS" || t === "VIDEO") return true;
+    if (nodeHasBgUrl(node)) return true;
+    if (node.querySelector && node.querySelector("img, picture, svg, canvas, video")) return true;
+    var all = node.querySelectorAll ? node.querySelectorAll("*") : [];
+    for (var i = 0; i < all.length; i++) {
+      if (nodeHasBgUrl(all[i])) return true;
+    }
+    return false;
+  }
+
+  /* Clean ONLY non-visual text/pill overlays inside dedicated photo banners while preserving ALL images */
+  function cleanBannerOverlaysSafely() {
+    var app = document.getElementById("corp-app");
+    if (!app) return;
+
+    /* A. Strip dark gradient layers from any element that has BOTH gradient AND url(...), keeping url(...)! */
+    var allNodes = app.querySelectorAll("*");
+    for (var n = 0; n < allNodes.length; n++) {
+      var el = allNodes[n];
+      var cs = window.getComputedStyle(el);
+      var bgImg = (el.style && el.style.backgroundImage) || (cs && cs.backgroundImage) || "";
+      if (bgImg.indexOf("url(") !== -1 && bgImg.indexOf("gradient") !== -1) {
+        var cleanUrl = extractCssUrl(bgImg);
+        if (cleanUrl) {
+          el.style.setProperty("background-image", cleanUrl, "important");
+          el.style.setProperty("background-size", "cover", "important");
+          el.style.setProperty("background-position", "center", "important");
+          el.style.setProperty("background-repeat", "no-repeat", "important");
+          el.style.setProperty("background-color", "#E0F2FE", "important");
+        }
+      }
+    }
+
+    /* B. Inside dedicated card photo headers, relocate any title below and hide ONLY pure text/badge overlays */
+    var banners = app.querySelectorAll(".portal-sc-banner, .brand-photo-header, .corp-card-photo, .corp-photo-wrap, .kf-photo, .cat-photo, .ms-photo");
+    for (var b = 0; b < banners.length; b++) {
+      var banner = banners[b];
+      var kids = Array.prototype.slice.call(banner.children);
+      for (var k = 0; k < kids.length; k++) {
+        var child = kids[k];
+
+        /* NEVER hide a child that IS an image or CONTAINS images (e.g. 4-package strip <div> or <a><img></a>)! */
+        if (containsVisualMedia(child)) {
+          child.style.removeProperty("display");
+          /* If this wrapper has both images AND floating text pills inside it, hide only non-visual pill children */
+          var subKids = Array.prototype.slice.call(child.children);
+          for (var sk = 0; sk < subKids.length; sk++) {
+            if (!containsVisualMedia(subKids[sk])) {
+              var subH = (subKids[sk].tagName === "H2" || subKids[sk].tagName === "H3" || subKids[sk].tagName === "H4")
+                ? subKids[sk]
+                : (subKids[sk].querySelector ? subKids[sk].querySelector("h2, h3, h4") : null);
+              if (subH && banner.nextElementSibling && !banner.nextElementSibling.querySelector("h2, h3, h4, .ed-relocated-card-title")) {
+                var hNew = document.createElement("h3");
+                hNew.className = "ed-relocated-card-title";
+                hNew.textContent = (subH.textContent || "").replace(/\s+/g, " ").trim();
+                if (hNew.textContent) banner.nextElementSibling.insertBefore(hNew, banner.nextElementSibling.firstChild);
+              }
+              subKids[sk].style.setProperty("display", "none", "important");
+            }
+          }
+          continue;
+        }
+
+        /* Child has ZERO images: relocate any heading to card body below, then hide the overlay badge/scrim */
+        var heading = (child.tagName === "H2" || child.tagName === "H3" || child.tagName === "H4")
+          ? child
+          : (child.querySelector ? child.querySelector("h2, h3, h4") : null);
+
+        if (heading && banner.nextElementSibling) {
+          var bodyBox = banner.nextElementSibling;
+          if (!bodyBox.querySelector("h2, h3, h4, .ed-relocated-card-title")) {
+            var cleanH3 = document.createElement("h3");
+            cleanH3.className = "ed-relocated-card-title";
+            cleanH3.textContent = (heading.textContent || "").replace(/\s+/g, " ").trim();
+            if (cleanH3.textContent) {
+              bodyBox.insertBefore(cleanH3, bodyBox.firstChild);
+            }
+          }
+        }
+        child.style.setProperty("display", "none", "important");
+      }
+    }
+  }
+
   function getEffectiveBg(el) {
     var cur = el;
     while (cur && cur.nodeType === 1) {
       var cs = window.getComputedStyle(cur);
       var bg = parseRgb(cs.backgroundColor);
       if (bg && bg.a >= 0.65) return bg;
-      if (cs.backgroundImage && cs.backgroundImage !== "none" && cs.backgroundImage.indexOf("gradient") !== -1) {
+      if (cs.backgroundImage && cs.backgroundImage !== "none" && cs.backgroundImage.indexOf("gradient") !== -1 && cs.backgroundImage.indexOf("url(") === -1) {
         if (cs.backgroundImage.indexOf("15, 23, 42") !== -1 || cs.backgroundImage.indexOf("11, 31, 58") !== -1 || cs.backgroundImage.indexOf("7, 20, 38") !== -1) {
           return { r: 12, g: 26, b: 48, a: 1 };
         }
@@ -36,61 +157,6 @@
     return { r: 248, g: 250, b: 252, a: 1 };
   }
 
-  /* Universal Pure-Image Cleaner: strips overlays, pills, captions & gradients over photos */
-  function purifyAllImageContainers() {
-    var app = document.getElementById("corp-app");
-    if (!app) return;
-
-    var imgs = app.querySelectorAll("img");
-    for (var i = 0; i < imgs.length; i++) {
-      var img = imgs[i];
-      var frame = img.parentElement;
-      if (!frame || frame.tagName === "BODY" || frame.tagName === "MAIN" || frame.tagName === "SECTION") continue;
-
-      /* Only treat tight photo wrappers (where the image fills/anchors the wrapper, not a wide 2-col row) */
-      var directBlocks = 0;
-      for (var c = 0; c < frame.children.length; c++) {
-        var ch = frame.children[c];
-        if (ch !== img && (ch.tagName === "P" || ch.tagName === "TABLE" || ch.tagName === "UL" || ch.tagName === "FORM")) {
-          directBlocks++;
-        }
-      }
-      if (directBlocks > 0) continue;
-
-      /* Remove inline gradient overlays on the photo wrapper */
-      if (frame.style && frame.style.backgroundImage && frame.style.backgroundImage.indexOf("gradient") !== -1) {
-        frame.style.backgroundImage = "none";
-      }
-
-      /* Inspect sibling elements inside the photo frame */
-      var siblings = Array.prototype.slice.call(frame.children);
-      for (var s = 0; s < siblings.length; s++) {
-        var sib = siblings[s];
-        if (sib === img || sib.tagName === "PICTURE" || sib.tagName === "SOURCE") continue;
-
-        /* Check if this overlay holds the card's primary heading (e.g. Scarlett the Cat in .portal-sc-banner) */
-        var headingInside = (sib.tagName === "H2" || sib.tagName === "H3" || sib.tagName === "H4")
-          ? sib
-          : (sib.querySelector ? sib.querySelector("h2, h3, h4") : null);
-
-        if (headingInside && frame.nextElementSibling) {
-          var cardBody = frame.nextElementSibling;
-          if (!cardBody.querySelector("h2, h3, h4, .ed-relocated-card-title")) {
-            var cleanH3 = document.createElement("h3");
-            cleanH3.className = "ed-relocated-card-title";
-            cleanH3.textContent = (headingInside.textContent || "").replace(/\s+/g, " ").trim();
-            if (cleanH3.textContent) {
-              cardBody.insertBefore(cleanH3, cardBody.firstChild);
-            }
-          }
-        }
-
-        /* Hide all tags, pills, overlaid text, zoom icons & gradient scrim divs inside the image frame */
-        sib.style.setProperty("display", "none", "important");
-      }
-    }
-  }
-
   function enforceSkyBlueAndContrast() {
     var scopes = document.querySelectorAll("header, main, footer");
     for (var s = 0; s < scopes.length; s++) {
@@ -98,14 +164,17 @@
       for (var i = 0; i < all.length; i++) {
         var el = all[i];
         var tag = el.tagName;
-        if (tag === "SCRIPT" || tag === "STYLE" || tag === "IMG" || tag === "SVG" || tag === "PATH") continue;
+        if (tag === "SCRIPT" || tag === "STYLE" || tag === "IMG" || tag === "PICTURE" || tag === "SVG" || tag === "PATH") continue;
         if (el.id === "corp-pkg-lightbox" || el.closest("#corp-pkg-lightbox")) continue;
 
         var cs = window.getComputedStyle(el);
         if (cs.display === "none") continue;
 
+        /* CRITICAL: If this element has a background-image url(...), NEVER overwrite its background! */
+        if (nodeHasBgUrl(el)) continue;
+
         var bg = parseRgb(cs.backgroundColor);
-        var hasDarkGrad = cs.backgroundImage && (
+        var hasDarkGrad = cs.backgroundImage && cs.backgroundImage.indexOf("url(") === -1 && (
           cs.backgroundImage.indexOf("11, 31, 58") !== -1 ||
           cs.backgroundImage.indexOf("7, 20, 38") !== -1 ||
           cs.backgroundImage.indexOf("15, 23, 42") !== -1
@@ -113,20 +182,25 @@
 
         var isDarkNavyBg = hasDarkGrad || (bg && bg.a >= 0.7 && bg.r < 42 && bg.g < 65 && bg.b < 110 && luma(bg) < 62);
         if (isDarkNavyBg) {
-          var isSmallControl = (tag === "BUTTON" || tag === "A" || el.offsetHeight < 50) && el.offsetWidth < 340;
-          if (isSmallControl) {
-            el.style.setProperty("background", "#0EA5E9", "important");
+          /* Any button or link CTA (regardless of width!) gets crisp #0284C7 primary blue */
+          var isInteractiveBtn = (tag === "BUTTON" || tag === "A" || (el.offsetHeight < 54 && el.offsetWidth < 360));
+          if (isInteractiveBtn) {
+            el.style.setProperty("background", "#0284C7", "important");
             el.style.setProperty("border-color", "#0284C7", "important");
             el.style.setProperty("color", "#FFFFFF", "important");
             continue;
           } else {
-            el.style.setProperty("background", "linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 100%)", "important");
+            el.style.setProperty("background-color", "#E0F2FE", "important");
+            if (hasDarkGrad) {
+              el.style.setProperty("background-image", "linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 100%)", "important");
+            }
             el.style.setProperty("border-color", "#7DD3FC", "important");
             el.style.setProperty("color", "#0F172A", "important");
           }
         }
 
         if (el.classList.contains("sp-wm-sis") || el.classList.contains("sp-wm-pet")) continue;
+        if (el.closest("a.corp-btn-primary, a.corp-btn-orange, button.corp-btn-primary, .br9-print-btn, .ct8-chip.is-on, .s4-rfq-toggle.is-picked")) continue;
 
         var effBg = getEffectiveBg(el);
         var bgL = luma(effBg);
@@ -149,12 +223,12 @@
 
   function simplifyTopbar() {
     var topbar = document.querySelector(".corp-topbar");
-    if (!topbar || topbar.getAttribute("data-ed-top6") === "1") return;
+    if (!topbar || topbar.getAttribute("data-ed-top7") === "1") return;
     var inner = topbar.querySelector(".corp-topbar-inner") || topbar.firstElementChild;
     if (inner && inner.children.length >= 2) {
       inner.children[1].innerHTML = '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" style="color:#0369A1;font-weight:700;text-decoration:none;font-size:11.5px;">PT. SISTAR Indonesia ↗</a>';
     }
-    topbar.setAttribute("data-ed-top6", "1");
+    topbar.setAttribute("data-ed-top7", "1");
   }
 
   function stripDecorativeEmojis() {
@@ -169,136 +243,34 @@
     }
   }
 
-  function simplifyCardActions() {
-    var page = document.body.getAttribute("data-corp-page") || "";
-    if (page === "brands" || page === "solutions" || page === "proposals" || page === "partnership" || page === "about" || page === "contact" || page === "brochure") return;
-    var app = document.getElementById("corp-app");
-    if (!app) return;
-    var boxes = app.querySelectorAll("div");
-    for (var i = 0; i < boxes.length; i++) {
-      var box = boxes[i];
-      if (box.getAttribute("data-ed-act6") === "1") continue;
-      if (box.closest("nav, header, footer, form, table, .c18-tabs, .corp-hero")) continue;
-      var kids = box.children;
-      if (kids.length < 3) continue;
-      var allA = true, hashCnt = 0;
-      for (var k = 0; k < kids.length; k++) {
-        if (kids[k].tagName !== "A") { allA = false; break; }
-        if ((kids[k].getAttribute("href") || "").charAt(0) === "#") hashCnt++;
-      }
-      if (!allA) continue;
-      if (hashCnt === kids.length) {
-        box.style.display = "none";
-        box.setAttribute("data-ed-act6", "1");
-        continue;
-      }
-      var primary = kids[0].cloneNode(true);
-      box.innerHTML = "";
-      box.className = "ed-clean-actions";
-      box.appendChild(primary);
-      box.setAttribute("data-ed-act6", "1");
-    }
-  }
-
+  /* Lossless sentence breathing — preserves 100% of characters including decimals like 50g–8.5kg */
   function enhanceParagraphBreathing() {
     var app = document.getElementById("corp-app");
     if (!app) return;
     var paras = app.querySelectorAll("p");
     for (var i = 0; i < paras.length; i++) {
       var p = paras[i];
-      if (p.getAttribute("data-ed-breath") === "1") continue;
-      p.setAttribute("data-ed-breath", "1");
+      if (p.getAttribute("data-ed-breath2") === "1") continue;
+      p.setAttribute("data-ed-breath2", "1");
       if (p.children.length > 0) { p.classList.add("ed-para-rich"); continue; }
-      var txt = p.textContent || "";
-      if (txt.length < 200) continue;
-      var parts = txt.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g);
-      if (!parts || parts.length < 2) continue;
-      var groups = [], buf = "";
-      for (var s = 0; s < parts.length; s++) {
-        buf += parts[s];
-        if (buf.length >= 120 || s === parts.length - 1) { groups.push(buf); buf = ""; }
-      }
-      if (groups.length < 2) continue;
+
+      var rawTxt = (p.textContent || "").trim();
+      if (rawTxt.length < 185) continue;
+
+      /* Split ONLY after [lowercase/digit/)/%] + [.!?] + whitespace + [Capital letter] */
+      var marked = rawTxt.replace(/([a-z0-9)%\]"”][.!?])\s+([A-Z])/g, "$1\u0000$2");
+      var parts = marked.split("\u0000");
+      if (parts.length < 2) continue;
+
       p.innerHTML = "";
-      for (var g = 0; g < groups.length; g++) {
+      for (var g = 0; g < parts.length; g++) {
         var sp = document.createElement("span");
         sp.className = "ed-para-seg";
-        sp.textContent = groups[g];
+        sp.textContent = parts[g];
         p.appendChild(sp);
       }
     }
   }
-
-  function runPass() {
-    if (busy) return;
-    busy = true;
-    try {
-      simplifyTopbar();
-      purifyAllImageContainers();
-      stripDecorativeEmojis();
-      simplifyCardActions();
-      enhanceParagraphBreathing();
-      enforceSkyBlueAndContrast();
-    } finally {
-      busy = false;
-    }
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setTimeout(runPass, 45); });
-  } else {
-    setTimeout(runPass, 45);
-  }
-
-  if (window.MutationObserver) {
-    var obs = new MutationObserver(function () { if (!busy) setTimeout(runPass, 50); });
-    var attach = function () { if (document.body) obs.observe(document.body, { childList: true, subtree: true }); };
-    if (document.body) attach(); else document.addEventListener("DOMContentLoaded", attach);
-  }
-})();
-
-/* Quietly ensure ./brochure.html is accessible from the corporate footer without touching the top nav */
-(function () {
-  function ensureFooterBrochureLink() {
-    var ftr = document.getElementById("corp-footer") || document.querySelector("footer");
-    if (!ftr || ftr.querySelector("a[href*='brochure.html']")) return;
-    var firstUl = ftr.querySelector("ul");
-    if (firstUl) {
-      var isId = (document.documentElement.getAttribute("lang") || "").toLowerCase() === "id";
-      var li = document.createElement("li");
-      li.setAttribute("data-ed-brochure-ftr", "1");
-      li.innerHTML = '<a href="./brochure.html">' + (isId ? "Kompendium & Brosur (PDF)" : "Executive Compendium (PDF)") + '</a>';
-      firstUl.appendChild(li);
-    }
-  }
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setTimeout(ensureFooterBrochureLink, 90); });
-  } else {
-    setTimeout(ensureFooterBrochureLink, 90);
-  }
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("[data-corp-lang], .corp-lang-btn") : null;
-    if (btn) setTimeout(ensureFooterBrochureLink, 110);
-  });
-})();
-
-/* === GLOBAL ACTIVE LANG HELPER === */
-(function () {
-  window.__SISPET_GET_LANG = function () {
-    var act = document.querySelector("[data-corp-lang].is-active, .corp-lang-btn.is-active");
-    if (act) {
-      var code = (act.getAttribute("data-corp-lang") || act.textContent || "").trim().toLowerCase();
-      if (code === "id") return "id";
-      if (code === "en") return "en";
-    }
-    try {
-      var saved = (localStorage.getItem("sispet_corp_lang") || localStorage.getItem("sispet_lang") || "").toLowerCase();
-      if (saved === "id") return "id";
-      if (saved === "en") return "en";
-    } catch (e) {}
-    var hl = (document.documentElement.getAttribute("lang") || "").toLowerCase();
-    return hl === "id" ? "id" : "en";
-  };
 
   function syncFooterBrochureLabel() {
     var ftr = document.getElementById("corp-footer") || document.querySelector("footer");
@@ -319,14 +291,30 @@
     }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setTimeout(syncFooterBrochureLabel, 95); });
-  } else {
-    setTimeout(syncFooterBrochureLabel, 95);
+  function runPass() {
+    if (busy) return;
+    busy = true;
+    try {
+      simplifyTopbar();
+      cleanBannerOverlaysSafely();
+      stripDecorativeEmojis();
+      enhanceParagraphBreathing();
+      enforceSkyBlueAndContrast();
+      syncFooterBrochureLabel();
+    } finally {
+      busy = false;
+    }
   }
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("[data-corp-lang], .corp-lang-btn") : null;
-    if (btn) setTimeout(syncFooterBrochureLabel, 115);
-  });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(runPass, 45); });
+  } else {
+    setTimeout(runPass, 45);
+  }
+
+  if (window.MutationObserver) {
+    var obs = new MutationObserver(function () { if (!busy) setTimeout(runPass, 50); });
+    var attach = function () { if (document.body) obs.observe(document.body, { childList: true, subtree: true }); };
+    if (document.body) attach(); else document.addEventListener("DOMContentLoaded", attach);
+  }
 })();
-/* === END GLOBAL ACTIVE LANG HELPER === */
