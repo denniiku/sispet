@@ -1,0 +1,533 @@
+/* ==========================================================================
+   sisPet Inc. — Step 8 Minimalist Contact Desk, Smart Brief Builder &
+                 5-Team Nutritional / Analytical / Regulatory Protocols CSS
+   - Pure unobstructed images (zero tags, zero overlaid text, zero gradients)
+   - Bright sky-blue (#E0F2FE ~ #BAE6FD) & crisp white surfaces with readable ink
+   ========================================================================== */
+
+body[data-corp-page="contact"] main#corp-app {
+  background: #FFFFFF;
+}
+
+.ct8-hero {
+  padding: 72px 0 60px !important;
+  background: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 52%, #F0F9FF 100%) !important;
+  border-bottom: 1px solid #7DD3FC !important;
+}
+
+.ct8-eyebrow {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0369A1 !important;
+  margin-bottom: 14px;
+}
+
+.ct8-hero-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.ct8-hero h1 {
+  font-size: clamp(30px, 3.3vw, 44px);
+  font-weight: 800;
+  color: #0F172A !important;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin: 0 0 16px;
+  max-width: 25ch;
+}
+
+.ct8-hero p {
+  font-size: 16.2px;
+  line-height: 1.82 !important;
+  color: #1E3A5F !important;
+  max-width: 66ch;
+  margin: 0;
+}
+
+.ct8-panorama {
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #BAE6FD;
+  background: #FFFFFF;
+  box-shadow: 0 18px 42px -18px rgba(2, 132, 199, 0.18);
+}
+
+.ct8-panorama img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+/* Section 1: Spacious 2-Column Direct Concierge + Smart Brief Builder */
+.ct8-workspace-sec {
+  padding: 88px 0 !important;
+  background: #F0F9FF;
+}
+
+.ct8-workspace-grid {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.ct8-concierge-card {
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 12px 32px -16px rgba(2, 132, 199, 0.1);
+}
+
+.ct8-concierge-photo {
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: #F8FAFC;
+}
+
+.ct8-concierge-photo img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.ct8-concierge-card h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 0 0 12px;
+  line-height: 1.28;
+}
+
+.ct8-concierge-card p {
+  font-size: 14.6px;
+  line-height: 1.8 !important;
+  color: #334155 !important;
+  margin: 0 0 22px;
+}
+
+.ct8-direct-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid #E2E8F0;
+}
+
+.ct8-direct-item {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+}
+
+.ct8-direct-item small {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0284C7 !important;
+  margin-bottom: 4px;
+}
+
+.ct8-direct-item a,
+.ct8-direct-item strong {
+  font-size: 15px;
+  font-weight: 800;
+  color: #0F172A !important;
+  text-decoration: none;
+}
+
+.ct8-direct-item a:hover {
+  color: #EA580C !important;
+}
+
+/* Right Column: Smart B2B / Procurement / ODM Brief Builder */
+.ct8-builder-card {
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  padding: 38px 40px;
+  box-shadow: 0 14px 38px -18px rgba(2, 132, 199, 0.12);
+}
+
+.ct8-builder-card h2 {
+  font-size: clamp(22px, 2.2vw, 27px);
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 0 0 10px;
+  line-height: 1.26;
+}
+
+.ct8-builder-lead {
+  font-size: 14.8px;
+  line-height: 1.78 !important;
+  color: #475569 !important;
+  margin: 0 0 28px;
+}
+
+.ct8-form-group {
+  margin-bottom: 26px;
+}
+
+.ct8-label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #0F172A !important;
+  margin-bottom: 10px;
+  letter-spacing: 0.01em;
+}
+
+.ct8-input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.ct8-input,
+.ct8-select,
+.ct8-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #CBD5E1;
+  background: #F8FAFC;
+  color: #0F172A !important;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.ct8-input:focus,
+.ct8-select:focus,
+.ct8-textarea:focus {
+  outline: none;
+  border-color: #0284C7;
+  background: #FFFFFF;
+}
+
+.ct8-textarea {
+  min-height: 88px;
+  resize: vertical;
+  line-height: 1.65;
+}
+
+.ct8-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.ct8-chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid #CBD5E1;
+  background: #F8FAFC;
+  color: #334155 !important;
+  font-size: 12.8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ct8-chip:hover {
+  border-color: #38BDF8;
+  background: #F0F9FF;
+  color: #0369A1 !important;
+}
+
+.ct8-chip.is-on {
+  background: #0284C7 !important;
+  border-color: #0284C7 !important;
+  color: #FFFFFF !important;
+}
+
+.ct8-preview-box {
+  margin-top: 24px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: #F0F9FF;
+  border: 1px solid #7DD3FC;
+}
+
+.ct8-preview-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.ct8-preview-head strong {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0369A1 !important;
+}
+
+.ct8-copy-btn {
+  padding: 5px 12px;
+  border-radius: 8px;
+  border: 1px solid #7DD3FC;
+  background: #FFFFFF;
+  color: #0369A1 !important;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ct8-preview-pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12.4px;
+  line-height: 1.68;
+  color: #0F172A !important;
+}
+
+.ct8-dispatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+/* Section 2: 5 Dedicated Operational, Nutritional & Regulatory Desks (Pure Photos 02 ~ 06) */
+.ct8-desks-sec {
+  padding: 88px 0 !important;
+  background: #FFFFFF;
+  border-top: 1px solid #BAE6FD;
+  border-bottom: 1px solid #BAE6FD;
+}
+
+.ct8-desk-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  margin-top: 34px;
+}
+
+.ct8-desk-row {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 46px;
+  align-items: center;
+  background: #F8FAFC;
+  border: 1px solid #BAE6FD;
+  border-radius: 24px;
+  padding: 34px;
+}
+
+.ct8-desk-row:nth-child(even) .ct8-desk-photo {
+  order: 2;
+}
+
+.ct8-desk-photo {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.ct8-desk-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.36s ease;
+}
+
+.ct8-desk-row:hover .ct8-desk-photo img {
+  transform: scale(1.022);
+}
+
+.ct8-desk-step {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0284C7 !important;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.ct8-desk-body h3 {
+  font-size: clamp(20px, 2.1vw, 25px);
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 0 0 12px;
+  line-height: 1.28;
+}
+
+.ct8-desk-body p {
+  font-size: 14.8px;
+  line-height: 1.82 !important;
+  color: #334155 !important;
+  margin: 0 0 16px;
+}
+
+.ct8-protocol-box {
+  padding: 14px 18px;
+  border-radius: 13px;
+  background: #FFFFFF;
+  border-left: 3.5px solid #0EA5E9;
+}
+
+.ct8-protocol-box p {
+  margin: 0 !important;
+  font-size: 13.7px !important;
+  line-height: 1.74 !important;
+  color: #1E3A5F !important;
+}
+
+/* Section 3: Pre-Contract Scientific Evaluation & Regional Corridor Trio (Pure Photos 07 ~ 09) */
+.ct8-onboard-sec {
+  padding: 88px 0 !important;
+  background: #F0F9FF;
+}
+
+.ct8-onboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 34px;
+}
+
+.ct8-onboard-card {
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 28px -16px rgba(2, 132, 199, 0.08);
+}
+
+.ct8-onboard-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.ct8-onboard-body {
+  padding: 26px 28px 30px;
+  flex: 1;
+}
+
+.ct8-onboard-body h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #0F172A !important;
+  margin: 8px 0 12px;
+  line-height: 1.32;
+}
+
+.ct8-onboard-body p {
+  font-size: 14.3px;
+  line-height: 1.8 !important;
+  color: #334155 !important;
+  margin: 0;
+}
+
+/* Section 4: Technical Dossier & Desk Responsibility Matrix */
+.ct8-matrix-sec {
+  padding: 84px 0 96px !important;
+  background: #FFFFFF;
+  border-top: 1px solid #BAE6FD;
+}
+
+.ct8-table-wrap {
+  margin-top: 26px;
+  background: #FFFFFF;
+  border: 1px solid #BAE6FD;
+  border-radius: 18px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ct8-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13.6px;
+}
+
+.ct8-table th {
+  text-align: left;
+  padding: 15px 20px;
+  background: #E0F2FE !important;
+  border-bottom: 2px solid #7DD3FC !important;
+  color: #0C4A6E !important;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ct8-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #F1F5F9;
+  color: #334155 !important;
+  line-height: 1.66;
+  vertical-align: top;
+}
+
+.ct8-table tr:last-child td {
+  border-bottom: none;
+}
+
+.ct8-table td:first-child {
+  font-weight: 800;
+  color: #0F172A !important;
+  width: 21%;
+}
+
+@media (max-width: 1040px) {
+  .ct8-workspace-grid,
+  .ct8-desk-row,
+  .ct8-onboard-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .ct8-desk-row:nth-child(even) .ct8-desk-photo {
+    order: 0;
+  }
+  .ct8-builder-card,
+  .ct8-concierge-card,
+  .ct8-desk-row {
+    padding: 24px 22px;
+  }
+  .ct8-panorama img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 640px) {
+  .ct8-input-grid {
+    grid-template-columns: 1fr;
+  }
+  .ct8-dispatch-row .corp-btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
