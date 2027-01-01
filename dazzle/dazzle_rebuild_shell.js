@@ -207,7 +207,7 @@
             '<li><a href="./product__dry-food-cat-dazzle-all-life-stages.html">03 • Cat Chicken &amp; Salmon (FLUTD)</a></li>' +
             '<li><a href="./product__soft-dog-food-dazzle-tear-stain.html">04 • Soft Hand-Cook — Tear Stains</a></li>' +
             '<li><a href="./product__soft-dog-food-lamb-rice-all-life-stages.html">05 • Soft Hand-Cook — Bronchi</a></li>' +
-            '<li><a href="./brochure.html" style="color:#FDE68A;">' + tx("📄 Kompendium &amp; Brosur Nutrisi", "📄 Nutritional Compendium Brochure") + '</a></li>' +
+            '<li><a href="./media-gallery.html">' + tx("🎬 Galeri Video &amp; Arsip Visual Lengkap", "🎬 Complete Video &amp; Visual Gallery") + '</a></li><li><a href="./brochure.html" style="color:#FDE68A;">' + tx("📄 Kompendium &amp; Brosur Nutrisi", "📄 Nutritional Compendium Brochure") + '</a></li>' +
           '</ul>' +
         '</div>' +
 
