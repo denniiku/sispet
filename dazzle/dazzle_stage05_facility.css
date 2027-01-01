@@ -1,0 +1,200 @@
+/* ==========================================================================
+   DAZZLE Indonesia — Stage 5/20 Facility Capabilities & Quality Assurance CSS
+   Spacious consumer-trust layout highlighting cleanroom & analytical rigor
+   ========================================================================== */
+.dzr-fac-subnav {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px -10px rgba(15, 23, 42, 0.08);
+}
+.dzr-fac-subnav a {
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--dzr-ink-muted);
+  transition: all 0.15s ease;
+}
+.dzr-fac-subnav a.is-current,
+.dzr-fac-subnav a:hover {
+  background: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+}
+
+.dzr-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--dzr-bg-sky);
+  border: 1px solid var(--dzr-border-sky);
+  color: var(--dzr-pet-sky-dk);
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.dzr-spec-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+  border-top: 1px solid var(--dzr-border);
+}
+.dzr-spec-list li {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--dzr-border);
+  font-size: 13.8px;
+  line-height: 1.65;
+  color: var(--dzr-ink-body);
+}
+.dzr-spec-list li:last-child {
+  border-bottom: none;
+}
+.dzr-spec-list strong {
+  color: var(--dzr-ink);
+}
+.dzr-section.is-deep .dzr-spec-list,
+.dzr-section.is-forest .dzr-spec-list {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+.dzr-section.is-deep .dzr-spec-list li,
+.dzr-section.is-forest .dzr-spec-list li {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+  color: var(--dzr-on-dark-sub);
+}
+.dzr-section.is-deep .dzr-spec-list strong,
+.dzr-section.is-forest .dzr-spec-list strong {
+  color: #FFFFFF;
+}
+
+.dzr-pack-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+.dzr-pack-tab {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--dzr-border);
+  background: #FFFFFF;
+  color: var(--dzr-ink-body);
+  font-family: var(--dzr-font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.dzr-pack-tab.is-active {
+  background: var(--dzr-pet-sky-dk);
+  border-color: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px -8px rgba(2, 132, 199, 0.45);
+}
+
+.dzr-zero-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+}
+.dzr-zero-box {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 16px;
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: var(--dzr-shadow-soft);
+}
+.dzr-zero-num {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 122, 0, 0.12);
+  color: var(--dzr-sis-orange-dk);
+  font-family: var(--dzr-font-mono);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.dzr-zero-box strong {
+  display: block;
+  font-size: 15px;
+  color: var(--dzr-ink);
+  margin-bottom: 6px;
+}
+.dzr-zero-box span {
+  display: block;
+  font-size: 12.8px;
+  line-height: 1.58;
+  color: var(--dzr-ink-muted);
+}
+
+.dzr-cert-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-left: 4px solid var(--dzr-pet-sky-dk);
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow: var(--dzr-shadow-soft);
+}
+.dzr-cert-card small {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dzr-pet-sky-dk);
+  margin-bottom: 6px;
+}
+.dzr-cert-card strong {
+  display: block;
+  font-size: 16.5px;
+  color: var(--dzr-ink);
+  margin-bottom: 8px;
+}
+.dzr-cert-card p {
+  margin: 0;
+  font-size: 13.6px;
+  line-height: 1.68;
+  color: var(--dzr-ink-body);
+}
+
+.dzr-fac-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+.dzr-fac-imgbox {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 16px;
+  padding: 12px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px -10px rgba(15, 23, 42, 0.08);
+}
+.dzr-fac-imgbox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+@media (max-width: 1024px) {
+  .dzr-zero-strip { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .dzr-zero-strip { grid-template-columns: 1fr; }
+}
