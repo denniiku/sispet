@@ -1,0 +1,232 @@
+/* ==========================================================================
+   DAZZLE Indonesia — Shared Technical Product Detail Page (PDP) Stylesheet
+   Used across Stages 9–13 (Formulas 01–05)
+   Spacious, clinical-grade technical presentation for discerning pet parents
+   ========================================================================== */
+
+.dzr-pdp-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+.dzr-pdp-sw-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1.5px solid var(--dzr-border);
+  background: #FFFFFF;
+  color: var(--dzr-ink-muted);
+  font-family: var(--dzr-font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+.dzr-pdp-sw-link:hover {
+  border-color: var(--dzr-pet-sky);
+  color: var(--dzr-pet-sky-dk);
+}
+.dzr-pdp-sw-link.is-current {
+  background: var(--dzr-pet-sky-dk);
+  border-color: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+  box-shadow: 0 8px 18px -6px rgba(2, 132, 199, 0.42);
+}
+
+.dzr-breed-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 22px;
+}
+.dzr-breed-chip {
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  font-size: 12.6px;
+  font-weight: 700;
+  color: var(--dzr-ink-body);
+}
+
+.dzr-ga-ribbon {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin-top: 44px;
+}
+.dzr-ga-tile {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-top: 3px solid var(--dzr-pet-sky-dk);
+  border-radius: 16px;
+  padding: 18px 16px;
+  box-shadow: var(--dzr-shadow-soft);
+}
+.dzr-ga-tile:nth-child(even) {
+  border-top-color: var(--dzr-sis-orange);
+}
+.dzr-ga-tile small {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--dzr-ink-muted);
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.dzr-ga-tile strong {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--dzr-ink);
+  line-height: 1.2;
+}
+.dzr-ga-tile span {
+  display: block;
+  font-size: 12px;
+  color: var(--dzr-ink-muted);
+  margin-top: 4px;
+}
+
+.dzr-ing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.dzr-ing-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 18px;
+  padding: 26px 24px;
+  box-shadow: var(--dzr-shadow-soft);
+}
+.dzr-ing-role {
+  display: inline-block;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--dzr-pet-sky-dk);
+  background: var(--dzr-bg-sky);
+  border: 1px solid var(--dzr-border-sky);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+.dzr-ing-card h3 {
+  margin: 0 0 8px;
+  font-size: 17.5px;
+  font-weight: 800;
+  color: var(--dzr-ink);
+}
+.dzr-ing-card p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.72;
+  color: var(--dzr-ink-body);
+}
+
+.dzr-pack-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 26px 0;
+}
+.dzr-pack-choice {
+  text-align: left;
+  background: #FFFFFF;
+  border: 2px solid var(--dzr-border);
+  border-radius: 18px;
+  padding: 22px 20px;
+  cursor: pointer;
+  font-family: var(--dzr-font-sans);
+  transition: all 0.16s ease;
+}
+.dzr-pack-choice:hover {
+  border-color: var(--dzr-pet-sky);
+}
+.dzr-pack-choice.is-selected {
+  border-color: var(--dzr-pet-sky-dk);
+  background: var(--dzr-bg-sky);
+  box-shadow: 0 12px 26px -10px rgba(2, 132, 199, 0.35);
+}
+.dzr-pack-choice small {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--dzr-sis-orange-dk);
+  margin-bottom: 6px;
+}
+.dzr-pack-choice strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--dzr-ink);
+  margin-bottom: 6px;
+}
+.dzr-pack-choice span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.62;
+  color: var(--dzr-ink-body);
+}
+
+.dzr-tip-banner {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FFFFFF 100%);
+  border: 1.5px solid #FDE68A;
+  border-radius: 20px;
+  padding: 28px 30px;
+  margin-top: 34px;
+}
+
+.dzr-pdp-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+}
+.dzr-pdp-imgbox {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 16px;
+  padding: 12px;
+  height: 195px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dzr-pdp-imgbox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+.dzr-kr-strip {
+  max-width: 860px;
+  margin: 28px auto 0;
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--dzr-shadow-soft);
+}
+.dzr-kr-strip img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .dzr-ga-ribbon { grid-template-columns: repeat(3, 1fr); }
+  .dzr-ing-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 780px) {
+  .dzr-pack-selector { grid-template-columns: 1fr; }
+  .dzr-ga-ribbon { grid-template-columns: repeat(2, 1fr); }
+  .dzr-ing-grid { grid-template-columns: 1fr; }
+}
