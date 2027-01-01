@@ -1,0 +1,443 @@
+{
+  "key": "cat-chicken-salmon",
+  "sourceUrl": "https://dazzlepetfood.com/product/dry-food-cat-dazzle-all-life-stages/",
+  "scrapedAt": "2027-01-01T14:40:50.882Z",
+  "title": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages) - Dazzle",
+  "h1": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages)",
+  "imageCount": 27,
+  "uniqueFilesSaved": 22,
+  "images": [
+    {
+      "role": "product_gallery",
+      "alt": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages)",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-3.png",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/01_Untitled-3.png",
+      "bytes": 883319,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages) - Image 2",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/27_%EC%88%98%EC%A0%953.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/02_27__EC_88_98_EC_A0_953.jpg",
+      "bytes": 522338,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages) - Image 3",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner-4.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/03_Banner-4.jpg",
+      "bytes": 423889,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages) - Image 4",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2222222222222222.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/04_2222222222222222.jpg",
+      "bytes": 665248,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages) - Image 5",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-3.png",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/01_Untitled-3.png",
+      "bytes": 883319,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/27_%EC%88%98%EC%A0%953.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/02_27__EC_88_98_EC_A0_953.jpg",
+      "bytes": 522338,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner-4.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/03_Banner-4.jpg",
+      "bytes": 423889,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2222222222222222.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/04_2222222222222222.jpg",
+      "bytes": 665248,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": true
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/06_1-1.jpg",
+      "bytes": 309706,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/07_2-1.jpg",
+      "bytes": 293742,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/3-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/08_3-1.jpg",
+      "bytes": 758133,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/4-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/09_4-1.jpg",
+      "bytes": 597869,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/5-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/10_5-1.jpg",
+      "bytes": 465182,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/6-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/11_6-1.jpg",
+      "bytes": 212665,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/7-2.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/12_7-2.jpg",
+      "bytes": 325195,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/8-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/13_8-1.jpg",
+      "bytes": 318074,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/9-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/14_9-1.jpg",
+      "bytes": 326238,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/10-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/15_10-1.jpg",
+      "bytes": 211182,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/11-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/16_11-1.jpg",
+      "bytes": 283399,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/12-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/17_12-1.jpg",
+      "bytes": 348263,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/13-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/18_13-1.jpg",
+      "bytes": 352811,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/14-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/19_14-1.jpg",
+      "bytes": 373918,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/15-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/20_15-1.jpg",
+      "bytes": 686593,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/16-1.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/21_16-1.jpg",
+      "bytes": 387812,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/17.jpg",
+      "localWebPath": "./storage/scraped/cat-chicken-salmon/images/22_17.jpg",
+      "bytes": 209277,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages)"
+    },
+    {
+      "type": "div",
+      "text": "Dazzle dry cat kibble is a health-supporting food designed for cats of all sizes, rich in essential nutrients. It is scientifically formulated, meticulously researched, and safely manufactured by Dazzle. Packaging Options 70g – 1.5kg – 15kg Product Information Origin: South Korea Manufacturer: Sajo Dongone Co., Ltd. Importer & Distributor: DAZZLE Suitable for: Kittens, adult cats, senior cats, all life stages Dazzle Dry Cat Food Chicken & Salmon Made from fresh chicken and salmon, Dazzle Cat Chicken & Salmon is highly palatable and provides balanced nutrition. Key Features Suitable for all breeds: Triangular-shaped kibble that is easy to chew and swallow, perfect for all cat breeds of any size and weight. Immune & Coat Care: Supports the immune system and helps manage hairball/coat conditions. Urinary Tract Health: Maintains a slightly acidic urine pH. Muscle Support: Optimal nutritional balance for less active cats, supporting muscle health. Joint & Skin Care: Boswellia & MSM help reduce joint inflammation and improve skin health. Odor Control & Regularity: Premium Yucca extract reduces fecal odor. Lactobacillus & Bifidus support intestinal health and prevent constipation. Oral Care: Propolis helps improve oral health. Guaranteed Analysis Crude Protein (min): 32.0% Crude Fat (max): 12.0% Crude Fiber (max): 4.0% Metabolizable Energy (min): 4,150 Kcal/kg Moisture (max): 14.0% Crude Ash (max): 9.0% Calcium (min): 1.2% Phosphorus (min): 0.8% Note: A free 70g sample pack is included with the purchase of a 1.5kg bag. If your cat is not satisfied, we offer a 100% refund and free returns, provided the 1.5kg bag remains intact and unopened."
+    },
+    {
+      "type": "p",
+      "text": "Dazzle dry cat kibble is a health-supporting food designed for cats of all sizes, rich in essential nutrients. It is scientifically formulated, meticulously researched, and safely manufactured by Dazzle."
+    },
+    {
+      "type": "p",
+      "text": "Packaging Options"
+    },
+    {
+      "type": "li",
+      "text": "70g – 1.5kg – 15kg"
+    },
+    {
+      "type": "p",
+      "text": "70g – 1.5kg – 15kg"
+    },
+    {
+      "type": "p",
+      "text": "Product Information"
+    },
+    {
+      "type": "li",
+      "text": "Origin: South Korea"
+    },
+    {
+      "type": "p",
+      "text": "Origin: South Korea"
+    },
+    {
+      "type": "li",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "p",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "li",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "p",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "li",
+      "text": "Suitable for: Kittens, adult cats, senior cats, all life stages"
+    },
+    {
+      "type": "p",
+      "text": "Suitable for: Kittens, adult cats, senior cats, all life stages"
+    },
+    {
+      "type": "p",
+      "text": "Dazzle Dry Cat Food Chicken & Salmon Made from fresh chicken and salmon, Dazzle Cat Chicken & Salmon is highly palatable and provides balanced nutrition."
+    },
+    {
+      "type": "p",
+      "text": "Key Features"
+    },
+    {
+      "type": "li",
+      "text": "Suitable for all breeds: Triangular-shaped kibble that is easy to chew and swallow, perfect for all cat breeds of any size and weight."
+    },
+    {
+      "type": "p",
+      "text": "Suitable for all breeds: Triangular-shaped kibble that is easy to chew and swallow, perfect for all cat breeds of any size and weight."
+    },
+    {
+      "type": "li",
+      "text": "Immune & Coat Care: Supports the immune system and helps manage hairball/coat conditions."
+    },
+    {
+      "type": "p",
+      "text": "Immune & Coat Care: Supports the immune system and helps manage hairball/coat conditions."
+    },
+    {
+      "type": "li",
+      "text": "Urinary Tract Health: Maintains a slightly acidic urine pH."
+    },
+    {
+      "type": "p",
+      "text": "Urinary Tract Health: Maintains a slightly acidic urine pH."
+    },
+    {
+      "type": "li",
+      "text": "Muscle Support: Optimal nutritional balance for less active cats, supporting muscle health."
+    },
+    {
+      "type": "p",
+      "text": "Muscle Support: Optimal nutritional balance for less active cats, supporting muscle health."
+    },
+    {
+      "type": "li",
+      "text": "Joint & Skin Care: Boswellia & MSM help reduce joint inflammation and improve skin health."
+    },
+    {
+      "type": "p",
+      "text": "Joint & Skin Care: Boswellia & MSM help reduce joint inflammation and improve skin health."
+    },
+    {
+      "type": "li",
+      "text": "Odor Control & Regularity: Premium Yucca extract reduces fecal odor. Lactobacillus & Bifidus support intestinal health and prevent constipation."
+    },
+    {
+      "type": "p",
+      "text": "Odor Control & Regularity: Premium Yucca extract reduces fecal odor. Lactobacillus & Bifidus support intestinal health and prevent constipation."
+    },
+    {
+      "type": "li",
+      "text": "Oral Care: Propolis helps improve oral health."
+    },
+    {
+      "type": "p",
+      "text": "Oral Care: Propolis helps improve oral health."
+    },
+    {
+      "type": "p",
+      "text": "Guaranteed Analysis"
+    },
+    {
+      "type": "li",
+      "text": "Crude Protein (min): 32.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Protein (min): 32.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fat (max): 12.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fat (max): 12.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fiber (max): 4.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fiber (max): 4.0%"
+    },
+    {
+      "type": "li",
+      "text": "Metabolizable Energy (min): 4,150 Kcal/kg"
+    },
+    {
+      "type": "p",
+      "text": "Metabolizable Energy (min): 4,150 Kcal/kg"
+    },
+    {
+      "type": "li",
+      "text": "Moisture (max): 14.0%"
+    },
+    {
+      "type": "p",
+      "text": "Moisture (max): 14.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Ash (max): 9.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Ash (max): 9.0%"
+    },
+    {
+      "type": "li",
+      "text": "Calcium (min): 1.2%"
+    },
+    {
+      "type": "p",
+      "text": "Calcium (min): 1.2%"
+    },
+    {
+      "type": "li",
+      "text": "Phosphorus (min): 0.8%"
+    },
+    {
+      "type": "p",
+      "text": "Phosphorus (min): 0.8%"
+    },
+    {
+      "type": "p",
+      "text": "Note: A free 70g sample pack is included with the purchase of a 1.5kg bag. If your cat is not satisfied, we offer a 100% refund and free returns, provided the 1.5kg bag remains intact and unopened."
+    },
+    {
+      "type": "li",
+      "text": "Dry Food For Dogs For Cats"
+    },
+    {
+      "type": "li",
+      "text": "For Dogs"
+    },
+    {
+      "type": "li",
+      "text": "For Cats"
+    },
+    {
+      "type": "li",
+      "text": "Soft Food (2nd-Gen) For Dogs"
+    }
+  ]
+}

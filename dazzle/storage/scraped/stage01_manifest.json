@@ -1,0 +1,1080 @@
+{
+    "images":  [
+                   {
+                       "name":  "Gemini_Generated_Image.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image.png",
+                       "kb":  5432.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(1).png",
+                       "kb":  6464.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(2).png",
+                       "kb":  6669
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(3).png",
+                       "kb":  6383.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(4).png",
+                       "kb":  6663.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(5).png",
+                       "kb":  6118.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(6).png",
+                       "kb":  6200.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(7).png",
+                       "kb":  6985.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(8).png",
+                       "kb":  6983.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027%20(9).png",
+                       "kb":  6271.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_1fed952005f09027.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_1fed952005f09027.png",
+                       "kb":  7559.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(1).png",
+                       "kb":  6141.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (10).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(10).png",
+                       "kb":  6807.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(2).png",
+                       "kb":  6141.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(3).png",
+                       "kb":  6840
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(4).png",
+                       "kb":  7431
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(5).png",
+                       "kb":  5928.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(6).png",
+                       "kb":  6849.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(7).png",
+                       "kb":  6554.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(8).png",
+                       "kb":  8052.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f%20(9).png",
+                       "kb":  7033.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_53ede31a96151c3f.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_53ede31a96151c3f.png",
+                       "kb":  7100.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(1).png",
+                       "kb":  4811.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(2).png",
+                       "kb":  5409
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(3).png",
+                       "kb":  6929.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(4).png",
+                       "kb":  5745
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(5).png",
+                       "kb":  5806.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(6).png",
+                       "kb":  8680.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227%20(7).png",
+                       "kb":  6110.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_54ac70a34aa0f227.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227.png",
+                       "kb":  6849.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(1).png",
+                       "kb":  6023
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(2).png",
+                       "kb":  5432.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(3).png",
+                       "kb":  8037.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(4).png",
+                       "kb":  6364.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(5).png",
+                       "kb":  6235.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(6).png",
+                       "kb":  8428.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(7).png",
+                       "kb":  5823.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(8).png",
+                       "kb":  7795.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10%20(9).png",
+                       "kb":  5281
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_8a752cdc534ddc10.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_8a752cdc534ddc10.png",
+                       "kb":  7470.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(1).png",
+                       "kb":  6945.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (10).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(10).png",
+                       "kb":  7793
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(2).png",
+                       "kb":  7656.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(3).png",
+                       "kb":  6723.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(4).png",
+                       "kb":  7452.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(5).png",
+                       "kb":  6414.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(6).png",
+                       "kb":  6414.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(7).png",
+                       "kb":  6800.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(8).png",
+                       "kb":  7674.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5%20(9).png",
+                       "kb":  8285.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_94229d29e2b9c9d5.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_94229d29e2b9c9d5.png",
+                       "kb":  7232.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(1).png",
+                       "kb":  6115.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(2).png",
+                       "kb":  5657.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(3).png",
+                       "kb":  6056.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(4).png",
+                       "kb":  7060.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(5).png",
+                       "kb":  7797.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(6).png",
+                       "kb":  6360.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(7).png",
+                       "kb":  7280.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(8).png",
+                       "kb":  7055.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a%20(9).png",
+                       "kb":  6698
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_9f199f325d70108a.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_9f199f325d70108a.png",
+                       "kb":  6775.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(1).png",
+                       "kb":  6915.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(2).png",
+                       "kb":  8546.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(3).png",
+                       "kb":  6038.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(4).png",
+                       "kb":  5962.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(5).png",
+                       "kb":  7633.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(6).png",
+                       "kb":  6345.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(7).png",
+                       "kb":  6864.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(8).png",
+                       "kb":  8134.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(9).png",
+                       "kb":  5876.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_ace79ae05281122a.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a.png",
+                       "kb":  7051.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(1).png",
+                       "kb":  7840.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(2).png",
+                       "kb":  4977.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(3).png",
+                       "kb":  7064.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(4).png",
+                       "kb":  6130.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(5).png",
+                       "kb":  5228.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(6).png",
+                       "kb":  7035.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(7).png",
+                       "kb":  6241.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(8).png",
+                       "kb":  8096.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(9).png",
+                       "kb":  6306.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb0dacd707701e7e.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e.png",
+                       "kb":  8145
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(1).png",
+                       "kb":  5800.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(2).png",
+                       "kb":  7562.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(3).png",
+                       "kb":  6581.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(4).png",
+                       "kb":  7543.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(5).png",
+                       "kb":  6610.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(6).png",
+                       "kb":  6442.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(7).png",
+                       "kb":  8475.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(8).png",
+                       "kb":  6784.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388%20(9).png",
+                       "kb":  7031.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_cb92d7d1a354d388.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_cb92d7d1a354d388.png",
+                       "kb":  7056.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(1).png",
+                       "kb":  7642.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(2).png",
+                       "kb":  7000.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(3).png",
+                       "kb":  6716
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(4).png",
+                       "kb":  5814.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(5).png",
+                       "kb":  6963.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(6).png",
+                       "kb":  7491.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(7).png",
+                       "kb":  7083.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(8).png",
+                       "kb":  6096.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3%20(9).png",
+                       "kb":  8056.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_dc88d577914d28a3.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_dc88d577914d28a3.png",
+                       "kb":  8072.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(1).png",
+                       "kb":  8609.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(2).png",
+                       "kb":  7819.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(3).png",
+                       "kb":  5213.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(4).png",
+                       "kb":  6271.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(5).png",
+                       "kb":  7220.4
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(6).png",
+                       "kb":  7026.2
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(7).png",
+                       "kb":  5911.7
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(8).png",
+                       "kb":  8163.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2 (9).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(9).png",
+                       "kb":  6103.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e7cf5730117a1fe2.png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2.png",
+                       "kb":  8700.6
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (1).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(1).png",
+                       "kb":  5628.1
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (2).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(2).png",
+                       "kb":  5225.8
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (3).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(3).png",
+                       "kb":  7195.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (4).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(4).png",
+                       "kb":  5400.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (5).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(5).png",
+                       "kb":  5567.9
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (6).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(6).png",
+                       "kb":  6369.5
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (7).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(7).png",
+                       "kb":  6640.3
+                   },
+                   {
+                       "name":  "Gemini_Generated_Image_e8f487fb793bc3be (8).png",
+                       "url":  "./storage/stage01/Gemini_Generated_Image_e8f487fb793bc3be%20(8).png",
+                       "kb":  5395.1
+                   },
+                   {
+                       "name":  "IMG_7760.JPG",
+                       "url":  "./storage/stage01/IMG_7760.JPG",
+                       "kb":  9481.6
+                   },
+                   {
+                       "name":  "IMG_7761.JPG",
+                       "url":  "./storage/stage01/IMG_7761.JPG",
+                       "kb":  4651.1
+                   },
+                   {
+                       "name":  "IMG_7762.JPG",
+                       "url":  "./storage/stage01/IMG_7762.JPG",
+                       "kb":  3161.8
+                   },
+                   {
+                       "name":  "IMG_7763.JPG",
+                       "url":  "./storage/stage01/IMG_7763.JPG",
+                       "kb":  4688.5
+                   },
+                   {
+                       "name":  "IMG_7764.JPG",
+                       "url":  "./storage/stage01/IMG_7764.JPG",
+                       "kb":  4540.9
+                   },
+                   {
+                       "name":  "IMG_7765.JPG",
+                       "url":  "./storage/stage01/IMG_7765.JPG",
+                       "kb":  3136.1
+                   },
+                   {
+                       "name":  "IMG_7766.JPG",
+                       "url":  "./storage/stage01/IMG_7766.JPG",
+                       "kb":  3164.3
+                   },
+                   {
+                       "name":  "IMG_8286.JPG",
+                       "url":  "./storage/stage01/IMG_8286.JPG",
+                       "kb":  11024.1
+                   },
+                   {
+                       "name":  "KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
+                       "url":  "./storage/stage01/KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
+                       "kb":  9861.4
+                   }
+               ],
+    "videos":  [
+                   {
+                       "name":  "VIDEO-2026-01-20-16-05-22.mp4",
+                       "url":  "./storage/stage01/VIDEO-2026-01-20-16-05-22.mp4",
+                       "kb":  10929.3
+                   },
+                   {
+                       "name":  "VIDEO-2026-05-20-16-40-19.mp4",
+                       "url":  "./storage/stage01/VIDEO-2026-05-20-16-40-19.mp4",
+                       "kb":  95088.9
+                   }
+               ],
+    "documents":  [
+                      {
+                          "name":  "231109_DAZZLE BRAND PPT.pptx",
+                          "url":  "./storage/stage01/231109_DAZZLE%20BRAND%20PPT.pptx",
+                          "kb":  4631
+                      },
+                      {
+                          "name":  "231116_DAZZLE BRAND PPT.pptx",
+                          "url":  "./storage/stage01/231116_DAZZLE%20BRAND%20PPT.pptx",
+                          "kb":  5706.9
+                      },
+                      {
+                          "name":  "Dazzle catalogue _ Eng 1609 (1) (1).pdf",
+                          "url":  "./storage/stage01/Dazzle%20catalogue%20_%20Eng%201609%20(1)%20(1).pdf",
+                          "kb":  1976.1
+                      },
+                      {
+                          "name":  "DAZZLE Indonesia Distribution Proposal \u0026 Sales Simulation.pptx",
+                          "url":  "./storage/stage01/DAZZLE%20Indonesia%20Distribution%20Proposal%20%26%20Sales%20Simulation.pptx",
+                          "kb":  926.8
+                      },
+                      {
+                          "name":  "DAZZLE Product_ENG.pptx",
+                          "url":  "./storage/stage01/DAZZLE%20Product_ENG.pptx",
+                          "kb":  23731.5
+                      },
+                      {
+                          "name":  "DAZZLE.pptx",
+                          "url":  "./storage/stage01/DAZZLE.pptx",
+                          "kb":  14821.5
+                      },
+                      {
+                          "name":  "대즐의 특징 장점_영어_260113.pptx",
+                          "url":  "./storage/stage01/%EB%8C%80%EC%A6%90%EC%9D%98%20%ED%8A%B9%EC%A7%95%20%EC%9E%A5%EC%A0%90_%EC%98%81%EC%96%B4_260113.pptx",
+                          "kb":  0.4
+                      }
+                  ],
+    "pptxMedia":  [
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image1.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image1.png",
+                          "kb":  47.4
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image10.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image10.png",
+                          "kb":  1012.1
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image11.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image11.png",
+                          "kb":  934.6
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image12.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image12.jpeg",
+                          "kb":  144.5
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image15.jpg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image15.jpg",
+                          "kb":  288.2
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image17.jpg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image17.jpg",
+                          "kb":  296.3
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image18.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image18.png",
+                          "kb":  83.7
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image19.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image19.png",
+                          "kb":  46.4
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image20.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image20.png",
+                          "kb":  32.9
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image21.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image21.png",
+                          "kb":  62.6
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image3.jpg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image3.jpg",
+                          "kb":  15.6
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image5.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image5.jpeg",
+                          "kb":  309.8
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image6.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image6.png",
+                          "kb":  21.4
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image7.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image7.jpeg",
+                          "kb":  140.2
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image8.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image8.jpeg",
+                          "kb":  438.6
+                      },
+                      {
+                          "name":  "231109_DAZZLE_BRAND_PPT__image9.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231109_DAZZLE_BRAND_PPT__image9.jpeg",
+                          "kb":  569.4
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image16.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image16.jpeg",
+                          "kb":  433.7
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image17.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image17.jpeg",
+                          "kb":  192.2
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image18.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image18.jpeg",
+                          "kb":  191.8
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image19.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image19.jpeg",
+                          "kb":  184.1
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image20.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image20.jpeg",
+                          "kb":  220.4
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image21.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image21.jpeg",
+                          "kb":  215.7
+                      },
+                      {
+                          "name":  "231116_DAZZLE_BRAND_PPT__image22.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/231116_DAZZLE_BRAND_PPT__image22.jpeg",
+                          "kb":  220.9
+                      },
+                      {
+                          "name":  "DAZZLE__image1.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image1.png",
+                          "kb":  45.2
+                      },
+                      {
+                          "name":  "DAZZLE__image11.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image11.png",
+                          "kb":  44.1
+                      },
+                      {
+                          "name":  "DAZZLE__image12.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image12.png",
+                          "kb":  37.2
+                      },
+                      {
+                          "name":  "DAZZLE__image13.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image13.png",
+                          "kb":  629.3
+                      },
+                      {
+                          "name":  "DAZZLE__image19.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image19.png",
+                          "kb":  34.5
+                      },
+                      {
+                          "name":  "DAZZLE__image23.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image23.png",
+                          "kb":  94.4
+                      },
+                      {
+                          "name":  "DAZZLE__image24.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image24.png",
+                          "kb":  58.3
+                      },
+                      {
+                          "name":  "DAZZLE__image25.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image25.png",
+                          "kb":  186.5
+                      },
+                      {
+                          "name":  "DAZZLE__image26.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image26.png",
+                          "kb":  163
+                      },
+                      {
+                          "name":  "DAZZLE__image27.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image27.png",
+                          "kb":  298.2
+                      },
+                      {
+                          "name":  "DAZZLE__image29.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image29.png",
+                          "kb":  138.3
+                      },
+                      {
+                          "name":  "DAZZLE__image30.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image30.png",
+                          "kb":  169.9
+                      },
+                      {
+                          "name":  "DAZZLE__image31.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE__image31.png",
+                          "kb":  327.6
+                      },
+                      {
+                          "name":  "DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image14.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image14.png",
+                          "kb":  56.1
+                      },
+                      {
+                          "name":  "DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image18.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image18.png",
+                          "kb":  235.7
+                      },
+                      {
+                          "name":  "DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image20.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image20.png",
+                          "kb":  175.1
+                      },
+                      {
+                          "name":  "DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image22.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Indonesia_Distribution_Proposal_Sales_Simulation__image22.png",
+                          "kb":  59.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image1.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image1.jpeg",
+                          "kb":  206.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image10.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image10.png",
+                          "kb":  124.9
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image11.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image11.jpeg",
+                          "kb":  21.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image12.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image12.png",
+                          "kb":  776.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image15.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image15.png",
+                          "kb":  64.5
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image16.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image16.png",
+                          "kb":  37.5
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image18.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image18.png",
+                          "kb":  36.3
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image2.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image2.jpeg",
+                          "kb":  104.5
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image20.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image20.png",
+                          "kb":  27.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image21.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image21.jpeg",
+                          "kb":  342.7
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image22.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image22.jpeg",
+                          "kb":  65.8
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image23.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image23.jpeg",
+                          "kb":  90.3
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image24.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image24.jpeg",
+                          "kb":  358.6
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image25.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image25.png",
+                          "kb":  953.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image26.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image26.png",
+                          "kb":  403
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image27.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image27.png",
+                          "kb":  432.8
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image28.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image28.jpeg",
+                          "kb":  305.1
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image29.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image29.png",
+                          "kb":  737.8
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image3.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image3.jpeg",
+                          "kb":  248.2
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image30.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image30.jpeg",
+                          "kb":  65.6
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image31.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image31.jpeg",
+                          "kb":  226.6
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image32.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image32.jpeg",
+                          "kb":  146.3
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image33.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image33.png",
+                          "kb":  2283.2
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image34.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image34.png",
+                          "kb":  930.3
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image35.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image35.png",
+                          "kb":  2093.6
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image36.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image36.png",
+                          "kb":  1016.2
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image37.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image37.png",
+                          "kb":  1085.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image38.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image38.png",
+                          "kb":  858.4
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image39.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image39.jpeg",
+                          "kb":  31.3
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image4.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image4.png",
+                          "kb":  293.1
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image40.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image40.jpeg",
+                          "kb":  44.8
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image41.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image41.jpeg",
+                          "kb":  170.5
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image5.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image5.png",
+                          "kb":  650
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image6.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image6.png",
+                          "kb":  873.5
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image7.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image7.png",
+                          "kb":  703.1
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image8.png",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image8.png",
+                          "kb":  713.2
+                      },
+                      {
+                          "name":  "DAZZLE_Product_ENG__image9.jpeg",
+                          "url":  "./storage/scraped/stage01_pptx_media/DAZZLE_Product_ENG__image9.jpeg",
+                          "kb":  283.4
+                      }
+                  ]
+}

@@ -1,0 +1,503 @@
+{
+  "key": "dog-lamb-rice",
+  "sourceUrl": "https://dazzlepetfood.com/product/dazzle-lamb-rice-dog-food/",
+  "scrapedAt": "2027-01-01T14:39:24.717Z",
+  "title": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+  "h1": "DRY DOG FOOD LAMB & RICE (All Life Stages)",
+  "imageCount": 27,
+  "uniqueFilesSaved": 22,
+  "images": [
+    {
+      "role": "product_gallery",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-2.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/01_Untitled-2.png",
+      "bytes": 829163,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (All Life Stages) - Image 2",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/27_%EC%88%98%EC%A0%95.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/02_27__EC_88_98_EC_A0_95.jpg",
+      "bytes": 322902,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (All Life Stages) - Image 3",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner-3.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/03_Banner-3.jpg",
+      "bytes": 436815,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (All Life Stages) - Image 4",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Size-1.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/04_Size-1.jpg",
+      "bytes": 536019,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (All Life Stages) - Image 5",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-2.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/01_Untitled-2.png",
+      "bytes": 829163,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/27_%EC%88%98%EC%A0%95.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/02_27__EC_88_98_EC_A0_95.jpg",
+      "bytes": 322902,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner-3.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/03_Banner-3.jpg",
+      "bytes": 436815,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Size-1.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/04_Size-1.jpg",
+      "bytes": 536019,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": true
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/06_1-2.jpg",
+      "bytes": 339831,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/07_2-2.jpg",
+      "bytes": 299497,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/3-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/08_3-2.jpg",
+      "bytes": 734365,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/4-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/09_4-2.jpg",
+      "bytes": 604450,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/5-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/10_5-2.jpg",
+      "bytes": 458621,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/6-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/11_6-2.jpg",
+      "bytes": 202858,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/7-3.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/12_7-3.jpg",
+      "bytes": 360555,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/8-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/13_8-2.jpg",
+      "bytes": 264316,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/9-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/14_9-2.jpg",
+      "bytes": 275941,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/10.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/15_10.png",
+      "bytes": 1036378,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/11.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/16_11.png",
+      "bytes": 808105,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/12-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/17_12-2.jpg",
+      "bytes": 345571,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/13.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/18_13.png",
+      "bytes": 607960,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/14.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/19_14.png",
+      "bytes": 1638602,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/15-2.jpg",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/20_15-2.jpg",
+      "bytes": 421395,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/16.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/21_16.png",
+      "bytes": 105963,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Lamb & Rice Dog Food - 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/17.png",
+      "localWebPath": "./storage/scraped/dog-lamb-rice/images/22_17.png",
+      "bytes": 103417,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "DRY DOG FOOD LAMB & RICE (All Life Stages)"
+    },
+    {
+      "type": "div",
+      "text": "100% Premium Korean DAZZLE Dry Dog Food Lamb & Rice. Balanced daily diet for dogs of all life stages."
+    },
+    {
+      "type": "p",
+      "text": "100% Premium Korean DAZZLE Dry Dog Food Lamb & Rice. Balanced daily diet for dogs of all life stages."
+    },
+    {
+      "type": "li",
+      "text": "Dry Food For Dogs For Cats"
+    },
+    {
+      "type": "li",
+      "text": "For Dogs"
+    },
+    {
+      "type": "li",
+      "text": "For Cats"
+    },
+    {
+      "type": "li",
+      "text": "Soft Food (2nd-Gen) For Dogs"
+    },
+    {
+      "type": "h2",
+      "text": "DAZZLE Lamb & Rice: Premium Dry Dog Food (All Life Stages)"
+    },
+    {
+      "type": "p",
+      "text": "The DAZZLE Lamb & Rice dry food line is scientifically formulated for dogs of all sizes and ages. Proudly manufactured in Korea by Sajo Dongone Group, it ensures balanced nutrition and absolute safety for pets’ sensitive digestive systems. Whether you have a growing puppy or a senior companion, DAZZLE is the comprehensive health care solution your pet deserves."
+    },
+    {
+      "type": "h3",
+      "text": "Product Specifications"
+    },
+    {
+      "type": "li",
+      "text": "Origin: 100% Made in Korea."
+    },
+    {
+      "type": "p",
+      "text": "Origin: 100% Made in Korea."
+    },
+    {
+      "type": "li",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "p",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "li",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "p",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "li",
+      "text": "Target Audience: Suitable for all breeds (Puppies, Adults, and Seniors)."
+    },
+    {
+      "type": "p",
+      "text": "Target Audience: Suitable for all breeds (Puppies, Adults, and Seniors)."
+    },
+    {
+      "type": "li",
+      "text": "Packaging: 1.5kg bag (convenient 70g inner packs) and 15kg bulk bag."
+    },
+    {
+      "type": "p",
+      "text": "Packaging: 1.5kg bag (convenient 70g inner packs) and 15kg bulk bag."
+    },
+    {
+      "type": "h2",
+      "text": "Why Choose DAZZLE Lamb & Rice for All Life Stages?"
+    },
+    {
+      "type": "p",
+      "text": "Finding a “universal” food that works for the whole furry family can be a challenge. DAZZLE Lamb & Rice is highly recommended by veterinarians as a hypoallergenic protein source. Unlike common allergens, lamb provides a rich profile of amino acids essential for muscle maintenance in adult dogs and healthy growth in puppies."
+    },
+    {
+      "type": "p",
+      "text": "Combined with high-quality rice, this Premium Korean Dog Food provides a stable energy source without causing digestive upset. Its high digestibility ensures that every dog, regardless of age, absorbs maximum nutrients."
+    },
+    {
+      "type": "h2",
+      "text": "Key Benefits of DAZZLE All Life Stages"
+    },
+    {
+      "type": "p",
+      "text": "Why is DAZZLE a top choice on the Naver Smart Store Korea?"
+    },
+    {
+      "type": "li",
+      "text": "Universal Kibble Size (7mm): The 7mm round kibble is meticulously designed to be easy to chew for puppies while remaining satisfying for larger adult breeds."
+    },
+    {
+      "type": "p",
+      "text": "Universal Kibble Size (7mm): The 7mm round kibble is meticulously designed to be easy to chew for puppies while remaining satisfying for larger adult breeds."
+    },
+    {
+      "type": "li",
+      "text": "Excellent Palatability: Made with fresh, clean lamb, this food stimulates the appetite of even the pickiest eaters. This product is currently a top seller on the Naver Smart Store Korea with thousands of positive reviews."
+    },
+    {
+      "type": "p",
+      "text": "Excellent Palatability: Made with fresh, clean lamb, this food stimulates the appetite of even the pickiest eaters. This product is currently a top seller on the Naver Smart Store Korea with thousands of positive reviews."
+    },
+    {
+      "type": "li",
+      "text": "Authentic Reviews: You can also check out authentic DAZZLE Dog Food reviews on Naver Blog to see how much Korean pet owners love this formula for their dogs of all stages."
+    },
+    {
+      "type": "p",
+      "text": "Authentic Reviews: You can also check out authentic DAZZLE Dog Food reviews on Naver Blog to see how much Korean pet owners love this formula for their dogs of all stages."
+    },
+    {
+      "type": "li",
+      "text": "Digestive & Immune Support: Enriched with Probiotics, beneficial bacteria, and natural fiber to balance gut flora and strengthen the immune system across all life stages."
+    },
+    {
+      "type": "p",
+      "text": "Digestive & Immune Support: Enriched with Probiotics, beneficial bacteria, and natural fiber to balance gut flora and strengthen the immune system across all life stages."
+    },
+    {
+      "type": "li",
+      "text": "Advanced Joint & Skin Care: Featuring Boswellia and MSM, this formula helps reduce joint inflammation in seniors and promotes a shiny, healthy coat."
+    },
+    {
+      "type": "p",
+      "text": "Advanced Joint & Skin Care: Featuring Boswellia and MSM, this formula helps reduce joint inflammation in seniors and promotes a shiny, healthy coat."
+    },
+    {
+      "type": "li",
+      "text": "Odor Control & Regularity: Premium Yucca extract and Lactobacillus work together to minimize stool odor and effectively prevent constipation."
+    },
+    {
+      "type": "p",
+      "text": "Odor Control & Regularity: Premium Yucca extract and Lactobacillus work together to minimize stool odor and effectively prevent constipation."
+    },
+    {
+      "type": "h3",
+      "text": "Our Manufacturing Excellence: Sajo Dongone"
+    },
+    {
+      "type": "p",
+      "text": "Quality is never compromised. Produced at Sajo Dongone’s state-of-the-art facilities in South Korea, every bag of DAZZLE Lamb & Rice undergoes the strictest quality control. With decades of expertise, every bag represents a commitment to pet safety and nutritional excellence."
+    },
+    {
+      "type": "h2",
+      "text": "Nutritional Analysis"
+    },
+    {
+      "type": "p",
+      "text": "DAZZLE meets international standards for complete and balanced nutrition:"
+    },
+    {
+      "type": "li",
+      "text": "Crude Protein (Min): 28.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Protein (Min): 28.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fat (Min): 15.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fat (Min): 15.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fiber (Max): 8.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fiber (Max): 8.0%"
+    },
+    {
+      "type": "li",
+      "text": "Calcium: 0.9% – 2.4% | Phosphorus: 1.5% – 2.5%"
+    },
+    {
+      "type": "p",
+      "text": "Calcium: 0.9% – 2.4% | Phosphorus: 1.5% – 2.5%"
+    },
+    {
+      "type": "li",
+      "text": "Moisture: Max 12%"
+    },
+    {
+      "type": "p",
+      "text": "Moisture: Max 12%"
+    },
+    {
+      "type": "h2",
+      "text": "Feeding Guide & Transition Plan"
+    },
+    {
+      "type": "p",
+      "text": "To ensure a smooth transition, follow our 7-day plan:"
+    },
+    {
+      "type": "li",
+      "text": "Days 1-2: 25% DAZZLE + 75% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 1-2: 25% DAZZLE + 75% old food."
+    },
+    {
+      "type": "li",
+      "text": "Days 3-4: 50% DAZZLE + 50% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 3-4: 50% DAZZLE + 50% old food."
+    },
+    {
+      "type": "li",
+      "text": "Days 5-6: 75% DAZZLE + 25% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 5-6: 75% DAZZLE + 25% old food."
+    },
+    {
+      "type": "li",
+      "text": "Day 7: 100% DAZZLE Dog Food."
+    },
+    {
+      "type": "p",
+      "text": "Day 7: 100% DAZZLE Dog Food."
+    },
+    {
+      "type": "h2",
+      "text": "Frequently Asked Questions (FAQ)"
+    },
+    {
+      "type": "li",
+      "text": "Can I feed this to my senior dog? Absolutely. The inclusion of MSM and Boswellia makes this an excellent choice for aging joints, while the highly digestible formula is gentle on senior stomachs."
+    },
+    {
+      "type": "p",
+      "text": "Can I feed this to my senior dog? Absolutely. The inclusion of MSM and Boswellia makes this an excellent choice for aging joints, while the highly digestible formula is gentle on senior stomachs."
+    },
+    {
+      "type": "li",
+      "text": "Is the 7mm kibble okay for small puppies? Yes, the 7mm size is a “universal” standard that is small enough for puppies to crunch easily while preventing “vacuuming” (bolting food) in larger breeds. You can also explore other dry dog food lines from the brand to diversify your pet’s meals."
+    },
+    {
+      "type": "p",
+      "text": "Is the 7mm kibble okay for small puppies? Yes, the 7mm size is a “universal” standard that is small enough for puppies to crunch easily while preventing “vacuuming” (bolting food) in larger breeds. You can also explore other dry dog food lines from the brand to diversify your pet’s meals."
+    },
+    {
+      "type": "li",
+      "text": "What is the return policy? Buy with confidence! Every 1.5kg bag comes with a free 70g trial pack. If your pet isn’t satisfied, we offer a 100% refund (provided the 1.5kg bag remains unopened)."
+    },
+    {
+      "type": "p",
+      "text": "What is the return policy? Buy with confidence! Every 1.5kg bag comes with a free 70g trial pack. If your pet isn’t satisfied, we offer a 100% refund (provided the 1.5kg bag remains unopened)."
+    }
+  ]
+}

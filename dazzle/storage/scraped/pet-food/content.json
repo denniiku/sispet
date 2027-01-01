@@ -1,0 +1,211 @@
+{
+  "key": "pet-food",
+  "sourceUrl": "https://dazzlepetfood.com/pet-food/",
+  "scrapedAt": "2027-01-01T14:38:55.765Z",
+  "title": "Pet food - Dazzle",
+  "h1": "28%",
+  "imageCount": 8,
+  "uniqueFilesSaved": 8,
+  "images": [
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/HPhong.jpg",
+      "localWebPath": "./storage/scraped/pet-food/images/01_HPhong.jpg",
+      "bytes": 3065069,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/a6f545962a-1.jpg",
+      "localWebPath": "./storage/scraped/pet-food/images/02_a6f545962a-1.jpg",
+      "bytes": 507672,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/slate-Background-scaled.webp",
+      "localWebPath": "./storage/scraped/pet-food/images/03_slate-Background-scaled.webp",
+      "bytes": 516020,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_pb23pxpb23pxpb23-1.png",
+      "localWebPath": "./storage/scraped/pet-food/images/04_Gemini_Generated_Image_pb23pxpb23pxpb23-1.png",
+      "bytes": 384883,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/ChatGPT-Image-09_04_24-24-thg-3-2026.png",
+      "localWebPath": "./storage/scraped/pet-food/images/05_ChatGPT-Image-09_04_24-24-thg-3-2026.png",
+      "bytes": 1041453,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/ChatGPT-Image-09_33_51-24-thg-3-2026.png",
+      "localWebPath": "./storage/scraped/pet-food/images/06_ChatGPT-Image-09_33_51-24-thg-3-2026.png",
+      "bytes": 982620,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_45rm545rm545rm54.png",
+      "localWebPath": "./storage/scraped/pet-food/images/07_Gemini_Generated_Image_45rm545rm545rm54.png",
+      "bytes": 774689,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_rssmzjrssmzjrssm.png",
+      "localWebPath": "./storage/scraped/pet-food/images/08_Gemini_Generated_Image_rssmzjrssmzjrssm.png",
+      "bytes": 1073185,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "For pet food, we use premium ingredients and real fresh meat to provide 100% animal-based protein, bringing real nutrition to dogs and cats, and stimulating your pet’s appetite."
+    },
+    {
+      "type": "h3",
+      "text": "PET FOOD"
+    },
+    {
+      "type": "h2",
+      "text": "Why we always emphasize “High Digestibility”?"
+    },
+    {
+      "type": "li",
+      "text": "After visiting several pet food manufacturing facilities, we discovered that some producers increase protein content by using plant-based protein or even hair and fur derivatives."
+    },
+    {
+      "type": "li",
+      "text": "Pets fed with these low-quality proteins may become overweight but unhealthy, and their lifespan can be shortened because dogs and cats naturally require meat-based protein to thrive."
+    },
+    {
+      "type": "h2",
+      "text": "Our DAZLLE recipes include:"
+    },
+    {
+      "type": "h1",
+      "text": "28%"
+    },
+    {
+      "type": "p",
+      "text": "(PROTEIN)"
+    },
+    {
+      "type": "p",
+      "text": "DOG FOOD"
+    },
+    {
+      "type": "h1",
+      "text": "32%"
+    },
+    {
+      "type": "p",
+      "text": "CAT FOOD"
+    },
+    {
+      "type": "p",
+      "text": "In addition to protein from real meat, we also add essential vitamins A, B, C, D, and E from vegetables such as tomatoes, beetroot, and more, ensuring that your pets develop healthily down to the smallest organs."
+    },
+    {
+      "type": "p",
+      "text": "We also include Yucca extract to support digestion, improve stool quality, and reduce unpleasant odors."
+    },
+    {
+      "type": "h2",
+      "text": "FRESH MEAT PROTEIN"
+    },
+    {
+      "type": "p",
+      "text": "Our nutritional ingredients come from high-quality Australian lamb, salmon, and real chicken, ensuring that dogs and cats receive the essential nutrients they need—especially protein and healthy fats."
+    },
+    {
+      "type": "p",
+      "text": "Lamb is easy to digest and less likely to cause allergies, making it an excellent alternative for dogs that are sensitive to chicken."
+    },
+    {
+      "type": "h3",
+      "text": "FREE-RUN CHICKENS AND TURKEYS"
+    },
+    {
+      "type": "p",
+      "text": "Our free-run chickens and turkeys are not housed in cages and are able to move in a barn without outdoor access. They are free from the threat of predators, always have access to clean, fresh water and feed, and they also have access to areas they can climb onto or under to feel safe. The premium poultry used in ACANA pet food adds a rich source of animal protein your pet will crave. #text-2799432056 { color: rgb(255,255,255); } #text-2799432056 > * { color: rgb(255,255,255); }"
+    },
+    {
+      "type": "h2",
+      "text": "PREVENTS URINARY TRACT ISSUES CAUSED BY LOW WATER INTAKE"
+    },
+    {
+      "type": "p",
+      "text": "At Dazzle, we apply a nutritional premix as a core solution in our cat food formula. By incorporating ingredients that help increase glutamic acid levels, the product delivers a mild, natural savory taste that encourages cats to feel thirstier and drink more water without relying on high levels of sodium."
+    },
+    {
+      "type": "p",
+      "text": "This approach not only helps prevent urinary tract issues caused by dehydration and reduces the risk of conditions such as Feline Lower Urinary Tract Disease (FLUTD), but also ensures safety for cardiovascular health and blood pressure. At the same time, high-quality protein sources from salmon and chicken help maintain a stable urinary pH, creating a gentle, well-balanced formula that supports your cat’s health from within in a natural and sustainable way."
+    },
+    {
+      "type": "h2",
+      "text": "3RD GENERATION PROBIOTICS"
+    },
+    {
+      "type": "p",
+      "text": "In addition, digestive care goes beyond maintaining stability it also focuses on building a strong, long-term immune foundation for pets. Therefore, we incorporate 3rd generation probiotics – Synbiotics (a combination of beneficial probiotics and prebiotic fibers that nourish them) into our product formula."
+    },
+    {
+      "type": "p",
+      "text": "Unlike supplementing probiotics alone, Synbiotics create an ideal environment for beneficial bacteria to thrive sustainably in the gut. This helps balance the microbiome, improve digestion, and enhance nutrient absorption."
+    },
+    {
+      "type": "p",
+      "text": "As a result, pets can adapt better to dietary changes and reduce the risk of digestive issues especially those with sensitive stomachs. At the same time, a healthy gut microbiome serves as a crucial foundation for strengthening immunity, supporting natural resistance, and promoting stable, long-term development."
+    },
+    {
+      "type": "p",
+      "text": "Our free-run chickens and turkeys are not housed in cages and are able to move in a barn without outdoor access. They are free from the threat of predators, always have access to clean, fresh water and feed, and they also have access to areas they can climb onto or under to feel safe. The premium poultry used in ACANA pet food adds a rich source of animal protein your pet will crave. #text-662173810 { color: rgb(255,255,255); } #text-662173810 > * { color: rgb(255,255,255); }"
+    },
+    {
+      "type": "h2",
+      "text": "YUCCA LEAVES"
+    },
+    {
+      "type": "p",
+      "text": "We use authentic Yucca extract from North America with a 90% concentration."
+    },
+    {
+      "type": "p",
+      "text": "This ingredient helps reduce stool odor and improves stool quality by reducing harmful gases such as NH₃ and H₂S."
+    },
+    {
+      "type": "p",
+      "text": "Our free-run chickens and turkeys are not housed in cages and are able to move in a barn without outdoor access. They are free from the threat of predators, always have access to clean, fresh water and feed, and they also have access to areas they can climb onto or under to feel safe. The premium poultry used in ACANA pet food adds a rich source of animal protein your pet will crave. #text-369385039 { color: rgb(255,255,255); } #text-369385039 > * { color: rgb(255,255,255); }"
+    },
+    {
+      "type": "h2",
+      "text": "JOINT SUPPORT"
+    },
+    {
+      "type": "p",
+      "text": "Dazzle formulas include two improved ingredients: Boswellia and MSM, which help support joint and skin health."
+    },
+    {
+      "type": "p",
+      "text": "Joint inflammation and patellar luxation are increasingly common as dogs age. Dazzle combines MSM and Boswellia in optimal ratios to reduce inflammation and maintain long-term mobility."
+    }
+  ]
+}

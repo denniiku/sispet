@@ -1,0 +1,13 @@
+_backups/
+_legacy_html_vault/
+_clean_pool/
+_pure_backup*/
+_upgrade_backup*/
+_audit*
+_playwright*
+_purify*
+_stage*
+storage/stage01/*.pptx
+storage/stage01/*.ppt
+storage/stage01/*.pdf
+storage/scraped/*/reference_full.png

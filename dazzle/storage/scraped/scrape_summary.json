@@ -1,0 +1,54 @@
+{
+  "scrapedAt": "2027-01-01T14:37:51.880Z",
+  "logoFile": "./storage/scraped/_brand/dazzle_official_logo.png",
+  "pages": {
+    "home": {
+      "url": "https://dazzlepetfood.com/",
+      "h1": "",
+      "imagesSaved": 8,
+      "totalImageRefs": 8,
+      "textBlocks": 15,
+      "videosFound": 2
+    },
+    "introduction": {
+      "url": "https://dazzlepetfood.com/introduction/",
+      "h1": "Beyond Science It’s Just DAZZLE",
+      "imagesSaved": 8,
+      "totalImageRefs": 8,
+      "textBlocks": 33,
+      "videosFound": 0
+    },
+    "pet-food": {
+      "url": "https://dazzlepetfood.com/pet-food/",
+      "h1": "28%",
+      "imagesSaved": 8,
+      "totalImageRefs": 8,
+      "textBlocks": 33,
+      "videosFound": 0
+    },
+    "dog-lamb-rice": {
+      "url": "https://dazzlepetfood.com/product/dazzle-lamb-rice-dog-food/",
+      "h1": "DRY DOG FOOD LAMB & RICE (All Life Stages)",
+      "imagesSaved": 22,
+      "totalImageRefs": 27,
+      "textBlocks": 68,
+      "videosFound": 0
+    },
+    "dog-small-breed": {
+      "url": "https://dazzlepetfood.com/product/dazzle-small-breed-dog-food/",
+      "h1": "DRY DOG FOOD LAMB & RICE (Small Breed)",
+      "imagesSaved": 22,
+      "totalImageRefs": 27,
+      "textBlocks": 73,
+      "videosFound": 0
+    },
+    "cat-chicken-salmon": {
+      "url": "https://dazzlepetfood.com/product/dry-food-cat-dazzle-all-life-stages/",
+      "h1": "DRY CAT FOOD CHICKEN & SALMON (All Life Stages)",
+      "imagesSaved": 22,
+      "totalImageRefs": 27,
+      "textBlocks": 53,
+      "videosFound": 0
+    }
+  }
+}

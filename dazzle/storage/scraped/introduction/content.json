@@ -1,0 +1,211 @@
+{
+  "key": "introduction",
+  "sourceUrl": "https://dazzlepetfood.com/introduction/",
+  "scrapedAt": "2027-01-01T14:38:33.568Z",
+  "title": "About Dazzle - Dazzle",
+  "h1": "Beyond Science It’s Just DAZZLE",
+  "imageCount": 8,
+  "uniqueFilesSaved": 8,
+  "images": [
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Pho_xG.DESIGN_Nero_AI_Image_Upscaler_Photo_Face-scaled.jpeg",
+      "localWebPath": "./storage/scraped/introduction/images/01_Pho_xG_DESIGN_Nero_AI_Image_Upscaler_Photo_Face-.jpg",
+      "bytes": 142267,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-1.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/02_Untitled-1.jpg",
+      "bytes": 368645,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/dreamina-2026-03-26-5166-Tao-hinh-anh-pet-dang-uong-nuoc.-chup-ca-1-scaled.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/03_dreamina-2026-03-26-5166-Tao-hinh-anh-pet-dang-u.jpg",
+      "bytes": 179311,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/17_%EC%88%98%EC%A0%95-scaled.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/04_17__EC_88_98_EC_A0_95-scaled.jpg",
+      "bytes": 669964,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_b6uv0vb6uv0vb6uv-scaled.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/05_Gemini_Generated_Image_b6uv0vb6uv0vb6uv-scaled.jpg",
+      "bytes": 256320,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_6p8en46p8en46p8e_Nero_AI_Image_Upscaler_Photo_Face-scaled.jpeg",
+      "localWebPath": "./storage/scraped/introduction/images/06_Gemini_Generated_Image_6p8en46p8en46p8e_Nero_AI_.jpg",
+      "bytes": 390540,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Gemini_Generated_Image_iaeu7giaeu7giaeu_Nero_AI_Image_Upscaler_Photo_Face_Compressed-scaled.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/07_Gemini_Generated_Image_iaeu7giaeu7giaeu_Nero_AI_.jpg",
+      "bytes": 382702,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/06/%ED%92%88%EB%AA%A9%EB%B3%84-%EC%9B%90%EC%82%B0%EC%A7%80%EC%9D%B8%EC%A6%9D%EC%88%98%EC%B6%9C%EC%9E%90-%EC%9D%B8%EC%A6%9D%EC%84%9C_%EB%8C%80%EC%A6%90_page-0001-scaled.jpg",
+      "localWebPath": "./storage/scraped/introduction/images/08_ED_92_88_EB_AA_A9_EB_B3_84-_EC_9B_90_EC_82_B0_EC.jpg",
+      "bytes": 411283,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "h3",
+      "text": "ABOUT DAZZLE"
+    },
+    {
+      "type": "h1",
+      "text": "Beyond Science It’s Just DAZZLE"
+    },
+    {
+      "type": "p",
+      "text": "Dazzle Co., Ltd. is a company specializing in premium dog and cat food products from South Korea. The company’s food products focus on improving the health of pets, even those who are newly recovered from illness, helping them live healthier and longer lives."
+    },
+    {
+      "type": "h3",
+      "text": "DAZZLE PREMIX: The best palatability, developed by DAZZLE"
+    },
+    {
+      "type": "p",
+      "text": "At Dazzle, we use a nutritional premix as a core component of our pet food formulas. By naturally enhancing glutamic acid levels, the recipe intensifies umami flavor—delivering 3–4 times greater palatability than standard dry food. This gentle, savory taste also encourages pets to feel thirstier and drink more water, without relying on high sodium content."
+    },
+    {
+      "type": "h3",
+      "text": "Inside every DAZZLE kibble:"
+    },
+    {
+      "type": "li",
+      "text": "Ingredients from high-quality such as chicken, salmon, and lamb, create real nutrition for dogs and cats to live longer and happier."
+    },
+    {
+      "type": "li",
+      "text": "We have surveyed many dog and cat food factories and affirm that Dazzle’s formula will create a taste completely different from the products on the market, suitable for when dogs or cats have appetite loss."
+    },
+    {
+      "type": "li",
+      "text": "The shape, hardness, and size of the kibble are designed for each specific age, to support better chewing and digestion."
+    },
+    {
+      "type": "h3",
+      "text": "Our food does not include:"
+    },
+    {
+      "type": "li",
+      "text": "Non-human-grade ingredients: At Dazzle, we only use ingredients fit for human consumption."
+    },
+    {
+      "type": "p",
+      "text": "Non-human-grade ingredients: At Dazzle, we only use ingredients fit for human consumption."
+    },
+    {
+      "type": "li",
+      "text": "Empty fillers: Meaningless toppings that provide a false sense of fullness with zero nutritional value."
+    },
+    {
+      "type": "p",
+      "text": "Empty fillers: Meaningless toppings that provide a false sense of fullness with zero nutritional value."
+    },
+    {
+      "type": "h3",
+      "text": "Quality & Safety standards"
+    },
+    {
+      "type": "p",
+      "text": "Our production facility operates in strict compliance with international food safety standards, including HACCP, ensuring:"
+    },
+    {
+      "type": "li",
+      "text": "Clean and hygienic production environment."
+    },
+    {
+      "type": "p",
+      "text": "Clean and hygienic production environment."
+    },
+    {
+      "type": "li",
+      "text": "Rigorous risk control throughout the entire manufacturing process."
+    },
+    {
+      "type": "p",
+      "text": "Rigorous risk control throughout the entire manufacturing process."
+    },
+    {
+      "type": "li",
+      "text": "Full traceability of all raw materials."
+    },
+    {
+      "type": "p",
+      "text": "Full traceability of all raw materials."
+    },
+    {
+      "type": "li",
+      "text": "Consistent, high-quality finished products."
+    },
+    {
+      "type": "p",
+      "text": "Consistent, high-quality finished products."
+    },
+    {
+      "type": "h3",
+      "text": "Closed-loop Production Process – Strict Quality Control"
+    },
+    {
+      "type": "li",
+      "text": "Carefully selected input ingredients"
+    },
+    {
+      "type": "li",
+      "text": "Scientifically formulated nutritional recipes"
+    },
+    {
+      "type": "li",
+      "text": "Advanced extrusion technology to optimize digestibility"
+    },
+    {
+      "type": "li",
+      "text": "Modern drying and nutrient-coating systems"
+    },
+    {
+      "type": "li",
+      "text": "Automated packaging ensuring maximum hygiene"
+    },
+    {
+      "type": "p",
+      "text": "Each stage of the process is strictly controlled to ensure product safety, nutritional value, and consistency."
+    },
+    {
+      "type": "h1",
+      "text": "RCEP Certified Exporter"
+    },
+    {
+      "type": "p",
+      "text": "A Certificate of Authorized Exporter approved by the Korean government."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+window.DAZZLE_ASSETS = ;

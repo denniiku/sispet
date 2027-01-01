@@ -1,0 +1,523 @@
+{
+  "key": "dog-small-breed",
+  "sourceUrl": "https://dazzlepetfood.com/product/dazzle-small-breed-dog-food/",
+  "scrapedAt": "2027-01-01T14:39:53.312Z",
+  "title": "DAZZLE Small Breed Dog Food - 100% Best Korean Quality",
+  "h1": "DRY DOG FOOD LAMB & RICE (Small Breed)",
+  "imageCount": 27,
+  "uniqueFilesSaved": 22,
+  "images": [
+    {
+      "role": "product_gallery",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/01_Untitled-1.png",
+      "bytes": 823616,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (Small Breed) - Image 2",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/26_%EC%88%98%EC%A0%95.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/02_26__EC_88_98_EC_A0_95.jpg",
+      "bytes": 365256,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "Hạt DAZZLE cho chó vị cừu và gạo",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/03_Banner.jpg",
+      "bytes": 457950,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (Small Breed) - Image 4",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Size.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/04_Size.jpg",
+      "bytes": 536283,
+      "dedupedInPage": false
+    },
+    {
+      "role": "product_gallery",
+      "alt": "DRY DOG FOOD LAMB & RICE (Small Breed) - Image 5",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Untitled-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/01_Untitled-1.png",
+      "bytes": 823616,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/26_%EC%88%98%EC%A0%95.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/02_26__EC_88_98_EC_A0_95.jpg",
+      "bytes": 365256,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "Hạt DAZZLE cho chó vị cừu và gạo",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/03_Banner.jpg",
+      "bytes": 457950,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Size.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/04_Size.jpg",
+      "bytes": 536283,
+      "dedupedInPage": true
+    },
+    {
+      "role": "hero_banner",
+      "alt": "",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/TRADE.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/05_TRADE.jpg",
+      "bytes": 612041,
+      "dedupedInPage": true
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_01-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/06_1_01-1.png",
+      "bytes": 923492,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_02-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/07_1_02-1.png",
+      "bytes": 416165,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_03-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/08_1_03-1.png",
+      "bytes": 2492667,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_04-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/09_1_04-1.png",
+      "bytes": 1452639,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_05-1.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/10_1_05-1.jpg",
+      "bytes": 455543,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2_02-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/11_2_02-1.png",
+      "bytes": 257785,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2_03-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/12_2_03-1.png",
+      "bytes": 580524,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2_04-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/13_2_04-1.png",
+      "bytes": 298117,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/2_05-1.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/14_2_05-1.jpg",
+      "bytes": 263542,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/3_01.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/15_3_01.png",
+      "bytes": 1039777,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/3_02-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/16_3_02-1.png",
+      "bytes": 808179,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/3_03.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/17_3_03.jpg",
+      "bytes": 348260,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/4_01-1-scaled.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/18_4_01-1-scaled.png",
+      "bytes": 1327523,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/4_02.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/19_4_02.jpg",
+      "bytes": 556977,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/5_01-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/20_5_01-1.png",
+      "bytes": 961918,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/5_02-1.png",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/21_5_02-1.png",
+      "bytes": 118722,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "DAZZLE Small Breed Dog Food 100% Best Korean Quality",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/5_03.jpg",
+      "localWebPath": "./storage/scraped/dog-small-breed/images/22_5_03.jpg",
+      "bytes": 163153,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "h1",
+      "text": "DRY DOG FOOD LAMB & RICE (Small Breed)"
+    },
+    {
+      "type": "div",
+      "text": "DAZZLE Lamb & Rice offers the best 100% Premium nutrition for your small breed dog. Made in Korea with a specialized formula to ensure peak health and energy. The perfect choice for your pet’s daily meal."
+    },
+    {
+      "type": "p",
+      "text": "DAZZLE Lamb & Rice offers the best 100% Premium nutrition for your small breed dog. Made in Korea with a specialized formula to ensure peak health and energy. The perfect choice for your pet’s daily meal."
+    },
+    {
+      "type": "li",
+      "text": "Dry Food For Dogs For Cats"
+    },
+    {
+      "type": "li",
+      "text": "For Dogs"
+    },
+    {
+      "type": "li",
+      "text": "For Cats"
+    },
+    {
+      "type": "li",
+      "text": "Soft Food (2nd-Gen) For Dogs"
+    },
+    {
+      "type": "h2",
+      "text": "DAZZLE Small Breed Dry Dog Food – Lamb & Rice"
+    },
+    {
+      "type": "p",
+      "text": "DAZZLE Small Breed Dog Food Lamb & Rice is a premium dry food line specially formulated for small breeds and puppies. Proudly manufactured in Korea by Sajo Dongone Group, it ensures abundant energy and absolute safety for pets’ sensitive digestive systems. With a scientifically proven formula, this kibble is more than just a meal; it’s a comprehensive health care solution for your beloved pet."
+    },
+    {
+      "type": "h3",
+      "text": "Product Specifications"
+    },
+    {
+      "type": "li",
+      "text": "Origin: 100% Made in Korea."
+    },
+    {
+      "type": "p",
+      "text": "Origin: 100% Made in Korea."
+    },
+    {
+      "type": "li",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "p",
+      "text": "Manufacturer: Sajo Dongone Co., Ltd."
+    },
+    {
+      "type": "li",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "p",
+      "text": "Importer & Distributor: DAZZLE"
+    },
+    {
+      "type": "li",
+      "text": "Target Audience: Puppies (from 3 months old) and small breed adults (Mini & Small breeds)."
+    },
+    {
+      "type": "p",
+      "text": "Target Audience: Puppies (from 3 months old) and small breed adults (Mini & Small breeds)."
+    },
+    {
+      "type": "li",
+      "text": "Packaging: 1.5kg bag (convenient 70g inner packs) and 15kg bulk bag."
+    },
+    {
+      "type": "p",
+      "text": "Packaging: 1.5kg bag (convenient 70g inner packs) and 15kg bulk bag."
+    },
+    {
+      "type": "h2",
+      "text": "Why Choose DAZZLE Small Breed (Lamb and Rice)?"
+    },
+    {
+      "type": "p",
+      "text": "Choosing the right protein source is crucial for small dogs. DAZZLE Small Breed is widely recommended by veterinarians for pets with sensitive stomachs or food allergies. Unlike beef or chicken, lamb is a gentle protein that provides essential amino acids for muscle development without causing skin irritations."
+    },
+    {
+      "type": "p",
+      "text": "Combined with high-quality rice, this Premium Korean Dog Food offers a perfect balance of carbohydrates for sustained energy throughout the day. It is highly digestible, ensuring that your pet absorbs the maximum amount of nutrients in every meal."
+    },
+    {
+      "type": "h2",
+      "text": "Key Benefits of DAZZLE Dog Food"
+    },
+    {
+      "type": "p",
+      "text": "Why do pet owners trust DAZZLE? Here are the practical benefits this product offers:"
+    },
+    {
+      "type": "li",
+      "text": "Ultra-small Kibble (5mm): The 5mm round kibble of DAZZLE Small Breed is perfectly sized for small breeds’ jaws, making it easy to chew and swallow while preventing choking or indigestion."
+    },
+    {
+      "type": "p",
+      "text": "Ultra-small Kibble (5mm): The 5mm round kibble of DAZZLE Small Breed is perfectly sized for small breeds’ jaws, making it easy to chew and swallow while preventing choking or indigestion."
+    },
+    {
+      "type": "li",
+      "text": "Digestive & Immune Support: This product is enriched with Probiotics, beneficial bacteria, and natural fiber to balance gut flora and optimize immune health."
+    },
+    {
+      "type": "p",
+      "text": "Digestive & Immune Support: This product is enriched with Probiotics, beneficial bacteria, and natural fiber to balance gut flora and optimize immune health."
+    },
+    {
+      "type": "li",
+      "text": "Joint & Skin Care: Contains Boswellia and MSM to help reduce joint inflammation, improve skin health, and provide a shiny coat."
+    },
+    {
+      "type": "p",
+      "text": "Joint & Skin Care: Contains Boswellia and MSM to help reduce joint inflammation, improve skin health, and provide a shiny coat."
+    },
+    {
+      "type": "li",
+      "text": "Odor Control: Premium Yucca extract and Lactobacillus help minimize stool odor and effectively prevent constipation."
+    },
+    {
+      "type": "p",
+      "text": "Odor Control: Premium Yucca extract and Lactobacillus help minimize stool odor and effectively prevent constipation."
+    },
+    {
+      "type": "li",
+      "text": "Excellent Palatability: Made with fresh, clean lamb, this food stimulates the appetite of even the pickiest eaters. This product is currently a top seller on the Naver Smart Store Korea with thousands of positive reviews. You can also check out authentic DAZZLE Dog Food reviews on Naver Blog to see how much Korean pet owners love this formula for their small dogs."
+    },
+    {
+      "type": "p",
+      "text": "Excellent Palatability: Made with fresh, clean lamb, this food stimulates the appetite of even the pickiest eaters. This product is currently a top seller on the Naver Smart Store Korea with thousands of positive reviews. You can also check out authentic DAZZLE Dog Food reviews on Naver Blog to see how much Korean pet owners love this formula for their small dogs."
+    },
+    {
+      "type": "h3",
+      "text": "Our Manufacturing Excellence: Sajo Dongone"
+    },
+    {
+      "type": "p",
+      "text": "Quality is our top priority. DAZZLE Small Breed Lamb & Rice is produced at the state-of-the-art facilities of Sajo Dongone in South Korea. With decades of experience in the food industry, Sajo Dongone applies the strictest quality control measures, from raw material selection to the final packaging process. Every bag of DAZZLE Dog Food is a testament to our commitment to pet health and safety."
+    },
+    {
+      "type": "h2",
+      "text": "Nutritional Analysis"
+    },
+    {
+      "type": "p",
+      "text": "DAZZLE guarantees nutritional standards that meet international requirements:"
+    },
+    {
+      "type": "li",
+      "text": "Crude Protein (Min): 28.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Protein (Min): 28.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fat (Min): 15.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fat (Min): 15.0%"
+    },
+    {
+      "type": "li",
+      "text": "Crude Fiber (Max): 8.0%"
+    },
+    {
+      "type": "p",
+      "text": "Crude Fiber (Max): 8.0%"
+    },
+    {
+      "type": "li",
+      "text": "Calcium: 0.9% | Phosphorus: 1.5%"
+    },
+    {
+      "type": "p",
+      "text": "Calcium: 0.9% | Phosphorus: 1.5%"
+    },
+    {
+      "type": "li",
+      "text": "Moisture: Max 12%"
+    },
+    {
+      "type": "p",
+      "text": "Moisture: Max 12%"
+    },
+    {
+      "type": "h2",
+      "text": "Feeding Guide & Transition Plan"
+    },
+    {
+      "type": "p",
+      "text": "To help your pet adapt best to the new food, gradually mix it with their old food over 7 days:"
+    },
+    {
+      "type": "li",
+      "text": "Days 1-2: 25% DAZZLE Small Breed + 75% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 1-2: 25% DAZZLE Small Breed + 75% old food."
+    },
+    {
+      "type": "li",
+      "text": "Days 3-4: 50% new kibble + 50% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 3-4: 50% new kibble + 50% old food."
+    },
+    {
+      "type": "li",
+      "text": "Days 5-6: 75% new kibble + 25% old food."
+    },
+    {
+      "type": "p",
+      "text": "Days 5-6: 75% new kibble + 25% old food."
+    },
+    {
+      "type": "li",
+      "text": "Day 7: 100% DAZZLE Dog Food."
+    },
+    {
+      "type": "p",
+      "text": "Day 7: 100% DAZZLE Dog Food."
+    },
+    {
+      "type": "h3",
+      "text": "Storage and Safety Instructions"
+    },
+    {
+      "type": "li",
+      "text": "Store in a cool, dry place away from direct sunlight."
+    },
+    {
+      "type": "p",
+      "text": "Store in a cool, dry place away from direct sunlight."
+    },
+    {
+      "type": "li",
+      "text": "Always seal the bag tightly after opening."
+    },
+    {
+      "type": "p",
+      "text": "Always seal the bag tightly after opening."
+    },
+    {
+      "type": "li",
+      "text": "Keep fresh water available for your pet at all times."
+    },
+    {
+      "type": "p",
+      "text": "Keep fresh water available for your pet at all times."
+    },
+    {
+      "type": "h2",
+      "text": "Frequently Asked Questions (FAQ)"
+    },
+    {
+      "type": "li",
+      "text": "Is this product suitable for senior dogs? Yes, thanks to joint support ingredients (MSM) and easy-to-digest small kibble, this line is very suitable for older dogs with weak teeth or decreased digestive efficiency."
+    },
+    {
+      "type": "p",
+      "text": "Is this product suitable for senior dogs? Yes, thanks to joint support ingredients (MSM) and easy-to-digest small kibble, this line is very suitable for older dogs with weak teeth or decreased digestive efficiency."
+    },
+    {
+      "type": "li",
+      "text": "How is the “Small Kibble” beneficial? Small dogs have smaller mouths and throats. A 5mm kibble size reduces the risk of dental issues and ensures they can chew their food properly, leading to better digestion compared to larger, harder pellets. You can also explore other dry dog food lines from the brand to diversify your pet’s meals."
+    },
+    {
+      "type": "p",
+      "text": "How is the “Small Kibble” beneficial? Small dogs have smaller mouths and throats. A 5mm kibble size reduces the risk of dental issues and ensures they can chew their food properly, leading to better digestion compared to larger, harder pellets. You can also explore other dry dog food lines from the brand to diversify your pet’s meals."
+    },
+    {
+      "type": "li",
+      "text": "What is the return policy? When purchasing the 1.5kg bag, you receive a free 70g trial pack. If your pet doesn’t enjoy it, we offer a 100% refund or free return (provided the 1.5kg bag remains unopened)."
+    },
+    {
+      "type": "p",
+      "text": "What is the return policy? When purchasing the 1.5kg bag, you receive a free 70g trial pack. If your pet doesn’t enjoy it, we offer a 100% refund or free return (provided the 1.5kg bag remains unopened)."
+    }
+  ]
+}

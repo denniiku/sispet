@@ -1,0 +1,142 @@
+{
+  "key": "home",
+  "sourceUrl": "https://dazzlepetfood.com/",
+  "scrapedAt": "2027-01-01T14:38:21.126Z",
+  "title": "DAZZLE Pet Food – Premium Health For Your Pets | 100% Korean",
+  "h1": "",
+  "imageCount": 8,
+  "uniqueFilesSaved": 8,
+  "images": [
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food - Thức ăn thú cưng DAZZLE Hàn Quốc",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_LE_upscale_prime.jpg",
+      "localWebPath": "./storage/scraped/home/images/01_1_LE_upscale_prime.jpg",
+      "bytes": 957574,
+      "dedupedInPage": false
+    },
+    {
+      "role": "content",
+      "alt": "Thức ăn thú cưng DAZZLE Hàn Quốc",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/bafrino-acana.webp",
+      "localWebPath": "./storage/scraped/home/images/02_bafrino-acana.webp",
+      "bytes": 91468,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food - Thức ăn thú cưng DAZZLE Hàn Quốc",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_LE_upscale_prime-scaled.jpg",
+      "localWebPath": "./storage/scraped/home/images/03_1_LE_upscale_prime-scaled.jpg",
+      "bytes": 269725,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food - Thức ăn cho thú cưng đến từ Hàn Quốc",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/1_Banner-chuyen-dong-1.jpg",
+      "localWebPath": "./storage/scraped/home/images/04_1_Banner-chuyen-dong-1.jpg",
+      "bytes": 584210,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner2-EN-1.jpg",
+      "localWebPath": "./storage/scraped/home/images/05_Banner2-EN-1.jpg",
+      "bytes": 11283208,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner4-EN-1.jpg",
+      "localWebPath": "./storage/scraped/home/images/06_Banner4-EN-1.jpg",
+      "bytes": 4790526,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "DAZZLE Pet Food",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner3-EN-1.jpg",
+      "localWebPath": "./storage/scraped/home/images/07_Banner3-EN-1.jpg",
+      "bytes": 4350510,
+      "dedupedInPage": false
+    },
+    {
+      "role": "hero_banner",
+      "alt": "Thức ăn thú cưng DAZZLE Hàn Quốc",
+      "sourceUrl": "https://dazzlepetfood.com/wp-content/uploads/2026/03/Banner5-EN-1.jpg",
+      "localWebPath": "./storage/scraped/home/images/08_Banner5-EN-1.jpg",
+      "bytes": 2308521,
+      "dedupedInPage": false
+    }
+  ],
+  "videos": [
+    "https://www.youtube.com/embed/wC9QEFcQPN8?feature=oembed",
+    "https://www.youtube.com/embed/8RzLNyNXCYg?feature=oembed"
+  ],
+  "productCards": [],
+  "blocks": [
+    {
+      "type": "h3",
+      "text": "Treat your dog to a delicious meal here"
+    },
+    {
+      "type": "p",
+      "text": "Learn More"
+    },
+    {
+      "type": "h3",
+      "text": "Treat your cat to a delicious meal here"
+    },
+    {
+      "type": "h3",
+      "text": "Give real nutrition with DAZZLE pet food for real health"
+    },
+    {
+      "type": "h3",
+      "text": "Our Store"
+    },
+    {
+      "type": "h2",
+      "text": "DAZZLE Pet Food: Premium Nutrition for Your Furry Family"
+    },
+    {
+      "type": "p",
+      "text": "At DAZZLE Pet Food, we believe pets are family members who deserve the finest care. Our products are scientifically developed by South Korean experts, using a premium ingredient list to ensure health and longevity from the very first kibble."
+    },
+    {
+      "type": "p",
+      "text": "We select real ingredients for real nutrition, tailoring kibble sizes to suit every age. Our unique formula creates an irresistible flavor that stimulates the appetite, providing “health and longevity” in every bag. Trusted by hospitals, training schools, and pet spas across South Korea, DAZZLE Pet Food is the ultimate investment in your pet’s happy life."
+    },
+    {
+      "type": "h2",
+      "text": "REGISTRATION INFORMATION"
+    },
+    {
+      "type": "p",
+      "text": "Leave your information to receive personalized consultation for you and your pet"
+    },
+    {
+      "type": "p",
+      "text": "Full Name*"
+    },
+    {
+      "type": "p",
+      "text": "Email Address*"
+    },
+    {
+      "type": "p",
+      "text": "Phone Number*"
+    },
+    {
+      "type": "p",
+      "text": "Message*"
+    },
+    {
+      "type": "p",
+      "text": "I agree to receive news and marketing updates from Dazzle. I can unsubscribe at any time."
+    }
+  ]
+}
