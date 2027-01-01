@@ -1,0 +1,193 @@
+/* ==========================================================================
+   DAZZLE Indonesia × sisPet Inc. (*sc- sistar company)
+   Stage 15/20 — 9-Category Healthcare, Diagnostics, AI & Pet-Tech Hub CSS
+   ========================================================================== */
+.dzr-sol-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 24px 0 34px;
+}
+.dzr-sol-fbtn {
+  padding: 9px 17px;
+  border-radius: 999px;
+  border: 1.5px solid var(--dzr-border);
+  background: #FFFFFF;
+  color: var(--dzr-ink-body);
+  font-family: var(--dzr-font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.dzr-sol-fbtn:hover {
+  border-color: var(--dzr-pet-sky);
+  color: var(--dzr-pet-sky-dk);
+}
+.dzr-sol-fbtn.is-active {
+  background: var(--dzr-pet-sky-dk);
+  border-color: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+}
+
+.dzr-sol-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+.dzr-sol-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--dzr-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.dzr-sol-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--dzr-pet-sky);
+  box-shadow: var(--dzr-shadow-card);
+}
+.dzr-sol-thumb {
+  height: 195px;
+  background: #F8FAFC;
+  border-bottom: 1px solid var(--dzr-border);
+  overflow: hidden;
+  position: relative;
+}
+.dzr-sol-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+}
+.dzr-sol-code {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #7DD3FC;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.dzr-sol-body {
+  padding: 26px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+.dzr-sol-mech {
+  margin-top: 14px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  background: var(--dzr-bg-sky);
+  border: 1px solid var(--dzr-border-sky);
+  font-size: 12.8px;
+  line-height: 1.64;
+  color: var(--dzr-ink-body);
+}
+.dzr-sol-mech strong {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  color: var(--dzr-pet-sky-dk);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.dzr-cap-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  padding: 28px 26px;
+}
+.dzr-cap-card small {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #FDBA74;
+  margin-bottom: 8px;
+}
+.dzr-cap-card h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.dzr-cap-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.72;
+  color: #CBD5E1;
+}
+
+.dzr-sol-advisor {
+  background: #FFFFFF;
+  border: 1.5px solid var(--dzr-border-sky);
+  border-radius: 24px;
+  padding: 36px 34px;
+  box-shadow: var(--dzr-shadow-card);
+}
+.dzr-role-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 22px;
+}
+.dzr-role-btn {
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1.5px solid var(--dzr-border);
+  background: var(--dzr-bg-porcelain);
+  color: var(--dzr-ink-body);
+  font-family: var(--dzr-font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.dzr-role-btn.is-active {
+  background: var(--dzr-pet-sky-dk);
+  border-color: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+}
+
+.dzr-root-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+  gap: 16px;
+}
+.dzr-root-imgbox {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 16px;
+  padding: 11px;
+  height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dzr-root-imgbox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+@media (max-width: 1040px) {
+  .dzr-sol-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .dzr-sol-grid { grid-template-columns: 1fr; }
+  .dzr-sol-advisor { padding: 26px 20px; }
+}
