@@ -1,0 +1,168 @@
+/* ==========================================================================
+   DAZZLE Indonesia × sisPet Inc. (*sc- sistar company)
+   Stage 16/20 — 20-Year Milestones, CEO Stewardship & O2O Ecosystem CSS
+   ========================================================================== */
+.dzr-mile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 32px;
+}
+.dzr-mile-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-top: 4px solid var(--dzr-pet-sky-dk);
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: var(--dzr-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.dzr-mile-card:nth-child(even) {
+  border-top-color: var(--dzr-sis-orange);
+}
+.dzr-mile-era {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--dzr-bg-sky);
+  color: var(--dzr-pet-sky-dk);
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+.dzr-mile-card:nth-child(even) .dzr-mile-era {
+  background: rgba(255, 122, 0, 0.11);
+  color: var(--dzr-sis-orange-dk);
+}
+.dzr-mile-card h3 {
+  margin: 0 0 10px;
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--dzr-ink);
+  line-height: 1.35;
+}
+.dzr-mile-card p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.72;
+  color: var(--dzr-ink-body);
+}
+
+.dzr-plat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+.dzr-plat-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 22px;
+  padding: 30px 26px;
+  box-shadow: var(--dzr-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.dzr-plat-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--dzr-pet-sky);
+}
+.dzr-plat-word {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 2px;
+}
+.dzr-plat-word .pw-or { color: #FF7A00; }
+.dzr-plat-word .pw-bl { color: #0284C7; }
+.dzr-plat-word .pw-gn { color: #15803D; }
+.dzr-plat-tag {
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dzr-ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+}
+
+.dzr-city-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  gap: 12px;
+  margin-top: 26px;
+}
+.dzr-city-chip {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.dzr-city-chip strong {
+  display: block;
+  font-family: var(--dzr-font-mono);
+  font-size: 13px;
+  color: #7DD3FC;
+  margin-bottom: 3px;
+}
+.dzr-city-chip span {
+  display: block;
+  font-size: 13px;
+  color: #F8FAFC;
+  font-weight: 600;
+}
+
+.dzr-ceo-letter {
+  background: #FFFFFF;
+  border: 1.5px solid var(--dzr-border-warm);
+  border-radius: 24px;
+  padding: 38px 36px;
+  box-shadow: var(--dzr-shadow-card);
+}
+.dzr-ceo-quote {
+  font-size: 17.5px;
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--dzr-ink);
+  padding-left: 18px;
+  border-left: 4px solid var(--dzr-sis-orange);
+  margin: 0 0 20px;
+}
+
+.dzr-eco-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+  gap: 16px;
+}
+.dzr-eco-imgbox {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 16px;
+  padding: 11px;
+  height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dzr-eco-imgbox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+
+@media (max-width: 1080px) {
+  .dzr-mile-grid { grid-template-columns: repeat(2, 1fr); }
+  .dzr-plat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .dzr-mile-grid, .dzr-plat-grid { grid-template-columns: 1fr; }
+  .dzr-ceo-letter { padding: 26px 20px; }
+}
