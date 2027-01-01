@@ -1,0 +1,184 @@
+/* ==========================================================================
+   DAZZLE Indonesia × sisPet Inc. (*sc- sistar company)
+   Stage 14/20 — Multi-Brand Portfolio & Ecosystem Suite Stylesheet
+   ========================================================================== */
+
+/* Shared 3-Tab Ecosystem Suite Sub-Navigator (Stages 14, 15, 16) */
+.dzr-eco-suite-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid var(--dzr-border);
+  margin-bottom: 28px;
+  width: fit-content;
+  box-shadow: 0 8px 20px -12px rgba(15, 23, 42, 0.10);
+}
+.dzr-eco-suite-nav a {
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dzr-ink-muted);
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+.dzr-eco-suite-nav a:hover {
+  color: var(--dzr-pet-sky-dk);
+  background: var(--dzr-bg-sky);
+}
+.dzr-eco-suite-nav a.is-current {
+  background: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px -6px rgba(2, 132, 199, 0.45);
+}
+
+/* Brand Category Filter Bar */
+.dzr-br-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 24px 0 34px;
+}
+.dzr-br-fbtn {
+  padding: 9px 17px;
+  border-radius: 999px;
+  border: 1.5px solid var(--dzr-border);
+  background: #FFFFFF;
+  color: var(--dzr-ink-body);
+  font-family: var(--dzr-font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.dzr-br-fbtn:hover {
+  border-color: var(--dzr-pet-sky);
+  color: var(--dzr-pet-sky-dk);
+}
+.dzr-br-fbtn.is-active {
+  background: var(--dzr-pet-sky-dk);
+  border-color: var(--dzr-pet-sky-dk);
+  color: #FFFFFF;
+}
+
+/* 9-Brand Portfolio Architectural Cards */
+.dzr-brand-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.dzr-brand-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--dzr-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.dzr-brand-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--dzr-pet-sky);
+  box-shadow: var(--dzr-shadow-card);
+}
+.dzr-brand-card.is-flagship {
+  border: 2px solid var(--dzr-pet-sky-dk);
+}
+.dzr-brand-banner {
+  height: 215px;
+  background: linear-gradient(180deg, #F8FAFC 0%, #EFF6FF 100%);
+  border-bottom: 1px solid var(--dzr-border);
+  overflow: hidden;
+  position: relative;
+}
+.dzr-brand-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+}
+.dzr-brand-tier {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #FFFFFF;
+  font-family: var(--dzr-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.dzr-brand-body {
+  padding: 28px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+.dzr-brand-slogan {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dzr-sis-orange-dk);
+  margin: 4px 0 12px;
+}
+.dzr-brand-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 16px 0 22px;
+}
+.dzr-brand-chip {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--dzr-bg-porcelain);
+  border: 1px solid var(--dzr-border);
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  color: var(--dzr-ink-body);
+}
+
+/* Sibling Studio Package Gallery */
+.dzr-sib-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 16px;
+}
+.dzr-sib-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzr-border);
+  border-radius: 18px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 6px 18px -10px rgba(15, 23, 42, 0.08);
+}
+.dzr-sib-card img {
+  width: 100%;
+  height: 185px;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: zoom-in;
+}
+.dzr-sib-card small {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--dzr-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dzr-ink-muted);
+}
+
+@media (max-width: 1040px) {
+  .dzr-brand-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .dzr-brand-grid { grid-template-columns: 1fr; }
+  .dzr-eco-suite-nav { border-radius: 18px; width: 100%; }
+}

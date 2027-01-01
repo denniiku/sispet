@@ -217,7 +217,7 @@
             '<li><a href="./pet-food.html">' + tx("Sains Nutrisi &amp; Biokimia Pakan", "Nutrition &amp; Biochemical Science") + '</a></li>' +
             '<li><a href="./manufacturing-ingredients.html">' + tx("Fasilitas Produksi, Bahan Baku &amp; COA", "Facility Capabilities, Purity &amp; COA") + '</a></li>' +
             '<li><a href="./reviews-community.html">' + tx("Ulasan Nyata Korea, Vietnam &amp; Malaysia", "Real Reviews: Korea, Vietnam &amp; Malaysia") + '</a></li>' +
-            '<li><a href="./vision-mission.html">' + tx("20 Thn sisPet, 8 Brand &amp; Pet-Tech AI", "20-Yr sisPet, 8 Brands &amp; AI Pet-Tech") + '</a></li>' +
+            '<li><a href="./sistar-brands.html">' + tx("Portofolio 9 Brand Keluarga sisPet", "9-Brand sisPet Family Portfolio") + '</a></li><li><a href="./pettech-solutions.html">' + tx("Solusi Veteriner, Diagnostik &amp; AI Pet-Tech", "Vet, Diagnostics &amp; AI Pet-Tech") + '</a></li><li><a href="./vision-mission.html">' + tx("20 Thn Milestone &amp; Ekosistem O2O", "20-Yr Milestones &amp; O2O Ecosystem") + '</a></li>' +
             '<li><a href="' + cfg.domains.sispet + '" target="_blank" rel="noopener">sispet.sistarcompany.com ↗</a></li>' +
             '<li><a href="' + cfg.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com ↗</a></li>' +
             '<li><a href="' + cfg.domains.medix + '" target="_blank" rel="noopener">sistar-medix.sistarcompany.com ↗</a></li>' +
