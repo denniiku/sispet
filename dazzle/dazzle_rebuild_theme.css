@@ -549,3 +549,107 @@ body.dzr-body {
   .dzr-grid-2, .dzr-grid-3, .dzr-grid-4, .dzr-calc-results { grid-template-columns: 1fr; }
   .dzr-card, .dzr-calc-box { padding: 26px 20px; }
 }
+
+/* === STAGE 19 RESPONSIVE & A11Y HARDENING === */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Keyboard Accessibility Focus Ring */
+.dzr-app a:focus-visible,
+.dzr-app button:focus-visible,
+.dzr-app select:focus-visible,
+.dzr-app input:focus-visible,
+.dzr-app textarea:focus-visible,
+#dzr-global-header a:focus-visible,
+#dzr-global-header button:focus-visible,
+#dzr-global-footer a:focus-visible {
+  outline: 2.5px solid var(--dzr-pet-sky-dk);
+  outline-offset: 2px;
+}
+
+/* Prevent Long Technical Tokens or URLs from Causing Horizontal Overflow */
+.dzr-h1, .dzr-h2, .dzr-h3, .dzr-lead, .dzr-prose, .dzr-card, .dzr-ing-card {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.dzr-app img, .dzr-app svg, .dzr-app iframe {
+  max-width: 100%;
+}
+
+/* Smooth Touch Scrolling on Data Tables & Anchor Bars */
+.dzr-table-wrap,
+.dzr-jump-inner {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Narrow Mobile Viewport Hardening (320px - 420px) */
+@media (max-width: 420px) {
+  .dzr-container {
+    padding: 0 15px;
+  }
+  .dzr-section {
+    padding: 48px 0;
+  }
+  .dzr-h1 {
+    font-size: 27px;
+    line-height: 1.24;
+  }
+  .dzr-h2 {
+    font-size: 22.5px;
+    line-height: 1.28;
+  }
+  .dzr-lead {
+    font-size: 15.4px;
+    line-height: 1.74;
+  }
+  .dzr-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .dzr-actions .dzr-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px 18px;
+  }
+  .dzr-brand-divider {
+    height: 24px;
+  }
+  .dzr-brand-lockup {
+    gap: 9px;
+  }
+  .dzr-sispet-top {
+    font-size: 19px;
+  }
+  .dzr-sispet-sub {
+    font-size: 10px;
+  }
+  .dzr-dazzle-word {
+    font-size: 17px;
+  }
+  .dzr-dazzle-tag {
+    font-size: 8.8px;
+  }
+  .dzr-lang-btn {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+  #dzr-wa-concierge {
+    right: 14px;
+    bottom: 14px;
+  }
+  .dzr-wa-fab {
+    padding: 11px 16px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dzr-app *, #dzr-global-header *, #dzr-global-footer * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
