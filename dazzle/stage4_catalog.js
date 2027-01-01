@@ -566,7 +566,7 @@
                 '</div>' +
                 '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">' +
                   '<a class="sp-cfg-btn-wa" href="' + waHref(wa1, (isId ? "Halo PT. SISTAR Indonesia (sisPet), saya ingin memesan / menanyakan ketentuan mitra B2B untuk " : "Hello PT. SISTAR Indonesia (sisPet), I would like to inquire about B2B dealership terms for ") + prodTitle) + '" target="_blank" rel="noopener">💬 WhatsApp B2B (' + wa1Disp + ')</a>' +
-                  '<a class="sp-cfg-btn-brochure" href="' + linkTo(PAGES.ingred) + '">' + (isId ? "Sertifikasi SAJO HACCP →" : "SAJO HACCP Credentials →") + '</a>' +
+                  '<a class="sp-cfg-btn-brochure" href="' + linkTo(PAGES.ingred) + '">' + (isId ? "Sertifikasi SAJO HACCP" : "SAJO HACCP Credentials") + '</a>' +
                 '</div>' +
               '</div>' +
             '</div>' +

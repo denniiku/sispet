@@ -42,8 +42,8 @@
       descId: "Program pasokan kontainer FCL, palet LCL, dan sub-distributor provinsi untuk rangkaian pakan Korea, suplemen klinis, vaksin, diagnostik, pasir kucing, dan produk higienitas—dilindungi kebijakan margin grosir yang disiplin.",
       sciEn: "Synchronized with 3–6 month Rolling Purchasing Forecasts (RPF) and multi-layer NO AIR-HOLE barrier packaging so freshly extruded batches maintain crisp lipid and vitamin stability through tropical ocean and inland transit.",
       sciId: "Diselaraskan dengan Rolling Purchasing Forecast (RPF) 3–6 bulan dan kemasan berlapis kedap udara (NO AIR-HOLE) agar batch segar tetap menjaga stabilitas lipid serta vitamin selama pengiriman laut dan darat beriklim tropis.",
-      linkEn: "Inquire for Wholesale Distribution →",
-      linkId: "Konsultasi Distribusi Grosir →"
+      linkEn: "Inquire for Wholesale Distribution",
+      linkId: "Konsultasi Distribusi Grosir"
     },
     {
       track: "trichannel",
@@ -55,8 +55,8 @@
       descId: "Kurasi produk awal, panduan konseling klinis VadeMecum, dan sachet uji rasa 50g/70g yang dirancang khusus mengikuti alur kerja harian klinik dokter hewan, pet shop modern, serta salon grooming profesional.",
       sciEn: "Condition-specific formulas—spanning urinary pH (~6.2–6.5), hydrolyzed GI peptides, 7% low-fat metabolic control, tear-stain lutein, and pH-buffered derma care—turn clinical and grooming consultations into recurring monthly nutrition visits.",
       sciId: "Formula terarah sesuai kondisi—mulai kontrol pH kemih (~6.2–6.5), peptida cerna terhidrolisis, rendah lemak 7%, lutein mata, hingga perawatan kulit sesuai pH—mengubah layanan klinik dan salon menjadi pembelian nutrisi rutin.",
-      linkEn: "Apply for Clinic / Store / Salon Program →",
-      linkId: "Daftar Program Klinik / Toko / Salon →"
+      linkEn: "Apply for Clinic / Store / Salon Program",
+      linkId: "Daftar Program Klinik / Toko / Salon"
     },
     {
       track: "odm",
@@ -68,8 +68,8 @@
       descId: "Luncurkan merek pakan hewan eksklusif Anda bersama sisPet Inc. di lini produksi human-grade Korea Selatan bersertifikat HACCP & ISO 9001—memilih dari 18 basis formula teruji atau formulasi khusus sisLab dalam ukuran 50g hingga 8.5kg.",
       sciEn: "Covers breed-matched extruder die calibration (5.0mm–13.0mm), Two-Bowl palatability validation, multi-layer aluminum/VMPET barrier pouch engineering, batch NIR/COA testing, Korean MAFRA quarantine certificates, and Team RA import registration.",
       sciId: "Mencakup kalibrasi cetakan kibble (5.0mm–13.0mm), uji makan Two-Bowl, rekayasa kemasan kedap aluminium/VMPET, pengujian COA/NIR per batch, sertifikat karantina MAFRA Korea, hingga registrasi impor Team RA.",
-      linkEn: "Start Private-Label ODM Brief →",
-      linkId: "Mulai Proyek Merek Sendiri (ODM) →"
+      linkEn: "Start Private-Label ODM Brief",
+      linkId: "Mulai Proyek Merek Sendiri (ODM)"
     },
     {
       track: "o2o",
@@ -81,8 +81,8 @@
       descId: "Hubungkan jaringan stok wilayah dan komunitas pencinta hewan melalui grosir sisMarket.id, edukasi nutrisi sisPet.id, reservasi toko lokal sisCart, serta live commerce mall.sisTV.id tanpa merusak harga pasar.",
       sciEn: "Data-guided 50g sample fulfillment and life-stage nutrition matching help online pet parents transition safely over a 7-day digestive schedule while routing repeat bag orders to authorized partner hubs.",
       sciId: "Distribusi sampel 50g terukur dan pencocokan nutrisi sesuai usia membantu pemilik hewan melakukan transisi pakan 7 hari dengan nyaman sekaligus mengarahkan pembelian ulang ke mitra resmi.",
-      linkEn: "Inquire for O2O & Platform Commerce →",
-      linkId: "Konsultasi Kemitraan O2O & Digital →"
+      linkEn: "Inquire for O2O & Platform Commerce",
+      linkId: "Konsultasi Kemitraan O2O & Digital"
     },
     {
       track: "franchise",
@@ -94,8 +94,8 @@
       descId: "Memadukan kurikulum akademi grooming terapeutik tersertifikasi (EduSis), standar penanganan hewan minim stres, konseling kesehatan Vet Corner, dan ritel nutrisi/derma Korea dalam satu model layanan terpadu.",
       sciEn: "Trains practitioners in canine/feline epidermal barrier physiology (pH ~6.5–7.5), coat-cycle nutrition (EPA/DHA, biotin, chelated zinc), and hygienic salon sanitation.",
       sciId: "Melatih praktisi memahami fisiologi pelindung epidermis hewan (pH ~6.5–7.5), keterkaitan nutrisi siklus bulu (EPA/DHA, biotin, zinc khelat), serta sanitasi enzimatis ruang perawatan.",
-      linkEn: "Explore Academy & Franchise Collaboration →",
-      linkId: "Pelajari Kolaborasi Akademi & Waralaba →"
+      linkEn: "Explore Academy & Franchise Collaboration",
+      linkId: "Pelajari Kolaborasi Akademi & Waralaba"
     },
     {
       track: "techdev",
@@ -107,8 +107,8 @@
       descId: "Kembangkan bersama perangkat pintar IoT pemberi pakan/minum, sensor biometrik, asisten triase kesehatan AI, dan perangkat lunak nutrisi klinis bersama entitas IT serta Pusat R&D AI Pet-Tech kami.",
       sciEn: "Links gram-accurate daily caloric intake logs, voluntary hydration frequency, and stool/coat wellness tracking directly to evidence-guided nutritional adjustments.",
       sciId: "Menghubungkan pencatatan asupan kalori presisi gram, frekuensi hidrasi harian, dan pemantauan kondisi feses/bulu secara langsung dengan penyesuaian porsi nutrisi berbasis bukti.",
-      linkEn: "Propose Tech & R&D Co-Development →",
-      linkId: "Ajukan Kolaborasi Teknologi & R&D →"
+      linkEn: "Propose Tech & R&D Co-Development",
+      linkId: "Ajukan Kolaborasi Teknologi & R&D"
     }
   ];
 
@@ -205,7 +205,7 @@
                 '</p>' +
               '</div>' +
               '<div>' +
-                '<a class="corp-btn corp-btn-primary" href="./contact.html?track=odm">' + tx("Configure Partnership or ODM Brief →", "Susun Proposal Kemitraan / ODM →") + '</a>' +
+                '<a class="corp-btn corp-btn-primary" href="./contact.html?track=odm">' + tx("Configure Partnership or ODM Brief", "Susun Proposal Kemitraan / ODM") + '</a>' +
               '</div>' +
             '</div>' +
             '<div class="pt6-panorama">' +

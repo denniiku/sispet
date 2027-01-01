@@ -72,14 +72,14 @@
         '<div class="spu-topbar-inner">' +
           '<div class="spu-top-id">' +
             '<span class="spu-top-badge">' + tx("20+ YRS PET HEALTHCARE", "20+ THN KESEHATAN HEWAN") + '</span>' +
-            '<span class="spu-top-entity"><a class="spu-top-home-link" href="../index.html" title="https://sispet.sistarcompany.com">sisPet Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="spu-top-pt-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a></span>' +
+            '<span class="spu-top-entity"><a class="spu-top-home-link" href="../index.html" title="https://sispet.sistarcompany.com">sisPet Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="spu-top-pt-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia</a></span>' +
           '</div>' +
           '<div class="spu-top-links">' +
-            '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ SISTAR Fair 3-Card ↗</a>' +
-            '<a href="../index.html">sisPet Main Hub ↗</a>' +
+            '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ SISTAR Fair 3-Card</a>' +
+            '<a href="../index.html">sisPet Main Hub</a>' +
             '<a href="https://sistarcompany.com" target="_blank" rel="noopener">sistarcompany.com</a>' +
             '<a href="https://sistar-medix.sistarcompany.com" target="_blank" rel="noopener">sistar-medix</a>' +
-            '<a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE ↗</a><a href="../scarlettthecat/index.html" style="color:#FCA5A5;font-weight:700;">Scarlett Cat ↗</a><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">Forever-Young ↗</a>' +
+            '<a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">DAZZLE</a><a href="../scarlettthecat/index.html" style="color:#FCA5A5;font-weight:700;">Scarlett Cat</a><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">Forever-Young</a>' +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -99,8 +99,8 @@
           '<div class="spu-nav-item">' +
             '<a href="./introduction.html" class="spu-nav-link' + (grp === "brand" ? " is-active" : "") + '">' + tx("Brand & Quality ▾", "Brand & Kualitas ▾") + '</a>' +
             '<div class="spu-dropdown">' +
-              '<a href="./introduction.html"><span>' + tx("About CA KOREA", "Tentang CA KOREA") + '</span><span>→</span></a>' +
-              '<a href="./manufacturing-quality.html"><span>' + tx("Korean Mfg & QC Standards", "Standar Pabrik & QC Korea") + '</span><span>→</span></a>' +
+              '<a href="./introduction.html"><span>' + tx("About CA KOREA", "Tentang CA KOREA") + '</span></a>' +
+              '<a href="./manufacturing-quality.html"><span>' + tx("Korean Mfg & QC Standards", "Standar Pabrik & QC Korea") + '</span></a>' +
             '</div>' +
           '</div>' +
           '<div class="spu-nav-item">' +
@@ -121,7 +121,7 @@
             '<button type="button" class="spu-lang-btn' + (lang === "en" ? " is-active" : "") + '" data-set-lang="en">EN</button>' +
             '<button type="button" class="spu-lang-btn' + (lang === "id" ? " is-active" : "") + '" data-set-lang="id">ID</button>' +
           '</div>' +
-          '<a class="spu-hdr-cta" href="../proposals.html">' + tx("B2B Proposals →", "Proposal B2B →") + '</a>' +
+          '<a class="spu-hdr-cta" href="../proposals.html">' + tx("B2B Proposals", "Proposal B2B") + '</a>' +
           '<button type="button" class="spu-mob-btn" id="ca-mob-btn" aria-label="Menu">☰</button>' +
         '</div>' +
       '</div>';
@@ -133,17 +133,17 @@
     drw.id = "ca-mobile-drawer";
     drw.innerHTML =
       '<nav class="spu-mob-nav">' +
-        '<a href="./index.html"><span>' + tx("Home", "Beranda") + '</span><span>→</span></a>' +
-        '<a href="./introduction.html"><span>' + tx("About CA KOREA", "Tentang CA KOREA") + '</span><span>→</span></a>' +
-        '<a href="./manufacturing-quality.html"><span>' + tx("Korean Mfg & Quality", "Standar Pabrik Korea") + '</span><span>→</span></a>' +
-        '<a href="./shop.html"><span>' + tx("All 28 Korean SKUs", "Semua 28 SKU Korea") + '</span><span>→</span></a>' +
-        '<a href="./category-dog.html"><span>' + tx("Dog Nutrition (20 SKUs)", "Nutrisi Anjing (20 SKU)") + '</span><span>→</span></a>' +
-        '<a href="./category-cat.html"><span>' + tx("Cat Nutrition (7 SKUs)", "Nutrisi Kucing (7 SKU)") + '</span><span>→</span></a>' +
-        '<a href="./category-treats.html"><span>' + tx("Newell Pet Snacks (10-in-1)", "Camilan Newell (10 Varian)") + '</span><span>→</span></a>' +
-        '<a href="./b2b-partnership.html"><span>' + tx("CA KOREA B2B Partnership", "Kemitraan B2B CA KOREA") + '</span><span>→</span></a>' +
-        '<a href="./contact-us.html"><span>' + tx("Contact & SKU Offer Sheet", "Kontak & Offer Sheet") + '</span><span>→</span></a>' +
-        '<a href="../proposals.html" style="color:var(--sp-orange-dark);"><span>🔥 ' + tx("B2B Proposals (SISTAR Fair)", "Proposal B2B (SISTAR Fair)") + '</span><span>→</span></a>' +
-        '<a href="../scarlettthecat/index.html" style="color:#7A1622;"><span>🐾 Scarlett the Cat (6 SKUs &amp; ODM)</span><span>↗</span></a><a href="../foreveryoungdog/index.html" style="color:#134636;"><span>🐾 Forever-Young Dog (12 SKUs &amp; ODM)</span><span>↗</span></a><a href="../index.html" style="color:var(--sp-azure);"><span>← ' + tx("sisPet Main Corporate Hub", "Portal Utama sisPet Inc.") + '</span><span>↗</span></a>' +
+        '<a href="./index.html"><span>' + tx("Home", "Beranda") + '</span></a>' +
+        '<a href="./introduction.html"><span>' + tx("About CA KOREA", "Tentang CA KOREA") + '</span></a>' +
+        '<a href="./manufacturing-quality.html"><span>' + tx("Korean Mfg & Quality", "Standar Pabrik Korea") + '</span></a>' +
+        '<a href="./shop.html"><span>' + tx("All 28 Korean SKUs", "Semua 28 SKU Korea") + '</span></a>' +
+        '<a href="./category-dog.html"><span>' + tx("Dog Nutrition (20 SKUs)", "Nutrisi Anjing (20 SKU)") + '</span></a>' +
+        '<a href="./category-cat.html"><span>' + tx("Cat Nutrition (7 SKUs)", "Nutrisi Kucing (7 SKU)") + '</span></a>' +
+        '<a href="./category-treats.html"><span>' + tx("Newell Pet Snacks (10-in-1)", "Camilan Newell (10 Varian)") + '</span></a>' +
+        '<a href="./b2b-partnership.html"><span>' + tx("CA KOREA B2B Partnership", "Kemitraan B2B CA KOREA") + '</span></a>' +
+        '<a href="./contact-us.html"><span>' + tx("Contact & SKU Offer Sheet", "Kontak & Offer Sheet") + '</span></a>' +
+        '<a href="../proposals.html" style="color:var(--sp-orange-dark);"><span>🔥 ' + tx("B2B Proposals (SISTAR Fair)", "Proposal B2B (SISTAR Fair)") + '</span></a>' +
+        '<a href="../scarlettthecat/index.html" style="color:#7A1622;"><span>🐾 Scarlett the Cat (6 SKUs &amp; ODM)</span></a><a href="../foreveryoungdog/index.html" style="color:#134636;"><span>🐾 Forever-Young Dog (12 SKUs &amp; ODM)</span></a><a href="../index.html" style="color:var(--sp-azure);"><span>' + tx("sisPet Main Corporate Hub", "Portal Utama sisPet Inc.") + '</span></a>' +
       '</nav>' +
       '<div class="spu-mob-card">' +
         '<strong style="color:#FDE68A;">sisPet Inc., *sc- sistar company</strong><br>PT. SISTAR Indonesia × CA KOREA<br><br>' +
@@ -174,14 +174,14 @@
                 '</p>' +
               '</div>' +
               '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
-                '<a href="../proposals.html" style="display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;background:#E85D2A;color:#FFF;font-weight:700;font-size:13.5px;text-decoration:none;">' + tx("Open B2B Proposals Hub →", "Buka Hub Proposal B2B →") + '</a>' +
-                '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;padding:11px 16px;border-radius:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.28);color:#FFF;font-weight:700;font-size:13px;text-decoration:none;">SISTAR Fair #fair-3-card ↗</a>' +
+                '<a href="../proposals.html" style="display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;background:#E85D2A;color:#FFF;font-weight:700;font-size:13.5px;text-decoration:none;">' + tx("Open B2B Proposals Hub", "Buka Hub Proposal B2B") + '</a>' +
+                '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;padding:11px 16px;border-radius:10px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.28);color:#FFF;font-weight:700;font-size:13px;text-decoration:none;">SISTAR Fair #fair-3-card</a>' +
               '</div>' +
             '</div>' +
             '<div class="spu-fair-grid">' +
-              '<div class="spu-fair-card is-featured"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#FDE68A;font-weight:700;">CARD 01 • MARGIN BOOST</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#86EFAC;margin:4px 0;">Up to 50%+</div><h3>' + tx("Stacked Fair Value &amp; Free Goods", "Diskon Berlapis &amp; Bonus Produk") + '</h3><p>' + tx("Base reseller margin + Special Fair discount + high-SRP bonus goods for priority partner slots.", "Diskon dasar reseller + diskon ekstra Fair + produk gratis bernilai SRP tinggi bagi slot mitra prioritas.") + '</p></div><a href="../proposals.html" style="color:#FDE68A;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Claim Card 01 →", "Klaim Kartu 01 →") + '</a></div>' +
-              '<div class="spu-fair-card"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#7DD3FC;font-weight:700;">CARD 02 • VOLUME &amp; RPF</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#FFFFFF;margin:4px 0;">5% – 10%</div><h3>' + tx("Monthly RPF Cashback &amp; Free Delivery", "Cashback Bulanan RPF &amp; Kirim Gratis") + '</h3><p>' + tx("Scheduled Rolling Purchasing Forecast unlocks monthly rebates, free zone delivery &amp; Korea/Bali mileage.", "Komitmen Rolling Forecast membuka cashback bulanan, gratis kirim terjadwal &amp; poin mileage Korea/Bali.") + '</p></div><a href="../proposals.html" style="color:#7DD3FC;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Claim Card 02 →", "Klaim Kartu 02 →") + '</a></div>' +
-              '<div class="spu-fair-card"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#86EFAC;font-weight:700;">CARD 03 • ZERO DEAD-STOCK</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#FFFFFF;margin:4px 0;">6-Mo Shield</div><h3>' + tx("Buy-Back / Product Exchange Guarantee", "Garansi Buy-Back &amp; Tukar Stok 6 Bulan") + '</h3><p>' + tx("Zero public SRP dumping + 6-month slow-stock exchange security so your capital always turns fast.", "Tanpa perang harga publik + jaminan tukar stok 6 bulan agar perputaran modal toko Anda selalu aman.") + '</p></div><a href="./contact-us.html" style="color:#86EFAC;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Request CA KOREA Offer Sheet →", "Minta Offer Sheet CA KOREA →") + '</a></div>' +
+              '<div class="spu-fair-card is-featured"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#FDE68A;font-weight:700;">CARD 01 • MARGIN BOOST</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#86EFAC;margin:4px 0;">Up to 50%+</div><h3>' + tx("Stacked Fair Value &amp; Free Goods", "Diskon Berlapis &amp; Bonus Produk") + '</h3><p>' + tx("Base reseller margin + Special Fair discount + high-SRP bonus goods for priority partner slots.", "Diskon dasar reseller + diskon ekstra Fair + produk gratis bernilai SRP tinggi bagi slot mitra prioritas.") + '</p></div><a href="../proposals.html" style="color:#FDE68A;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Claim Card 01", "Klaim Kartu 01") + '</a></div>' +
+              '<div class="spu-fair-card"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#7DD3FC;font-weight:700;">CARD 02 • VOLUME &amp; RPF</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#FFFFFF;margin:4px 0;">5% – 10%</div><h3>' + tx("Monthly RPF Cashback &amp; Free Delivery", "Cashback Bulanan RPF &amp; Kirim Gratis") + '</h3><p>' + tx("Scheduled Rolling Purchasing Forecast unlocks monthly rebates, free zone delivery &amp; Korea/Bali mileage.", "Komitmen Rolling Forecast membuka cashback bulanan, gratis kirim terjadwal &amp; poin mileage Korea/Bali.") + '</p></div><a href="../proposals.html" style="color:#7DD3FC;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Claim Card 02", "Klaim Kartu 02") + '</a></div>' +
+              '<div class="spu-fair-card"><div><div style="font-family:var(--sp-font-mono);font-size:10.5px;color:#86EFAC;font-weight:700;">CARD 03 • ZERO DEAD-STOCK</div><div style="font-family:var(--sp-font-mono);font-size:26px;font-weight:800;color:#FFFFFF;margin:4px 0;">6-Mo Shield</div><h3>' + tx("Buy-Back / Product Exchange Guarantee", "Garansi Buy-Back &amp; Tukar Stok 6 Bulan") + '</h3><p>' + tx("Zero public SRP dumping + 6-month slow-stock exchange security so your capital always turns fast.", "Tanpa perang harga publik + jaminan tukar stok 6 bulan agar perputaran modal toko Anda selalu aman.") + '</p></div><a href="./contact-us.html" style="color:#86EFAC;font-size:13px;font-weight:800;text-decoration:none;">' + tx("Request CA KOREA Offer Sheet", "Minta Offer Sheet CA KOREA") + '</a></div>' +
             '</div>' +
           '</div>' +
         '</div>';
@@ -201,7 +201,7 @@
               tx("Official Indonesian B2B Import &amp; Distribution Showcase for CA KOREA (28 Korean Dog, Cat &amp; Treat SKUs) — operated by 20-year beloved pet healthcare leader PT. SISTAR Indonesia.", "Portal Resmi Impor &amp; Distribusi B2B Indonesia untuk CA KOREA (28 SKU Anjing, Kucing &amp; Camilan Asli Korea) — dikelola oleh PT. SISTAR Indonesia.") +
             '</p>' +
             '<p style="font-size:12.5px;color:#FDE68A;font-weight:700;margin:0 0 10px;">✓ ' + tx("Strict Zero Public Price Policy — Protecting Partner Margins", "Kebijakan Tanpa Harga Publik — Melindungi Margin Mitra B2B") + '</p>' +
-            '<div style="font-size:12.5px;"><a href="' + FAIR_URL + '" target="_blank" style="color:#FDBA74;text-decoration:none;font-weight:800;">★ proposal.sistarcompany.com/sistar-fair ↗</a><br><a href="https://sistarcompany.com" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com ↗</a> &nbsp;•&nbsp; <a href="https://sistar-medix.sistarcompany.com" target="_blank" style="color:#7DD3FC;text-decoration:none;font-weight:700;">sistar-medix ↗</a></div>' +
+            '<div style="font-size:12.5px;"><a href="' + FAIR_URL + '" target="_blank" style="color:#FDBA74;text-decoration:none;font-weight:800;">★ proposal.sistarcompany.com/sistar-fair</a><br><a href="https://sistarcompany.com" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com</a> &nbsp;•&nbsp; <a href="https://sistar-medix.sistarcompany.com" target="_blank" style="color:#7DD3FC;text-decoration:none;font-weight:700;">sistar-medix</a></div>' +
           '</div>' +
 
           '<div class="spu-ftr-col">' +
@@ -222,19 +222,19 @@
               '<li><a href="../proposals.html" style="color:#FDE68A;font-weight:700;">🔥 ' + tx("SISTAR Fair &amp; B2B Proposals", "Proposal B2B &amp; SISTAR Fair") + '</a></li>' +
               '<li><a href="./b2b-partnership.html">' + tx("CA KOREA B2B Distribution", "Program Distribusi CA KOREA") + '</a></li>' +
               '<li><a href="./introduction.html">' + tx("About CA KOREA &amp; Mfg QC", "Tentang CA KOREA &amp; Pabrik") + '</a></li>' +
-              '<li><a href="../index.html">' + tx("sisPet Main Corporate Hub ↗", "Portal Utama sisPet Inc. ↗") + '</a></li>' +
-              '<li><a href="../brands.html">' + tx("SISTAR 9 Core Brands ↗", "9 Brand Utama SISTAR ↗") + '</a></li>' +
-              '<li><a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">🇰🇷 DAZZLE Super-Premium Portal ↗</a></li><li><a href="../scarlettthecat/index.html" style="color:#FCA5A5;font-weight:700;">🐾 Scarlett the Cat (6 SKUs &amp; ODM) ↗</a></li><li><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">🐾 Forever-Young Dog (12 SKUs &amp; ODM) ↗</a></li>' +
+              '<li><a href="../index.html">' + tx("sisPet Main Corporate Hub", "Portal Utama sisPet Inc.") + '</a></li>' +
+              '<li><a href="../brands.html">' + tx("SISTAR 9 Core Brands", "9 Brand Utama SISTAR") + '</a></li>' +
+              '<li><a href="../dazzle/index.html" style="color:#86EFAC;font-weight:700;">🇰🇷 DAZZLE Super-Premium Portal</a></li><li><a href="../scarlettthecat/index.html" style="color:#FCA5A5;font-weight:700;">🐾 Scarlett the Cat (6 SKUs &amp; ODM)</a></li><li><a href="../foreveryoungdog/index.html" style="color:#A7F3D0;font-weight:700;">🐾 Forever-Young Dog (12 SKUs &amp; ODM)</a></li>' +
             '</ul>' +
           '</div>' +
 
           '<div class="spu-ftr-col">' +
             '<h4>' + tx("Official B2B Contact", "Kontak Resmi B2B") + '</h4>' +
-            '<p style="font-size:13.5px;color:#FFFFFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFFFFF;text-decoration:none;">sisPet Inc., *sc- sistar company</a></strong><br><a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" class="pt-inline-link">PT. SISTAR Indonesia ↗</a></p>' +
+            '<p style="font-size:13.5px;color:#FFFFFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFFFFF;text-decoration:none;">sisPet Inc., *sc- sistar company</a></strong><br><a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" class="pt-inline-link">PT. SISTAR Indonesia</a></p>' +
             '<p style="font-size:13.5px;margin:0 0 6px;"><a href="' + waUrl(WA_MAIN.intl, "Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to request the CA KOREA B2B Offer Sheet.") + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:800;">💬 WhatsApp (Main): ' + WA_MAIN.display + '</a></p>' +
             '<p style="font-size:13px;margin:0 0 8px;"><a href="' + waUrl(WA_SUB.intl, "Hello PT. SISTAR Indonesia, I am inquiring regarding CA KOREA Pet Food B2B supply.") + '" target="_blank" style="color:#BBF7D0;text-decoration:none;font-weight:700;">💬 WhatsApp (Line 2): ' + WA_SUB.display + '</a></p>' +
             '<p style="font-size:13.5px;margin:0 0 8px;"><a href="mailto:' + EMAIL + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + EMAIL + '</a></p>' +
-            '<p style="font-size:12.5px;margin:0;"><a href="./contact-us.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">' + tx("Open Smart SKU Inquiry Desk →", "Buka Formulir Permintaan SKU →") + '</a></p>' +
+            '<p style="font-size:12.5px;margin:0;"><a href="./contact-us.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">' + tx("Open Smart SKU Inquiry Desk", "Buka Formulir Permintaan SKU") + '</a></p>' +
           '</div>' +
         '</div>' +
         '<div class="spu-ftr-bottom">' +
@@ -255,16 +255,16 @@
         '</div>' +
         '<div class="spu-wa-body">' +
           '<a class="spu-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + waUrl(WA_MAIN.intl, "Hello sisPet Inc. (PT. SISTAR Indonesia), I want to claim the SISTAR Fair 3-Card Deal & Offer Sheet for CA KOREA Pet Food.") + '" target="_blank">' +
-            '<div>🔥 ' + tx("SISTAR Fair &amp; Volume Deal (Main)", "Promo SISTAR Fair &amp; Volume (Utama)") + '<small style="color:#C2410C;">WA Main: ' + WA_MAIN.display + ' • Up to 50%+ Value</small></div><span>→</span>' +
+            '<div>🔥 ' + tx("SISTAR Fair &amp; Volume Deal (Main)", "Promo SISTAR Fair &amp; Volume (Utama)") + '<small style="color:#C2410C;">WA Main: ' + WA_MAIN.display + ' • Up to 50%+ Value</small></div>' +
           '</a>' +
           '<a class="spu-wa-opt" href="' + waUrl(WA_MAIN.intl, "Hello sisPet Inc., please share the CA KOREA 28-SKU Wholesale Price List & Offer Sheet (Newell / New Blue Cat / Pro Bulk).") + '" target="_blank">' +
-            '<div>' + tx("Request 28-SKU B2B Offer Sheet", "Minta Offer Sheet Grosir 28 SKU") + '<small>WA Main: ' + WA_MAIN.display + ' • Zero Public SRP</small></div><span>→</span>' +
+            '<div>' + tx("Request 28-SKU B2B Offer Sheet", "Minta Offer Sheet Grosir 28 SKU") + '<small>WA Main: ' + WA_MAIN.display + ' • Zero Public SRP</small></div>' +
           '</a>' +
           '<a class="spu-wa-opt" href="' + waUrl(WA_SUB.intl, "Hello PT. SISTAR Indonesia (sisPet), I would like to inquire about CA KOREA Pet Food partnership.") + '" target="_blank">' +
-            '<div>' + tx("B2B Support Desk (Secondary WA)", "Layanan Mitra B2B (WA Kedua)") + '<small>WA Line 2: ' + WA_SUB.display + '</small></div><span>→</span>' +
+            '<div>' + tx("B2B Support Desk (Secondary WA)", "Layanan Mitra B2B (WA Kedua)") + '<small>WA Line 2: ' + WA_SUB.display + '</small></div>' +
           '</a>' +
           '<a class="spu-wa-opt" style="background:#EEF2F7;border-color:#CBD5E1;color:#0B1F3A;" href="./contact-us.html">' +
-            '<div>' + tx("Configure SKU Inquiry Online", "Formulir Permintaan SKU Online") + '<small style="color:#145DA0;">' + EMAIL + '</small></div><span>→</span>' +
+            '<div>' + tx("Configure SKU Inquiry Online", "Formulir Permintaan SKU Online") + '<small style="color:#145DA0;">' + EMAIL + '</small></div>' +
           '</a>' +
         '</div>' +
       '</div>' +

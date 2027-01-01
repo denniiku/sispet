@@ -82,7 +82,7 @@
             '<strong>' + tx("Turnkey Private-Label ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Produce your own cat food brand on this 6-SKU Korean FMIS fresh-meat line (50g–8.5kg).", "Produksi merek pakan kucing Anda sendiri di lini daging segar FMIS Korea ini (50g–8.5kg).") +
           '</div>' +
-          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Specs →", "Spesifikasi ODM →") + '</a>' +
+          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Specs", "Spesifikasi ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -127,7 +127,7 @@
               '</div>' +
             '</div>' +
             '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.8px;font-weight:800;">' +
-              '<a href="' + pdpHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Full Technical Datasheet →", "Lembar Teknis Lengkap →") + '</a>' +
+              '<a href="' + pdpHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Full Technical Datasheet", "Lembar Teknis Lengkap") + '</a>' +
               '<span style="font-family:var(--ob-font-mono);font-size:10.5px;color:#065F46;background:#ECFDF5;padding:3px 7px;border-radius:5px;">50g–8.5kg</span>' +
             '</div>' +
           '</div>' +
@@ -210,9 +210,9 @@
             '<h1>' + B.brandName + ' — <em>' + tx(B.taglineEn, B.taglineId) + '</em></h1>' +
             '<p>' + tx("All 6 functional feline formulas are presented in dignified, US-benchmarked commercial packaging architectures and manufactured in South Korea via FMIS fresh-meat twin-screw extrusion (0% rendered meat-meal, 0% synthetic preservatives). Ready for regional B2B distribution or turnkey private-label ODM by sisPet Inc.", "Seluruh 6 formula fungsional kucing hadir dalam desain kemasan komersial berwibawa berstandar Amerika Serikat serta diproduksi di Korea Selatan melalui ekstrusi daging segar FMIS (0% meat-meal, 0% pengawet sintetis). Siap untuk distribusi B2B maupun produksi merek sendiri (ODM) bersama sisPet Inc.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#sku-packages">' + tx("Inspect All 6 Packaged SKUs ↓", "Lihat 6 Kemasan Produk ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="#us-archetypes">' + tx("4 US Packaging Architectures ↓", "4 Arsitektur Kemasan AS ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./manufacturing-facility.html">🏭 ' + tx("Korean ODM &amp; Facility Whitepaper →", "Panduan ODM &amp; Pabrik Korea →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#sku-packages">' + tx("Inspect All 6 Packaged SKUs", "Lihat 6 Kemasan Produk") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="#us-archetypes">' + tx("4 US Packaging Architectures", "4 Arsitektur Kemasan AS") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./manufacturing-facility.html">🏭 ' + tx("Korean ODM &amp; Facility Whitepaper", "Panduan ODM &amp; Pabrik Korea") + '</a>' +
             '</div>' +
           '</div>' +
           '<div class="dg-hero-pedestal">' +
@@ -235,7 +235,7 @@
             '<h2 class="dg-title">' + tx("Six Distinct Feline Prescriptions — <em>Individual Packaging &amp; Clinical Specs</em>", "Enam Resep Fungsional Kucing — <em>Kemasan Individual &amp; Spesifikasi Klinis</em>") + '</h2>' +
             '<p class="dg-desc">' + tx("Each pouch visually communicates its exact physiological role, primary fresh meat, kibble geometry (6.0mm to 8.5mm), and macro targets.", "Setiap kemasan menampilkan fungsi kesehatan spesifik, bahan daging segar utama, ukuran kibble (6.0mm–8.5mm), serta target makronutrisi secara jelas.") + '</p>' +
           '</div>' +
-          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Open 10-Metric Analytical Matrix &amp; Quote Tray →", "Buka Tabel Analisis 10-Metrik &amp; Penawaran →") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Open 10-Metric Analytical Matrix &amp; Quote Tray", "Buka Tabel Analisis 10-Metrik &amp; Penawaran") + '</a>' +
         '</div>' +
         '<div class="ob-grid-3">' + allCards + '</div>' +
       '</div></section>' +
@@ -524,7 +524,7 @@
 
             '<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:10px;">' +
               '<a class="ob-btn ob-btn-wa" href="' + P.waMain(briefMsg) + '" target="_blank">💬 ' + (pdpTrack==="odm" ? tx("Request ODM Quote (WA)", "Konsultasi ODM (WA)") : tx("Request B2B Offer Sheet", "Minta Offer Sheet B2B")) + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=' + pdpTrack + '&sku=' + sku.code + '">' + tx("Configure Full Brief →", "Susun Brief Lengkap →") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=' + pdpTrack + '&sku=' + sku.code + '">' + tx("Configure Full Brief", "Susun Brief Lengkap") + '</a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -652,8 +652,8 @@
         '<h1>' + tx("Korean Feline Pet Food ODM Engineering &amp; <em>HACCP / ISO 9001 Cleanroom Facility</em>", "Rekayasa Manufaktur ODM Pakan Kucing Korea &amp; <em>Fasilitas Ruang Bersih HACCP / ISO 9001</em>") + '</h1>' +
         '<p style="max-width:880px;margin:0 0 20px;">' + tx("sisPet Inc. (*sc- sistar company) provides turnkey Korean private-label cat food manufacturing—combining FMIS fresh-meat extrusion, vacuum omega/bio-active coating, Two-Bowl feline palatability testing, and US-benchmarked packaging execution.", "sisPet Inc. (*sc- sistar company) menyediakan manufaktur ODM pakan kucing Korea secara turnkey—memadukan ekstrusi daging segar FMIS, vacuum coating, uji palatabilitas Two-Bowl, serta eksekusi kemasan berstandar AS.") + '</p>' +
         '<div class="ob-btn-row">' +
-          '<a class="ob-btn ob-btn-gold" href="#odm-turnkey">🏭 ' + tx("7-Step Turnkey ODM Roadmap ↓", "7 Tahap Produksi ODM ↓") + '</a>' +
-          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Start Custom Feline ODM Brief →", "Mulai Proyek ODM Kucing →") + '</a>' +
+          '<a class="ob-btn ob-btn-gold" href="#odm-turnkey">🏭 ' + tx("7-Step Turnkey ODM Roadmap", "7 Tahap Produksi ODM") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Start Custom Feline ODM Brief", "Mulai Proyek ODM Kucing") + '</a>' +
         '</div>' +
       '</div></section>' +
 
@@ -673,7 +673,7 @@
         '</div>' +
         '<div class="dg-odm-step-grid" style="margin-bottom:28px;">' + roadmapSteps + '</div>' +
         '<div class="ob-btn-row">' +
-          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom Feline ODM Project →", "Susun Proyek ODM Kucing →") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom Feline ODM Project", "Susun Proyek ODM Kucing") + '</a>' +
           '<a class="ob-btn ob-btn-wa" href="' + P.waMain("Hello sisPet Inc., we want to discuss a Custom Private-Label Cat Food ODM project referencing Scarlett the Cat (STC-01~06).") + '" target="_blank">💬 WhatsApp ODM Desk (081 394 411 002)</a>' +
         '</div>' +
       '</div></section>';

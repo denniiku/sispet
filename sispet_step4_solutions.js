@@ -225,7 +225,7 @@
                 '<button type="button" class="s4-rfq-toggle' + (picked ? ' is-picked' : '') + '" data-s4-pick="' + s.key + '">' +
                   (picked ? '✓ ' + tx("Added to RFQ", "Dipilih untuk RFQ") : '+ ' + tx("Select Category", "Pilih Kategori")) +
                 '</button>' +
-                '<a class="s4-quiet-link" href="' + singleHref + '">' + tx("Direct Supply Inquiry →", "Konsultasi Pasokan →") + '</a>' +
+                '<a class="s4-quiet-link" href="' + singleHref + '">' + tx("Direct Supply Inquiry", "Konsultasi Pasokan") + '</a>' +
               '</div>' +
             '</div>' +
           '</article>';
@@ -235,7 +235,7 @@
             '<td>' + title + '</td>' +
             '<td>' + tx(s.specEn, s.specId) + '</td>' +
             '<td>' + tx(s.chanEn, s.chanId) + '</td>' +
-            '<td><a class="s4-quiet-link" style="font-size:12.5px;" href="' + singleHref + '">' + tx("Inquire →", "Kontak →") + '</a></td>' +
+            '<td><a class="s4-quiet-link" style="font-size:12.5px;" href="' + singleHref + '">' + tx("Inquire", "Kontak") + '</a></td>' +
           '</tr>';
       }
 
@@ -271,7 +271,7 @@
                 '<span>' + rfqListStr + '</span>' +
               '</div>' +
               '<a class="corp-btn corp-btn-primary" href="' + rfqHref + '">' +
-                tx("Proceed to Procurement Inquiry →", "Lanjutkan Permintaan Penawaran →") +
+                tx("Proceed to Procurement Inquiry", "Lanjutkan Permintaan Penawaran") +
               '</a>' +
             '</div>' +
           '</div>' +

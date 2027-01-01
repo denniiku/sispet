@@ -1,0 +1,79 @@
+/* ==========================================================================
+   sisPet Inc. — Universal Pure Minimalist Stylesheet (Root + All 4 Sub-Portals)
+   1) Suppresses all link/button arrow icons & pseudo-element arrows
+   2) Hides all known floating badges/tags/pills sitting on top of images
+      while guaranteeing 100% visibility for all actual images
+   ========================================================================== */
+
+/* 1. Kill pseudo-element & SVG arrows inside links and buttons */
+a.sp-no-after::after,
+button.sp-no-after::after,
+a .sp-no-after::after,
+button .sp-no-after::after,
+.ed-drawer-item::before,
+.b3-single-link::after,
+.s4-quiet-link::after,
+.p5-single-link::after,
+.pt6-single-link::after,
+.ab7-single-link::after,
+.br9-single-link::after {
+  content: none !important;
+  display: none !important;
+}
+
+a.sp-no-before::before,
+button.sp-no-before::before,
+a .sp-no-before::before,
+button .sp-no-before::before {
+  content: none !important;
+  display: none !important;
+}
+
+a svg[class*="arrow"],
+button svg[class*="arrow"],
+a svg[class*="ext"],
+button svg[class*="ext"],
+a [class*="link-arrow"],
+button [class*="link-arrow"],
+a i[class*="fa-arrow"],
+a i[class*="fa-angle"],
+a i[class*="fa-long-arrow"],
+button i[class*="fa-arrow"] {
+  display: none !important;
+}
+
+/* 2. Hide known floating tags, SKU count pills, kibble mm pills & stickers over images */
+.c18-code-pill,
+.c18-kibble-pill,
+.c18-zoom-pill,
+.pkg-code-badge,
+.pkg-kibble-badge,
+.pkg-zoom-hint,
+.brand-floating-crest,
+.portal-sc-crest,
+.dossier-crest,
+.corp-card-badge-float,
+.portal-sc-url,
+.portal-sc-odm-pill,
+.portal-sc-top,
+.portal-sc-badges,
+.h2-sci-media-bar,
+.h2-ultra-caption,
+.dg-pdp-stage-tag,
+.dg-card-badge,
+.pkg-stage-badge,
+.ca-card-badge,
+.ca-tier-badge,
+.sp-bento-badge,
+.sp-card-tag-float,
+[data-sp-hidden-img-tag="1"] {
+  display: none !important;
+}
+
+/* 3. Guarantee actual images are never dimmed or hidden */
+main img,
+#main img,
+#corp-app img {
+  opacity: 1 !important;
+  visibility: visible !important;
+}

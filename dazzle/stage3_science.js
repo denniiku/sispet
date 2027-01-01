@@ -95,7 +95,7 @@
         '<div class="sp-s3-btns">' +
           '<a class="sp-s3-btn-wa" href="' + waHref(waMessage) + '" target="_blank" rel="noopener">💬 WhatsApp B2B (' + wa1Disp + ')</a>' +
           '<a class="sp-s3-btn-terra" href="' + linkTo(PAGES.smallBreed) + '">' + (isId ? "Lihat Small Breed 5mm" : "Small Breed 5mm") + '</a>' +
-          '<a class="sp-s3-btn-outline" href="' + linkTo(PAGES.brochure) + '">' + (isId ? "Brosur Teknis →" : "Technical Brochure →") + '</a>' +
+          '<a class="sp-s3-btn-outline" href="' + linkTo(PAGES.brochure) + '">' + (isId ? "Brosur Teknis" : "Technical Brochure") + '</a>' +
         '</div>' +
       '</div>'
     );

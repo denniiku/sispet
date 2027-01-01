@@ -243,7 +243,7 @@
             '<strong>' + tx("Custom Private-Label / ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Want your own brand manufactured on this Korean human-grade canine line? sisPet Inc. delivers turnkey ODM.", "Ingin merek Anda sendiri diproduksi dengan lini human-grade Korea ini? sisPet Inc. siap memproduksi penuh.") +
           '</div>' +
-          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("Inquire ODM →", "Konsultasi ODM →") + '</a>' +
+          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("Inquire ODM", "Konsultasi ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -323,7 +323,7 @@
                 '</div>' +
               '</div>' +
               '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.8px;font-weight:800;">' +
-                '<a href="' + pdpUrl + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("View Full Spec Sheet →", "Lihat Spesifikasi Lengkap →") + '</a>' +
+                '<a href="' + pdpUrl + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("View Full Spec Sheet", "Lihat Spesifikasi Lengkap") + '</a>' +
                 '<span style="font-family:var(--ob-font-mono);font-size:10.5px;color:#065F46;background:#ECFDF5;padding:3px 7px;border-radius:5px;">B2B / ODM</span>' +
               '</div>' +
             '</div>' +
@@ -487,7 +487,7 @@
         siblingHtml =
           '<div class="pdp-sibling-callout">' +
             '<span>🦷 ' + tx(det.siblingNoteEn, det.siblingNoteId) + '</span>' +
-            '<a href="./product__' + sibObj.slug + '.html">' + sibObj.code + ' ' + tx(sibObj.nameEn, sibObj.nameId) + ' →</a>' +
+            '<a href="./product__' + sibObj.slug + '.html">' + sibObj.code + ' ' + tx(sibObj.nameEn, sibObj.nameId) + '</a>' +
           '</div>';
       }
     }
@@ -557,7 +557,7 @@
             '<div>' +
               '<span style="font-family:var(--ob-font-mono);font-size:10px;font-weight:800;color:var(--ob-brand);">' + s.code + ' • ' + (d2.kibbleMm || "~8mm").split(" ")[0] + ' • CP ' + s.protein + '</span>' +
               '<strong style="display:block;font-size:14.5px;color:var(--ob-navy);margin:2px 0;">' + tx(s.nameEn, s.nameId) + '</strong>' +
-              '<span style="font-size:12px;color:var(--ob-muted);">' + tx(s.stageEn, s.stageId) + ' →</span>' +
+              '<span style="font-size:12px;color:var(--ob-muted);">' + tx(s.stageEn, s.stageId) + '</span>' +
             '</div>' +
           '</div>' +
         '</a>'
@@ -641,7 +641,7 @@
             '</div>' +
             '<div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ob-muted);padding-top:6px;">' +
               '<span>Main WA: <strong>081 394 411 002</strong></span>' +
-              '<a href="' + P.waSub(inquiryMsg) + '" target="_blank" rel="noopener" style="color:var(--ob-wa);font-weight:700;text-decoration:none;">💬 Line 2: 0857-2218-1825 →</a>' +
+              '<a href="' + P.waSub(inquiryMsg) + '" target="_blank" rel="noopener" style="color:var(--ob-wa);font-weight:700;text-decoration:none;">💬 Line 2: 0857-2218-1825</a>' +
             '</div>' +
           '</div>' +
 
@@ -698,7 +698,7 @@
           '<p class="fy-sec-desc" style="margin-bottom:16px;">' + tx("Want to launch a dedicated canine diet matching " + sku.code + " (" + sku.nameEn + ")? sisPet Inc. (*sc- sistar company) manages turnkey Korean ODM production at our partnered HACCP &amp; ISO 9001 facility—featuring mycotoxin &amp; NIR raw-material screening, enclosed tubular Chain-Vey conveying, and 3-Zone positive-pressure cleanroom HVAC.", "Ingin meluncurkan merek pakan anjing eksklusif dengan spesifikasi setara " + sku.code + " (" + sku.nameId + ")? sisPet Inc. mengelola manufaktur ODM secara menyeluruh di fasilitas mitra Korea bersertifikat HACCP &amp; ISO 9001 yang dilengkapi skrining bahan baku NIR/mikotoksin, konveyor tertutup Chain-Vey, serta ruang bersih HVAC 3-Zona.") + '</p>' +
           '<div class="ob-btn-row">' +
             '<a class="ob-btn ob-btn-orange" href="' + P.waMain("Hello sisPet Inc., we want to launch a Custom ODM dog food brand based on " + sku.code + " " + sku.nameEn + ".") + '" target="_blank">🏭 ' + tx("Consult sisPet Inc. ODM Team", "Konsultasi Tim ODM sisPet Inc.") + '</a>' +
-            '<a class="ob-btn ob-btn-outline" href="./shop.html">← ' + tx("Back to All 12 SKUs", "Kembali ke Katalog 12 SKU") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Back to All 12 SKUs", "Kembali ke Katalog 12 SKU") + '</a>' +
           '</div>' +
         '</div>' +
       '</div></div></section>' +
@@ -707,7 +707,7 @@
       '<section class="ob-section"><div class="ob-container">' +
         '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;">' +
           '<h3 style="margin:0;font-size:22px;font-weight:800;color:var(--ob-navy);">' + tx("Explore Related Forever-Young Canine Prescriptions", "Jelajahi Formula Fungsional Forever-Young Lainnya") + '</h3>' +
-          '<a href="./shop.html" style="color:var(--ob-brand);font-weight:800;font-size:13.5px;text-decoration:none;">' + tx("View Full 12-SKU Catalog →", "Lihat Semua 12 SKU →") + '</a>' +
+          '<a href="./shop.html" style="color:var(--ob-brand);font-weight:800;font-size:13.5px;text-decoration:none;">' + tx("View Full 12-SKU Catalog", "Lihat Semua 12 SKU") + '</a>' +
         '</div>' +
         '<div class="ob-grid-3">' + relatedCards + '</div>' +
       '</div></section>';

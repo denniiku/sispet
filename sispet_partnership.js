@@ -103,7 +103,7 @@
           trackParam: "techdev"
         }
       ],
-      btnApplyTrack: "Apply for This Track →",
+      btnApplyTrack: "Apply for This Track",
       btnChatWa: "💬 WhatsApp",
 
       triKicker: "02 • TRI-CHANNEL SPECIALIZATION PLAYBOOK",
@@ -287,7 +287,7 @@
           trackParam: "techdev"
         }
       ],
-      btnApplyTrack: "Daftar Jalur Ini →",
+      btnApplyTrack: "Daftar Jalur Ini",
       btnChatWa: "💬 WhatsApp",
 
       triKicker: "02 • STRATEGI KHUSUS 3-KANAL UTAMA",
@@ -398,7 +398,7 @@
         '<p style="font-size:14.5px;color:var(--corp-muted);line-height:1.68;margin:0 0 22px 0;">' + ch.desc + '</p>' +
         '<div class="corp-btn-row" style="margin-top:0;">' +
           '<a class="corp-btn corp-btn-wa" href="' + CORP.waLink(waMsg) + '" target="_blank" rel="noopener">💬 ' + (lang === "id" ? "Konsultasi Paket Kanal Ini" : "Consult Channel Specialist") + '</a>' +
-          '<a class="corp-btn corp-btn-outline" href="./contact.html?track=trichannel">' + (lang === "id" ? "Isi Formulir Mitra →" : "Open Application Form →") + '</a>' +
+          '<a class="corp-btn corp-btn-outline" href="./contact.html?track=trichannel">' + (lang === "id" ? "Isi Formulir Mitra" : "Open Application Form") + '</a>' +
         '</div>' +
       '</div>' +
       '<div class="s6-ch-pillars">' + boxesHtml + '</div>'
@@ -473,7 +473,7 @@
               '<h1>' + c.heroTitle + '</h1>' +
               '<p>' + c.heroDesc + '</p>' +
               '<div class="corp-btn-row">' +
-                '<a class="corp-btn corp-btn-primary" href="#programs">' + c.heroBtnPrograms + ' →</a>' +
+                '<a class="corp-btn corp-btn-primary" href="#programs">' + c.heroBtnPrograms + '</a>' +
                 '<a class="corp-btn corp-btn-glass" href="#odm-pipeline">' + c.heroBtnOdm + '</a>' +
                 '<a class="corp-btn corp-btn-wa" href="' + CORP.waLink("Hello sisPet Inc. / PT. SISTAR Indonesia, I would like to discuss a B2B / ODM partnership.") + '" target="_blank" rel="noopener">💬 ' + c.heroBtnWa + '</a>' +
               '</div>' +
@@ -521,7 +521,7 @@
           '<img class="s6-diagram-img" src="/storage/corp/part-odm-rnd-pipeline.svg" alt="5-Step ODM and R&D Pipeline" loading="lazy">' +
           '<div class="s6-odm-steps">' + odmStepsHtml + '</div>' +
           '<div class="corp-btn-row" style="margin-top:28px;">' +
-            '<a class="corp-btn corp-btn-primary" href="./contact.html?track=odm">' + (lang === "id" ? "Mulai Proyek ODM / Private Label →" : "Start an ODM / Private-Label Project →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./contact.html?track=odm">' + (lang === "id" ? "Mulai Proyek ODM / Private Label" : "Start an ODM / Private-Label Project") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + CORP.waLink("Hello sisPet Inc. / PT. SISTAR Indonesia, I would like to consult with sisLab R&D regarding ODM product manufacturing.") + '" target="_blank" rel="noopener">💬 ' + (lang === "id" ? "Chat Tim R&D & ODM (081 394 411 002)" : "Chat with R&D & ODM Desk (081 394 411 002)") + '</a>' +
           '</div>' +
         '</div>' +

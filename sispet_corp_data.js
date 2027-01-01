@@ -137,12 +137,12 @@
           focusEn: "Urinary pH/FLUTD, calming L-theanine, hypoallergenic gut & patella/renal support",
           focusId: "Perlindungan pH kemih/FLUTD, ketenangan L-theanine, cerna hipoalergenik & sendi/ginjal",
           importLinks: [
-            { en: "DAZZLE Cat FLUTD & Soft ↗", id: "DAZZLE FLUTD & Soft ↗", href: "./dazzle/product__dry-food-cat-dazzle-all-life-stages.html", warm: true },
-            { en: "CA KOREA Newell Grain-Free ↗", id: "Newell Grain-Free ↗", href: "./ca-korea/product__newell-grainfree-cat.html" }
+            { en: "DAZZLE Cat FLUTD & Soft", id: "DAZZLE FLUTD & Soft", href: "./dazzle/product__dry-food-cat-dazzle-all-life-stages.html", warm: true },
+            { en: "CA KOREA Newell Grain-Free", id: "Newell Grain-Free", href: "./ca-korea/product__newell-grainfree-cat.html" }
           ],
           odmLinks: [
-            { en: "Scarlett No-Stress & Senior 7+ ↗", id: "Scarlett Anti-Stres & 7+ ↗", href: "./scarlettthecat/product__no-stress-calming.html" },
-            { en: "Forever-Young Gut, Joint & 7+ ↗", id: "Forever-Young Usus & Sendi ↗", href: "./foreveryoungdog/product__healthy-gut-microbiome.html" }
+            { en: "Scarlett No-Stress & Senior 7+", id: "Scarlett Anti-Stres & 7+", href: "./scarlettthecat/product__no-stress-calming.html" },
+            { en: "Forever-Young Gut, Joint & 7+", id: "Forever-Young Usus & Sendi", href: "./foreveryoungdog/product__healthy-gut-microbiome.html" }
           ]
         },
         {
@@ -151,12 +151,12 @@
           focusEn: "50g–70g trial conversion sachets, 1kg–10kg high-repeat retail bags & pegboard treats",
           focusId: "Konversi sampel 50g–70g, kemasan ritel 1kg–10kg berputaran cepat & rak camilan",
           importLinks: [
-            { en: "DAZZLE 5mm & 70g×150 ↗", id: "DAZZLE 5mm & Sampel 70g ↗", href: "./dazzle/product__dazzle-small-breed-dog-food.html", warm: true },
-            { en: "CA KOREA 28-SKU Retail ↗", id: "28 SKU Ritel CA KOREA ↗", href: "./ca-korea/shop.html" }
+            { en: "DAZZLE 5mm & 70g×150", id: "DAZZLE 5mm & Sampel 70g", href: "./dazzle/product__dazzle-small-breed-dog-food.html", warm: true },
+            { en: "CA KOREA 28-SKU Retail", id: "28 SKU Ritel CA KOREA", href: "./ca-korea/shop.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 6-SKU Retail (1–3.4kg) ↗", id: "Scarlett 6 SKU (1–3.4kg) ↗", href: "./scarlettthecat/shop.html" },
-            { en: "Forever-Young 12-SKU Retail ↗", id: "Forever-Young 12 SKU ↗", href: "./foreveryoungdog/shop.html" }
+            { en: "Scarlett 6-SKU Retail (1–3.4kg)", id: "Scarlett 6 SKU (1–3.4kg)", href: "./scarlettthecat/shop.html" },
+            { en: "Forever-Young 12-SKU Retail", id: "Forever-Young 12 SKU", href: "./foreveryoungdog/shop.html" }
           ]
         },
         {
@@ -165,12 +165,12 @@
           focusEn: "Skin/coat omega glow, tear-stain eye care & grooming reward checkout add-ons",
           focusId: "Kilau bulu omega, perawatan noda air mata & camilan hadiah di kasir salon",
           importLinks: [
-            { en: "DAZZLE Soft Tear-Stain ↗", id: "DAZZLE Soft Tear-Stain ↗", href: "./dazzle/product__soft-dog-food-dazzle-tear-stain.html", warm: true },
-            { en: "Newell 10-in-1 Pet Snacks ↗", id: "10 Varian Newell Snack ↗", href: "./ca-korea/product__newell-pet-snack-10.html" }
+            { en: "DAZZLE Soft Tear-Stain", id: "DAZZLE Soft Tear-Stain", href: "./dazzle/product__soft-dog-food-dazzle-tear-stain.html", warm: true },
+            { en: "Newell 10-in-1 Pet Snacks", id: "10 Varian Newell Snack", href: "./ca-korea/product__newell-pet-snack-10.html" }
           ],
           odmLinks: [
-            { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Salmon & Blueberry ↗", href: "./scarlettthecat/product__radiant-skin-coat.html" },
-            { en: "Forever-Young Bright Eye & Coat ↗", id: "Forever-Young Mata & Bulu ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html" }
+            { en: "Scarlett Salmon & Blueberry Coat", id: "Scarlett Salmon & Blueberry", href: "./scarlettthecat/product__radiant-skin-coat.html" },
+            { en: "Forever-Young Bright Eye & Coat", id: "Forever-Young Mata & Bulu", href: "./foreveryoungdog/product__bright-eye-tear-care.html" }
           ]
         },
         {
@@ -179,12 +179,12 @@
           focusEn: "8.5kg–20kg commercial sacks, ~13mm Large Bite & protected container/pallet margins",
           focusId: "Karung bulk 8.5kg–20kg, Large Bite ~13mm & proteksi margin grosir kontainer/palet",
           importLinks: [
-            { en: "DAZZLE 15kg Breeder B2B ↗", id: "DAZZLE Bulk 15kg B2B ↗", href: "./dazzle/b2b-partnership.html", warm: true },
-            { en: "New Blue Cat 20kg & Pro ↗", id: "New Blue Cat 20kg & Pro ↗", href: "./ca-korea/product__new-blue-cat-20kg.html" }
+            { en: "DAZZLE 15kg Breeder B2B", id: "DAZZLE Bulk 15kg B2B", href: "./dazzle/b2b-partnership.html", warm: true },
+            { en: "New Blue Cat 20kg & Pro", id: "New Blue Cat 20kg & Pro", href: "./ca-korea/product__new-blue-cat-20kg.html" }
           ],
           odmLinks: [
-            { en: "Scarlett 8.5kg Cattery Supply ↗", id: "Scarlett 8.5kg Cattery ↗", href: "./scarlettthecat/b2b-odm.html" },
-            { en: "Forever-Young 8.5kg & 13mm ↗", id: "Forever-Young 8.5kg & 13mm ↗", href: "./foreveryoungdog/product__total-wellbeing-large-bite.html" }
+            { en: "Scarlett 8.5kg Cattery Supply", id: "Scarlett 8.5kg Cattery", href: "./scarlettthecat/b2b-odm.html" },
+            { en: "Forever-Young 8.5kg & 13mm", id: "Forever-Young 8.5kg & 13mm", href: "./foreveryoungdog/product__total-wellbeing-large-bite.html" }
           ]
         },
         {
@@ -193,11 +193,11 @@
           focusEn: "Launch your own Korean human-grade cat/dog brand (50g–8.5kg) via sisPet Inc. turnkey ODM",
           focusId: "Luncurkan merek pakan human-grade Korea Anda sendiri (50g–8.5kg) via ODM sisPet Inc.",
           importLinks: [
-            { en: "Korean Cleanroom Facility QC ↗", id: "Pabrik HACCP & Chain-Vey ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
+            { en: "Korean Cleanroom Facility QC", id: "Pabrik HACCP & Chain-Vey", href: "./foreveryoungdog/manufacturing-facility.html" }
           ],
           odmLinks: [
-            { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
-            { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+            { en: "🏭 Scarlett Cat ODM (6 Bases)", id: "🏭 ODM Kucing (6 Formula)", href: "./scarlettthecat/b2b-odm.html", odm: true },
+            { en: "🏭 Forever-Young ODM (12 Bases)", id: "🏭 ODM Anjing (12 Formula)", href: "./foreveryoungdog/b2b-odm.html", odm: true }
           ]
         }
       ]
@@ -392,10 +392,10 @@
         featEn: ["6 Targeted Feline SKUs (32%–36% CP) • Concept Design A & B Preview", "Korean HACCP & ISO 9001 Facility • NIR QC & Enclosed Chain-Vey", "B2B (50g / 1kg / 2kg / 3.4kg / 8.5kg) + Turnkey Custom ODM by sisPet Inc."],
         featId: ["6 SKU Fungsional Kucing (32%–36% CP) • Pratinjau Desain Konsep A & B", "Pabrik Korea HACCP & ISO 9001 • Uji NIR & Konveyor Tertutup Chain-Vey", "Opsi B2B (50g–8.5kg) + Produksi Merek Sendiri (ODM) oleh sisPet Inc."],
         quickLinks: [
-          { en: "6-SKU Feline Catalog ↗", id: "Katalog 6 SKU Kucing ↗", href: "./scarlettthecat/shop.html" },
-          { en: "N.B.S. Spec Matrix ↗", id: "Matriks N.B.S. ↗", href: "./scarlettthecat/shop.html" },
-          { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./scarlettthecat/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./scarlettthecat/b2b-odm.html", odm: true }
+          { en: "6-SKU Feline Catalog", id: "Katalog 6 SKU Kucing", href: "./scarlettthecat/shop.html" },
+          { en: "N.B.S. Spec Matrix", id: "Matriks N.B.S.", href: "./scarlettthecat/shop.html" },
+          { en: "Korean Cleanroom QC", id: "Pabrik HACCP Korea", href: "./scarlettthecat/manufacturing-facility.html" },
+          { en: "🏭 Custom ODM Desk", id: "🏭 Produksi ODM", href: "./scarlettthecat/b2b-odm.html", odm: true }
         ],
         odmHref: "./scarlettthecat/b2b-odm.html",
         href: "./scarlettthecat/index.html"
@@ -410,10 +410,10 @@
         featEn: ["12 Canine SKUs: Joint, Gut, Coat, Weight, Senior 7+, Ginseng Immune, Eye & 6-in-1", "Breed-Matched ~6.5mm Puppy, ~8mm Regular & ~13mm Large Bite options", "B2B (50g–8.5kg Kennel Bulk) + Turnkey Custom ODM by sisPet Inc."],
         featId: ["12 SKU Anjing: Sendi, Usus, Bulu, Berat Ideal, Senior 7+, Imun Ginseng, Mata & 6-in-1", "Pilihan Kibble Sesuai Ras: ~6.5mm Puppy, ~8mm Reguler & ~13mm Large Bite", "Opsi B2B (50g–8.5kg Bulk) + Produksi Merek Sendiri (ODM) oleh sisPet Inc."],
         quickLinks: [
-          { en: "12-SKU Canine Catalog ↗", id: "Katalog 12 SKU Anjing ↗", href: "./foreveryoungdog/shop.html" },
-          { en: "Large Bite ~13mm Pair ↗", id: "Varian Large Bite ~13mm ↗", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
-          { en: "Korean Cleanroom QC ↗", id: "Pabrik HACCP Korea ↗", href: "./foreveryoungdog/manufacturing-facility.html" },
-          { en: "🏭 Custom ODM Desk ↗", id: "🏭 Produksi ODM ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+          { en: "12-SKU Canine Catalog", id: "Katalog 12 SKU Anjing", href: "./foreveryoungdog/shop.html" },
+          { en: "Large Bite ~13mm Pair", id: "Varian Large Bite ~13mm", href: "./foreveryoungdog/product__strong-joint-large-bite.html" },
+          { en: "Korean Cleanroom QC", id: "Pabrik HACCP Korea", href: "./foreveryoungdog/manufacturing-facility.html" },
+          { en: "🏭 Custom ODM Desk", id: "🏭 Produksi ODM", href: "./foreveryoungdog/b2b-odm.html", odm: true }
         ],
         odmHref: "./foreveryoungdog/b2b-odm.html",
         href: "./foreveryoungdog/index.html"
@@ -428,8 +428,8 @@
         featEn: ["Precision amino-acid & Ca:P mineral calibration (AAFCO/FEDIAF)", "3rd-generation digestive microbiome & phyto-superfood matrix", "Core R&D engine powering /scarlettthecat & /foreveryoungdog ODM"],
         featId: ["Kalibrasi presisi asam amino & rasio mineral Ca:P (AAFCO/FEDIAF)", "Sinergi mikrobioma pencernaan generasi ke-3 & superfood", "Mesin R&D utama bagi lini ODM /scarlettthecat & /foreveryoungdog"],
         quickLinks: [
-          { en: "N.B.S. Feline Lab (Scarlett) ↗", id: "Sains N.B.S. Kucing ↗", href: "./scarlettthecat/shop.html" },
-          { en: "N.B.S. Canine Lab (Forever-Young) ↗", id: "Sains N.B.S. Anjing ↗", href: "./foreveryoungdog/shop.html" }
+          { en: "N.B.S. Feline Lab (Scarlett)", id: "Sains N.B.S. Kucing", href: "./scarlettthecat/shop.html" },
+          { en: "N.B.S. Canine Lab (Forever-Young)", id: "Sains N.B.S. Anjing", href: "./foreveryoungdog/shop.html" }
         ],
         href: "./brands.html#nbs"
       },
@@ -487,10 +487,10 @@
         featEn: ["SAJO DONGAONE HACCP • MAFRA Health Cert • KFIA COA", "Pork-Free formulation & NO AIR-HOLE tropical barrier bags", "1.50 Kg, 15.00 Kg & 70g×150EA (10.50 Kg) B2B SKUs"],
         featId: ["Sertifikasi SAJO HACCP, Karantina MAFRA & Lab COA", "Formulasi Pork-Free & kemasan kedap udara NO AIR-HOLE", "SKU B2B 1.50 Kg, 15.00 Kg & Karton Sampel 70g×150"],
         quickLinks: [
-          { en: "Small Breed 5mm ↗", id: "Small Breed 5mm ↗", href: "./dazzle/product__dazzle-small-breed-dog-food.html" },
-          { en: "Cat FLUTD Formula ↗", id: "Formula Kucing FLUTD ↗", href: "./dazzle/product__dry-food-cat-dazzle-all-life-stages.html" },
-          { en: "2nd-Gen Soft Food ↗", id: "Soft Food Gen-2 ↗", href: "./dazzle/product-category__soft-food-gen-2.html" },
-          { en: "SAJO HACCP Plant ↗", id: "Pabrik SAJO HACCP ↗", href: "./dazzle/manufacturing-ingredients.html" }
+          { en: "Small Breed 5mm", id: "Small Breed 5mm", href: "./dazzle/product__dazzle-small-breed-dog-food.html" },
+          { en: "Cat FLUTD Formula", id: "Formula Kucing FLUTD", href: "./dazzle/product__dry-food-cat-dazzle-all-life-stages.html" },
+          { en: "2nd-Gen Soft Food", id: "Soft Food Gen-2", href: "./dazzle/product-category__soft-food-gen-2.html" },
+          { en: "SAJO HACCP Plant", id: "Pabrik SAJO HACCP", href: "./dazzle/manufacturing-ingredients.html" }
         ],
         href: "./dazzle/index.html"
       },
@@ -504,10 +504,10 @@
         featEn: ["28 Korean SKUs: 20 Dog • 7 Cat • Newell 10-Variety Pet Snacks", "Newell Hydrolyzed Grain-Free (2kg–6kg) & New Blue Cat / Pro Bulk (7kg–20kg)", "Zero Public Price (Zero SRP) policy protecting B2B wholesale margins"],
         featId: ["28 SKU Asli Korea: 20 Anjing • 7 Kucing • 10 Varian Camilan Newell", "Newell Grain-Free Super-Premium (2kg–6kg) & New Blue Cat / Bulk (7kg–20kg)", "Kebijakan Tanpa Harga Publik (Zero SRP) untuk menjaga margin grosir mitra B2B"],
         quickLinks: [
-          { en: "28-SKU Master Catalog ↗", id: "Katalog 28 SKU ↗", href: "./ca-korea/shop.html" },
-          { en: "Dog Nutrition (20) ↗", id: "Pakan Anjing (20) ↗", href: "./ca-korea/category-dog.html" },
-          { en: "New Blue Cat (7–20kg) ↗", id: "New Blue Cat (7–20kg) ↗", href: "./ca-korea/category-cat.html" },
-          { en: "Newell Snacks (10) ↗", id: "Camilan Newell (10) ↗", href: "./ca-korea/category-treats.html" }
+          { en: "28-SKU Master Catalog", id: "Katalog 28 SKU", href: "./ca-korea/shop.html" },
+          { en: "Dog Nutrition (20)", id: "Pakan Anjing (20)", href: "./ca-korea/category-dog.html" },
+          { en: "New Blue Cat (7–20kg)", id: "New Blue Cat (7–20kg)", href: "./ca-korea/category-cat.html" },
+          { en: "Newell Snacks (10)", id: "Camilan Newell (10)", href: "./ca-korea/category-treats.html" }
         ],
         href: "./ca-korea/index.html"
       }
@@ -522,10 +522,10 @@
         descId: "Spektrum lengkap pakan Korea & ODM melalui 4 portal khusus: Scarlett the Cat (6 SKU kucing human-grade), Forever-Young Dog (12 SKU anjing human-grade), DAZZLE Super-Premium, dan CA KOREA (27 SKU kering hingga bulk 20kg).",
         itemsEn: "Scarlett (6) • Forever-Young (12) • DAZZLE • CA KOREA (27) • ODM", itemsId: "Scarlett (6) • Forever-Young (12) • DAZZLE • CA KOREA (27) • ODM",
         contextLinks: [
-          { en: "Scarlett Cat (6 SKUs & ODM) ↗", id: "Scarlett Cat (6 SKU & ODM) ↗", href: "./scarlettthecat/shop.html", odm: true },
-          { en: "Forever-Young Dog (12 SKUs & ODM) ↗", id: "Forever-Young (12 SKU & ODM) ↗", href: "./foreveryoungdog/shop.html", odm: true },
-          { en: "DAZZLE Super-Premium ↗", id: "Portal DAZZLE ↗", href: "./dazzle/index.html", warm: true },
-          { en: "CA KOREA (2kg–20kg Bulk) ↗", id: "CA KOREA (2kg–20kg) ↗", href: "./ca-korea/shop.html" }
+          { en: "Scarlett Cat (6 SKUs & ODM)", id: "Scarlett Cat (6 SKU & ODM)", href: "./scarlettthecat/shop.html", odm: true },
+          { en: "Forever-Young Dog (12 SKUs & ODM)", id: "Forever-Young (12 SKU & ODM)", href: "./foreveryoungdog/shop.html", odm: true },
+          { en: "DAZZLE Super-Premium", id: "Portal DAZZLE", href: "./dazzle/index.html", warm: true },
+          { en: "CA KOREA (2kg–20kg Bulk)", id: "CA KOREA (2kg–20kg)", href: "./ca-korea/shop.html" }
         ]
       },
       {
@@ -534,10 +534,10 @@
         descId: "Sinbiotik generasi ke-3, diet fungsional Kerang Hijau & Ginseng Merah (Forever-Young), L-Theanine & kontrol hairball (Scarlett), DAZZLE Soft Food Gen-2, serta 10 varian Newell Pet Snack.",
         itemsEn: "Red Ginseng & Mussel • L-Theanine • Soft Gen-2 • Newell Treats", itemsId: "Ginseng & Kerang Hijau • L-Theanine • Soft Gen-2 • Camilan Newell",
         contextLinks: [
-          { en: "Forever-Young Joint & Ginseng ↗", id: "Forever-Young Sendi & Ginseng ↗", href: "./foreveryoungdog/product__immune-defense-complex.html", odm: true },
-          { en: "Scarlett No-Stress & Hairball ↗", id: "Scarlett Anti-Stres & Hairball ↗", href: "./scarlettthecat/product__no-stress-calming.html", odm: true },
-          { en: "DAZZLE Soft Gen-2 ↗", id: "DAZZLE Soft Gen-2 ↗", href: "./dazzle/product-category__soft-food-gen-2.html", warm: true },
-          { en: "Newell 10-in-1 Snacks ↗", id: "10 Varian Newell Snack ↗", href: "./ca-korea/category-treats.html" }
+          { en: "Forever-Young Joint & Ginseng", id: "Forever-Young Sendi & Ginseng", href: "./foreveryoungdog/product__immune-defense-complex.html", odm: true },
+          { en: "Scarlett No-Stress & Hairball", id: "Scarlett Anti-Stres & Hairball", href: "./scarlettthecat/product__no-stress-calming.html", odm: true },
+          { en: "DAZZLE Soft Gen-2", id: "DAZZLE Soft Gen-2", href: "./dazzle/product-category__soft-food-gen-2.html", warm: true },
+          { en: "Newell 10-in-1 Snacks", id: "10 Varian Newell Snack", href: "./ca-korea/category-treats.html" }
         ]
       },
       { code: "CAT-05", photo: "./storage/photos/cat-05-hygienic.jpg", grp: "care", icon: "🛡️", en: "Hygienic Items", id: "Produk Kebersihan (Hygienic Items)", descEn: "High-turnover daily sanitation consumables: training underpads, propolis dental/ear/eye care, bio-odor sprays, and clinic disinfectants.", descId: "Kebutuhan sanitasi harian berputaran cepat: underpad latihan, pembersih gigi/telinga/mata, penetral bau & disinfektan.", itemsEn: "Training Underpads • Oral/Ear/Eye Care • Bio Odor Sprays", itemsId: "Underpad Latihan • Pembersih Mulut/Telinga • Semprotan Bau" },
@@ -548,9 +548,9 @@
         descId: "Sampo spa terapeutik Botani & Ayurveda serta alat salon P.I.K.—dipadukan produk kasir salon seperti Forever-Young Bright Eye, Scarlett Salmon Coat, DAZZLE Soft Tear-Stain, dan camilan Newell.",
         itemsEn: "Therapeutic Spa Baths • Pro Tools • Salon Checkout Coat/Eye Diets", itemsId: "Sampo Spa Terapeutik • Alat Pro • Nutrisi Bulu/Mata Kasir Salon",
         contextLinks: [
-          { en: "Forever-Young Bright Eye ↗", id: "Forever-Young Mata & Noda ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true },
-          { en: "Scarlett Salmon & Blueberry Coat ↗", id: "Scarlett Kilau Bulu ↗", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
-          { en: "DAZZLE Soft Tear-Stain ↗", id: "DAZZLE Soft Tear-Stain ↗", href: "./dazzle/product__soft-dog-food-dazzle-tear-stain.html", warm: true }
+          { en: "Forever-Young Bright Eye", id: "Forever-Young Mata & Noda", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true },
+          { en: "Scarlett Salmon & Blueberry Coat", id: "Scarlett Kilau Bulu", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
+          { en: "DAZZLE Soft Tear-Stain", id: "DAZZLE Soft Tear-Stain", href: "./dazzle/product__soft-dog-food-dazzle-tear-stain.html", warm: true }
         ]
       },
       { code: "CAT-08", photo: "./storage/photos/cat-08-living.jpg", grp: "general", icon: "🏠", en: "Pet Living & General Items", id: "Pet Living & Kebutuhan Umum", descEn: "One-stop general pet merchandise: orthopedic beds, joint steps, bowls, IATA travel carriers, harnesses, fashion, and toys.", descId: "Produk gaya hidup one-stop distributor: kasur, tangga sendi, tempat makan, kandang travel IATA, harness, dan mainan.", itemsEn: "IATA Carriers • Beds & Steps • Toys, Bowls & Harnesses", itemsId: "Kandang Travel IATA • Kasur & Tangga • Mainan & Aksesori" },

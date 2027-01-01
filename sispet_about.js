@@ -17,7 +17,7 @@
       heroDesc: "Guided by SISTAR Company's founding philosophy ('Makes Meaningful Differences in Life'), we have spent two decades building nationwide animal healthcare distribution, ODM manufacturing, and specialized clinic/salon networks—now accelerated by our dedicated IT company (3 years ago) and AI PetTech, Manufacturing & R&D Center (2 years ago).",
       heroBtnMile: "20-Year Milestone Timeline",
       heroBtnGroup: "SISTAR Corporate Family",
-      heroBtnMedix: "SISTAR Medix ↗",
+      heroBtnMedix: "SISTAR Medix",
 
       mileKicker: "01 • 20-YEAR TRANSFORMATION & V-SPIRAL MILESTONE",
       mileTitle: "Two Decades of Execution — <em>Leaping into the AI Pet-Tech Era</em>",
@@ -70,7 +70,7 @@
           domain: "sistarcompany.com",
           url: "https://sistarcompany.com",
           desc: "Group headquarters overseeing cross-border healthcare, bioscience, beauty, and animal wellness divisions across Korea, Indonesia, and global hubs under the mission 'Makes Meaningful Differences in Life'.",
-          cta: "Visit sistarcompany.com ↗"
+          cta: "Visit sistarcompany.com"
         },
         {
           tag: "INDONESIA OPERATIONAL HQ",
@@ -78,7 +78,7 @@
           domain: "sistarcompany.com/pt-sistar-indonesia/",
           url: "https://sistarcompany.com/pt-sistar-indonesia/",
           desc: "Official Indonesian legal entity managing importation, Regulatory Affairs (Team RA), warehousing, Team CS/SCM logistics, and nationwide B2B sales teams serving clinics, pet shops, salons, and regional distributors.",
-          cta: "View PT. SISTAR Indonesia ↗"
+          cta: "View PT. SISTAR Indonesia"
         },
         {
           tag: "MEDICAL & DIAGNOSTIC SISTER DIVISION",
@@ -86,7 +86,7 @@
           domain: "sistar-medix.sistarcompany.com",
           url: "https://sistar-medix.sistarcompany.com",
           desc: "Specialized medical devices, diagnostics, and healthcare division providing clinical technology, rapid POC diagnostic synergy, and quality assurance standards shared with sisPet Veterinary Diagnostics.",
-          cta: "Visit sistar-medix ↗"
+          cta: "Visit sistar-medix"
         },
         {
           tag: "DEDICATED SUPER-PREMIUM SUB-PORTAL",
@@ -94,7 +94,7 @@
           domain: "sispet.sistarcompany.com/dazzle/",
           url: "/dazzle/",
           desc: "Live clinical & B2B merchandising showcase for DAZZLE 100% Korean Super-Premium Pet Nutrition (SAJO DONGAONE 70-Yr HACCP Plant, 100% Pork-Free, Small Breed 5mm, and 70g×150 trial system).",
-          cta: "Open DAZZLE Portal →"
+          cta: "Open DAZZLE Portal"
         }
       ],
 
@@ -127,7 +127,7 @@
       heroDesc: "Berlandaskan filosofi SISTAR Company ('Makes Meaningful Differences in Life'), kami telah membangun jaringan distribusi kesehatan hewan nasional, manufaktur ODM, serta ekosistem klinik/salon selama dua dekade—kini dipercepat oleh perusahaan IT khusus (3 tahun lalu) serta Pusat R&D, Manufaktur & AI PetTech (2 tahun lalu).",
       heroBtnMile: "Milestone 20 Tahun",
       heroBtnGroup: "Grup Korporasi SISTAR",
-      heroBtnMedix: "SISTAR Medix ↗",
+      heroBtnMedix: "SISTAR Medix",
 
       mileKicker: "01 • TRANSFORMASI 20 TAHUN & KURVA INOVASI V-SPIRAL",
       mileTitle: "Dua Dekade Eksekusi Nyata — <em>Melompat ke Era AI Pet-Tech</em>",
@@ -180,7 +180,7 @@
           domain: "sistarcompany.com",
           url: "https://sistarcompany.com",
           desc: "Kantor pusat grup yang menaungi divisi kesehatan lintas negara, biosains, estetika, dan kesehatan hewan di Korea, Indonesia, serta jaringan global dengan visi 'Makes Meaningful Differences in Life'.",
-          cta: "Kunjungi sistarcompany.com ↗"
+          cta: "Kunjungi sistarcompany.com"
         },
         {
           tag: "KANTOR PUSAT OPERASIONAL INDONESIA",
@@ -188,7 +188,7 @@
           domain: "sistarcompany.com/pt-sistar-indonesia/",
           url: "https://sistarcompany.com/pt-sistar-indonesia/",
           desc: "Badan hukum resmi di Indonesia yang mengelola impor, perizinan regulasi (Team RA), pergudangan, logistik CS/SCM, serta tim penjualan B2B nasional untuk klinik, pet shop, salon, dan distributor.",
-          cta: "Profil PT. SISTAR Indonesia ↗"
+          cta: "Profil PT. SISTAR Indonesia"
         },
         {
           tag: "DIVISI MEDIS & DIAGNOSTIK KLINIS",
@@ -196,7 +196,7 @@
           domain: "sistar-medix.sistarcompany.com",
           url: "https://sistar-medix.sistarcompany.com",
           desc: "Divisi alat kesehatan, diagnostik, dan biosains yang menciptakan sinergi teknologi rapid test POC serta standar mutu medis bersama lini Diagnostik Veteriner sisPet.",
-          cta: "Kunjungi sistar-medix ↗"
+          cta: "Kunjungi sistar-medix"
         },
         {
           tag: "PORTAL KHUSUS BRAND SUPER-PREMIUM",
@@ -204,7 +204,7 @@
           domain: "sispet.sistarcompany.com/dazzle/",
           url: "/dazzle/",
           desc: "Portal referensi klinis & B2B khusus DAZZLE 100% Nutrisi Hewan Super-Premium Korea (Pabrik SAJO DONGAONE HACCP 70+ Thn, 100% Pork-Free, Small Breed 5mm & sistem sampel 70g×150).",
-          cta: "Buka Portal DAZZLE →"
+          cta: "Buka Portal DAZZLE"
         }
       ],
 
@@ -302,7 +302,7 @@
               '<h1>' + c.heroTitle + '</h1>' +
               '<p>' + c.heroDesc + '</p>' +
               '<div class="corp-btn-row">' +
-                '<a class="corp-btn corp-btn-primary" href="#milestone-timeline">' + c.heroBtnMile + ' →</a>' +
+                '<a class="corp-btn corp-btn-primary" href="#milestone-timeline">' + c.heroBtnMile + '</a>' +
                 '<a class="corp-btn corp-btn-glass" href="#corporate-family">' + c.heroBtnGroup + '</a>' +
                 '<a class="corp-btn corp-btn-wa" href="https://sistar-medix.sistarcompany.com" target="_blank" rel="noopener">' + c.heroBtnMedix + '</a>' +
               '</div>' +
@@ -360,7 +360,7 @@
           '</div>' +
           '<div class="corp-grid-2">' + ethosHtml + '</div>' +
           '<div class="corp-btn-row" style="margin-top:32px;">' +
-            '<a class="corp-btn corp-btn-primary" href="./partnership.html">' + (lang === "id" ? "Jelajahi Program Kemitraan B2B →" : "Explore B2B & ODM Programs →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./partnership.html">' + (lang === "id" ? "Jelajahi Program Kemitraan B2B" : "Explore B2B & ODM Programs") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + CORP.waLink("Hello sisPet Inc. (" + DATA.meta.indonesiaEntity + "), I would like to connect regarding corporate B2B / development collaboration.") + '" target="_blank" rel="noopener">💬 WhatsApp: 081 394 411 002</a>' +
           '</div>' +
         '</div>' +

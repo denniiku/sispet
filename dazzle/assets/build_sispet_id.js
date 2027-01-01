@@ -27,7 +27,7 @@ const CORE_SEED = {
   "Crude Fiber": "Serat Kasar",
   "Moisture": "Kadar Air",
   "Brochures : Dazzle": "Brochures : Dazzle",
-  "Open Page ->": "Buka Halaman ->",
+  "Open Page": "Buka Halaman",
   "Enlarge Image": "Perbesar Gambar"
 };
 
@@ -200,7 +200,7 @@ async function main() {
 
     for (let i = 0; i < batches.length; i++) {
       const b = batches[i];
-      process.stdout.write(`  -> Batch ${i + 1}/${batches.length} (${b.length} items)... `);
+      process.stdout.write(`Batch ${i + 1}/${batches.length} (${b.length} items)... `);
       try {
         const res = await translateBatch(b);
         let saved = 0;

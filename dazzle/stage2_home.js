@@ -500,7 +500,7 @@
                 '<div class="sp-exec-actions">' +
                   '<a class="sp-btn-terra" href="' + waHref(wa1, b2bWaMsg) + '" target="_blank" rel="noopener">💬 ' + c.execBtnB2B + '</a>' +
                   '<a class="sp-btn-glass" href="' + linkTo(PAGES.smallBreed) + '">✦ ' + c.execBtnSB + '</a>' +
-                  '<a class="sp-btn-glass" href="' + linkTo(PAGES.brochure) + '">' + c.execBtnBrochure + ' →</a>' +
+                  '<a class="sp-btn-glass" href="' + linkTo(PAGES.brochure) + '">' + c.execBtnBrochure + '</a>' +
                 '</div>' +
               '</div>' +
               '<div class="sp-exec-metrics">' +
@@ -568,7 +568,7 @@
             '<ul class="sp-fp-list">' + bulletsHtml + '</ul>' +
             '<div class="sp-exec-actions">' +
               '<a class="sp-btn-wa-solid" href="' + waHref(wa1, f.waMsg) + '" target="_blank" rel="noopener">💬 ' + c.btnInquireSku + '</a>' +
-              '<a class="sp-btn-terra" href="' + linkTo(f.page) + '">' + c.btnViewDetail + ' →</a>' +
+              '<a class="sp-btn-terra" href="' + linkTo(f.page) + '">' + c.btnViewDetail + '</a>' +
             '</div>' +
           '</div>' +
           '<div class="sp-kibble-stage">' +
@@ -725,7 +725,7 @@
                 '<p class="sp-sec-desc" style="font-size:14px;">' + c.sajoBody + '</p>' +
                 '<div class="sp-qc-steps">' + qcHtml + '</div>' +
                 '<div style="margin-top:20px;">' +
-                  '<a class="sp-btn-terra" href="' + linkTo(PAGES.ingredients) + '">' + (isId ? "Pelajari Pabrik & Bahan Baku →" : "Explore Manufacturing & Ingredients →") + '</a>' +
+                  '<a class="sp-btn-terra" href="' + linkTo(PAGES.ingredients) + '">' + (isId ? "Pelajari Pabrik & Bahan Baku" : "Explore Manufacturing & Ingredients") + '</a>' +
                 '</div>' +
               '</div>' +
               '<div class="sp-cert-vault">' + certsHtml + '</div>' +
@@ -751,7 +751,7 @@
               '<div class="sp-exec-actions">' +
                 '<a class="sp-btn-wa-solid" href="' + waHref(wa1, generalB2BMsg) + '" target="_blank" rel="noopener">💬 ' + c.closeWa1 + '</a>' +
                 '<a class="sp-btn-wa-solid" href="' + waHref(wa2, generalB2BMsg) + '" target="_blank" rel="noopener">💬 ' + c.closeWa2 + '</a>' +
-                '<a class="sp-btn-terra" href="' + linkTo(PAGES.contact) + '">' + c.closeContact + ' →</a>' +
+                '<a class="sp-btn-terra" href="' + linkTo(PAGES.contact) + '">' + c.closeContact + '</a>' +
               '</div>' +
             '</div>' +
           '</div>' +

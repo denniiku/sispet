@@ -383,7 +383,7 @@
                 '</p>' +
               '</div>' +
               '<div>' +
-                '<a class="corp-btn corp-btn-primary" href="#ct8-builder">' + tx("Configure Partnership Brief ↓", "Susun Ringkasan Proposal ↓") + '</a>' +
+                '<a class="corp-btn corp-btn-primary" href="#ct8-builder">' + tx("Configure Partnership Brief", "Susun Ringkasan Proposal") + '</a>' +
               '</div>' +
             '</div>' +
             '<div class="ct8-panorama">' +
@@ -411,11 +411,11 @@
                 '<div class="ct8-direct-list">' +
                   '<div class="ct8-direct-item">' +
                     '<small>' + tx("PRIMARY B2B & ODM WHATSAPP DESK", "WHATSAPP UTAMA B2B & ODM") + '</small>' +
-                    '<a href="https://wa.me/' + WA_MAIN.intl + '" target="_blank" rel="noopener">' + WA_MAIN.display + ' ↗</a>' +
+                    '<a href="https://wa.me/' + WA_MAIN.intl + '" target="_blank" rel="noopener">' + WA_MAIN.display + '</a>' +
                   '</div>' +
                   '<div class="ct8-direct-item">' +
                     '<small>' + tx("SECONDARY PARTNER SUPPORT LINE", "LINI DUKUNGAN MITRA KEDUA") + '</small>' +
-                    '<a href="https://wa.me/' + WA_SUB.intl + '" target="_blank" rel="noopener">' + WA_SUB.display + ' ↗</a>' +
+                    '<a href="https://wa.me/' + WA_SUB.intl + '" target="_blank" rel="noopener">' + WA_SUB.display + '</a>' +
                   '</div>' +
                   '<div class="ct8-direct-item">' +
                     '<small>' + tx("OFFICIAL PROCUREMENT & ODM EMAIL", "EMAIL RESMI PENGADAAN & ODM") + '</small>' +
@@ -498,8 +498,8 @@
                 '</div>' +
 
                 '<div class="ct8-dispatch-row">' +
-                  '<a id="ct8-send-wa-main" class="corp-btn corp-btn-primary" href="#" target="_blank" rel="noopener">' + tx("Send via Official WhatsApp (081 394 411 002) →", "Kirim via WhatsApp Resmi (081 394 411 002) →") + '</a>' +
-                  '<a id="ct8-send-email" class="corp-btn corp-btn-outline" href="#">' + tx("Send via Email (sispet@sistarcompany.com) →", "Kirim via Email (sispet@sistarcompany.com) →") + '</a>' +
+                  '<a id="ct8-send-wa-main" class="corp-btn corp-btn-primary" href="#" target="_blank" rel="noopener">' + tx("Send via Official WhatsApp (081 394 411 002)", "Kirim via WhatsApp Resmi (081 394 411 002)") + '</a>' +
+                  '<a id="ct8-send-email" class="corp-btn corp-btn-outline" href="#">' + tx("Send via Email (sispet@sistarcompany.com)", "Kirim via Email (sispet@sistarcompany.com)") + '</a>' +
                   '<a id="ct8-send-wa-sub" class="corp-btn corp-btn-outline" href="#" target="_blank" rel="noopener">' + tx("WhatsApp Line 2 (0857-2218-1825)", "WhatsApp Lini 2 (0857-2218-1825)") + '</a>' +
                 '</div>' +
               '</div>' +

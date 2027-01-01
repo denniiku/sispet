@@ -6,7 +6,7 @@
       ftDesc: "Companion animal nutrition & general pet care imported and supplied across Indonesia under PT. SISTAR Indonesia.",
       ftHubTitle: "Indonesian Operating Hub",
       ftContactTitle: "Partner & Distribution Inquiry",
-      waChat: "Chat on WhatsApp \u2197",
+      waChat: "Chat on WhatsApp",
       chBadge: "OFFICIAL SISPET & DAZZLE PETFOOD DISTRIBUTION DESK",
       chTitle: "SISPet \u2014 PT. SISTAR Indonesia (Bandung, Indonesia)",
       chDesc: "For Dazzle Petfood distribution, retail/partner inquiries, and regional supply across Indonesia."
@@ -17,7 +17,7 @@
       ftDesc: "Nutrisi & perawatan umum hewan kesayangan yang diimpor dan didistribusikan di Indonesia oleh PT. SISTAR Indonesia.",
       ftHubTitle: "Pusat Operasional Indonesia",
       ftContactTitle: "Kontak Kemitraan & Distribusi",
-      waChat: "Hubungi via WhatsApp \u2197",
+      waChat: "Hubungi via WhatsApp",
       chBadge: "PUSAT DISTRIBUSI RESMI SISPET & DAZZLE PETFOOD",
       chTitle: "SISPet \u2014 PT. SISTAR Indonesia (Bandung, Indonesia)",
       chDesc: "Untuk distribusi Dazzle Petfood, kemitraan usaha, dan suplai regional di seluruh Indonesia."
@@ -188,7 +188,7 @@
           '<div>' +
             '<h4 class="sp-ft-title"><span>SISPet</span> : petfood &amp; general care</h4>' +
             '<p class="sp-ft-text" id="sp-i18n-ftdesc">' + t.ftDesc + '</p>' +
-            '<p class="sp-ft-text"><a href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer" style="color:#facc15 !important;text-decoration:none;font-weight:700;font-size:15px !important;">sispet.sistarcompany.com &#8599;</a></p>' +
+            '<p class="sp-ft-text"><a href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer" style="color:#facc15 !important;text-decoration:none;font-weight:700;font-size:15px !important;">sispet.sistarcompany.com</a></p>' +
           '</div>' +
           '<div>' +
             '<h4 class="sp-ft-title" id="sp-i18n-fthub">' + t.ftHubTitle + '</h4>' +

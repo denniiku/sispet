@@ -139,7 +139,7 @@
                 '<strong>' + tx("Nutritional & Food-Science Backing", "Landasan Sains Nutrisi & Rekayasa Kemasan") + '</strong>' +
                 '<p>' + tx(fc.sciEn, fc.sciId) + '</p>' +
               '</div>' +
-              '<a class="p5-single-link" href="' + inqHref + '">' + tx("Request Offer Sheet for This Card →", "Minta Offer Sheet Program Ini →") + '</a>' +
+              '<a class="p5-single-link" href="' + inqHref + '">' + tx("Request Offer Sheet for This Card", "Minta Offer Sheet Program Ini") + '</a>' +
             '</div>' +
           '</article>';
       }
@@ -248,8 +248,8 @@
                 '</p>' +
               '</div>' +
               '<div style="display:flex;gap:12px;flex-wrap:wrap;">' +
-                '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("SISTAR Fair 3-Card B2B Proposal") + '">' + tx("Request Official Offer Sheet →", "Minta Offer Sheet Resmi →") + '</a>' +
-                '<a class="corp-btn corp-btn-outline" href="' + FAIR_URL + '" target="_blank" rel="noopener">' + tx("SISTAR Fair Portal ↗", "Portal SISTAR Fair ↗") + '</a>' +
+                '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("SISTAR Fair 3-Card B2B Proposal") + '">' + tx("Request Official Offer Sheet", "Minta Offer Sheet Resmi") + '</a>' +
+                '<a class="corp-btn corp-btn-outline" href="' + FAIR_URL + '" target="_blank" rel="noopener">' + tx("SISTAR Fair Portal", "Portal SISTAR Fair") + '</a>' +
               '</div>' +
             '</div>' +
             '<div class="p5-panorama">' +

@@ -271,7 +271,7 @@ details.ed-links-drawer[open] > summary {
   line-height: 1.35 !important;
 }
 .ed-drawer-item::before {
-  content: "→";
+  content: "";
   color: var(--ed-pet-sky);
   font-weight: 800;
   font-size: 12px;

@@ -158,7 +158,7 @@
             '<strong>' + tx("Custom Private-Label / ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Want your own brand manufactured on this Korean human-grade formula? sisPet Inc. delivers turnkey ODM.", "Ingin merek Anda sendiri diproduksi dengan formula human-grade Korea ini? sisPet Inc. siap memproduksi penuh.") +
           '</div>' +
-          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("Inquire ODM →", "Konsultasi ODM →") + '</a>' +
+          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("Inquire ODM", "Konsultasi ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -229,7 +229,7 @@
                 '</div>' +
               '</div>' +
               '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.8px;font-weight:800;">' +
-                '<a href="' + pdpUrl + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("View Full Spec Sheet →", "Lihat Spesifikasi Lengkap →") + '</a>' +
+                '<a href="' + pdpUrl + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("View Full Spec Sheet", "Lihat Spesifikasi Lengkap") + '</a>' +
                 '<span style="font-family:var(--ob-font-mono);font-size:10.5px;color:#065F46;background:#ECFDF5;padding:3px 7px;border-radius:5px;">B2B / ODM</span>' +
               '</div>' +
             '</div>' +
@@ -426,7 +426,7 @@
             '<div>' +
               '<span style="font-family:var(--ob-font-mono);font-size:10px;font-weight:800;color:var(--ob-brand);">' + s.code + ' • CP ' + s.protein + '</span>' +
               '<strong style="display:block;font-size:14.5px;color:var(--ob-navy);margin:2px 0;">' + tx(s.nameEn, s.nameId) + '</strong>' +
-              '<span style="font-size:12px;color:var(--ob-muted);">' + tx(s.stageEn, s.stageId) + ' →</span>' +
+              '<span style="font-size:12px;color:var(--ob-muted);">' + tx(s.stageEn, s.stageId) + '</span>' +
             '</div>' +
           '</div>' +
         '</a>'
@@ -509,7 +509,7 @@
             '</div>' +
             '<div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ob-muted);padding-top:6px;">' +
               '<span>Main WA: <strong>081 394 411 002</strong></span>' +
-              '<a href="' + P.waSub(inquiryMsg) + '" target="_blank" rel="noopener" style="color:var(--ob-wa);font-weight:700;text-decoration:none;">💬 Line 2: 0857-2218-1825 →</a>' +
+              '<a href="' + P.waSub(inquiryMsg) + '" target="_blank" rel="noopener" style="color:var(--ob-wa);font-weight:700;text-decoration:none;">💬 Line 2: 0857-2218-1825</a>' +
             '</div>' +
           '</div>' +
 
@@ -566,7 +566,7 @@
           '<p class="sc-sec-desc" style="margin-bottom:14px;">' + tx("Want to launch a signature feline product matching " + sku.code + " (" + sku.nameEn + ")? sisPet Inc. (*sc- sistar company) provides end-to-end Korean ODM manufacturing at our partnered HACCP &amp; ISO 9001 facility—equipped with NIR &amp; mycotoxin inbound screening, enclosed Chain-Vey conveying, and 3-Zone positive-pressure cleanroom HVAC.", "Ingin meluncurkan merek pakan kucing eksklusif dengan spesifikasi setara " + sku.code + " (" + sku.nameId + ")? sisPet Inc. menyediakan layanan manufaktur ODM menyeluruh di fasilitas mitra Korea bersertifikat HACCP &amp; ISO 9001 dengan uji bahan baku NIR/mikotoksin, konveyor tertutup Chain-Vey, dan ruang bersih HVAC 3-Zona.") + '</p>' +
           '<div class="ob-btn-row">' +
             '<a class="ob-btn ob-btn-orange" href="' + P.waMain("Hello sisPet Inc., we want to launch a Custom ODM cat food brand based on " + sku.code + " " + sku.nameEn + ".") + '" target="_blank">🏭 ' + tx("Consult sisPet Inc. ODM Team", "Konsultasi Tim ODM sisPet Inc.") + '</a>' +
-            '<a class="ob-btn ob-btn-outline" href="./shop.html">← ' + tx("Back to All 6 SKUs", "Kembali ke Katalog 6 SKU") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Back to All 6 SKUs", "Kembali ke Katalog 6 SKU") + '</a>' +
           '</div>' +
         '</div>' +
       '</div></div></section>' +

@@ -91,7 +91,7 @@
                   '<p style="font-size:12.6px;color:var(--corp-muted);line-height:1.55;margin:6px 0 10px;">' + tx(a.descEn, a.descId) + '</p>' +
                 '</div>' +
                 '<div class="c18-foot">' +
-                  '<a href="' + a.href + '">🏭 ' + tx("Korean ODM Whitepaper →", "Panduan Pabrik ODM →") + '</a>' +
+                  '<a href="' + a.href + '">🏭 ' + tx("Korean ODM Whitepaper", "Panduan Pabrik ODM") + '</a>' +
                 '</div>' +
               '</div>' +
             '</div>' +
@@ -124,8 +124,8 @@
                   '<div class="c18-spec">' + s.spec + '</div>' +
                 '</div>' +
                 '<div class="c18-foot">' +
-                  '<a href="' + s.href + '">' + tx("Datasheet →", "Spesifikasi →") + '</a>' +
-                  '<a href="' + s.odm + '" style="color:#B45309;">ODM ↗</a>' +
+                  '<a href="' + s.href + '">' + tx("Datasheet", "Spesifikasi") + '</a>' +
+                  '<a href="' + s.odm + '" style="color:#B45309;">ODM</a>' +
                 '</div>' +
               '</div>' +
             '</div>' +
@@ -148,8 +148,8 @@
             '</p>' +
           '</div>' +
           '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-            '<a class="corp-btn corp-btn-outline" href="./scarlettthecat/manufacturing-facility.html">🏭 ' + tx("Korean ODM Whitepaper ↗", "Panduan Pabrik ODM ↗") + '</a>' +
-            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Custom Private-Label Korean ODM (18 Human-Grade Bases)") + '">' + tx("Start ODM / B2B Brief →", "Mulai Proyek ODM / B2B →") + '</a>' +
+            '<a class="corp-btn corp-btn-outline" href="./scarlettthecat/manufacturing-facility.html">🏭 ' + tx("Korean ODM Whitepaper", "Panduan Pabrik ODM") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Custom Private-Label Korean ODM (18 Human-Grade Bases)") + '">' + tx("Start ODM / B2B Brief", "Mulai Proyek ODM / B2B") + '</a>' +
           '</div>' +
         '</div>' +
         '<div class="c18-tabs">' + tabs + '</div>' +

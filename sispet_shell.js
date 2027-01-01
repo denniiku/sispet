@@ -99,7 +99,7 @@
       waPopSub: "PT. SISTAR Indonesia • Super-Premium B2B Desk",
       waLine1Sub: "B2B Dealership & Wholesale Terms",
       waLine2Sub: "Distribution & Product Consultation",
-      waFormLink: "✦ Configure SKU Inquiry Online →",
+      waFormLink: "✦ Configure SKU Inquiry Online",
       waPreMsg: "Hello PT. SISTAR Indonesia (sisPet), I would like to inquire about DAZZLE Super-Premium Pet Food B2B partnership in Indonesia."
     },
     id: {
@@ -150,7 +150,7 @@
       waPopSub: "PT. SISTAR Indonesia • Layanan B2B Super-Premium",
       waLine1Sub: "Kemitraan B2B & Syarat Grosir",
       waLine2Sub: "Distribusi & Konsultasi Produk",
-      waFormLink: "✦ Susun Permintaan SKU Online →",
+      waFormLink: "✦ Susun Permintaan SKU Online",
       waPreMsg: "Halo PT. SISTAR Indonesia (sisPet), saya ingin menanyakan kemitraan B2B DAZZLE Super-Premium Pet Food di Indonesia."
     }
   };
@@ -534,11 +534,11 @@
         '<div class="sp-wa-pop-body">' +
           '<a class="sp-wa-line" href="' + waUrl(SISPET_CONFIG.whatsapp1.intl) + '" target="_blank" rel="noopener">' +
             '<div>' + SISPET_CONFIG.whatsapp1.display + '<small>' + t.waLine1Sub + '</small></div>' +
-            '<span>Chat →</span>' +
+            '<span>Chat</span>' +
           '</a>' +
           '<a class="sp-wa-line" href="' + waUrl(SISPET_CONFIG.whatsapp2.intl) + '" target="_blank" rel="noopener">' +
             '<div>' + SISPET_CONFIG.whatsapp2.display + '<small>' + t.waLine2Sub + '</small></div>' +
-            '<span>Chat →</span>' +
+            '<span>Chat</span>' +
           '</a>' +
           '<a class="sp-wa-mail-line" href="' + pageHref(p.contact) + '" style="background:var(--sp-gold-bg);border-color:rgba(181,133,59,0.4);">' + t.waFormLink + '</a>' +
           '<a class="sp-wa-mail-line" href="mailto:' + SISPET_CONFIG.email + '">✉ ' + SISPET_CONFIG.email + '</a>' +

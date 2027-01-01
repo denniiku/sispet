@@ -52,7 +52,7 @@
             '<strong>' + tx("Custom Private-Label / ODM Production by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Want your own brand manufactured on this Korean human-grade " + speciesEn.toLowerCase() + " line? sisPet Inc. delivers turnkey ODM.", "Ingin merek Anda diproduksi di lini pakan " + speciesId.toLowerCase() + " human-grade Korea ini? sisPet Inc. memproduksinya secara turnkey.") +
           '</div>' +
-          '<a class="odm-btn" href="./contact-us.html?mode=odm">' + tx("Start ODM Brief →", "Mulai Proyek ODM →") + '</a>' +
+          '<a class="odm-btn" href="./contact-us.html?mode=odm">' + tx("Start ODM Brief", "Mulai Proyek ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -115,8 +115,8 @@
             '<h1>' + tx("Korean Cleanroom Manufacturing &amp; <em>6-Pillar Scientific Quality Control</em>", "Fasilitas Manufaktur Ruang Bersih Korea &amp; <em>6 Pilar Kontrol Kualitas Ilmiah</em>") + '</h1>' +
             '<p>' + tx("For the healthy lives of companion animals, sisPet Inc. (*sc- sistar company) manufactures " + B.brandName + "—and custom private-label ODM partner brands—at our partnered Korean HACCP &amp; ISO 9001 facility featuring NIR raw-material screening, enclosed Chain-Vey conveying, and 3-Zone positive-pressure HVAC engineering.", "Demi kehidupan hewan kesayangan yang sehat, sisPet Inc. (*sc- sistar company) memproduksi " + B.brandName + "—serta merek ODM eksklusif mitra—di fasilitas mitra Korea bersertifikat HACCP &amp; ISO 9001 dengan skrining NIR, konveyor tertutup Chain-Vey, dan tata udara HVAC 3-Zona.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#six-pillars">' + tx("Inspect 6 Facility Pillars ↓", "Lihat 6 Pilar Fasilitas ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">🏭 ' + tx("Turnkey ODM &amp; B2B Programs →", "Program ODM &amp; B2B →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#six-pillars">' + tx("Inspect 6 Facility Pillars", "Lihat 6 Pilar Fasilitas") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">🏭 ' + tx("Turnkey ODM &amp; B2B Programs", "Program ODM &amp; B2B") + '</a>' +
               '<a class="ob-btn ob-btn-wa" href="' + P.waMain(odmMsg) + '" target="_blank">💬 WhatsApp Desk</a>' +
             '</div>' +
           '</div>' +
@@ -168,8 +168,8 @@
           '</table>' +
         '</div>' +
         '<div class="ob-btn-row" style="margin-top:24px;">' +
-          '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">🏭 ' + tx("Explore Turnkey ODM &amp; B2B Terms →", "Lihat Program ODM &amp; Distribusi B2B →") + '</a>' +
-          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Browse All " + skuTotal + " Functional SKUs →", "Lihat Katalog " + skuTotal + " SKU →") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">🏭 ' + tx("Explore Turnkey ODM &amp; B2B Terms", "Lihat Program ODM &amp; Distribusi B2B") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Browse All " + skuTotal + " Functional SKUs", "Lihat Katalog " + skuTotal + " SKU") + '</a>' +
         '</div>' +
       '</div></section>';
   }
@@ -188,9 +188,9 @@
             '<h1>' + tx("Two Growth Engines — <em>Official B2B Distribution</em> or <em>Turnkey Custom ODM by sisPet Inc.</em>", "Dua Mesin Pertumbuhan — <em>Distribusi Resmi B2B</em> atau <em>Produksi ODM oleh sisPet Inc.</em>") + '</h1>' +
             '<p>' + tx("Partner with PT. SISTAR Indonesia to distribute " + B.brandName + " (" + skuTotal + " functional SKUs) with protected wholesale margins, or commission sisPet Inc. (*sc- sistar company) to manufacture your own private-label brand using this exact Korean human-grade production platform.", "Bermitra dengan PT. SISTAR Indonesia untuk mendistribusikan " + B.brandName + " (" + skuTotal + " SKU fungsional) dengan margin grosir terlindungi, atau percayakan kepada sisPet Inc. untuk memproduksi merek eksklusif Anda sendiri di lini human-grade Korea yang sama.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#odm-pipeline">🏭 ' + tx("5-Step Custom ODM Pipeline ↓", "5 Tahap Produksi ODM ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="#indonesia-b2b">' + tx("Indonesia B2B &amp; O2O Network ↓", "Jaringan B2B &amp; O2O Indonesia ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Open Brief Builder →", "Susun Proposal →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#odm-pipeline">🏭 ' + tx("5-Step Custom ODM Pipeline", "5 Tahap Produksi ODM") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="#indonesia-b2b">' + tx("Indonesia B2B &amp; O2O Network", "Jaringan B2B &amp; O2O Indonesia") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Open Brief Builder", "Susun Proposal") + '</a>' +
             '</div>' +
           '</div>' +
           '<div style="border-radius:20px;overflow:hidden;border:1.5px solid rgba(253,230,138,0.4);box-shadow:0 20px 44px rgba(0,0,0,0.3);">' +
@@ -215,8 +215,8 @@
               '</ul>' +
             '</div>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-wa" href="./contact-us.html?mode=b2b">' + tx("Request B2B Offer Sheet →", "Minta Offer Sheet B2B →") + '</a>' +
-              '<a class="ob-btn ob-btn-outline" href="../proposals.html">🔥 SISTAR Fair 3-Card ↗</a>' +
+              '<a class="ob-btn ob-btn-wa" href="./contact-us.html?mode=b2b">' + tx("Request B2B Offer Sheet", "Minta Offer Sheet B2B") + '</a>' +
+              '<a class="ob-btn ob-btn-outline" href="../proposals.html">🔥 SISTAR Fair 3-Card</a>' +
             '</div>' +
           '</div>' +
 
@@ -233,8 +233,8 @@
               '</ul>' +
             '</div>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom ODM Project →", "Mulai Proyek ODM Anda →") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="./manufacturing-facility.html">' + tx("Inspect Facility QC →", "Lihat Pabrik Korea →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom ODM Project", "Mulai Proyek ODM Anda") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="./manufacturing-facility.html">' + tx("Inspect Facility QC", "Lihat Pabrik Korea") + '</a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -369,12 +369,12 @@
             '<span class="s6-eyebrow">OFFICIAL CORPORATE &amp; ODM DESK</span>' +
             '<h3 style="margin:4px 0 10px;font-size:20px;color:var(--ob-navy);">sisPet Inc., *sc- sistar company</h3>' +
             '<p style="font-size:13.5px;color:var(--ob-muted);margin:0 0 14px;">' +
-              '<a href="' + P.ptUrl + '" target="_blank" rel="noopener" style="color:var(--ob-azure);font-weight:800;">PT. SISTAR Indonesia ↗</a><br>' +
+              '<a href="' + P.ptUrl + '" target="_blank" rel="noopener" style="color:var(--ob-azure);font-weight:800;">PT. SISTAR Indonesia</a><br>' +
               tx("20+ Years Beloved in Pet Healthcare • Korean R&amp;D, Turnkey ODM &amp; Nationwide B2B", "20+ Tahun Dedikasi Kesehatan Hewan • R&amp;D Korea, Turnkey ODM &amp; Distribusi Nasional") +
             '</p>' +
             '<div style="padding:13px 14px;border-radius:12px;background:#F0FDF4;border:1px solid #BBF7D0;margin-bottom:10px;font-size:13.2px;">' +
               '<strong style="display:block;color:#14532D;">💬 WhatsApp (Main B2B &amp; ODM):</strong>' +
-              '<a href="' + P.waMain("Hello sisPet Inc., I would like to connect regarding " + B.brandName + " B2B / ODM.") + '" target="_blank" style="color:var(--ob-wa);font-weight:800;font-size:15px;text-decoration:none;">081 394 411 002 →</a>' +
+              '<a href="' + P.waMain("Hello sisPet Inc., I would like to connect regarding " + B.brandName + " B2B / ODM.") + '" target="_blank" style="color:var(--ob-wa);font-weight:800;font-size:15px;text-decoration:none;">081 394 411 002</a>' +
               '<div style="margin-top:6px;font-size:12.2px;color:#166534;">Line 2: <a href="' + P.waSub("Hello PT. SISTAR Indonesia, I am inquiring about " + B.brandName + ".") + '" target="_blank" style="color:var(--ob-wa);font-weight:700;">0857-2218-1825</a></div>' +
             '</div>' +
             '<div style="padding:12px 14px;border-radius:12px;background:var(--ob-bg);border:1px solid var(--ob-border);font-size:13px;margin-bottom:14px;">' +
@@ -382,11 +382,11 @@
             '</div>' +
             '<div style="font-size:12.8px;line-height:1.85;">' +
               '<strong style="color:var(--ob-navy);display:block;margin-bottom:2px;">🌐 ' + tx("Connected SISTAR Portals:", "Ekosistem Portal SISTAR:") + '</strong>' +
-              '<a href="' + B.sisterHref + '" style="color:var(--ob-brand);font-weight:800;text-decoration:none;">• Sister Brand: ' + B.sisterName + ' ↗</a><br>' +
-              '<a href="../dazzle/index.html" style="color:var(--ob-ink);text-decoration:none;">• DAZZLE Super-Premium (/dazzle) ↗</a><br>' +
-              '<a href="../ca-korea/index.html" style="color:var(--ob-ink);text-decoration:none;">• CA KOREA 28 SKUs (/ca-korea) ↗</a><br>' +
-              '<a href="../proposals.html" style="color:var(--ob-orange-dark);font-weight:700;text-decoration:none;">• SISTAR Fair B2B Proposals ↗</a><br>' +
-              '<a href="../index.html" style="color:var(--ob-azure);font-weight:700;text-decoration:none;">← sisPet Main Corporate Hub</a>' +
+              '<a href="' + B.sisterHref + '" style="color:var(--ob-brand);font-weight:800;text-decoration:none;">• Sister Brand: ' + B.sisterName + '</a><br>' +
+              '<a href="../dazzle/index.html" style="color:var(--ob-ink);text-decoration:none;">• DAZZLE Super-Premium (/dazzle)</a><br>' +
+              '<a href="../ca-korea/index.html" style="color:var(--ob-ink);text-decoration:none;">• CA KOREA 28 SKUs (/ca-korea)</a><br>' +
+              '<a href="../proposals.html" style="color:var(--ob-orange-dark);font-weight:700;text-decoration:none;">• SISTAR Fair B2B Proposals</a><br>' +
+              '<a href="../index.html" style="color:var(--ob-azure);font-weight:700;text-decoration:none;">sisPet Main Corporate Hub</a>' +
             '</div>' +
           '</aside>' +
 

@@ -27,13 +27,13 @@
       var links = p.deepLinks.map(function (dl) {
         var isOdmLink = (dl.href || "").indexOf("b2b-odm") !== -1;
         var extraStyle = isOdmLink ? ' style="background:#FEF3C7;border-color:#F59E0B;color:#92400E !important;"' : '';
-        return '<a class="portal-deep-item"' + extraStyle + ' href="' + dl.href + '"><span>' + tx(dl.en, dl.id) + '</span><span>↗</span></a>';
+        return '<a class="portal-deep-item"' + extraStyle + ' href="' + dl.href + '"><span>' + tx(dl.en, dl.id) + '</span></a>';
       }).join("");
 
       var odmRibbon = p.odmBadge ? '<span class="portal-odm-ribbon">' + p.odmBadge + '</span>' : '';
       var secondBtn = p.odmBadge
-        ? '<a class="corp-btn corp-btn-outline" style="border-color:#F59E0B;color:#92400E;" href="' + p.b2bHref + '">🏭 ' + tx("Custom ODM →", "Turnkey ODM →") + '</a>'
-        : '<a class="corp-btn corp-btn-outline" href="' + p.catalogHref + '">' + tx("Full SKU Catalog →", "Katalog Lengkap →") + '</a>';
+        ? '<a class="corp-btn corp-btn-outline" style="border-color:#F59E0B;color:#92400E;" href="' + p.b2bHref + '">🏭 ' + tx("Custom ODM", "Turnkey ODM") + '</a>'
+        : '<a class="corp-btn corp-btn-outline" href="' + p.catalogHref + '">' + tx("Full SKU Catalog", "Katalog Lengkap") + '</a>';
 
       return (
         '<article class="portal-showcase-card">' +
@@ -53,7 +53,7 @@
               '<div class="portal-deep-grid">' + links + '</div>' +
             '</div>' +
             '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
-              '<a class="corp-btn ' + btnClass + '" style="flex:1;" href="' + p.homeHref + '">' + tx("Open Live Portal ↗", "Buka Portal Resmi ↗") + '</a>' +
+              '<a class="corp-btn ' + btnClass + '" style="flex:1;" href="' + p.homeHref + '">' + tx("Open Live Portal", "Buka Portal Resmi") + '</a>' +
               secondBtn +
             '</div>' +
           '</div>' +
@@ -116,12 +116,12 @@
   /* 6-Tile Clickable Visual Ecosystem Lookbook Gallery */
   function buildVisualLookbookSection() {
     var tiles = [
-      { href: "./scarlettthecat/index.html",               img: D.livePortals.scarlett.photo,      tag: "SCARLETT LIVE & ODM PORTAL",  en: "Scarlett the Cat — 6 Human-Grade Feline SKUs", id: "Scarlett the Cat — 6 SKU Kucing Human-Grade", subEn: "Salmon & Blueberry • Hairball • Custom ODM", subId: "Salmon & Blueberry • Hairball • Turnkey ODM", ctaEn: "Open /scarlettthecat ↗", ctaId: "Buka /scarlettthecat ↗" },
-      { href: "./foreveryoungdog/index.html",             img: D.livePortals.foreverYoung.photo,  tag: "FOREVER-YOUNG LIVE & ODM",    en: "Forever-Young Dog — 12 Human-Grade SKUs",      id: "Forever-Young Dog — 12 SKU Anjing Human-Grade",subEn: "~8mm & ~13mm Large Bite • Ginseng • Mussel", subId: "~8mm & ~13mm Large Bite • Ginseng • Sendi", ctaEn: "Open /foreveryoungdog ↗", ctaId: "Buka /foreveryoungdog ↗" },
-      { href: "./dazzle/index.html",                      img: "./storage/photos/brand-dazzle-photo.jpg", tag: "DAZZLE LIVE PORTAL",   en: "DAZZLE Korean Super-Premium Nutrition",        id: "Nutrisi Super-Premium Korea DAZZLE",          subEn: "SAJO 70-Yr HACCP • 5mm Small Breed • FLUTD", subId: "SAJO HACCP • 5mm Small Breed • FLUTD", ctaEn: "Open /dazzle ↗", ctaId: "Buka /dazzle ↗" },
-      { href: "./ca-korea/index.html",                    img: "./storage/photos/brand-cakorea-photo.jpg",tag: "CA KOREA LIVE PORTAL", en: "CA KOREA 28-SKU Full-Spectrum B2B",            id: "Portofolio 28 SKU Korea CA KOREA",            subEn: "Newell Grain-Free • New Blue Cat 7–20kg", subId: "Newell Grain-Free • New Blue Cat 7–20kg", ctaEn: "Open /ca-korea ↗", ctaId: "Buka /ca-korea ↗" },
-      { href: "./foreveryoungdog/manufacturing-facility.html", img: "./storage/photos/hero-rnd-lab.jpg",  tag: "3-ZONE CLEANROOM & CHAIN-VEY", en: "Korean HACCP/ISO 9001 & Turnkey ODM",    id: "Pabrik Ruang Bersih Korea & Turnkey ODM",     subEn: "NIR Screening • Chain-Vey • sisLab & Team RA", subId: "Uji NIR • Chain-Vey • sisLab & Team RA", ctaEn: "Inspect ODM Facility ↗", ctaId: "Lihat Pabrik ODM ↗" },
-      { href: "./proposals.html",                         img: "./storage/photos/hero-b2b-warehouse.jpg", tag: "SISTAR FAIR WIN-WIN DEALS",en: "Container, Pallet & 6-Mo Exchange Deals",     id: "Kontainer, Palet & Tukar Stok 6 Bulan",       subEn: "SISTAR Fair 3-Card • Free Scheduled RPF Delivery", subId: "SISTAR Fair 3-Card • Gratis Kirim RPF", ctaEn: "View B2B Proposals →", ctaId: "Lihat Proposal B2B →" }
+      { href: "./scarlettthecat/index.html",               img: D.livePortals.scarlett.photo,      tag: "SCARLETT LIVE & ODM PORTAL",  en: "Scarlett the Cat — 6 Human-Grade Feline SKUs", id: "Scarlett the Cat — 6 SKU Kucing Human-Grade", subEn: "Salmon & Blueberry • Hairball • Custom ODM", subId: "Salmon & Blueberry • Hairball • Turnkey ODM", ctaEn: "Open /scarlettthecat", ctaId: "Buka /scarlettthecat" },
+      { href: "./foreveryoungdog/index.html",             img: D.livePortals.foreverYoung.photo,  tag: "FOREVER-YOUNG LIVE & ODM",    en: "Forever-Young Dog — 12 Human-Grade SKUs",      id: "Forever-Young Dog — 12 SKU Anjing Human-Grade",subEn: "~8mm & ~13mm Large Bite • Ginseng • Mussel", subId: "~8mm & ~13mm Large Bite • Ginseng • Sendi", ctaEn: "Open /foreveryoungdog", ctaId: "Buka /foreveryoungdog" },
+      { href: "./dazzle/index.html",                      img: "./storage/photos/brand-dazzle-photo.jpg", tag: "DAZZLE LIVE PORTAL",   en: "DAZZLE Korean Super-Premium Nutrition",        id: "Nutrisi Super-Premium Korea DAZZLE",          subEn: "SAJO 70-Yr HACCP • 5mm Small Breed • FLUTD", subId: "SAJO HACCP • 5mm Small Breed • FLUTD", ctaEn: "Open /dazzle", ctaId: "Buka /dazzle" },
+      { href: "./ca-korea/index.html",                    img: "./storage/photos/brand-cakorea-photo.jpg",tag: "CA KOREA LIVE PORTAL", en: "CA KOREA 28-SKU Full-Spectrum B2B",            id: "Portofolio 28 SKU Korea CA KOREA",            subEn: "Newell Grain-Free • New Blue Cat 7–20kg", subId: "Newell Grain-Free • New Blue Cat 7–20kg", ctaEn: "Open /ca-korea", ctaId: "Buka /ca-korea" },
+      { href: "./foreveryoungdog/manufacturing-facility.html", img: "./storage/photos/hero-rnd-lab.jpg",  tag: "3-ZONE CLEANROOM & CHAIN-VEY", en: "Korean HACCP/ISO 9001 & Turnkey ODM",    id: "Pabrik Ruang Bersih Korea & Turnkey ODM",     subEn: "NIR Screening • Chain-Vey • sisLab & Team RA", subId: "Uji NIR • Chain-Vey • sisLab & Team RA", ctaEn: "Inspect ODM Facility", ctaId: "Lihat Pabrik ODM" },
+      { href: "./proposals.html",                         img: "./storage/photos/hero-b2b-warehouse.jpg", tag: "SISTAR FAIR WIN-WIN DEALS",en: "Container, Pallet & 6-Mo Exchange Deals",     id: "Kontainer, Palet & Tukar Stok 6 Bulan",       subEn: "SISTAR Fair 3-Card • Free Scheduled RPF Delivery", subId: "SISTAR Fair 3-Card • Gratis Kirim RPF", ctaEn: "View B2B Proposals", ctaId: "Lihat Proposal B2B" }
     ];
 
     var html = tiles.map(function (t) {
@@ -159,9 +159,9 @@
       D.livePortals.foreverYoung.photo
     ];
     var fairPortalLinks = [
-      { en: "Eligible: DAZZLE & Scarlett SKUs ↗", id: "Berlaku: DAZZLE & Scarlett ↗", href: "./scarlettthecat/shop.html" },
-      { en: "Eligible: CA KOREA & Forever-Young ↗", id: "Berlaku: CA KOREA & Forever-Young ↗", href: "./foreveryoungdog/shop.html" },
-      { en: "🏭 Explore Turnkey Custom ODM ↗", id: "🏭 Lihat Program Turnkey ODM ↗", href: "./foreveryoungdog/b2b-odm.html" }
+      { en: "Eligible: DAZZLE & Scarlett SKUs", id: "Berlaku: DAZZLE & Scarlett", href: "./scarlettthecat/shop.html" },
+      { en: "Eligible: CA KOREA & Forever-Young", id: "Berlaku: CA KOREA & Forever-Young", href: "./foreveryoungdog/shop.html" },
+      { en: "🏭 Explore Turnkey Custom ODM", id: "🏭 Lihat Program Turnkey ODM", href: "./foreveryoungdog/b2b-odm.html" }
     ];
 
     var cardsHtml = P.fairCards.map(function (fc, idx) {
@@ -187,10 +187,10 @@
             '<div style="margin-bottom:14px;"><a href="' + pl.href + '" style="color:#FDE68A;font-family:var(--corp-font-mono);font-size:11.5px;font-weight:700;text-decoration:underline;">' + tx(pl.en, pl.id) + '</a></div>' +
           '</div>' +
           '<div class="fair-card-btns">' +
-            '<a class="corp-btn corp-btn-primary" style="width:100%;" href="' + claimHref + '">' + tx("Claim Offer Package →", "Klaim Paket Ini →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" style="width:100%;" href="' + claimHref + '">' + tx("Claim Offer Package", "Klaim Paket Ini") + '</a>' +
             '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
               '<a class="corp-btn corp-btn-wa" style="min-height:40px;padding:8px 10px;font-size:12px;" href="' + wa(waMsg) + '" target="_blank" rel="noopener">💬 WhatsApp</a>' +
-              '<a class="corp-btn corp-btn-glass" style="min-height:40px;padding:8px 10px;font-size:12px;" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">Fair Deck ↗</a>' +
+              '<a class="corp-btn corp-btn-glass" style="min-height:40px;padding:8px 10px;font-size:12px;" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">Fair Deck</a>' +
             '</div>' +
           '</div>' +
         '</article>'
@@ -198,7 +198,7 @@
     }).join("");
 
     var extraBtn = showFullLink
-      ? '<a class="corp-btn corp-btn-primary" href="./proposals.html">' + tx("Explore All B2B Proposals →", "Lihat Semua Proposal B2B →") + '</a>'
+      ? '<a class="corp-btn corp-btn-primary" href="./proposals.html">' + tx("Explore All B2B Proposals", "Lihat Semua Proposal B2B") + '</a>'
       : '';
 
     return (
@@ -214,7 +214,7 @@
             '</p>' +
           '</div>' +
           '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
-            '<a class="corp-btn corp-btn-glass" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">' + tx("Official SISTAR Fair 3-Card ↗", "Portal Resmi SISTAR Fair ↗") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">' + tx("Official SISTAR Fair 3-Card", "Portal Resmi SISTAR Fair") + '</a>' +
             extraBtn +
           '</div>' +
         '</div>' +
@@ -250,13 +250,13 @@
           '<h3 style="font-size:clamp(20px,2.2vw,26px);font-weight:800;color:var(--corp-navy);margin:6px 0 10px;">' + tx(cur.headlineEn, cur.headlineId) + '</h3>' +
           '<p style="font-size:14.5px;color:var(--corp-muted);line-height:1.68;margin:0 0 14px 0;">' + tx(cur.descEn, cur.descId) + '</p>' +
           '<div class="ctx-links-row" style="margin-bottom:18px;">' +
-            '<a class="ctx-pill-link is-odm" href="./scarlettthecat/b2b-odm.html">Scarlett Cat (6 + ODM) ↗</a>' +
-            '<a class="ctx-pill-link is-odm" href="./foreveryoungdog/b2b-odm.html">Forever-Young (12 + ODM) ↗</a>' +
-            '<a class="ctx-pill-link is-warm" href="./dazzle/shop.html">DAZZLE ↗</a>' +
-            '<a class="ctx-pill-link" href="./ca-korea/shop.html">CA KOREA (28) ↗</a>' +
+            '<a class="ctx-pill-link is-odm" href="./scarlettthecat/b2b-odm.html">Scarlett Cat (6 + ODM)</a>' +
+            '<a class="ctx-pill-link is-odm" href="./foreveryoungdog/b2b-odm.html">Forever-Young (12 + ODM)</a>' +
+            '<a class="ctx-pill-link is-warm" href="./dazzle/shop.html">DAZZLE</a>' +
+            '<a class="ctx-pill-link" href="./ca-korea/shop.html">CA KOREA (28)</a>' +
           '</div>' +
           '<div class="corp-btn-row" style="margin-top:0;">' +
-            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent(tierName) + '">' + tx("Configure Custom Proposal →", "Susun Proposal Kustom →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent(tierName) + '">' + tx("Configure Custom Proposal", "Susun Proposal Kustom") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + wa(waMsg) + '" target="_blank" rel="noopener">💬 ' + tx("Instant WhatsApp Offer", "Minta Offer Sheet via WA") + '</a>' +
           '</div>' +
         '</div>' +
@@ -318,12 +318,12 @@
         '<div class="corp-nav-dropdown">' +
           '<a href="./brands.html"><span>' + tx("All 9 SISTAR Brands Overview", "Ikhtisar 9 Brand SISTAR") + '</span><span class="dd-badge is-blue">9 Brands</span></a>' +
           '<div class="dd-divider"></div>' +
-          '<a href="./scarlettthecat/index.html"><span>🐾 Scarlett the Cat (6 SKUs)</span><span class="dd-badge">LIVE + ODM ↗</span></a>' +
-          '<a href="./foreveryoungdog/index.html"><span>🐾 Forever-Young Dog (12 SKUs)</span><span class="dd-badge">LIVE + ODM ↗</span></a>' +
-          '<a href="./dazzle/index.html"><span>🇰🇷 DAZZLE Super-Premium</span><span class="dd-badge">/dazzle ↗</span></a>' +
-          '<a href="./ca-korea/index.html"><span>🇰🇷 CA KOREA (28 SKUs)</span><span class="dd-badge is-blue">/ca-korea ↗</span></a>' +
+          '<a href="./scarlettthecat/index.html"><span>🐾 Scarlett the Cat (6 SKUs)</span><span class="dd-badge">LIVE + ODM</span></a>' +
+          '<a href="./foreveryoungdog/index.html"><span>🐾 Forever-Young Dog (12 SKUs)</span><span class="dd-badge">LIVE + ODM</span></a>' +
+          '<a href="./dazzle/index.html"><span>🇰🇷 DAZZLE Super-Premium</span><span class="dd-badge">/dazzle</span></a>' +
+          '<a href="./ca-korea/index.html"><span>🇰🇷 CA KOREA (28 SKUs)</span><span class="dd-badge is-blue">/ca-korea</span></a>' +
           '<div class="dd-divider"></div>' +
-          '<a href="./brands.html#nbs"><span>N.B.S. • Clinical • Botanical • Ayurvedic • IruKa</span><span>→</span></a>' +
+          '<a href="./brands.html#nbs"><span>N.B.S. • Clinical • Botanical • Ayurvedic • IruKa</span></a>' +
         '</div>' +
       '</div>' +
       '<a href="./solutions.html"' + (page === "solutions" ? ' class="is-active"' : '') + '>' + tx("Products & AI", "Produk & AI") + '</a>' +
@@ -332,17 +332,17 @@
       '<a href="./contact.html"' + (page === "contact" ? ' class="is-active"' : '') + '>' + tx("Contact", "Kontak") + '</a>';
 
     var mobHtml =
-      '<a href="./index.html"><span>' + tx("Home", "Beranda") + '</span><span>→</span></a>' +
-      '<a href="./brands.html"><span>' + tx("Our Brands (9)", "Brand Kami (9)") + '</span><span>→</span></a>' +
-      '<a href="./scarlettthecat/index.html" style="color:#7A1622;"><span>🐾 Scarlett the Cat (6 SKUs &amp; ODM)</span><span>↗</span></a>' +
-      '<a href="./foreveryoungdog/index.html" style="color:#134636;"><span>🐾 Forever-Young Dog (12 SKUs &amp; ODM)</span><span>↗</span></a>' +
-      '<a href="./dazzle/index.html" style="color:var(--corp-orange-dark);"><span>🇰🇷 DAZZLE Live Portal (/dazzle)</span><span>↗</span></a>' +
-      '<a href="./ca-korea/index.html" style="color:var(--corp-azure);"><span>🇰🇷 CA KOREA Live Portal (/ca-korea)</span><span>↗</span></a>' +
-      '<a href="./solutions.html"><span>' + tx("Products & AI (9 Pillars)", "Produk & AI (9 Kategori)") + '</span><span>→</span></a>' +
-      '<a href="./partnership.html"><span>' + tx("Partnership & Custom ODM", "Kemitraan & Turnkey ODM") + '</span><span>→</span></a>' +
-      '<a href="./about.html"><span>' + tx("20-Yr Milestone", "20 Thn Milestone") + '</span><span>→</span></a>' +
-      '<a href="./contact.html"><span>' + tx("Contact", "Kontak") + '</span><span>→</span></a>' +
-      '<a href="./proposals.html" style="color:var(--corp-orange-dark);"><span>🔥 ' + tx("B2B Proposals", "Proposal B2B") + '</span><span>→</span></a>';
+      '<a href="./index.html"><span>' + tx("Home", "Beranda") + '</span></a>' +
+      '<a href="./brands.html"><span>' + tx("Our Brands (9)", "Brand Kami (9)") + '</span></a>' +
+      '<a href="./scarlettthecat/index.html" style="color:#7A1622;"><span>🐾 Scarlett the Cat (6 SKUs &amp; ODM)</span></a>' +
+      '<a href="./foreveryoungdog/index.html" style="color:#134636;"><span>🐾 Forever-Young Dog (12 SKUs &amp; ODM)</span></a>' +
+      '<a href="./dazzle/index.html" style="color:var(--corp-orange-dark);"><span>🇰🇷 DAZZLE Live Portal (/dazzle)</span></a>' +
+      '<a href="./ca-korea/index.html" style="color:var(--corp-azure);"><span>🇰🇷 CA KOREA Live Portal (/ca-korea)</span></a>' +
+      '<a href="./solutions.html"><span>' + tx("Products & AI (9 Pillars)", "Produk & AI (9 Kategori)") + '</span></a>' +
+      '<a href="./partnership.html"><span>' + tx("Partnership & Custom ODM", "Kemitraan & Turnkey ODM") + '</span></a>' +
+      '<a href="./about.html"><span>' + tx("20-Yr Milestone", "20 Thn Milestone") + '</span></a>' +
+      '<a href="./contact.html"><span>' + tx("Contact", "Kontak") + '</span></a>' +
+      '<a href="./proposals.html" style="color:var(--corp-orange-dark);"><span>🔥 ' + tx("B2B Proposals", "Proposal B2B") + '</span></a>';
 
     ["corp-unified-header", "corp-mobile-drawer", "corp-fair-ribbon", "corp-unified-footer", "corp-wa-widget"].forEach(function (id) {
       var old = document.getElementById(id); if (old) old.remove();
@@ -353,14 +353,14 @@
     hdr.innerHTML =
       '<div class="corp-topbar"><div class="corp-topbar-inner">' +
         '<div class="corp-top-id"><span class="corp-top-badge">' + tx("20+ YRS • B2B & ODM", "20+ THN • B2B & ODM") + '</span>' +
-        '<span class="corp-top-entity"><a class="corp-top-home-link" href="./index.html" title="sispet.sistarcompany.com">' + m.topIdentity + '</a> &nbsp;|&nbsp; <a class="corp-top-pt-link" href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">' + m.indonesiaEntity + ' ↗</a></span></div>' +
+        '<span class="corp-top-entity"><a class="corp-top-home-link" href="./index.html" title="sispet.sistarcompany.com">' + m.topIdentity + '</a> &nbsp;|&nbsp; <a class="corp-top-pt-link" href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">' + m.indonesiaEntity + '</a></span></div>' +
         '<div class="corp-top-links">' +
-          '<a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ Fair 3-Card ↗</a>' +
-          '<a href="' + m.domains.dazzle + '" style="color:#86EFAC;font-weight:700;">DAZZLE ↗</a>' +
-          '<a href="' + m.domains.caKorea + '" style="color:#7DD3FC;font-weight:700;">CA KOREA ↗</a>' +
-          '<a href="' + m.domains.scarlett + '" style="color:#FCA5A5;font-weight:700;">Scarlett Cat ↗</a>' +
-          '<a href="' + m.domains.foreverYoung + '" style="color:#A7F3D0;font-weight:700;">Forever-Young ↗</a>' +
-          '<a class="corp-odm-top-pill" href="./foreveryoungdog/b2b-odm.html">🏭 ' + tx("Korean ODM ↗", "ODM Korea ↗") + '</a>' +
+          '<a href="' + P.fair3CardUrl + '" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">★ Fair 3-Card</a>' +
+          '<a href="' + m.domains.dazzle + '" style="color:#86EFAC;font-weight:700;">DAZZLE</a>' +
+          '<a href="' + m.domains.caKorea + '" style="color:#7DD3FC;font-weight:700;">CA KOREA</a>' +
+          '<a href="' + m.domains.scarlett + '" style="color:#FCA5A5;font-weight:700;">Scarlett Cat</a>' +
+          '<a href="' + m.domains.foreverYoung + '" style="color:#A7F3D0;font-weight:700;">Forever-Young</a>' +
+          '<a class="corp-odm-top-pill" href="./foreveryoungdog/b2b-odm.html">🏭 ' + tx("Korean ODM", "ODM Korea") + '</a>' +
         '</div>' +
       '</div></div>' +
       '<div class="corp-navbar">' +
@@ -374,7 +374,7 @@
             '<button type="button" class="corp-lang-btn' + (lang === "en" ? " is-active" : "") + '" data-lang="en">EN</button>' +
             '<button type="button" class="corp-lang-btn' + (lang === "id" ? " is-active" : "") + '" data-lang="id">ID</button>' +
           '</div>' +
-          '<a class="corp-hdr-cta" href="./proposals.html" style="' + (page === "proposals" ? "background:var(--corp-navy);" : "") + '">' + tx("B2B Proposals →", "Proposal B2B →") + '</a>' +
+          '<a class="corp-hdr-cta" href="./proposals.html" style="' + (page === "proposals" ? "background:var(--corp-navy);" : "") + '">' + tx("B2B Proposals", "Proposal B2B") + '</a>' +
           '<button type="button" class="corp-mob-btn" id="corp-mob-btn">☰</button>' +
         '</div>' +
       '</div>';
@@ -383,9 +383,9 @@
     var drw = document.createElement("div");
     drw.id = "corp-mobile-drawer";
     drw.innerHTML = '<nav class="corp-mob-nav">' + mobHtml + '</nav>' +
-      '<div class="corp-mob-card"><strong style="color:#FDE68A;">' + m.topIdentity + '</strong><br><a href="' + m.domains.ptSistar + '" target="_blank" class="pt-inline-link">' + m.indonesiaEntity + ' ↗</a>' +
-      '<br><br><a href="./foreveryoungdog/b2b-odm.html" style="color:#FDE68A;">🏭 Custom Korean ODM by sisPet Inc. ↗</a>' +
-      '<br><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;">🔥 SISTAR Fair 3-Card Proposal ↗</a>' +
+      '<div class="corp-mob-card"><strong style="color:#FDE68A;">' + m.topIdentity + '</strong><br><a href="' + m.domains.ptSistar + '" target="_blank" class="pt-inline-link">' + m.indonesiaEntity + '</a>' +
+      '<br><br><a href="./foreveryoungdog/b2b-odm.html" style="color:#FDE68A;">🏭 Custom Korean ODM by sisPet Inc.</a>' +
+      '<br><a href="' + P.fair3CardUrl + '" target="_blank" style="color:#FDBA74;">🔥 SISTAR Fair 3-Card Proposal</a>' +
       '<br><br>WhatsApp: <a href="' + wa("Hello sisPet Inc., I would like to discuss B2B partnership or Custom ODM production.") + '" target="_blank">' + m.whatsappDisplay + '</a>' +
       '<br>Email: <a href="mailto:' + m.email + '">' + m.email + '</a></div>';
     hdr.insertAdjacentElement("afterend", drw);
@@ -406,7 +406,7 @@
     ftr.id = "corp-unified-footer";
     var bLinks = D.brands.map(function (b) {
       var isLive = (b.id === "dazzle" || b.id === "ca-korea" || b.id === "scarlett" || b.id === "forever-young");
-      return '<li><a href="' + b.href + '"' + (isLive ? ' style="color:#F8FAFC;font-weight:700;"' : '') + '>' + b.name + (isLive ? " ↗" : "") + '</a></li>';
+      return '<li><a href="' + b.href + '"' + (isLive ? ' style="color:#F8FAFC;font-weight:700;"' : '') + '>' + b.name + (isLive ? "" : "") + '</a></li>';
     }).join("");
 
     ftr.innerHTML =
@@ -416,28 +416,28 @@
           '<div class="corp-ftr-sub">' + m.indonesiaEntity + ' • 20 Years Beloved in Pet Healthcare</div>' +
           '<p style="font-size:13.4px;color:#94A3B8;line-height:1.65;">' + tx("Multi-brand pet healthcare supplier, nationwide distributor, turnkey Korean human-grade ODM manufacturer, and AI volume trading group.", "Grup kesehatan hewan multi-brand, distributor nasional, manufaktur turnkey ODM human-grade Korea, dan AI Volume Trading.") + '</p>' +
           '<div style="font-size:12.8px;line-height:1.85;">' +
-            '<a href="./scarlettthecat/index.html" style="color:#FCA5A5;text-decoration:none;font-weight:800;">🐾 sispet.sistarcompany.com/scarlettthecat (6 + ODM) ↗</a><br>' +
-            '<a href="./foreveryoungdog/index.html" style="color:#A7F3D0;text-decoration:none;font-weight:800;">🐾 sispet.sistarcompany.com/foreveryoungdog (12 + ODM) ↗</a><br>' +
-            '<a href="./dazzle/index.html" style="color:#86EFAC;text-decoration:none;font-weight:800;">🇰🇷 sispet.sistarcompany.com/dazzle ↗</a><br>' +
-            '<a href="./ca-korea/index.html" style="color:#7DD3FC;text-decoration:none;font-weight:800;">🇰🇷 sispet.sistarcompany.com/ca-korea ↗</a><br>' +
-            '<a href="' + m.domains.sistar + '" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com ↗</a> &nbsp;•&nbsp; <a href="' + m.domains.medix + '" target="_blank" style="color:#CBD5E1;text-decoration:none;font-weight:700;">sistar-medix ↗</a>' +
+            '<a href="./scarlettthecat/index.html" style="color:#FCA5A5;text-decoration:none;font-weight:800;">🐾 sispet.sistarcompany.com/scarlettthecat (6 + ODM)</a><br>' +
+            '<a href="./foreveryoungdog/index.html" style="color:#A7F3D0;text-decoration:none;font-weight:800;">🐾 sispet.sistarcompany.com/foreveryoungdog (12 + ODM)</a><br>' +
+            '<a href="./dazzle/index.html" style="color:#86EFAC;text-decoration:none;font-weight:800;">🇰🇷 sispet.sistarcompany.com/dazzle</a><br>' +
+            '<a href="./ca-korea/index.html" style="color:#7DD3FC;text-decoration:none;font-weight:800;">🇰🇷 sispet.sistarcompany.com/ca-korea</a><br>' +
+            '<a href="' + m.domains.sistar + '" target="_blank" style="color:#FDE68A;text-decoration:none;font-weight:700;">sistarcompany.com</a> &nbsp;•&nbsp; <a href="' + m.domains.medix + '" target="_blank" style="color:#CBD5E1;text-decoration:none;font-weight:700;">sistar-medix</a>' +
           '</div>' +
         '</div>' +
         '<div class="corp-ftr-col"><h4>' + tx("SISTAR 9 Brands", "9 Brand SISTAR") + '</h4><ul class="corp-ftr-links">' + bLinks + '</ul></div>' +
         '<div class="corp-ftr-col"><h4>' + tx("Live Catalogs & Turnkey ODM", "Katalog Aktif & Turnkey ODM") + '</h4><ul class="corp-ftr-links">' +
           '<li><a href="./proposals.html" style="color:#FDE68A;font-weight:700;">🔥 SISTAR Fair &amp; B2B Proposals</a></li>' +
-          '<li><a href="./scarlettthecat/shop.html" style="color:#FCA5A5;font-weight:700;">Scarlett Cat 6-SKU &amp; ODM ↗</a></li>' +
-          '<li><a href="./foreveryoungdog/shop.html" style="color:#A7F3D0;font-weight:700;">Forever-Young 12-SKU &amp; ODM ↗</a></li>' +
-          '<li><a href="./dazzle/shop.html" style="color:#86EFAC;font-weight:700;">DAZZLE Super-Premium SKUs ↗</a></li>' +
-          '<li><a href="./ca-korea/shop.html" style="color:#7DD3FC;font-weight:700;">CA KOREA 28-SKU Master Catalog ↗</a></li>' +
-          '<li><a href="./foreveryoungdog/manufacturing-facility.html">Korean 3-Zone Chain-Vey Facility ↗</a></li>' +
+          '<li><a href="./scarlettthecat/shop.html" style="color:#FCA5A5;font-weight:700;">Scarlett Cat 6-SKU &amp; ODM</a></li>' +
+          '<li><a href="./foreveryoungdog/shop.html" style="color:#A7F3D0;font-weight:700;">Forever-Young 12-SKU &amp; ODM</a></li>' +
+          '<li><a href="./dazzle/shop.html" style="color:#86EFAC;font-weight:700;">DAZZLE Super-Premium SKUs</a></li>' +
+          '<li><a href="./ca-korea/shop.html" style="color:#7DD3FC;font-weight:700;">CA KOREA 28-SKU Master Catalog</a></li>' +
+          '<li><a href="./foreveryoungdog/manufacturing-facility.html">Korean 3-Zone Chain-Vey Facility</a></li>' +
           '<li><a href="./partnership.html">6-Mo Exchange &amp; ODM R&amp;D</a></li>' +
         '</ul></div>' +
         '<div class="corp-ftr-col"><h4>' + tx("Direct Contact", "Kontak Resmi") + '</h4>' +
-          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="./index.html" style="color:#FFF;text-decoration:none;">' + m.topIdentity + '</a></strong><br><a href="' + m.domains.ptSistar + '" target="_blank" class="pt-inline-link">' + m.indonesiaEntity + ' ↗</a></p>' +
+          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="./index.html" style="color:#FFF;text-decoration:none;">' + m.topIdentity + '</a></strong><br><a href="' + m.domains.ptSistar + '" target="_blank" class="pt-inline-link">' + m.indonesiaEntity + '</a></p>' +
           '<p style="font-size:13.5px;margin:0 0 8px;"><a href="' + wa("Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to inquire about B2B supply or Custom Korean ODM.") + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:700;">💬 WhatsApp: ' + m.whatsappDisplay + '</a></p>' +
           '<p style="font-size:13.5px;margin:0 0 8px;"><a href="mailto:' + m.email + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + m.email + '</a></p>' +
-          '<p style="font-size:12.5px;margin:0;"><a href="./contact.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">Online B2B &amp; ODM Brief Builder →</a></p>' +
+          '<p style="font-size:12.5px;margin:0;"><a href="./contact.html" style="color:#93C5FD;text-decoration:none;font-weight:700;">Online B2B &amp; ODM Brief Builder</a></p>' +
         '</div>' +
       '</div>' +
       '<div class="corp-ftr-bottom"><span>© 2026 sisPet Inc., *sc- sistar company &amp; PT. SISTAR Indonesia. All Rights Reserved.</span><span>Scarlett (/scarlettthecat) • Forever-Young (/foreveryoungdog) • DAZZLE (/dazzle) • CA KOREA (/ca-korea)</span></div></div>';
@@ -448,9 +448,9 @@
     w.innerHTML =
       '<div class="corp-wa-pop"><div class="corp-wa-hdr"><strong>sisPet Inc. • PT. SISTAR Indonesia</strong><span>Direct WhatsApp: ' + m.whatsappDisplay + '</span></div>' +
       '<div class="corp-wa-body">' +
-        '<a class="corp-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa("Hello sisPet Inc., we are interested in Custom Private-Label ODM or B2B supply on the Scarlett the Cat (6 SKUs) & Forever-Young Dog (12 SKUs) Korean human-grade lines.") + '" target="_blank"><div>🏭 ' + tx("Scarlett & Forever-Young (B2B / ODM)", "Scarlett & Forever-Young (B2B / ODM)") + '<small style="color:#C2410C;">18 Human-Grade SKUs • Turnkey Korean ODM</small></div><span>→</span></a>' +
-        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I want to claim the SISTAR Fair 3-Card Offer & Offer Sheets (DAZZLE / CA KOREA / Scarlett / Forever-Young).") + '" target="_blank"><div>🔥 ' + tx("SISTAR Fair 3-Card & B2B Supply", "Paket 3-Kartu SISTAR Fair & Grosir") + '<small>Up to 50%+ Value • 6-Mo Stock Exchange</small></div><span>→</span></a>' +
-        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I would like B2B Offer Sheets for DAZZLE Super-Premium & CA KOREA (28 SKUs).") + '" target="_blank"><div>' + tx("DAZZLE & CA KOREA Wholesale", "Grosir DAZZLE & CA KOREA (28 SKU)") + '<small>1.5kg Retail to 20kg Bulk • Zero SRP</small></div><span>→</span></a>' +
+        '<a class="corp-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa("Hello sisPet Inc., we are interested in Custom Private-Label ODM or B2B supply on the Scarlett the Cat (6 SKUs) & Forever-Young Dog (12 SKUs) Korean human-grade lines.") + '" target="_blank"><div>🏭 ' + tx("Scarlett & Forever-Young (B2B / ODM)", "Scarlett & Forever-Young (B2B / ODM)") + '<small style="color:#C2410C;">18 Human-Grade SKUs • Turnkey Korean ODM</small></div></a>' +
+        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I want to claim the SISTAR Fair 3-Card Offer & Offer Sheets (DAZZLE / CA KOREA / Scarlett / Forever-Young).") + '" target="_blank"><div>🔥 ' + tx("SISTAR Fair 3-Card & B2B Supply", "Paket 3-Kartu SISTAR Fair & Grosir") + '<small>Up to 50%+ Value • 6-Mo Stock Exchange</small></div></a>' +
+        '<a class="corp-wa-opt" href="' + wa("Hello sisPet Inc., I would like B2B Offer Sheets for DAZZLE Super-Premium & CA KOREA (28 SKUs).") + '" target="_blank"><div>' + tx("DAZZLE & CA KOREA Wholesale", "Grosir DAZZLE & CA KOREA (28 SKU)") + '<small>1.5kg Retail to 20kg Bulk • Zero SRP</small></div></a>' +
       '</div></div>' +
       '<button type="button" class="corp-wa-fab" id="corp-wa-btn">💬 ' + tx("WhatsApp Inquiry", "WhatsApp Kami") + '</button>';
     document.body.appendChild(w);
@@ -477,15 +477,15 @@
     }
 
     var livePortalMap = {
-      "dazzle":        tx("Open DAZZLE Portal ↗", "Buka Portal DAZZLE ↗"),
-      "ca-korea":      tx("Open CA KOREA Portal ↗", "Buka Portal CA KOREA ↗"),
-      "scarlett":      tx("Open Scarlett Portal ↗", "Buka Portal Scarlett ↗"),
-      "forever-young": tx("Open Forever-Young ↗", "Buka Portal Forever-Young ↗")
+      "dazzle":        tx("Open DAZZLE Portal", "Buka Portal DAZZLE"),
+      "ca-korea":      tx("Open CA KOREA Portal", "Buka Portal CA KOREA"),
+      "scarlett":      tx("Open Scarlett Portal", "Buka Portal Scarlett"),
+      "forever-young": tx("Open Forever-Young", "Buka Portal Forever-Young")
     };
     var primaryLinkTxt = livePortalMap[b.id] || tx("Brand Dossier", "Profil Brand");
     var secondLink = b.odmHref
-      ? '<a href="' + b.odmHref + '" style="color:#B45309;">🏭 ' + tx("Custom ODM →", "Turnkey ODM →") + '</a>'
-      : '<a href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet: " + b.name) + '">' + tx("Get Offer Sheet →", "Minta Offer Sheet →") + '</a>';
+      ? '<a href="' + b.odmHref + '" style="color:#B45309;">🏭 ' + tx("Custom ODM", "Turnkey ODM") + '</a>'
+      : '<a href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet: " + b.name) + '">' + tx("Get Offer Sheet", "Minta Offer Sheet") + '</a>';
 
     return (
       '<article class="corp-card"><div>' +
@@ -535,7 +535,7 @@
       '</div><div>' +
         '<div style="padding:9px 11px;background:var(--corp-bg);border:1px solid var(--corp-border);border-radius:9px;font-family:var(--corp-font-mono);font-size:11px;font-weight:700;color:var(--corp-navy);margin-bottom:12px;">' + tx(c.itemsEn, c.itemsId) + '</div>' +
         '<div class="corp-card-footer"><a href="./solutions.html">' + tx("Category Specs", "Detail Kategori") + '</a>' +
-        '<a href="./contact.html?offer=' + encodeURIComponent("Category Proposal: " + title) + '">' + tx("Request Proposal →", "Minta Proposal →") + '</a></div>' +
+        '<a href="./contact.html?offer=' + encodeURIComponent("Category Proposal: " + title) + '">' + tx("Request Proposal", "Minta Proposal") + '</a></div>' +
       '</div></article>'
     );
   }
@@ -577,17 +577,17 @@
           '<h1>' + tx("20 Years Beloved in Pet Healthcare — Scaled by <em>4 Live Korean Brand Portals, Turnkey ODM &amp; AI</em>", "20 Tahun Dipercaya di Kesehatan Hewan — Diperkuat <em>4 Portal Brand Korea, Turnkey ODM &amp; AI</em>") + '</h1>' +
           '<p>' + tx("sisPet Inc. (*sc- sistar company) and PT. SISTAR Indonesia unite 9 signature brands—featuring 4 live Korean B2B &amp; ODM portals: Scarlett the Cat (/scarlettthecat, 6 human-grade SKUs), Forever-Young Dog (/foreveryoungdog, 12 human-grade SKUs), DAZZLE (/dazzle), and CA KOREA (/ca-korea, 28 SKUs)—with 9 supply pillars and SISTAR Fair Win-Win Proposals.", "sisPet Inc. (*sc- sistar company) dan PT. SISTAR Indonesia menyatukan 9 brand unggulan—dilengkapi 4 portal aktif B2B &amp; ODM Korea: Scarlett the Cat (/scarlettthecat, 6 SKU human-grade), Forever-Young Dog (/foreveryoungdog, 12 SKU human-grade), DAZZLE (/dazzle), dan CA KOREA (/ca-korea, 28 SKU)—bersama 9 pilar suplai.") + '</p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="#live-korean-portals">' + tx("Explore All 4 Korean Portals →", "Jelajahi 4 Portal Brand Korea →") + '</a>' +
+            '<a class="corp-btn corp-btn-primary" href="#live-korean-portals">' + tx("Explore All 4 Korean Portals", "Jelajahi 4 Portal Brand Korea") + '</a>' +
             '<a class="corp-btn corp-btn-glass" href="./foreveryoungdog/b2b-odm.html">🏭 ' + tx("Custom Korean ODM by sisPet Inc.", "Produksi ODM Korea sisPet Inc.") + '</a>' +
             '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc. (PT. SISTAR Indonesia), I would like to discuss B2B distribution or Custom Korean ODM.") + '" target="_blank">💬 WhatsApp: ' + D.meta.whatsappDisplay + '</a>' +
           '</div>' +
         '</div>' +
         '<div class="corp-dual-panel">' +
           '<div class="hero-photo-mosaic">' +
-            '<a class="hero-mosaic-main" href="./foreveryoungdog/index.html" style="display:block;"><img src="' + D.livePortals.foreverYoung.photo + '" alt="Forever-Young Dog 12 SKUs"><span class="hero-img-caption">FOREVER-YOUNG DOG (12 SKUS + ODM) ↗</span></a>' +
+            '<a class="hero-mosaic-main" href="./foreveryoungdog/index.html" style="display:block;"><img src="' + D.livePortals.foreverYoung.photo + '" alt="Forever-Young Dog 12 SKUs"><span class="hero-img-caption">FOREVER-YOUNG DOG (12 SKUS + ODM)</span></a>' +
             '<div class="hero-mosaic-stack">' +
-              '<a class="hero-mosaic-sub" href="./scarlettthecat/index.html" style="display:block;"><img src="' + D.livePortals.scarlett.photo + '" alt="Scarlett the Cat 6 SKUs"><span class="hero-img-caption">SCARLETT CAT (6 SKUS + ODM) ↗</span></a>' +
-              '<a class="hero-mosaic-sub" href="./dazzle/index.html" style="display:block;"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE & CA KOREA"><span class="hero-img-caption">DAZZLE &amp; CA KOREA (28) ↗</span></a>' +
+              '<a class="hero-mosaic-sub" href="./scarlettthecat/index.html" style="display:block;"><img src="' + D.livePortals.scarlett.photo + '" alt="Scarlett the Cat 6 SKUs"><span class="hero-img-caption">SCARLETT CAT (6 SKUS + ODM)</span></a>' +
+              '<a class="hero-mosaic-sub" href="./dazzle/index.html" style="display:block;"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE & CA KOREA"><span class="hero-img-caption">DAZZLE &amp; CA KOREA (28)</span></a>' +
             '</div>' +
           '</div>' +
           '<div class="corp-dual-track"><span class="corp-dual-tag">🏭 TURNKEY KOREAN ODM + B2B</span><h3>' + tx("Distribute Our Korean Brands — Or Launch Your Own via sisPet Inc. ODM", "Distribusikan Brand Kami — Atau Produksi Merek Anda via ODM sisPet Inc.") + '</h3><p>' + tx("Inspect 18 human-grade ODM-ready formulas (/scarlettthecat &amp; /foreveryoungdog), SAJO HACCP (/dazzle), and 28 grain-free to 20kg bulk SKUs (/ca-korea).", "Tinjau 18 formula human-grade siap ODM (/scarlettthecat &amp; /foreveryoungdog), SAJO HACCP (/dazzle), serta 28 SKU ritel hingga bulk 20kg (/ca-korea).") + '</p></div>' +
@@ -652,10 +652,10 @@
         '<h2 class="corp-sec-title">' + tx("20 Years Dedicated to Pet Healthcare — <em>Connected Across All Live Portals</em>", "20 Tahun Dedikasi Kesehatan Hewan — <em>Terhubung di Seluruh Portal Resmi</em>") + '</h2></div>' +
         '<div class="corp-timeline" style="margin-bottom:32px;">' + miles + '</div>' +
         '<div class="corp-grid-4">' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="' + D.livePortals.scarlett.photo + '" alt="Scarlett the Cat" loading="lazy"><span class="card-photo-pill">6 CAT SKUS + ODM</span></div><h3>Scarlett (/scarlettthecat)</h3><p>' + tx("6 Korean human-grade dry cat food SKUs (Salmon & Blueberry, Hairball, No-Stress) + Custom ODM by sisPet Inc.", "6 SKU pakan kucing human-grade Korea + layanan produksi merek sendiri (ODM) oleh sisPet Inc.") + '</p></div><div class="corp-card-footer"><a href="./scarlettthecat/index.html">Open Scarlett ↗</a><a href="./scarlettthecat/b2b-odm.html">ODM →</a></div></div>' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="' + D.livePortals.foreverYoung.photo + '" alt="Forever-Young Dog" loading="lazy"><span class="card-photo-pill">12 DOG SKUS + ODM</span></div><h3>Forever-Young (/foreveryoungdog)</h3><p>' + tx("12 Korean human-grade dry dog food SKUs (~8mm & ~13mm Large Bite, Joint, Ginseng, 7+) + Custom ODM.", "12 SKU pakan anjing human-grade Korea (~8mm & ~13mm Large Bite) + produksi ODM sisPet Inc.") + '</p></div><div class="corp-card-footer"><a href="./foreveryoungdog/index.html">Open Forever-Young ↗</a><a href="./foreveryoungdog/b2b-odm.html">ODM →</a></div></div>' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE Korea" loading="lazy"><span class="card-photo-pill">SUPER-PREMIUM PORTAL</span></div><h3>DAZZLE (/dazzle)</h3><p>' + tx("Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, FLUTD & Soft Gen-2).", "Portal resmi DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, FLUTD & Soft Gen-2).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open /dazzle ↗</a></div></div>' +
-          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-cakorea-photo.jpg" alt="CA KOREA" loading="lazy"><span class="card-photo-pill">28 KOREAN SKUS PORTAL</span></div><h3>CA KOREA (/ca-korea)</h3><p>' + tx("28 Korean Dog, Cat & Treat SKUs: Newell Grain-Free, New Blue Cat (7–20kg), Friend & Pro Kennel.", "28 SKU Nutrisi Anjing, Kucing & Camilan Korea: Newell Grain-Free, New Blue Cat & Pro Kennel.") + '</p></div><div class="corp-card-footer"><a href="./ca-korea/index.html">Open /ca-korea ↗</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="' + D.livePortals.scarlett.photo + '" alt="Scarlett the Cat" loading="lazy"><span class="card-photo-pill">6 CAT SKUS + ODM</span></div><h3>Scarlett (/scarlettthecat)</h3><p>' + tx("6 Korean human-grade dry cat food SKUs (Salmon & Blueberry, Hairball, No-Stress) + Custom ODM by sisPet Inc.", "6 SKU pakan kucing human-grade Korea + layanan produksi merek sendiri (ODM) oleh sisPet Inc.") + '</p></div><div class="corp-card-footer"><a href="./scarlettthecat/index.html">Open Scarlett</a><a href="./scarlettthecat/b2b-odm.html">ODM</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="' + D.livePortals.foreverYoung.photo + '" alt="Forever-Young Dog" loading="lazy"><span class="card-photo-pill">12 DOG SKUS + ODM</span></div><h3>Forever-Young (/foreveryoungdog)</h3><p>' + tx("12 Korean human-grade dry dog food SKUs (~8mm & ~13mm Large Bite, Joint, Ginseng, 7+) + Custom ODM.", "12 SKU pakan anjing human-grade Korea (~8mm & ~13mm Large Bite) + produksi ODM sisPet Inc.") + '</p></div><div class="corp-card-footer"><a href="./foreveryoungdog/index.html">Open Forever-Young</a><a href="./foreveryoungdog/b2b-odm.html">ODM</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-dazzle-photo.jpg" alt="DAZZLE Korea" loading="lazy"><span class="card-photo-pill">SUPER-PREMIUM PORTAL</span></div><h3>DAZZLE (/dazzle)</h3><p>' + tx("Korean Super-Premium Pet Nutrition (SAJO HACCP, Small Breed 5mm, FLUTD & Soft Gen-2).", "Portal resmi DAZZLE Super-Premium Korea (SAJO HACCP, Small Breed 5mm, FLUTD & Soft Gen-2).") + '</p></div><div class="corp-card-footer"><a href="./dazzle/index.html">Open /dazzle</a></div></div>' +
+          '<div class="corp-card"><div><div class="card-photo-banner"><img src="./storage/photos/brand-cakorea-photo.jpg" alt="CA KOREA" loading="lazy"><span class="card-photo-pill">28 KOREAN SKUS PORTAL</span></div><h3>CA KOREA (/ca-korea)</h3><p>' + tx("28 Korean Dog, Cat & Treat SKUs: Newell Grain-Free, New Blue Cat (7–20kg), Friend & Pro Kennel.", "28 SKU Nutrisi Anjing, Kucing & Camilan Korea: Newell Grain-Free, New Blue Cat & Pro Kennel.") + '</p></div><div class="corp-card-footer"><a href="./ca-korea/index.html">Open /ca-korea</a></div></div>' +
         '</div>' +
       '</div></section>';
 
@@ -680,29 +680,29 @@
     ];
     var offerCtxLinks = [
       [
-        { en: "CA KOREA 15–20kg Bulk ↗", id: "Bulk 15–20kg CA KOREA ↗", href: "./ca-korea/b2b-partnership.html" },
-        { en: "Forever-Young 8.5kg & 13mm ↗", id: "Forever-Young 8.5kg ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+        { en: "CA KOREA 15–20kg Bulk", id: "Bulk 15–20kg CA KOREA", href: "./ca-korea/b2b-partnership.html" },
+        { en: "Forever-Young 8.5kg & 13mm", id: "Forever-Young 8.5kg", href: "./foreveryoungdog/b2b-odm.html", odm: true }
       ],
       [
-        { en: "DAZZLE 5mm & 70g×150 ↗", id: "DAZZLE 5mm & Sampel 70g ↗", href: "./dazzle/shop.html", warm: true },
-        { en: "Scarlett (6) & Forever-Young (12) ↗", id: "Scarlett & Forever-Young ↗", href: "./scarlettthecat/shop.html", odm: true }
+        { en: "DAZZLE 5mm & 70g×150", id: "DAZZLE 5mm & Sampel 70g", href: "./dazzle/shop.html", warm: true },
+        { en: "Scarlett (6) & Forever-Young (12)", id: "Scarlett & Forever-Young", href: "./scarlettthecat/shop.html", odm: true }
       ],
       [
-        { en: "Scarlett Salmon Coat ↗", id: "Scarlett Kilau Bulu ↗", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
-        { en: "Forever-Young Bright Eye ↗", id: "Forever-Young Mata ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true }
+        { en: "Scarlett Salmon Coat", id: "Scarlett Kilau Bulu", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
+        { en: "Forever-Young Bright Eye", id: "Forever-Young Mata", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true }
       ],
       [
-        { en: "Scarlett & Celeb ODM Packs ↗", id: "Paket ODM Seleb/Mall ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
-        { en: "DAZZLE & CA KOREA Retail ↗", id: "Ritel DAZZLE & CA KOREA ↗", href: "./dazzle/index.html", warm: true }
+        { en: "Scarlett & Celeb ODM Packs", id: "Paket ODM Seleb/Mall", href: "./scarlettthecat/b2b-odm.html", odm: true },
+        { en: "DAZZLE & CA KOREA Retail", id: "Ritel DAZZLE & CA KOREA", href: "./dazzle/index.html", warm: true }
       ],
       [
-        { en: "50g/70g Trial Conversion ↗", id: "Sampel Trial 50g/70g ↗", href: "./dazzle/b2b-partnership.html", warm: true },
-        { en: "CA KOREA High-Turnover ↗", id: "SKU Cepat Laku CA KOREA ↗", href: "./ca-korea/category-cat.html" }
+        { en: "50g/70g Trial Conversion", id: "Sampel Trial 50g/70g", href: "./dazzle/b2b-partnership.html", warm: true },
+        { en: "CA KOREA High-Turnover", id: "SKU Cepat Laku CA KOREA", href: "./ca-korea/category-cat.html" }
       ],
       [
-        { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Basis) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
-        { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Basis) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true },
-        { en: "3-Zone Chain-Vey Facility ↗", id: "Pabrik Ruang Bersih Korea ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
+        { en: "🏭 Scarlett Cat ODM (6 Bases)", id: "🏭 ODM Kucing (6 Basis)", href: "./scarlettthecat/b2b-odm.html", odm: true },
+        { en: "🏭 Forever-Young ODM (12 Bases)", id: "🏭 ODM Anjing (12 Basis)", href: "./foreveryoungdog/b2b-odm.html", odm: true },
+        { en: "3-Zone Chain-Vey Facility", id: "Pabrik Ruang Bersih Korea", href: "./foreveryoungdog/manufacturing-facility.html" }
       ]
     ];
 
@@ -726,7 +726,7 @@
           '<div class="ctx-links-box"><span class="ctx-links-lbl">' + tx("Matched Portals:", "Portal Terkait:") + '</span><div class="ctx-links-row">' + pills + '</div></div>' +
           '</div>' +
           '<div class="corp-card-footer">' +
-            '<a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Offer Sheet →", "Minta Offer Sheet →") + '</a>' +
+            '<a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Offer Sheet", "Minta Offer Sheet") + '</a>' +
             '<a href="' + wa("Hello sisPet Inc., please send me the Offer Sheet for: " + title) + '" target="_blank">💬 WhatsApp</a>' +
           '</div>' +
         '</article>'
@@ -740,9 +740,9 @@
           '<h1>' + tx("Special <em>Win-Win Proposals</em> — High Margins, Stock Exchange &amp; Turnkey Korean ODM", "Proposal <em>Win-Win</em> — Margin Optimal, Tukar Stok 6 Bulan &amp; Turnkey ODM Korea") + '</h1>' +
           '<p>' + tx("Applicable across all 4 live Korean portals: Scarlett the Cat (/scarlettthecat), Forever-Young Dog (/foreveryoungdog), DAZZLE (/dazzle), and CA KOREA (/ca-korea).", "Berlaku di ke-4 portal aktif Korea kami: Scarlett the Cat (/scarlettthecat), Forever-Young Dog (/foreveryoungdog), DAZZLE (/dazzle), dan CA KOREA (/ca-korea).") + '</p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("SISTAR Fair #fair-3-card ↗", "Portal SISTAR Fair ↗") + '</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./scarlettthecat/b2b-odm.html">Scarlett ODM ↗</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./foreveryoungdog/b2b-odm.html">Forever-Young ODM ↗</a>' +
+            '<a class="corp-btn corp-btn-primary" href="' + P.fair3CardUrl + '" target="_blank" rel="noopener">🔥 ' + tx("SISTAR Fair #fair-3-card", "Portal SISTAR Fair") + '</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./scarlettthecat/b2b-odm.html">Scarlett ODM</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./foreveryoungdog/b2b-odm.html">Forever-Young ODM</a>' +
           '</div>' +
         '</div>' +
         '<div class="subhero-photo-frame"><img src="./storage/photos/hero-b2b-partnership.jpg" alt="B2B Partnership Consultation"><span class="hero-img-caption">4 KOREAN PORTALS • B2B DEALERSHIP &amp; TURNKEY ODM</span></div>' +
@@ -758,10 +758,10 @@
   /* 3. BRANDS PAGE */
   function renderBrandsPage(el) {
     var portalLabels = {
-      "dazzle":        { dom: "sispet.sistarcompany.com/dazzle",          btnEn: "Open Live DAZZLE Portal ↗",        btnId: "Buka Portal DAZZLE ↗" },
-      "ca-korea":      { dom: "sispet.sistarcompany.com/ca-korea",        btnEn: "Open Live CA KOREA Portal ↗",      btnId: "Buka Portal CA KOREA ↗" },
-      "scarlett":      { dom: "sispet.sistarcompany.com/scarlettthecat",   btnEn: "Open Live Scarlett Portal ↗",      btnId: "Buka Portal Scarlett ↗" },
-      "forever-young": { dom: "sispet.sistarcompany.com/foreveryoungdog", btnEn: "Open Live Forever-Young Portal ↗", btnId: "Buka Portal Forever-Young ↗" }
+      "dazzle":        { dom: "sispet.sistarcompany.com/dazzle",          btnEn: "Open Live DAZZLE Portal",        btnId: "Buka Portal DAZZLE" },
+      "ca-korea":      { dom: "sispet.sistarcompany.com/ca-korea",        btnEn: "Open Live CA KOREA Portal",      btnId: "Buka Portal CA KOREA" },
+      "scarlett":      { dom: "sispet.sistarcompany.com/scarlettthecat",   btnEn: "Open Live Scarlett Portal",      btnId: "Buka Portal Scarlett" },
+      "forever-young": { dom: "sispet.sistarcompany.com/foreveryoungdog", btnEn: "Open Live Forever-Young Portal", btnId: "Buka Portal Forever-Young" }
     };
 
     var rows = D.brands.map(function (b) {
@@ -771,10 +771,10 @@
 
       var extra = pl
         ? '<a class="corp-btn corp-btn-navy" href="' + b.href + '">' + tx(pl.btnEn, pl.btnId) + '</a>'
-        : '<a class="corp-btn corp-btn-outline" href="./proposals.html">' + tx("View Fair 3-Card Perks →", "Lihat Promo SISTAR Fair →") + '</a>';
+        : '<a class="corp-btn corp-btn-outline" href="./proposals.html">' + tx("View Fair 3-Card Perks", "Lihat Promo SISTAR Fair") + '</a>';
 
       var odmBtn = b.odmHref
-        ? '<a class="corp-btn corp-btn-outline" style="border-color:#F59E0B;color:#92400E;" href="' + b.odmHref + '">🏭 ' + tx("Custom ODM by sisPet Inc. ↗", "Produksi ODM sisPet Inc. ↗") + '</a>'
+        ? '<a class="corp-btn corp-btn-outline" style="border-color:#F59E0B;color:#92400E;" href="' + b.odmHref + '">🏭 ' + tx("Custom ODM by sisPet Inc.", "Produksi ODM sisPet Inc.") + '</a>'
         : '';
 
       var deepBox = "";
@@ -805,7 +805,7 @@
             '<p style="font-size:15px;color:var(--corp-ink);line-height:1.72;">' + tx(b.descEn, b.descId) + '</p>' +
             '<ul class="corp-bullet-list">' + feats + '</ul>' +
             deepBox +
-            '<div class="corp-btn-row" style="margin-top:16px;"><a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet / ODM: " + b.name) + '">' + tx("Request Offer Sheet →", "Minta Offer Sheet →") + '</a>' + extra + odmBtn + '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc., I would like B2B / ODM details for brand: " + b.name) + '" target="_blank">💬 WhatsApp</a></div>' +
+            '<div class="corp-btn-row" style="margin-top:16px;"><a class="corp-btn corp-btn-primary" href="./contact.html?offer=' + encodeURIComponent("Brand Offer Sheet / ODM: " + b.name) + '">' + tx("Request Offer Sheet", "Minta Offer Sheet") + '</a>' + extra + odmBtn + '<a class="corp-btn corp-btn-wa" href="' + wa("Hello sisPet Inc., I would like B2B / ODM details for brand: " + b.name) + '" target="_blank">💬 WhatsApp</a></div>' +
           '</div></article>'
       );
     }).join("");
@@ -816,10 +816,10 @@
         '<h1>' + tx("Nine Specialized Pet Healthcare Brands — <em>4 Live Korean Portals &amp; Turnkey ODM</em>", "Sembilan Brand Kesehatan Hewan — <em>4 Portal Aktif Korea &amp; Turnkey ODM</em>") + '</h1>' +
         '<p>' + tx("Explore our 4 live Korean nutrition portals—Scarlett the Cat (/scarlettthecat), Forever-Young Dog (/foreveryoungdog), DAZZLE (/dazzle), and CA KOREA (/ca-korea)—plus our N.B.S., Clinical, Botanical, Ayurvedic, and IruKa ecosystems.", "Jelajahi 4 portal aktif nutrisi Korea kami—Scarlett the Cat (/scarlettthecat), Forever-Young Dog (/foreveryoungdog), DAZZLE (/dazzle), dan CA KOREA (/ca-korea)—bersama lini N.B.S., Clinical, Botanical, Ayurvedic, dan IruKa.") + '</p>' +
         '<div class="corp-btn-row">' +
-          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/index.html">🐾 Scarlett Cat (6 + ODM) ↗</a>' +
-          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/index.html">🐾 Forever-Young (12 + ODM) ↗</a>' +
-          '<a class="corp-btn corp-btn-glass" href="./dazzle/index.html">🇰🇷 DAZZLE ↗</a>' +
-          '<a class="corp-btn corp-btn-glass" href="./ca-korea/index.html">🇰🇷 CA KOREA (28) ↗</a>' +
+          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/index.html">🐾 Scarlett Cat (6 + ODM)</a>' +
+          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/index.html">🐾 Forever-Young (12 + ODM)</a>' +
+          '<a class="corp-btn corp-btn-glass" href="./dazzle/index.html">🇰🇷 DAZZLE</a>' +
+          '<a class="corp-btn corp-btn-glass" href="./ca-korea/index.html">🇰🇷 CA KOREA (28)</a>' +
         '</div></div>' +
         '<div class="subhero-photo-frame"><img src="' + D.livePortals.scarlett.photo + '" alt="SISTAR Brand Portfolio"><span class="hero-img-caption">9 SIGNATURE BRANDS • 4 LIVE KOREAN B2B &amp; ODM PORTALS</span></div>' +
       '</div></div></section>' +
@@ -836,10 +836,10 @@
         '<h1>' + tx("One-Stop Supply — From <em>Vaccines &amp; Diagnostics</em> to 4 Korean Nutrition Portals &amp; AI", "Pusat Suplai One-Stop — Dari <em>Vaksin &amp; Diagnostik</em> hingga 4 Portal Nutrisi Korea &amp; AI") + '</h1>' +
         '<p>' + tx("Consolidate procurement across clinical biologicals, Scarlett the Cat (/scarlettthecat), Forever-Young Dog (/foreveryoungdog), DAZZLE (/dazzle), CA KOREA (/ca-korea), litters, salon tools, and custom Korean ODM.", "Pusatkan pengadaan Vaksin, Diagnostik, Scarlett (/scarlettthecat), Forever-Young (/foreveryoungdog), DAZZLE (/dazzle), CA KOREA (/ca-korea), Pasir Kucing, Salon, hingga produksi ODM Korea.") + '</p>' +
         '<div class="corp-btn-row">' +
-          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/shop.html">Scarlett 6 SKUs ↗</a>' +
-          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/shop.html">Forever-Young 12 SKUs ↗</a>' +
-          '<a class="corp-btn corp-btn-glass" href="./dazzle/shop.html">DAZZLE ↗</a>' +
-          '<a class="corp-btn corp-btn-glass" href="./ca-korea/shop.html">CA KOREA (28) ↗</a>' +
+          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/shop.html">Scarlett 6 SKUs</a>' +
+          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/shop.html">Forever-Young 12 SKUs</a>' +
+          '<a class="corp-btn corp-btn-glass" href="./dazzle/shop.html">DAZZLE</a>' +
+          '<a class="corp-btn corp-btn-glass" href="./ca-korea/shop.html">CA KOREA (28)</a>' +
         '</div></div>' +
         '<div class="subhero-photo-frame"><img src="./storage/photos/cat-02-diagnostics.jpg" alt="Diagnostics and Solutions"><span class="hero-img-caption">9 COMPREHENSIVE CLINICAL, NUTRITIONAL, ODM &amp; AI PILLARS</span></div>' +
       '</div></div></section>' +
@@ -866,31 +866,31 @@
     ];
     var trackLinks = [
       [
-        { en: "CA KOREA 15–20kg Volume B2B ↗", id: "Grosir CA KOREA ↗", href: "./ca-korea/b2b-partnership.html" },
-        { en: "DAZZLE Regional B2B ↗", id: "B2B DAZZLE ↗", href: "./dazzle/b2b-partnership.html", warm: true },
-        { en: "Forever-Young 8.5kg Kennel ↗", id: "Forever-Young 8.5kg ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true }
+        { en: "CA KOREA 15–20kg Volume B2B", id: "Grosir CA KOREA", href: "./ca-korea/b2b-partnership.html" },
+        { en: "DAZZLE Regional B2B", id: "B2B DAZZLE", href: "./dazzle/b2b-partnership.html", warm: true },
+        { en: "Forever-Young 8.5kg Kennel", id: "Forever-Young 8.5kg", href: "./foreveryoungdog/b2b-odm.html", odm: true }
       ],
       [
-        { en: "Scarlett Cat (6 SKUs) ↗", id: "Scarlett (6 SKU) ↗", href: "./scarlettthecat/shop.html", odm: true },
-        { en: "Forever-Young (12 SKUs) ↗", id: "Forever-Young (12 SKU) ↗", href: "./foreveryoungdog/shop.html", odm: true },
-        { en: "DAZZLE 70g×150 Trials ↗", id: "Sampel DAZZLE 70g ↗", href: "./dazzle/index.html", warm: true }
+        { en: "Scarlett Cat (6 SKUs)", id: "Scarlett (6 SKU)", href: "./scarlettthecat/shop.html", odm: true },
+        { en: "Forever-Young (12 SKUs)", id: "Forever-Young (12 SKU)", href: "./foreveryoungdog/shop.html", odm: true },
+        { en: "DAZZLE 70g×150 Trials", id: "Sampel DAZZLE 70g", href: "./dazzle/index.html", warm: true }
       ],
       [
-        { en: "Forever-Young Bright Eye ↗", id: "Forever-Young Mata ↗", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true },
-        { en: "Scarlett Salmon Coat ↗", id: "Scarlett Kilau Bulu ↗", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
-        { en: "Newell Grooming Snacks ↗", id: "Camilan Newell ↗", href: "./ca-korea/category-treats.html" }
+        { en: "Forever-Young Bright Eye", id: "Forever-Young Mata", href: "./foreveryoungdog/product__bright-eye-tear-care.html", odm: true },
+        { en: "Scarlett Salmon Coat", id: "Scarlett Kilau Bulu", href: "./scarlettthecat/product__radiant-skin-coat.html", odm: true },
+        { en: "Newell Grooming Snacks", id: "Camilan Newell", href: "./ca-korea/category-treats.html" }
       ],
       [
-        { en: "🏭 Scarlett Cat ODM (6 Bases) ↗", id: "🏭 ODM Kucing (6 Formula) ↗", href: "./scarlettthecat/b2b-odm.html", odm: true },
-        { en: "🏭 Forever-Young ODM (12 Bases) ↗", id: "🏭 ODM Anjing (12 Formula) ↗", href: "./foreveryoungdog/b2b-odm.html", odm: true },
-        { en: "3-Zone Chain-Vey Facility QC ↗", id: "Pabrik Ruang Bersih Korea ↗", href: "./foreveryoungdog/manufacturing-facility.html" }
+        { en: "🏭 Scarlett Cat ODM (6 Bases)", id: "🏭 ODM Kucing (6 Formula)", href: "./scarlettthecat/b2b-odm.html", odm: true },
+        { en: "🏭 Forever-Young ODM (12 Bases)", id: "🏭 ODM Anjing (12 Formula)", href: "./foreveryoungdog/b2b-odm.html", odm: true },
+        { en: "3-Zone Chain-Vey Facility QC", id: "Pabrik Ruang Bersih Korea", href: "./foreveryoungdog/manufacturing-facility.html" }
       ],
       [
-        { en: "SISTAR Fair 3-Card Rewards →", id: "Insentif 3-Kartu SISTAR Fair →", href: "./proposals.html", warm: true }
+        { en: "SISTAR Fair 3-Card Rewards", id: "Insentif 3-Kartu SISTAR Fair", href: "./proposals.html", warm: true }
       ],
       [
-        { en: "Scarlett Contact Desk ↗", id: "Meja Kontak Scarlett ↗", href: "./scarlettthecat/contact-us.html", odm: true },
-        { en: "Forever-Young Contact Desk ↗", id: "Meja Kontak Forever-Young ↗", href: "./foreveryoungdog/contact-us.html", odm: true }
+        { en: "Scarlett Contact Desk", id: "Meja Kontak Scarlett", href: "./scarlettthecat/contact-us.html", odm: true },
+        { en: "Forever-Young Contact Desk", id: "Meja Kontak Forever-Young", href: "./foreveryoungdog/contact-us.html", odm: true }
       ]
     ];
 
@@ -913,7 +913,7 @@
           '<h3>' + title + '</h3><p>' + tx(t[3], t[4]) + '</p>' +
           '<div class="ctx-links-box"><span class="ctx-links-lbl">' + tx("Live Reference Portals:", "Portal Referensi Aktif:") + '</span><div class="ctx-links-row">' + pills + '</div></div>' +
           '</div>' +
-          '<div class="corp-card-footer"><a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Proposal →", "Minta Proposal →") + '</a><a href="' + wa("Hello sisPet Inc., I would like to discuss: " + title) + '" target="_blank">💬 WhatsApp</a></div></div>'
+          '<div class="corp-card-footer"><a href="./contact.html?offer=' + encodeURIComponent(title) + '">' + tx("Request Proposal", "Minta Proposal") + '</a><a href="' + wa("Hello sisPet Inc., I would like to discuss: " + title) + '" target="_blank">💬 WhatsApp</a></div></div>'
       );
     }).join("");
 
@@ -923,9 +923,9 @@
         '<h1>' + tx("Six Win-Win Pathways Backed by <em>4 Korean Portals, 3-Zone Cleanroom ODM &amp; Exchange Safety</em>", "Enam Jalur Kemitraan dengan <em>4 Portal Korea, Pabrik Ruang Bersih ODM &amp; Tukar Stok</em>") + '</h1>' +
         '<p>' + tx("Inspect our live Korean brand &amp; ODM platforms (/scarlettthecat, /foreveryoungdog, /dazzle &amp; /ca-korea) and select your commercial or private-label track.", "Tinjau platform brand &amp; ODM Korea kami (/scarlettthecat, /foreveryoungdog, /dazzle &amp; /ca-korea) dan pilih jalur distribusi atau merek sendiri yang tepat.") + '</p>' +
         '<div class="corp-btn-row">' +
-          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/b2b-odm.html">🏭 Scarlett Cat ODM ↗</a>' +
-          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/b2b-odm.html">🏭 Forever-Young Dog ODM ↗</a>' +
-          '<a class="corp-btn corp-btn-glass" href="./foreveryoungdog/manufacturing-facility.html">Korean 3-Zone Facility QC ↗</a>' +
+          '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/b2b-odm.html">🏭 Scarlett Cat ODM</a>' +
+          '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/b2b-odm.html">🏭 Forever-Young Dog ODM</a>' +
+          '<a class="corp-btn corp-btn-glass" href="./foreveryoungdog/manufacturing-facility.html">Korean 3-Zone Facility QC</a>' +
         '</div></div>' +
         '<div class="subhero-photo-frame"><img src="./storage/photos/hero-rnd-lab.jpg" alt="ODM and R&D Center"><span class="hero-img-caption">SISLAB R&amp;D • 3-ZONE CHAIN-VEY ODM • SAJO HACCP • CA KOREA</span></div>' +
       '</div></div></section>' +
@@ -997,10 +997,10 @@
     }).join("");
 
     var portalLinkMap = {
-      "scarlett":      ' <a href="./scarlettthecat/shop.html" target="_blank" style="font-size:11px;color:#7A1622;">(6 SKUs + ODM ↗)</a>',
-      "forever-young": ' <a href="./foreveryoungdog/shop.html" target="_blank" style="font-size:11px;color:#134636;">(12 SKUs + ODM ↗)</a>',
-      "dazzle":        ' <a href="./dazzle/shop.html" target="_blank" style="font-size:11px;color:var(--corp-orange-dark);">(/dazzle ↗)</a>',
-      "ca-korea":      ' <a href="./ca-korea/shop.html" target="_blank" style="font-size:11px;color:var(--corp-azure);">(/ca-korea 28 ↗)</a>'
+      "scarlett":      ' <a href="./scarlettthecat/shop.html" target="_blank" style="font-size:11px;color:#7A1622;">(6 SKUs + ODM)</a>',
+      "forever-young": ' <a href="./foreveryoungdog/shop.html" target="_blank" style="font-size:11px;color:#134636;">(12 SKUs + ODM)</a>',
+      "dazzle":        ' <a href="./dazzle/shop.html" target="_blank" style="font-size:11px;color:var(--corp-orange-dark);">(/dazzle)</a>',
+      "ca-korea":      ' <a href="./ca-korea/shop.html" target="_blank" style="font-size:11px;color:var(--corp-azure);">(/ca-korea 28)</a>'
     };
 
     var bChks = D.brands.map(function (b) {
@@ -1021,10 +1021,10 @@
           '<h1>' + tx("Connect Directly with <em>sisPet Inc.</em> &amp; <em>PT. SISTAR Indonesia</em>", "Hubungi Langsung <em>sisPet Inc.</em> &amp; <em>PT. SISTAR Indonesia</em>") + '</h1>' +
           '<p>WhatsApp: <strong>' + m.whatsappDisplay + '</strong> &nbsp;|&nbsp; Email: <strong>' + m.email + '</strong></p>' +
           '<div class="corp-btn-row">' +
-            '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/contact-us.html">Scarlett ODM/B2B Desk ↗</a>' +
-            '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/contact-us.html">Forever-Young ODM/B2B Desk ↗</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./dazzle/contact-us.html">DAZZLE Desk ↗</a>' +
-            '<a class="corp-btn corp-btn-glass" href="./ca-korea/contact-us.html">CA KOREA Desk ↗</a>' +
+            '<a class="corp-btn corp-btn-primary" href="./scarlettthecat/contact-us.html">Scarlett ODM/B2B Desk</a>' +
+            '<a class="corp-btn corp-btn-primary" style="background:#134636;" href="./foreveryoungdog/contact-us.html">Forever-Young ODM/B2B Desk</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./dazzle/contact-us.html">DAZZLE Desk</a>' +
+            '<a class="corp-btn corp-btn-glass" href="./ca-korea/contact-us.html">CA KOREA Desk</a>' +
           '</div>' +
         '</div>' +
         '<div class="subhero-photo-frame"><img src="./storage/photos/hero-b2b-warehouse.jpg" alt="Warehouse and Global Supply"><span class="hero-img-caption">NATIONWIDE INDONESIA B2B &amp; KOREAN CLEANROOM ODM DESK</span></div>' +
@@ -1039,19 +1039,19 @@
           '✉ Email: <a href="mailto:' + m.email + '" style="color:var(--corp-azure);font-weight:800;">' + m.email + '</a></p>' +
           '<div style="padding:13px;border-radius:12px;background:var(--corp-azure-soft);border:1px solid rgba(20,93,160,0.25);margin:14px 0;line-height:1.8;">' +
             '<strong style="display:block;font-size:12px;color:var(--corp-navy);margin-bottom:4px;">🌐 ' + tx("4 Live Korean Brand & ODM Portals", "4 Portal Aktif Brand & ODM Korea") + '</strong>' +
-            '<a href="./scarlettthecat/index.html" style="font-size:12.4px;font-weight:800;color:#7A1622;display:block;">• /scarlettthecat (6 Cat + ODM) ↗</a>' +
-            '<a href="./foreveryoungdog/index.html" style="font-size:12.4px;font-weight:800;color:#134636;display:block;">• /foreveryoungdog (12 Dog + ODM) ↗</a>' +
-            '<a href="./dazzle/index.html" style="font-size:12.4px;font-weight:800;color:var(--corp-orange-dark);display:block;">• /dazzle (Super-Premium) ↗</a>' +
-            '<a href="./ca-korea/index.html" style="font-size:12.4px;font-weight:800;color:var(--corp-azure);display:block;">• /ca-korea (28 SKUs Bulk/Retail) ↗</a>' +
+            '<a href="./scarlettthecat/index.html" style="font-size:12.4px;font-weight:800;color:#7A1622;display:block;">• /scarlettthecat (6 Cat + ODM)</a>' +
+            '<a href="./foreveryoungdog/index.html" style="font-size:12.4px;font-weight:800;color:#134636;display:block;">• /foreveryoungdog (12 Dog + ODM)</a>' +
+            '<a href="./dazzle/index.html" style="font-size:12.4px;font-weight:800;color:var(--corp-orange-dark);display:block;">• /dazzle (Super-Premium)</a>' +
+            '<a href="./ca-korea/index.html" style="font-size:12.4px;font-weight:800;color:var(--corp-azure);display:block;">• /ca-korea (28 SKUs Bulk/Retail)</a>' +
           '</div>' +
           '<div style="padding:13px;border-radius:12px;background:var(--corp-orange-soft);border:1px solid rgba(232,93,42,0.3);margin:14px 0;">' +
             '<strong style="display:block;font-size:12px;color:var(--corp-orange-dark);">🔥 SISTAR Fair 3-Card Portal</strong>' +
-            '<a href="' + P.fair3CardUrl + '" target="_blank" style="font-size:12.5px;font-weight:800;color:var(--corp-navy);">proposal.sistarcompany.com/sistar-fair ↗</a>' +
+            '<a href="' + P.fair3CardUrl + '" target="_blank" style="font-size:12.5px;font-weight:800;color:var(--corp-navy);">proposal.sistarcompany.com/sistar-fair</a>' +
           '</div>' +
           '<p style="font-size:13px;line-height:1.8;margin:0;"><a href="https://sispet.sistarcompany.com">sispet.sistarcompany.com</a><br>' +
-          '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank">PT. SISTAR Indonesia ↗</a><br>' +
-          '<a href="https://sistarcompany.com" target="_blank">sistarcompany.com ↗</a><br>' +
-          '<a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix.sistarcompany.com ↗</a></p>' +
+          '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank">PT. SISTAR Indonesia</a><br>' +
+          '<a href="https://sistarcompany.com" target="_blank">sistarcompany.com</a><br>' +
+          '<a href="https://sistar-medix.sistarcompany.com" target="_blank">sistar-medix.sistarcompany.com</a></p>' +
         '</aside>' +
 
         '<div class="smart-panel">' +

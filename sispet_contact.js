@@ -356,10 +356,10 @@
                 '<div class="ct-info-row">' +
                   '<small>' + c.lblDomains + '</small>' +
                   '<a href="' + m.domains.sispet + '">sispet.sistarcompany.com</a><br>' +
-                  '<a href="' + m.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com ↗</a><br>' +
-                  '<a href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a><br>' +
-                  '<a href="' + m.domains.medix + '" target="_blank" rel="noopener">sistar-medix.sistarcompany.com ↗</a><br>' +
-                  '<a href="' + m.domains.dazzle + '">sispet.sistarcompany.com/dazzle ↗</a>' +
+                  '<a href="' + m.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com</a><br>' +
+                  '<a href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">PT. SISTAR Indonesia</a><br>' +
+                  '<a href="' + m.domains.medix + '" target="_blank" rel="noopener">sistar-medix.sistarcompany.com</a><br>' +
+                  '<a href="' + m.domains.dazzle + '">sispet.sistarcompany.com/dazzle</a>' +
                 '</div>' +
               '</div>' +
 

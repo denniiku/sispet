@@ -20,7 +20,7 @@
             '<strong>' + tx("Same Korean Formula Line, Your Own Brand", "Lini Formula Korea yang Sama, Merek Eksklusif Anda") + '</strong><br>' +
             tx("sisPet Inc. develops &amp; manufactures custom private-label pet food turnkey (50g–8.5kg).", "sisPet Inc. memproduksi merek pakan hewan eksklusif Anda secara turnkey (50g–8.5kg).") +
           '</div>' +
-          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Program →", "Program ODM →") + '</a>' +
+          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Program", "Program ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -111,8 +111,8 @@
             '<h1>' + tx("Korean Cleanroom Facility &amp; <em>6-Pillar Scientific Quality Control</em>", "Fasilitas Ruang Bersih Korea &amp; <em>6 Pilar Kontrol Kualitas Ilmiah</em>") + '</h1>' +
             '<p>' + tx("Manufactured in South Korea under certified HACCP and ISO 9001 food-safety management—combining direct chilled Fresh Meat Injection (FMIS) twin-screw extrusion, post-drying vacuum coating, enclosed Chain-Vey pipelines, and 3-Zone positive-pressure cleanroom HVAC.", "Diproduksi di Korea Selatan dengan sertifikasi manajemen keamanan pangan HACCP dan ISO 9001—memadukan ekstrusi injeksi daging segar dingin (FMIS), vacuum coating suhu rendah, pipa tertutup Chain-Vey, serta ruang bersih HVAC 3-Zona.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#cleanroom-systems">' + tx("Inspect 4 Cleanroom Systems ↓", "Lihat 4 Sistem Fasilitas ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">' + tx("Explore Turnkey ODM Program →", "Lihat Program ODM →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#cleanroom-systems">' + tx("Inspect 4 Cleanroom Systems", "Lihat 4 Sistem Fasilitas") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">' + tx("Explore Turnkey ODM Program", "Lihat Program ODM") + '</a>' +
             '</div>' +
           '</div>' +
           '<div class="mp-hero-visual-stage">' +
@@ -148,8 +148,8 @@
         '</div>' +
         '<div class="ob-grid-2">' + hardwareCards + '</div>' +
         '<div class="ob-btn-row" style="margin-top:28px;">' +
-          '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">' + tx("Next: See How sisPet Inc. Produces Your Brand (ODM) →", "Selanjutnya: Lihat Program Merek Sendiri (ODM) →") + '</a>' +
-          '<a class="ob-btn ob-btn-outline" href="./contact-us.html">' + tx("Go to Inquiry Desk →", "Hubungi Meja Kontak →") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./b2b-odm.html">' + tx("Next: See How sisPet Inc. Produces Your Brand (ODM)", "Selanjutnya: Lihat Program Merek Sendiri (ODM)") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./contact-us.html">' + tx("Go to Inquiry Desk", "Hubungi Meja Kontak") + '</a>' +
         '</div>' +
       '</div></section>';
 
@@ -240,9 +240,9 @@
             '<h1>' + tx("Launch <em>Your Own Pet Food Brand</em> on Our Korean Human-Grade Line", "Luncurkan <em>Merek Pakan Hewan Anda Sendiri</em> di Lini Human-Grade Korea Kami") + '</h1>' +
             '<p>' + tx("Want your own exclusive brand produced with the exact same Korean human-grade fresh-meat quality as " + B.brandName + "? sisPet Inc. (*sc- sistar company) manages R&D formulation, kibble die selection, high-barrier pouch design (50g to 8.5kg), HACCP/ISO 9001 cleanroom manufacturing, and Team RA export-import registration turnkey.", "Ingin memiliki merek eksklusif sendiri dengan standar kualitas daging segar human-grade Korea yang sama seperti " + B.brandName + "? sisPet Inc. (*sc- sistar company) menangani formulasi R&D, pemilihan ukuran kibble, desain kemasan kedap (50g–8.5kg), produksi ruang bersih HACCP/ISO 9001, hingga izin ekspor-impor Team RA secara menyeluruh.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="./contact-us.html?mode=odm">' + tx("Start Custom ODM Brief →", "Mulai Proyek ODM Anda →") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=both">' + tx("Propose Hybrid Brand + ODM Deal →", "Ajukan Kontrak Hibrida B2B + ODM →") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="./manufacturing-facility.html">' + tx("Inspect Korean Facility →", "Lihat Fasilitas Pabrik →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="./contact-us.html?mode=odm">' + tx("Start Custom ODM Brief", "Mulai Proyek ODM Anda") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=both">' + tx("Propose Hybrid Brand + ODM Deal", "Ajukan Kontrak Hibrida B2B + ODM") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="./manufacturing-facility.html">' + tx("Inspect Korean Facility", "Lihat Fasilitas Pabrik") + '</a>' +
             '</div>' +
           '</div>' +
           '<div class="mp-hero-visual-stage">' +
@@ -256,9 +256,9 @@
         '<span class="dg-eyebrow">' + tx("3 FLEXIBLE PARTNERSHIP &amp; ODM STRUCTURES", "3 SKEMA KEMITRAAN &amp; KONTRAK ODM FLEKSIBEL") + '</span>' +
         '<h2 class="dg-title">' + tx("Choose Pure ODM — Or Combine <em>Immediate Brand Distribution + Exclusive Private Label</em>", "Pilih Murni ODM — Atau Kombinasikan <em>Distribusi Langsung + Merek Eksklusif Anda</em>") + '</h2>' +
         '<div class="mp-deal-models" style="margin-bottom:44px;">' +
-          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 01 • READY BRAND</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Official Brand Distribution", "Distribusi Resmi " + B.brandName) + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Stock " + B.brandName + " (" + B.skus.length + " SKUs) immediately with minimal R&amp;D lead time, 50g trial sachets, and protected territory margins.", "Pasarkan " + B.brandName + " (" + B.skus.length + " SKU) segera tanpa menunggu waktu pengembangan, lengkap dukungan sampel 50g &amp; proteksi margin.") + '</p></div><a class="ob-btn ob-btn-outline" style="margin-top:16px;" href="./contact-us.html?mode=b2b">' + tx("Request Wholesale Terms →", "Minta Offer Sheet B2B →") + '</a></div>' +
-          '<div class="mp-model-card is-hybrid-featured"><div><span class="ob-kicker" style="margin-bottom:8px;">★ MODEL 02 • RECOMMENDED FOR KEY PARTNERS</span><h3 style="margin:4px 0 8px;font-size:21px;">' + tx("Hybrid Deal: Ready Brand + Your Private-Label ODM", "Kontrak Hibrida: Distribusi Brand + Merek ODM Anda") + '</h3><p style="font-size:13.6px;opacity:0.94;">' + tx("Generate immediate revenue and verify local flavor demand with our ready SKUs today, while sisPet Inc. simultaneously develops and manufactures your exclusive private-label line.", "Raih omzet langsung hari ini dengan lini siap jual kami sembari sisPet Inc. memproduksi merek eksklusif (Private-Label) perusahaan Anda secara paralel.") + '</p></div><a class="ob-btn ob-btn-gold" style="margin-top:16px;" href="./contact-us.html?mode=both">' + tx("Configure Hybrid Contract →", "Susun Kontrak Hibrida →") + '</a></div>' +
-          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 03 • DEDICATED PRIVATE LABEL</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Custom Turnkey ODM", "Manufaktur Penuh Merek Sendiri") + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Build your standalone brand from our " + B.skus.length + " proven human-grade bases or custom sisLab recipes with tailored pouch artwork and Team RA licensing.", "Bangun merek mandiri Anda dari " + B.skus.length + " basis formula teruji kami lengkap desain kemasan khusus dan dokumen ekspor-impor Team RA.") + '</p></div><a class="ob-btn ob-btn-orange" style="margin-top:16px;" href="./contact-us.html?mode=odm">' + tx("Configure ODM Project →", "Susun Proyek ODM →") + '</a></div>' +
+          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 01 • READY BRAND</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Official Brand Distribution", "Distribusi Resmi " + B.brandName) + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Stock " + B.brandName + " (" + B.skus.length + " SKUs) immediately with minimal R&amp;D lead time, 50g trial sachets, and protected territory margins.", "Pasarkan " + B.brandName + " (" + B.skus.length + " SKU) segera tanpa menunggu waktu pengembangan, lengkap dukungan sampel 50g &amp; proteksi margin.") + '</p></div><a class="ob-btn ob-btn-outline" style="margin-top:16px;" href="./contact-us.html?mode=b2b">' + tx("Request Wholesale Terms", "Minta Offer Sheet B2B") + '</a></div>' +
+          '<div class="mp-model-card is-hybrid-featured"><div><span class="ob-kicker" style="margin-bottom:8px;">★ MODEL 02 • RECOMMENDED FOR KEY PARTNERS</span><h3 style="margin:4px 0 8px;font-size:21px;">' + tx("Hybrid Deal: Ready Brand + Your Private-Label ODM", "Kontrak Hibrida: Distribusi Brand + Merek ODM Anda") + '</h3><p style="font-size:13.6px;opacity:0.94;">' + tx("Generate immediate revenue and verify local flavor demand with our ready SKUs today, while sisPet Inc. simultaneously develops and manufactures your exclusive private-label line.", "Raih omzet langsung hari ini dengan lini siap jual kami sembari sisPet Inc. memproduksi merek eksklusif (Private-Label) perusahaan Anda secara paralel.") + '</p></div><a class="ob-btn ob-btn-gold" style="margin-top:16px;" href="./contact-us.html?mode=both">' + tx("Configure Hybrid Contract", "Susun Kontrak Hibrida") + '</a></div>' +
+          '<div class="mp-model-card"><div><span class="dg-eyebrow">MODEL 03 • DEDICATED PRIVATE LABEL</span><h3 style="margin:4px 0 8px;font-size:20px;color:var(--ob-navy);">' + tx("Custom Turnkey ODM", "Manufaktur Penuh Merek Sendiri") + '</h3><p style="font-size:13.5px;color:var(--ob-muted);">' + tx("Build your standalone brand from our " + B.skus.length + " proven human-grade bases or custom sisLab recipes with tailored pouch artwork and Team RA licensing.", "Bangun merek mandiri Anda dari " + B.skus.length + " basis formula teruji kami lengkap desain kemasan khusus dan dokumen ekspor-impor Team RA.") + '</p></div><a class="ob-btn ob-btn-orange" style="margin-top:16px;" href="./contact-us.html?mode=odm">' + tx("Configure ODM Project", "Susun Proyek ODM") + '</a></div>' +
         '</div>' +
 
         '<span class="dg-eyebrow">' + B.skus.length + ' ' + tx("PRE-VALIDATED HUMAN-GRADE ODM BASE RECIPES", "BASIS RESEP HUMAN-GRADE SIAP PAKAI UNTUK ODM") + '</span>' +
@@ -285,7 +285,7 @@
         '</div>' +
 
         '<div class="ob-btn-row" style="margin-top:26px;">' +
-          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Open ODM Inquiry Builder →", "Buka Formulir Proyek ODM →") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Open ODM Inquiry Builder", "Buka Formulir Proyek ODM") + '</a>' +
           '<a class="ob-btn ob-btn-wa" href="' + P.waMain("Hello sisPet Inc., we reviewed your dedicated ODM page for " + B.brandName + " and would like to discuss a private-label contract.") + '" target="_blank">💬 WhatsApp (081 394 411 002)</a>' +
         '</div>' +
       '</div></section>';

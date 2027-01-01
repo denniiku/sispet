@@ -166,7 +166,7 @@
                 '</p>' +
               '</div>' +
               '<div>' +
-                '<a class="corp-btn corp-btn-primary" href="./contact.html">' + tx("Connect with Corporate Desk →", "Hubungi Meja Korporat →") + '</a>' +
+                '<a class="corp-btn corp-btn-primary" href="./contact.html">' + tx("Connect with Corporate Desk", "Hubungi Meja Korporat") + '</a>' +
               '</div>' +
             '</div>' +
             '<div class="ab7-panorama">' +
@@ -232,7 +232,7 @@
                       ) +
                     '</p>' +
                   '</div>' +
-                  '<a class="ab7-single-link" href="https://sistar-medix.sistarcompany.com" target="_blank" rel="noopener">' + tx("Visit sistar-medix Portal ↗", "Kunjungi Portal sistar-medix ↗") + '</a>' +
+                  '<a class="ab7-single-link" href="https://sistar-medix.sistarcompany.com" target="_blank" rel="noopener">' + tx("Visit sistar-medix Portal", "Kunjungi Portal sistar-medix") + '</a>' +
                 '</div>' +
               '</article>' +
 
@@ -251,7 +251,7 @@
                       ) +
                     '</p>' +
                   '</div>' +
-                  '<a class="ab7-single-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">' + tx("Visit PT. SISTAR Indonesia Corporate Hub ↗", "Kunjungi Hub Korporat PT. SISTAR Indonesia ↗") + '</a>' +
+                  '<a class="ab7-single-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">' + tx("Visit PT. SISTAR Indonesia Corporate Hub", "Kunjungi Hub Korporat PT. SISTAR Indonesia") + '</a>' +
                 '</div>' +
               '</article>' +
             '</div>' +
@@ -270,7 +270,7 @@
                     "Di seluruh jaringan *sc- sistar company (sistarcompany.com), misi inti kami tetap sederhana: menggeser perawatan hewan dari penanganan reaktif menuju pencegahan harian—memadukan nutrisi daging segar mudah serap, keseimbangan mikrobioma usus, skrining diagnostik dini, dan kebiasaan porsi/hidrasi terukur."
                   ) +
                 '</p>' +
-                '<a class="ab7-single-link" href="https://sistarcompany.com" target="_blank" rel="noopener">' + tx("Explore *sc- sistar company Group ↗", "Jelajahi Grup *sc- sistar company ↗") + '</a>' +
+                '<a class="ab7-single-link" href="https://sistarcompany.com" target="_blank" rel="noopener">' + tx("Explore *sc- sistar company Group", "Jelajahi Grup *sc- sistar company") + '</a>' +
               '</div>' +
             '</article>' +
           '</div>' +

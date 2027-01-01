@@ -226,7 +226,7 @@
     if (!topbar || topbar.getAttribute("data-ed-top7") === "1") return;
     var inner = topbar.querySelector(".corp-topbar-inner") || topbar.firstElementChild;
     if (inner && inner.children.length >= 2) {
-      inner.children[1].innerHTML = '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" style="color:#0369A1;font-weight:700;text-decoration:none;font-size:11.5px;">PT. SISTAR Indonesia ↗</a>';
+      inner.children[1].innerHTML = '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener" style="color:#0369A1;font-weight:700;text-decoration:none;font-size:11.5px;">PT. SISTAR Indonesia</a>';
     }
     topbar.setAttribute("data-ed-top7", "1");
   }

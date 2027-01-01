@@ -34,7 +34,7 @@
             '<strong>' + tx("Custom Private-Label / ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Want your own brand on this exact 6-SKU Korean feline formula line? sisPet Inc. manufactures it turnkey.", "Ingin merek Anda sendiri diproduksi dengan lini 6 formula kucing Korea ini? sisPet Inc. siap memproduksi penuh.") +
           '</div>' +
-          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("ODM Desk →", "Meja ODM →") + '</a>' +
+          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("ODM Desk", "Meja ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -50,7 +50,7 @@
         '</div>' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
           '<span><strong>Concept A:</strong> ' + tx("Deep Scarlet Matte Zipper Pouch (1kg Reference)", "Pouch Zipper Merah Scarlet Mewah (Referensi 1kg)") + '</span>' +
-          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Inspect Lab →", "Detail Konsep →") + '</a>' +
+          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Inspect Lab", "Detail Konsep") + '</a>' +
         '</div>'
       );
     }
@@ -63,7 +63,7 @@
         '</div>' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
           '<span><strong>Concept B:</strong> ' + tx("Warm Ivory &amp; Burgundy N.B.S. Clinical Aesthetic", "Desain Klasik Ivory &amp; Burgundy N.B.S.") + '</span>' +
-          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Compare A vs B →", "Bandingkan A & B →") + '</a>' +
+          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Compare A vs B", "Bandingkan A & B") + '</a>' +
         '</div>'
       );
     }
@@ -74,7 +74,7 @@
       '<div class="sc-mini-6grid">' + miniImgs + '</div>' +
       '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
         '<span>' + tx("6 Functional Color-Coded Concept Pouches (Customizable for ODM)", "6 Warna Konsep Kemasan Fungsional (Dapat Dikustomisasi ODM)") + '</span>' +
-        '<a href="#lineup-showcase" style="color:var(--ob-gold);font-weight:700;text-decoration:none;">' + tx("See All 6 ↓", "Lihat 6 SKU ↓") + '</a>' +
+        '<a href="#lineup-showcase" style="color:var(--ob-gold);font-weight:700;text-decoration:none;">' + tx("See All 6", "Lihat 6 SKU") + '</a>' +
       '</div>'
     );
   }
@@ -144,7 +144,7 @@
                 '</div>' +
               '</div>' +
               '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;">' +
-                '<a href="' + skuHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Nutritional Matrix →", "Matriks Nutrisi →") + '</a>' +
+                '<a href="' + skuHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Nutritional Matrix", "Matriks Nutrisi") + '</a>' +
                 '<a href="' + skuWa + '" target="_blank" rel="noopener" style="color:var(--ob-wa);text-decoration:none;">💬 ' + tx("B2B / ODM Quote", "Penawaran B2B/ODM") + '</a>' +
               '</div>' +
             '</div>' +
@@ -176,8 +176,8 @@
             '<h1>' + tx("Scarlett the Cat — <em>Human-Grade Functional Feline Cuisine</em>", "Scarlett the Cat — <em>Kuliner Fungsional Kucing Human-Grade</em>") + '</h1>' +
             '<p>' + tx("Inspired by Korean restorative food science ('Every Daily Bowl as Preventative Care') and engineered under SISTAR's N.B.S. (Nutri Balance System). Formulated in Korea with fresh deboned chicken, raw salmon, and targeted botanicals—with zero meat-meal by-products or synthetic preservatives.", "Terinspirasi sains nutrisi restoratif Korea ('Setiap Sajian Harian sebagai Perawatan Preventif') dan dirancang melalui N.B.S. (Nutri Balance System). Menggunakan ayam segar tanpa tulang &amp; salmon murni di fasilitas pangan Korea—tanpa meat-meal maupun pengawet sintetis.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#lineup-showcase">' + tx("Explore 6 Feline SKUs ↓", "Jelajahi 6 SKU Kucing ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="./brand-story.html">' + tx("Concept Design &amp; N.B.S. Story →", "Desain Konsep &amp; Kisah N.B.S. →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#lineup-showcase">' + tx("Explore 6 Feline SKUs", "Jelajahi 6 SKU Kucing") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="./brand-story.html">' + tx("Concept Design &amp; N.B.S. Story", "Desain Konsep &amp; Kisah N.B.S.") + '</a>' +
               '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">🏭 ' + tx("Commission Custom ODM", "Pesan Produksi ODM") + '</a>' +
             '</div>' +
           '</div>' +
@@ -212,7 +212,7 @@
           '<h2 class="sc-sec-title">' + tx("Why Leading Pet Retailers &amp; ODM Founders Choose <em>Human-Grade Fresh Meat</em>", "Mengapa Ritel Modern &amp; Mitra ODM Memilih <em>Daging Segar Human-Grade</em>") + '</h2>' +
           '<p class="sc-sec-desc" style="margin-bottom:18px;">' + tx("Cats are obligate carnivores sensitive to oxidized fats and rendered by-product meals. Scarlett the Cat utilizes fresh food-grade poultry and raw salmon processed with potable-standard water and enclosed Chain-Vey hygiene—delivering unmistakable palatability and clean urinary/digestive outcomes.", "Kucing adalah karnivora sejati yang sensitif terhadap tepung hasil sampingan. Scarlett the Cat menggunakan ayam segar tanpa tulang dan salmon murni dengan proses higienis tertutup Chain-Vey—menghasilkan kelezatan alami serta kesehatan saluran kemih dan pencernaan.") + '</p>' +
           '<div class="ob-btn-row">' +
-            '<a class="ob-btn ob-btn-outline" href="./brand-story.html">' + tx("Explore Full N.B.S. Science &amp; Concept Lab →", "Pelajari Sains N.B.S. &amp; Desain Konsep →") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./brand-story.html">' + tx("Explore Full N.B.S. Science &amp; Concept Lab", "Pelajari Sains N.B.S. &amp; Desain Konsep") + '</a>' +
           '</div>' +
         '</div>' +
         '<div><img src="./storage/human-grade-comparison.svg" alt="Human-Grade vs Conventional Comparison" style="width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 14px 34px -12px rgba(11,31,58,0.12);"></div>' +
@@ -242,7 +242,7 @@
                 tx("Whether you are a regional distributor/cattery ordering Scarlett B2B packs, or a retail chain/brand owner seeking Korean human-grade ODM manufacturing, sisPet Inc. (*sc- sistar company) handles R&D customization, pouch design, HACCP/ISO 9001 production, and export/Team RA licensing.", "Baik Anda distributor/cattery yang memesan lini B2B Scarlett, maupun pemilik jaringan toko/brand yang ingin memproduksi merek sendiri (ODM) berstandar human-grade Korea, sisPet Inc. menangani desain kemasan, produksi HACCP/ISO 9001, hingga izin ekspor-impor.") +
               '</p>' +
             '</div>' +
-            '<a class="ob-btn ob-btn-gold" href="../proposals.html">🔥 ' + tx("View SISTAR Fair B2B Perks ↗", "Lihat Promo SISTAR Fair ↗") + '</a>' +
+            '<a class="ob-btn ob-btn-gold" href="../proposals.html">🔥 ' + tx("View SISTAR Fair B2B Perks", "Lihat Promo SISTAR Fair") + '</a>' +
           '</div>' +
           '<div class="sc-pack-tier-grid">' + packBoxes + '</div>' +
           '<div class="ob-btn-row">' +
@@ -321,7 +321,7 @@
       return (
         '<tr>' +
           '<td style="font-family:var(--ob-font-mono);font-weight:800;color:var(--ob-brand);">' + s.code + '</td>' +
-          '<td style="font-weight:800;"><a href="./product__' + s.slug + '.html" style="color:var(--ob-brand);text-decoration:underline;">' + tx(s.nameEn, s.nameId) + ' →</a></td>' +
+          '<td style="font-weight:800;"><a href="./product__' + s.slug + '.html" style="color:var(--ob-brand);text-decoration:underline;">' + tx(s.nameEn, s.nameId) + '</a></td>' +
           '<td>' + tx(s.stageEn, s.stageId) + '</td>' +
           '<td style="font-family:var(--ob-font-mono);font-weight:700;">' + s.protein + '</td>' +
           '<td style="font-family:var(--ob-font-mono);">' + s.fat + '</td>' +
@@ -341,8 +341,8 @@
             '<h1>' + tx("Concept Design Lab &amp; <em>N.B.S. Feline Nutrition Science</em>", "Laboratorium Desain Konsep &amp; <em>Sains Nutrisi Kucing N.B.S.</em>") + '</h1>' +
             '<p>' + tx("Discover how sisPet Inc. (*sc- sistar company) combines Korea's human-grade restorative pet food engineering with luxury packaging concepts—ready for regional B2B distribution or custom private-label ODM.", "Pelajari bagaimana sisPet Inc. (*sc- sistar company) memadukan rekayasa pakan human-grade Korea dengan konsep kemasan mewah—siap untuk distribusi B2B maupun kustomisasi merek sendiri (ODM).") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#concept-lab">' + tx("Package Concept Preview ↓", "Pratinjau Konsep Kemasan ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="#spec-matrix">' + tx("6-SKU Nutritional Matrix ↓", "Tabel Perbandingan 6 SKU ↓") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#concept-lab">' + tx("Package Concept Preview", "Pratinjau Konsep Kemasan") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="#spec-matrix">' + tx("6-SKU Nutritional Matrix", "Tabel Perbandingan 6 SKU") + '</a>' +
               '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank">🏭 ' + tx("Customize for Your Brand", "Kustomisasi Merek ODM") + '</a>' +
             '</div>' +
           '</div>' +
@@ -421,7 +421,7 @@
         '</div>' +
         '<div class="ob-btn-row" style="margin-top:24px;">' +
           '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank">🏭 ' + tx("Discuss Custom ODM / B2B Supply via WhatsApp", "Konsultasi Produksi ODM / Suplai B2B via WA") + '</a>' +
-          '<a class="ob-btn ob-btn-outline" href="./index.html">← ' + tx("Back to Scarlett Flagship Home", "Kembali ke Beranda Scarlett") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./index.html">' + tx("Back to Scarlett Flagship Home", "Kembali ke Beranda Scarlett") + '</a>' +
         '</div>' +
       '</div></section>';
 

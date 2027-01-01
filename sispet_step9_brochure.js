@@ -235,7 +235,7 @@
                     "Pemberi pakan pintar presisi gram, pancuran air sirkulasi berfilter, dan sensor aktivitas biometrik menyelaraskan perawatan preventif harian di rumah dengan panduan nutrisi AI di sisPet.id serta pemesanan stok mitra resmi di sisMarket.id dan sisCart."
                   ) +
                 '</p>' +
-                '<a class="br9-single-link br9-no-print" href="./contact.html">' + tx("Configure Your B2B or Korean ODM Partnership Brief →", "Susun Permintaan Kemitraan B2B atau ODM Korea Anda →") + '</a>' +
+                '<a class="br9-single-link br9-no-print" href="./contact.html">' + tx("Configure Your B2B or Korean ODM Partnership Brief", "Susun Permintaan Kemitraan B2B atau ODM Korea Anda") + '</a>' +
               '</div>' +
             '</article>' +
           '</div>' +

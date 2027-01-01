@@ -56,7 +56,7 @@
                 "Kalibrasi Energi Metabolis (ME, kcal/kg), rasio asam amino esensial, dan spektroskopi NIR per batch untuk setiap fase usia anjing &amp; kucing."
               ) +
             '</span></div>' +
-            '<a class="h2-calm-link" style="color:#38BDF8;" href="./solutions.html">' + tx("Explore 9 Clinical &amp; Product Pillars →", "Jelajahi 9 Pilar Produk &amp; Klinis →") + '</a>' +
+            '<a class="h2-calm-link" style="color:#38BDF8;" href="./solutions.html">' + tx("Explore 9 Clinical &amp; Product Pillars", "Jelajahi 9 Pilar Produk &amp; Klinis") + '</a>' +
           '</div>' +
         '</div>' +
 
@@ -266,8 +266,8 @@
         descEn: "Equips veterinary hospitals and Vet Corners across Indonesia and ASEAN with cold-chain biologics, rapid POC diagnostics, Clinical Edition supplements, and condition-coded N.B.S. diets backed by VadeMecum counseling sheets.",
         descId: "Mendukung rumah sakit hewan dan Vet Corner dengan vaksin rantai dingin, diagnostik cepat POC, suplemen Clinical Edition, serta nutrisi fungsional N.B.S. lengkap lembar konseling VadeMecum.",
         href: "./solutions.html",
-        linkEn: "Clinical &amp; Diagnostic Solutions →",
-        linkId: "Solusi Klinis &amp; Diagnostik →"
+        linkEn: "Clinical &amp; Diagnostic Solutions",
+        linkId: "Solusi Klinis &amp; Diagnostik"
       },
       {
         img: "home-08-derma-grooming-spa.jpg",
@@ -278,8 +278,8 @@
         descEn: "Pairs internal marine EPA/DHA, biotin, and chelated zinc diets with sulfate-gentle Botanical &amp; Ayurvedic spa therapies—protecting delicate stratum corneum lipids in professional grooming salons.",
         descId: "Memadukan nutrisi internal EPA/DHA laut, biotin, dan zinc khelat dengan terapi mandi Botanical &amp; Ayurvedic lembut untuk melindungi lapisan lipid kulit di salon grooming profesional.",
         href: "./brands.html",
-        linkEn: "Explore 9 Brand Formulations →",
-        linkId: "Lihat 9 Formulasi Brand →"
+        linkEn: "Explore 9 Brand Formulations",
+        linkId: "Lihat 9 Formulasi Brand"
       },
       {
         img: "home-09-ai-pettech-telemetry.jpg",
@@ -290,8 +290,8 @@
         descEn: "Connects smart biometric pet-care hardware and AI symptom/nutrition guidance with sisMarket.id &amp; sisCart B2B replenishment data—helping distributors balance shelf inventory and avoid costly stockouts.",
         descId: "Menghubungkan perangkat pintar pemantau kesehatan hewan dan panduan AI dengan data pemesanan B2B sisMarket.id &amp; sisCart guna mencegah kekosongan stok di rak mitra.",
         href: "./partnership.html",
-        linkEn: "Tri-Channel &amp; RPF Architecture →",
-        linkId: "Arsitektur Tri-Channel &amp; RPF →"
+        linkEn: "Tri-Channel &amp; RPF Architecture",
+        linkId: "Arsitektur Tri-Channel &amp; RPF"
       },
       {
         img: "home-10-b2b-tri-channel-hub.jpg",
@@ -302,8 +302,8 @@
         descEn: "Combines disciplined wholesale pricing, 50g/70g palatability trial conversion kits, and 6-month slow-stock exchange support with turnkey Korean cleanroom ODM manufacturing under your own brand.",
         descId: "Menggabungkan disiplin harga grosir B2B, konversi sachet uji rasa 50g/70g, program tukar stok 6 bulan, serta manufaktur merek eksklusif (ODM) di pabrik ruang bersih Korea.",
         href: "./proposals.html",
-        linkEn: "Review SISTAR Fair 3-Card Terms →",
-        linkId: "Tinjau Program SISTAR Fair 3-Card →"
+        linkEn: "Review SISTAR Fair 3-Card Terms",
+        linkId: "Tinjau Program SISTAR Fair 3-Card"
       }
     ];
 
@@ -395,7 +395,7 @@
           jump.setAttribute("data-h2-sci-jump", "1");
           jump.className = "corp-btn corp-btn-outline";
           jump.style.cssText = "background:rgba(255,255,255,0.08);color:#F8FAFC;border-color:rgba(255,255,255,0.28);";
-          jump.innerHTML = "🔬 " + tx("Nutrient Science ↓", "Sains Nutrisi ↓");
+          jump.innerHTML = "🔬 " + tx("Nutrient Science", "Sains Nutrisi");
           firstBtn.parentElement.appendChild(jump);
         }
       }

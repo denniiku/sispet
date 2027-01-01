@@ -74,13 +74,13 @@
       '<div class="ob-topbar"><div class="ob-topbar-inner">' +
         '<div class="ob-top-left">' +
           '<span class="ob-top-badge">' + tx("KOREAN HUMAN-GRADE NUTRITION", "NUTRISI HUMAN-GRADE KOREA") + '</span>' +
-          '<span><a class="ob-top-home" href="../index.html"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="ob-top-pt" href="' + PT_URL + '" target="_blank" rel="noopener">PT. SISTAR Indonesia ↗</a></span>' +
+          '<span><a class="ob-top-home" href="../index.html"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a> &nbsp;|&nbsp; <a class="ob-top-pt" href="' + PT_URL + '" target="_blank" rel="noopener">PT. SISTAR Indonesia</a></span>' +
         '</div>' +
         '<div class="ob-top-right">' +
-          '<a href="' + B.sisterHref + '" style="color:#FDE68A;font-weight:700;">' + B.sisterName + ' ↗</a>' +
-          '<a href="../dazzle/index.html">DAZZLE ↗</a>' +
-          '<a href="../ca-korea/index.html">CA KOREA ↗</a>' +
-          '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#FDBA74;font-weight:700;">★ SISTAR Fair ↗</a>' +
+          '<a href="' + B.sisterHref + '" style="color:#FDE68A;font-weight:700;">' + B.sisterName + '</a>' +
+          '<a href="../dazzle/index.html">DAZZLE</a>' +
+          '<a href="../ca-korea/index.html">CA KOREA</a>' +
+          '<a href="' + FAIR_URL + '" target="_blank" rel="noopener" style="color:#FDBA74;font-weight:700;">★ SISTAR Fair</a>' +
         '</div>' +
       '</div></div>' +
 
@@ -109,7 +109,7 @@
             '<button type="button" class="ob-lang-btn' + (lang === "en" ? " is-active" : "") + '" data-ob-lang="en">EN</button>' +
             '<button type="button" class="ob-lang-btn' + (lang === "id" ? " is-active" : "") + '" data-ob-lang="id">ID</button>' +
           '</div>' +
-          '<a class="ob-hdr-cta" href="../proposals.html">' + tx("B2B Proposals →", "Proposal B2B →") + '</a>' +
+          '<a class="ob-hdr-cta" href="../proposals.html">' + tx("B2B Proposals", "Proposal B2B") + '</a>' +
           '<button type="button" class="ob-mob-btn" id="ob-mob-btn">☰</button>' +
         '</div>' +
       '</div>';
@@ -119,14 +119,14 @@
     drw.id = "ob-mobile-drawer";
     drw.innerHTML =
       '<nav class="ob-mob-nav">' +
-        '<a href="./index.html"><span>' + tx("Overview", "Ikhtisar") + '</span><span>→</span></a>' +
-        '<a href="./shop.html"><span>' + tx("Formulas (" + skuCount + ")", "Formula (" + skuCount + ")") + '</span><span>→</span></a>' +
-        '<a href="./manufacturing-facility.html"><span>' + tx("Korean Facility", "Fasilitas Korea") + '</span><span>→</span></a>' +
-        '<a href="./contact-us.html"><span>' + tx("Inquiry", "Kontak") + '</span><span>→</span></a>' +
-        '<a href="./b2b-odm.html" style="color:var(--ob-brand);"><span>ODM (Your Brand by sisPet Inc.)</span><span>→</span></a>' +
-        '<a href="' + B.sisterHref + '"><span>🐾 ' + B.sisterName + '</span><span>↗</span></a>' +
-        '<a href="../proposals.html" style="color:var(--ob-orange-dark);"><span>🔥 ' + tx("B2B Proposals", "Proposal B2B") + '</span><span>↗</span></a>' +
-        '<a href="../index.html"><span>← sisPet Corporate Hub</span><span>↗</span></a>' +
+        '<a href="./index.html"><span>' + tx("Overview", "Ikhtisar") + '</span></a>' +
+        '<a href="./shop.html"><span>' + tx("Formulas (" + skuCount + ")", "Formula (" + skuCount + ")") + '</span></a>' +
+        '<a href="./manufacturing-facility.html"><span>' + tx("Korean Facility", "Fasilitas Korea") + '</span></a>' +
+        '<a href="./contact-us.html"><span>' + tx("Inquiry", "Kontak") + '</span></a>' +
+        '<a href="./b2b-odm.html" style="color:var(--ob-brand);"><span>ODM (Your Brand by sisPet Inc.)</span></a>' +
+        '<a href="' + B.sisterHref + '"><span>🐾 ' + B.sisterName + '</span></a>' +
+        '<a href="../proposals.html" style="color:var(--ob-orange-dark);"><span>🔥 ' + tx("B2B Proposals", "Proposal B2B") + '</span></a>' +
+        '<a href="../index.html"><span>sisPet Corporate Hub</span></a>' +
       '</nav>';
     hdr.insertAdjacentElement("afterend", drw);
 
@@ -151,10 +151,10 @@
           '<li><a href="./manufacturing-facility.html">' + tx("Korean Facility", "Fasilitas Korea") + '</a></li>' +
           '<li><a href="./contact-us.html">' + tx("Inquiry", "Kontak") + '</a></li>' +
           '<li><a href="./b2b-odm.html" style="color:#FDE68A;font-weight:700;">' + tx("ODM (Private-Label by sisPet Inc.)", "ODM (Merek Sendiri via sisPet Inc.)") + '</a></li><li><a href="./executive-brief.html" style="color:#93C5FD;font-weight:700;">' + tx("🖨️ Printable Executive Spec (PDF)", "🖨️ Ringkasan Eksekutif (PDF)") + '</a></li>' +
-          '<li><a href="' + B.sisterHref + '" style="color:#86EFAC;font-weight:700;">🐾 ' + B.sisterName + ' ↗</a></li>' +
+          '<li><a href="' + B.sisterHref + '" style="color:#86EFAC;font-weight:700;">🐾 ' + B.sisterName + '</a></li>' +
         '</ul></div>' +
         '<div class="ob-ftr-col"><h4>' + tx("Direct Desk", "Kontak Resmi") + '</h4>' +
-          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFF;text-decoration:none;"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a></strong><br><a href="' + PT_URL + '" target="_blank" style="color:#93C5FD;">PT. SISTAR Indonesia ↗</a></p>' +
+          '<p style="font-size:13.5px;color:#FFF;margin:0 0 10px;"><strong><a href="../index.html" style="color:#FFF;text-decoration:none;"><span style="color:#FF8A1E;font-weight:800;">sis</span><span style="color:#38BDF8;font-weight:800;">Pet</span> Inc., *sc- sistar company</a></strong><br><a href="' + PT_URL + '" target="_blank" style="color:#93C5FD;">PT. SISTAR Indonesia</a></p>' +
           '<p style="font-size:13.5px;margin:0 0 6px;"><a href="' + wa(WA_MAIN.intl, odmWaMsg) + '" target="_blank" style="color:#86EFAC;text-decoration:none;font-weight:800;">💬 WhatsApp (Main): ' + WA_MAIN.display + '</a></p>' +
           '<p style="font-size:13px;margin:0 0 8px;"><a href="' + wa(WA_SUB.intl, odmWaMsg) + '" target="_blank" style="color:#BBF7D0;text-decoration:none;font-weight:700;">💬 WhatsApp (Line 2): ' + WA_SUB.display + '</a></p>' +
           '<p style="font-size:13.5px;margin:0;"><a href="mailto:' + EMAIL + '" style="color:#FDE68A;text-decoration:none;font-weight:700;">✉ ' + EMAIL + '</a></p>' +
@@ -168,9 +168,9 @@
     w.innerHTML =
       '<div class="ob-wa-pop"><div class="ob-wa-hdr"><strong>' + B.brandName + ' × sisPet Inc.</strong><span>Main: ' + WA_MAIN.display + ' • Sub: ' + WA_SUB.display + '</span></div>' +
       '<div class="ob-wa-body">' +
-        '<a class="ob-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa(WA_MAIN.intl, odmWaMsg) + '" target="_blank"><div>🏭 ' + tx("Private-Label ODM Inquiry", "Konsultasi Produksi Merek Sendiri (ODM)") + '<small style="color:#C2410C;">Turnkey by sisPet Inc. • 50g to 8.5kg</small></div><span>→</span></a>' +
-        '<a class="ob-wa-opt" href="' + wa(WA_MAIN.intl, "Hello sisPet Inc., please share B2B Wholesale terms for " + B.brandName + " (" + skuCount + " SKUs).") + '" target="_blank"><div>' + tx("B2B Wholesale Offer Sheet", "Offer Sheet Distribusi B2B") + '<small>WA Main: ' + WA_MAIN.display + '</small></div><span>→</span></a>' +
-        '<a class="ob-wa-opt" href="' + wa(WA_SUB.intl, "Hello PT. SISTAR Indonesia, I would like to inquire about " + B.brandName + ".") + '" target="_blank"><div>' + tx("Secondary Support Line", "Layanan Mitra WA Kedua") + '<small>WA Line 2: ' + WA_SUB.display + '</small></div><span>→</span></a>' +
+        '<a class="ob-wa-opt" style="background:#FFF7ED;border-color:#FDBA74;color:#9A3412;" href="' + wa(WA_MAIN.intl, odmWaMsg) + '" target="_blank"><div>🏭 ' + tx("Private-Label ODM Inquiry", "Konsultasi Produksi Merek Sendiri (ODM)") + '<small style="color:#C2410C;">Turnkey by sisPet Inc. • 50g to 8.5kg</small></div></a>' +
+        '<a class="ob-wa-opt" href="' + wa(WA_MAIN.intl, "Hello sisPet Inc., please share B2B Wholesale terms for " + B.brandName + " (" + skuCount + " SKUs).") + '" target="_blank"><div>' + tx("B2B Wholesale Offer Sheet", "Offer Sheet Distribusi B2B") + '<small>WA Main: ' + WA_MAIN.display + '</small></div></a>' +
+        '<a class="ob-wa-opt" href="' + wa(WA_SUB.intl, "Hello PT. SISTAR Indonesia, I would like to inquire about " + B.brandName + ".") + '" target="_blank"><div>' + tx("Secondary Support Line", "Layanan Mitra WA Kedua") + '<small>WA Line 2: ' + WA_SUB.display + '</small></div></a>' +
       '</div></div>' +
       '<button type="button" class="ob-wa-fab" id="ob-wa-btn">💬 WhatsApp</button>';
     document.body.appendChild(w);

@@ -81,7 +81,7 @@
             '<strong>' + tx("Turnkey Private-Label ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Produce your own dog food brand on this 12-SKU Korean FMIS fresh-meat line (6.5mm–13mm, 50g–8.5kg).", "Produksi merek pakan anjing Anda di lini daging segar FMIS Korea ini (6.5mm–13mm, 50g–8.5kg).") +
           '</div>' +
-          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Specs →", "Spesifikasi ODM →") + '</a>' +
+          '<a class="odm-btn" href="./b2b-odm.html">' + tx("ODM Specs", "Spesifikasi ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -128,7 +128,7 @@
               '</div>' +
             '</div>' +
             '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.8px;font-weight:800;">' +
-              '<a href="' + pdpHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Full Technical Datasheet →", "Lembar Teknis Lengkap →") + '</a>' +
+              '<a href="' + pdpHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Full Technical Datasheet", "Lembar Teknis Lengkap") + '</a>' +
               '<span style="font-family:var(--ob-font-mono);font-size:10.5px;color:#065F46;background:#ECFDF5;padding:3px 7px;border-radius:5px;">50g–8.5kg</span>' +
             '</div>' +
           '</div>' +
@@ -211,9 +211,9 @@
             '<h1>' + B.brandName + ' — <em>' + tx(B.taglineEn, B.taglineId) + '</em></h1>' +
             '<p>' + tx("Twelve targeted canine longevity recipes presented in dignified US-benchmarked commercial packaging and manufactured in South Korea via FMIS fresh-meat extrusion (0% rendered meat-meal, 0% synthetic preservatives) across 6.5mm Puppy, 7.5mm Small, 8.0mm Regular, and 13.0mm Large Bite geometries. Ready for B2B distribution or turnkey ODM by sisPet Inc.", "Dua belas resep fungsional umur panjang anjing dalam kemasan komersial berwibawa berstandar Amerika Serikat—diproduksi di Korea Selatan melalui ekstrusi daging segar FMIS (0% meat-meal) dengan ukuran kibble 6.5mm Puppy hingga 13.0mm Large Bite. Siap untuk distribusi B2B maupun produksi merek sendiri (ODM) bersama sisPet Inc.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#sku-packages">' + tx("Inspect All 12 Packaged SKUs ↓", "Lihat 12 Kemasan Produk ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="#us-archetypes">' + tx("4 US Packaging Architectures ↓", "4 Arsitektur Kemasan AS ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./manufacturing-facility.html">🏭 ' + tx("Korean ODM &amp; Facility Whitepaper →", "Panduan ODM &amp; Pabrik Korea →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#sku-packages">' + tx("Inspect All 12 Packaged SKUs", "Lihat 12 Kemasan Produk") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="#us-archetypes">' + tx("4 US Packaging Architectures", "4 Arsitektur Kemasan AS") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./manufacturing-facility.html">🏭 ' + tx("Korean ODM &amp; Facility Whitepaper", "Panduan ODM &amp; Pabrik Korea") + '</a>' +
             '</div>' +
           '</div>' +
           '<div class="dg-hero-pedestal">' +
@@ -235,7 +235,7 @@
             '<span class="dg-eyebrow">COMPLETE 12-SKU CANINE LINEUP • CLICK ANY PACKAGE TO ZOOM</span>' +
             '<h2 class="dg-title">' + tx("Twelve Canine Prescriptions — <em>Matched by Health Condition &amp; Jaw Size</em>", "Dua Belas Resep Fungsional Anjing — <em>Sesuai Fokus Kesehatan &amp; Ukuran Rahang</em>") + '</h2>' +
           '</div>' +
-          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Open Filterable Matrix &amp; Multi-SKU Quote Tray →", "Buka Filter &amp; Tabel Perbandingan 12 SKU →") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./shop.html">' + tx("Open Filterable Matrix &amp; Multi-SKU Quote Tray", "Buka Filter &amp; Tabel Perbandingan 12 SKU") + '</a>' +
         '</div>' +
         '<div class="ob-grid-3">' + allCards + '</div>' +
       '</div></section>' +
@@ -419,7 +419,7 @@
         siblingBarHtml =
           '<div class="dg-sibling-bar">' +
             '<span>🦷 ' + tx(m.siblingTextEn, m.siblingTextId) + '</span>' +
-            '<a href="./product__' + sib.slug + '.html">' + sib.code + ' — ' + tx(sib.nameEn, sib.nameId) + ' →</a>' +
+            '<a href="./product__' + sib.slug + '.html">' + sib.code + ' — ' + tx(sib.nameEn, sib.nameId) + '</a>' +
           '</div>';
       }
     }
@@ -550,7 +550,7 @@
 
             '<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:10px;">' +
               '<a class="ob-btn ob-btn-wa" href="' + P.waMain(briefMsg) + '" target="_blank">💬 ' + (pdpTrack==="odm" ? tx("Request ODM Quote (WA)", "Konsultasi ODM (WA)") : tx("Request B2B Offer Sheet", "Minta Offer Sheet B2B")) + '</a>' +
-              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=' + pdpTrack + '&sku=' + sku.code + '">' + tx("Configure Full Brief →", "Susun Brief Lengkap →") + '</a>' +
+              '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=' + pdpTrack + '&sku=' + sku.code + '">' + tx("Configure Full Brief", "Susun Brief Lengkap") + '</a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -590,7 +590,7 @@
         '<div style="margin-top:46px;">' +
           '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:18px;">' +
             '<h3 style="margin:0;font-size:22px;font-weight:800;color:var(--ob-navy);">' + tx("Explore Related Packaged Canine Prescriptions", "Jelajahi Kemasan Resep Fungsional Forever-Young Lainnya") + '</h3>' +
-            '<a href="./shop.html" style="color:var(--ob-brand);font-weight:800;text-decoration:none;">' + tx("View All 12 Formulas →", "Lihat Semua 12 Formula →") + '</a>' +
+            '<a href="./shop.html" style="color:var(--ob-brand);font-weight:800;text-decoration:none;">' + tx("View All 12 Formulas", "Lihat Semua 12 Formula") + '</a>' +
           '</div>' +
           '<div class="ob-grid-3">' + otherCards + '</div>' +
         '</div>' +
@@ -682,8 +682,8 @@
         '<h1>' + tx("Korean Canine Pet Food ODM Engineering &amp; <em>HACCP / ISO 9001 Cleanroom Facility</em>", "Rekayasa Manufaktur ODM Pakan Anjing Korea &amp; <em>Fasilitas Ruang Bersih HACCP / ISO 9001</em>") + '</h1>' +
         '<p style="max-width:880px;margin:0 0 20px;">' + tx("sisPet Inc. (*sc- sistar company) provides turnkey Korean private-label dog food manufacturing across 12 proven functional bases and 4 breed-matched kibble sizes—uniting FMIS fresh-meat extrusion, vacuum bio-active coating, Two-Bowl palatability validation, and Team RA compliance.", "sisPet Inc. (*sc- sistar company) menyediakan manufaktur ODM pakan anjing Korea secara turnkey dengan 12 basis formula teruji dan 4 ukuran kibble—memadukan ekstrusi daging segar FMIS, vacuum coating, uji makan Two-Bowl, serta kepatuhan Team RA.") + '</p>' +
         '<div class="ob-btn-row">' +
-          '<a class="ob-btn ob-btn-gold" href="#odm-turnkey">🏭 ' + tx("7-Step Turnkey ODM Roadmap ↓", "7 Tahap Produksi ODM ↓") + '</a>' +
-          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Start Custom Canine ODM Brief →", "Mulai Proyek ODM Anjing →") + '</a>' +
+          '<a class="ob-btn ob-btn-gold" href="#odm-turnkey">🏭 ' + tx("7-Step Turnkey ODM Roadmap", "7 Tahap Produksi ODM") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">' + tx("Start Custom Canine ODM Brief", "Mulai Proyek ODM Anjing") + '</a>' +
         '</div>' +
       '</div></section>' +
 
@@ -703,7 +703,7 @@
         '</div>' +
         '<div class="dg-odm-step-grid" style="margin-bottom:28px;">' + roadmapSteps + '</div>' +
         '<div class="ob-btn-row">' +
-          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom Canine ODM Project →", "Susun Proyek ODM Anjing →") + '</a>' +
+          '<a class="ob-btn ob-btn-orange" href="./contact-us.html?mode=odm">🏭 ' + tx("Configure Custom Canine ODM Project", "Susun Proyek ODM Anjing") + '</a>' +
           '<a class="ob-btn ob-btn-wa" href="' + P.waMain("Hello sisPet Inc., we want to discuss a Custom Private-Label Dog Food ODM project referencing Forever-Young Dog (FYD-01~12).") + '" target="_blank">💬 WhatsApp ODM Desk (081 394 411 002)</a>' +
         '</div>' +
       '</div></section>';

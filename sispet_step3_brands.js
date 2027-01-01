@@ -47,8 +47,8 @@
       bioFocusEn: "Taurine ≥ 0.24% · Controlled Mg · Dual Fiber & Cranberry PACs",
       bioFocusId: "Taurin ≥ 0.24% · Kontrol Mg · Serat Ganda & Cranberry PACs",
       href: "./scarlettthecat/index.html",
-      linkEn: "Visit Scarlett the Cat Portal →",
-      linkId: "Buka Portal Scarlett the Cat →"
+      linkEn: "Visit Scarlett the Cat Portal",
+      linkId: "Buka Portal Scarlett the Cat"
     },
     {
       match: "forever",
@@ -61,8 +61,8 @@
       bioFocusEn: "Glucosamine/Mussel · Ginsenosides · CoQ10 · 6.5mm–13mm Dies",
       bioFocusId: "Glukosamin/Kerang Hijau · Ginsenosida · CoQ10 · Kibble 6.5–13mm",
       href: "./foreveryoungdog/index.html",
-      linkEn: "Visit Forever-Young Dog Portal →",
-      linkId: "Buka Portal Forever-Young Dog →"
+      linkEn: "Visit Forever-Young Dog Portal",
+      linkId: "Buka Portal Forever-Young Dog"
     },
     {
       match: "n.b.s",
@@ -75,8 +75,8 @@
       bioFocusEn: "ME Calorie Partition · Chelated Zn/Cu/Mn/Se · Vacuum Lipid Infusion",
       bioFocusId: "Partisi Kalori ME · Mineral Khelat Organik · Infiltrasi Lipid Vakum",
       href: "./solutions.html",
-      linkEn: "Explore Nutritional Solutions →",
-      linkId: "Lihat Solusi Sains Nutrisi →"
+      linkEn: "Explore Nutritional Solutions",
+      linkId: "Lihat Solusi Sains Nutrisi"
     },
     {
       match: "botanical",
@@ -89,8 +89,8 @@
       bioFocusEn: "pH 6.5–7.5 Epidermal Buffer · Bisabolol & Aloe Polysaccharides",
       bioFocusId: "Penyangga pH Kulit 6.5–7.5 · Bisabolol & Polisakarida Aloe",
       href: "./contact.html",
-      linkEn: "Inquire for Salon & Retail Supply →",
-      linkId: "Konsultasi Pasokan Salon & Ritel →"
+      linkEn: "Inquire for Salon & Retail Supply",
+      linkId: "Konsultasi Pasokan Salon & Ritel"
     },
     {
       match: "clinical",
@@ -103,8 +103,8 @@
       bioFocusEn: "Measured Oral Dosing · Renal, Hepatic, Urinary & GI Adjuncts",
       bioFocusId: "Dosis Oral Terukur · Pendamping Ginjal, Hati, Kemih & Pencernaan",
       href: "./contact.html",
-      linkEn: "Inquire for Veterinary Clinic Supply →",
-      linkId: "Konsultasi Pasokan Klinik Hewan →"
+      linkEn: "Inquire for Veterinary Clinic Supply",
+      linkId: "Konsultasi Pasokan Klinik Hewan"
     },
     {
       match: "ayurvedic",
@@ -117,8 +117,8 @@
       bioFocusEn: "Curcuminoids · Neem Limonoids · Tropical Derma Calming",
       bioFocusId: "Kurkuminoid · Limonoid Neem · Penenang Kulit Iklim Tropis",
       href: "./contact.html",
-      linkEn: "Inquire for Spa & Grooming Programs →",
-      linkId: "Konsultasi Program Spa Grooming →"
+      linkEn: "Inquire for Spa & Grooming Programs",
+      linkId: "Konsultasi Program Spa Grooming"
     },
     {
       match: "iruka",
@@ -131,8 +131,8 @@
       bioFocusEn: "Clinical-Salon Workflow · Certified Derma-Grooming Protocol",
       bioFocusId: "Sinergi Klinik-Salon · Protokol Grooming Dermatologis",
       href: "./partnership.html",
-      linkEn: "Explore Tri-Channel Partnership →",
-      linkId: "Pelajari Kemitraan Tri-Channel →"
+      linkEn: "Explore Tri-Channel Partnership",
+      linkId: "Pelajari Kemitraan Tri-Channel"
     },
     {
       match: "dazzle",
@@ -145,8 +145,8 @@
       bioFocusEn: "5mm Crisp & Moist-Tender Textures · Korean Pear & Synbiotics",
       bioFocusId: "Tekstur Mikro 5mm & Soft Lembut · Pir Korea & Sinbiotik",
       href: "./dazzle/index.html",
-      linkEn: "Visit DAZZLE Brand Portal →",
-      linkId: "Buka Portal Brand DAZZLE →"
+      linkEn: "Visit DAZZLE Brand Portal",
+      linkId: "Buka Portal Brand DAZZLE"
     },
     {
       match: "ca korea",
@@ -159,8 +159,8 @@
       bioFocusEn: "Grain-Free Kibble · Meat Jerky Treats · Retail to Breeder Formats",
       bioFocusId: "Kibble Grain-Free · Camilan Jerky · Format Ritel hingga Breeder",
       href: "./ca-korea/index.html",
-      linkEn: "Visit CA KOREA (28 SKUs) Portal →",
-      linkId: "Buka Portal CA KOREA (28 SKU) →"
+      linkEn: "Visit CA KOREA (28 SKUs) Portal",
+      linkId: "Buka Portal CA KOREA (28 SKU)"
     }
   ];
 
@@ -229,7 +229,7 @@
             '<td>' + brandTitle + '</td>' +
             '<td>' + tx(sp.catEn.replace(/^[0-9]+\s*·\s*/, ""), sp.catId.replace(/^[0-9]+\s*·\s*/, "")) + '</td>' +
             '<td>' + tx(sp.bioFocusEn, sp.bioFocusId) + '</td>' +
-            '<td><a class="b3-single-link" style="font-size:12.5px;border-bottom-width:1px;" href="' + sp.href + '">' + tx("Open →", "Buka →") + '</a></td>' +
+            '<td><a class="b3-single-link" style="font-size:12.5px;border-bottom-width:1px;" href="' + sp.href + '">' + tx("Open", "Buka") + '</a></td>' +
           '</tr>';
       }
 

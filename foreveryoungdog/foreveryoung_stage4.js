@@ -43,7 +43,7 @@
             '<strong>' + tx("Custom Private-Label / ODM by sisPet Inc.", "Produksi Merek Sendiri (ODM) oleh sisPet Inc.") + '</strong><br>' +
             tx("Want your own brand on this 12-SKU Korean human-grade canine formula line? sisPet Inc. manufactures it turnkey.", "Ingin merek Anda sendiri diproduksi dengan lini 12 formula anjing Korea ini? sisPet Inc. memproduksinya secara turnkey.") +
           '</div>' +
-          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("ODM Desk →", "Meja ODM →") + '</a>' +
+          '<a class="odm-btn" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">' + tx("ODM Desk", "Meja ODM") + '</a>' +
         '</div>' +
       '</div>'
     );
@@ -59,7 +59,7 @@
         '</div>' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
           '<span><strong>Concept A:</strong> ' + tx("Deep Forest Emerald Matte Zipper Pouch (1kg Reference)", "Pouch Zipper Hijau Emerald Matte (Referensi 1kg)") + '</span>' +
-          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Inspect Lab →", "Detail Konsep →") + '</a>' +
+          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Inspect Lab", "Detail Konsep") + '</a>' +
         '</div>'
       );
     }
@@ -72,7 +72,7 @@
         '</div>' +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
           '<span><strong>Concept B:</strong> ' + tx("Warm Ivory &amp; Botanical Green N.B.S. Clinical Pouch", "Desain Klasik Ivory &amp; Hijau Botani N.B.S.") + '</span>' +
-          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Compare A vs B →", "Bandingkan A & B →") + '</a>' +
+          '<a href="./brand-story.html#concept-lab" style="color:var(--ob-gold);font-weight:700;text-decoration:none;white-space:nowrap;">' + tx("Compare A vs B", "Bandingkan A & B") + '</a>' +
         '</div>'
       );
     }
@@ -83,7 +83,7 @@
       '<div class="fy-mini-12grid">' + miniImgs + '</div>' +
       '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:#E2E8F0;">' +
         '<span>' + tx("12 Functional Color-Coded Concept Pouches (Customizable for ODM)", "12 Warna Konsep Kemasan Fungsional (Dapat Dikustomisasi ODM)") + '</span>' +
-        '<a href="#lineup-showcase" style="color:var(--ob-gold);font-weight:700;text-decoration:none;">' + tx("See All 12 ↓", "Lihat 12 SKU ↓") + '</a>' +
+        '<a href="#lineup-showcase" style="color:var(--ob-gold);font-weight:700;text-decoration:none;">' + tx("See All 12", "Lihat 12 SKU") + '</a>' +
       '</div>'
     );
   }
@@ -161,7 +161,7 @@
                 '</div>' +
               '</div>' +
               '<div style="padding-top:11px;border-top:1px dashed var(--ob-border);display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;">' +
-                '<a href="' + skuHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Nutritional Matrix →", "Matriks Nutrisi →") + '</a>' +
+                '<a href="' + skuHref + '" style="color:var(--ob-brand);text-decoration:none;">' + tx("Nutritional Matrix", "Matriks Nutrisi") + '</a>' +
                 '<a href="' + skuWa + '" target="_blank" rel="noopener" style="color:var(--ob-wa);text-decoration:none;">💬 ' + tx("B2B / ODM Quote", "Penawaran B2B/ODM") + '</a>' +
               '</div>' +
             '</div>' +
@@ -193,8 +193,8 @@
             '<h1>' + tx("Forever-Young Dog — <em>The Art of Eternal Canine Vitality</em>", "Forever-Young Dog — <em>Seni Vitalitas &amp; Umur Panjang Anjing</em>") + '</h1>' +
             '<p>' + tx("Rooted in Korean restorative pet nutrition ('Daily Food as Preventative Care') and calibrated under SISTAR's N.B.S. (Nutri Balance System). Crafted with fresh human-grade deboned duck, chicken, lamb, and raw salmon—with no meat-meal by-products or synthetic preservatives—across 12 functional formulas and dual kibble sizes (~8mm &amp; ~13mm Large Bite).", "Berakar pada sains nutrisi restoratif Korea dan terkalibrasi melalui N.B.S. (Nutri Balance System). Dibuat dengan daging bebek, ayam, domba, dan salmon segar berstandar pangan—tanpa meat-meal maupun pengawet sintetis—dalam 12 formula fungsional termasuk pilihan ~8mm &amp; ~13mm Large Bite.") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#lineup-showcase">' + tx("Explore 12 Canine SKUs ↓", "Jelajahi 12 SKU Anjing ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="./brand-story.html">' + tx("Concept Design &amp; N.B.S. Story →", "Desain Konsep &amp; Kisah N.B.S. →") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#lineup-showcase">' + tx("Explore 12 Canine SKUs", "Jelajahi 12 SKU Anjing") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="./brand-story.html">' + tx("Concept Design &amp; N.B.S. Story", "Desain Konsep &amp; Kisah N.B.S.") + '</a>' +
               '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">🏭 ' + tx("Commission Custom ODM", "Pesan Produksi ODM") + '</a>' +
             '</div>' +
           '</div>' +
@@ -229,7 +229,7 @@
           '<h2 class="fy-sec-title">' + tx("Replacing Rendered Meat-Meals with <em>Fresh Meat &amp; Oriental Superfoods</em>", "Menggantikan Tepung Hasil Sampingan dengan <em>Daging Segar &amp; Superfood</em>") + '</h2>' +
           '<p class="fy-sec-desc" style="margin-bottom:18px;">' + tx("From fragile toy-breed patellas and tear stains to large-breed hip load and senior 7+ cognitive vitality, Forever-Young Dog pairs fresh food-grade meats with New Zealand green-lipped mussel, Korean red ginseng, marigold lutein, and 3rd-gen synbiotics.", "Mulai dari perlindungan sendi lutut (patella) dan noda air mata anjing ras kecil hingga penopang pinggul anjing ras besar dan vitalitas senior 7+, Forever-Young Dog memadukan daging segar dengan kerang hijau, ginseng merah Korea, lutein, serta sinbiotik.") + '</p>' +
           '<div class="ob-btn-row">' +
-            '<a class="ob-btn ob-btn-outline" href="./brand-story.html">' + tx("Explore N.B.S. Longevity Lab &amp; Concept Pouches →", "Pelajari Sains N.B.S. &amp; Desain Konsep →") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./brand-story.html">' + tx("Explore N.B.S. Longevity Lab &amp; Concept Pouches", "Pelajari Sains N.B.S. &amp; Desain Konsep") + '</a>' +
           '</div>' +
         '</div>' +
         '<div><img src="./storage/canine-humangrade-comparison.svg" alt="Human-Grade Canine Comparison" style="width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 14px 34px -12px rgba(11,31,58,0.12);"></div>' +
@@ -259,13 +259,13 @@
                 tx("Partner with PT. SISTAR Indonesia for wholesale B2B distribution (50g VadeMecum trial sachets up to 8.5kg kennel bags), or work directly with sisPet Inc. (*sc- sistar company) to produce your own private-label dog food brand at our partnered Korean HACCP &amp; ISO 9001 facility.", "Bermitra dengan PT. SISTAR Indonesia untuk distribusi grosir B2B (sachet sampel 50g hingga bulk kennel 8.5kg), atau kembangkan merek pakan anjing eksklusif Anda sendiri bersama sisPet Inc. di fasilitas mitra Korea bersertifikat HACCP &amp; ISO 9001.") +
               '</p>' +
             '</div>' +
-            '<a class="ob-btn ob-btn-gold" href="../proposals.html">🔥 ' + tx("View SISTAR Fair B2B Perks ↗", "Lihat Promo SISTAR Fair ↗") + '</a>' +
+            '<a class="ob-btn ob-btn-gold" href="../proposals.html">🔥 ' + tx("View SISTAR Fair B2B Perks", "Lihat Promo SISTAR Fair") + '</a>' +
           '</div>' +
           '<div class="fy-pack-tier-grid">' + packBoxes + '</div>' +
           '<div class="ob-btn-row">' +
             '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank" rel="noopener">🏭 ' + tx("Request Custom ODM Proposal (WhatsApp)", "Minta Proposal Produksi ODM (WA)") + '</a>' +
             '<a class="ob-btn ob-btn-wa" href="' + P.waMain(b2bMsg) + '" target="_blank" rel="noopener">💬 ' + tx("Request Forever-Young B2B Offer Sheet", "Minta Offer Sheet B2B Forever-Young") + '</a>' +
-            '<a class="ob-btn ob-btn-glass" href="../scarlettthecat/index.html">🐾 ' + tx("Sister Brand: Scarlett the Cat ↗", "Brand Saudara: Scarlett the Cat ↗") + '</a>' +
+            '<a class="ob-btn ob-btn-glass" href="../scarlettthecat/index.html">🐾 ' + tx("Sister Brand: Scarlett the Cat", "Brand Saudara: Scarlett the Cat") + '</a>' +
           '</div>' +
         '</div>' +
       '</div></section>' +
@@ -338,7 +338,7 @@
     var matrixRows = B.skus.map(function (s) {
       var kb = getKibbleTag(s);
       var nameCell = (window.__FY_BUILT_FILES && window.__FY_BUILT_FILES.indexOf("product__" + s.slug + ".html") !== -1)
-        ? '<a href="./product__' + s.slug + '.html" style="color:var(--ob-brand);text-decoration:underline;">' + tx(s.nameEn, s.nameId) + ' →</a>'
+        ? '<a href="./product__' + s.slug + '.html" style="color:var(--ob-brand);text-decoration:underline;">' + tx(s.nameEn, s.nameId) + '</a>'
         : tx(s.nameEn, s.nameId);
       return (
         '<tr>' +
@@ -363,8 +363,8 @@
             '<h1>' + tx("Concept Design Lab &amp; <em>N.B.S. Canine Longevity Science</em>", "Laboratorium Desain Konsep &amp; <em>Sains Vitalitas Anjing N.B.S.</em>") + '</h1>' +
             '<p>' + tx("Explore how sisPet Inc. (*sc- sistar company) unites Korea's human-grade restorative canine nutrition with refined packaging concepts and breed-tailored kibble sizes—available for B2B distribution and turnkey private-label ODM.", "Pelajari bagaimana sisPet Inc. (*sc- sistar company) menyatukan nutrisi anjing human-grade Korea dengan konsep kemasan elegan serta ukuran kibble sesuai ras—siap untuk distribusi B2B maupun produksi merek sendiri (ODM).") + '</p>' +
             '<div class="ob-btn-row">' +
-              '<a class="ob-btn ob-btn-gold" href="#concept-lab">' + tx("Package Concept Preview ↓", "Pratinjau Konsep Kemasan ↓") + '</a>' +
-              '<a class="ob-btn ob-btn-glass" href="#spec-matrix">' + tx("12-SKU Nutritional Matrix ↓", "Tabel Perbandingan 12 SKU ↓") + '</a>' +
+              '<a class="ob-btn ob-btn-gold" href="#concept-lab">' + tx("Package Concept Preview", "Pratinjau Konsep Kemasan") + '</a>' +
+              '<a class="ob-btn ob-btn-glass" href="#spec-matrix">' + tx("12-SKU Nutritional Matrix", "Tabel Perbandingan 12 SKU") + '</a>' +
               '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank">🏭 ' + tx("Customize for Your Brand", "Kustomisasi Merek ODM") + '</a>' +
             '</div>' +
           '</div>' +
@@ -444,7 +444,7 @@
         '</div>' +
         '<div class="ob-btn-row" style="margin-top:24px;">' +
           '<a class="ob-btn ob-btn-orange" href="' + P.waMain(odmMsg) + '" target="_blank">🏭 ' + tx("Discuss Custom ODM / B2B Supply via WhatsApp", "Konsultasi Produksi ODM / Suplai B2B via WA") + '</a>' +
-          '<a class="ob-btn ob-btn-outline" href="./index.html">← ' + tx("Back to Forever-Young Flagship Home", "Kembali ke Beranda Forever-Young") + '</a>' +
+          '<a class="ob-btn ob-btn-outline" href="./index.html">' + tx("Back to Forever-Young Flagship Home", "Kembali ke Beranda Forever-Young") + '</a>' +
         '</div>' +
       '</div></section>';
 

@@ -19,7 +19,7 @@ window.SP_TRANSLATIONS_ID = {
   "Crude Fiber": "Serat Kasar",
   "Moisture": "Kadar Air",
   "Brochures : Dazzle": "Brochures : Dazzle",
-  "Open Page ->": "Buka Halaman ->",
+  "Open Page": "Buka Halaman",
   "Enlarge Image": "Perbesar Gambar",
   "Skip to content": "Langsung ke konten",
   "Home": "Beranda",
@@ -350,7 +350,7 @@ window.SP_TRANSLATIONS_ID = {
   "*SC - SISTAR COMPANY &bull; SISPET": "*SC - SISTAR COMPANY &bull; SISPET",
   "SISPet — Petfood & General Care": "SISPet — Pakan & Perawatan Umum Hewan Kesayangan",
   "Official companion animal nutrition and pet care portal operated with PT. SISTAR Indonesia, featuring Dazzle Petfood distribution and partner inquiry support.": "Portal resmi nutrisi dan perawatan hewan kesayangan yang dikelola bersama PT. SISTAR Indonesia, menghadirkan distribusi Dazzle Petfood serta layanan konsultasi kemitraan.",
-  "Brochures : Dazzle &rarr;": "Brosur : Dazzle &rarr;",
-  "Dazzle Petfood Catalog &nearr;": "Katalog Dazzle Petfood &nearr;",
+  "Brochures : Dazzle": "Brosur : Dazzle",
+  "Dazzle Petfood Catalog": "Katalog Dazzle Petfood",
   "sispet@sistarcompany.com": "sispet@sistarcompany.com"
 };

@@ -42,7 +42,7 @@
           '</div>' +
           '<div class="ob-btn-row">' +
             bulletinBtnHtml() +
-            '<a class="ob-btn ob-btn-outline" href="./b2b-odm.html">' + tx("View Assortment &amp; ODM Guide →", "Lihat Panduan Kurasi &amp; ODM →") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./b2b-odm.html">' + tx("View Assortment &amp; ODM Guide", "Lihat Panduan Kurasi &amp; ODM") + '</a>' +
           '</div>' +
         '</div>' +
         '<div class="usm-diagram-card">' +
@@ -108,7 +108,7 @@
           '</p>' +
           '<div class="ob-btn-row">' +
             bulletinBtnHtml() +
-            '<a class="ob-btn ob-btn-outline" href="./manufacturing-facility.html">' + tx("Test-and-Hold Safety Specs →", "Standar Keamanan Pabrik →") + '</a>' +
+            '<a class="ob-btn ob-btn-outline" href="./manufacturing-facility.html">' + tx("Test-and-Hold Safety Specs", "Standar Keamanan Pabrik") + '</a>' +
           '</div>' +
         '</div>' +
         '<div class="usm-diagram-card">' +
@@ -264,7 +264,7 @@
         '<div style="font-size:13px;font-weight:700;">📄 <strong>' + B.brandName + '</strong> — ' + tx("Executive Technical Bulletin &amp; B2B / ODM Deal Summary (A4 / Letter Print-Ready)", "Ringkasan Teknis Eksekutif &amp; Proposal B2B / ODM (Siap Cetak PDF)") + '</div>' +
         '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
           '<button type="button" class="ob-btn ob-btn-gold" style="min-height:38px;padding:6px 16px;" onclick="window.print()">🖨️ ' + tx("Print / Save as PDF", "Cetak / Simpan PDF") + '</button>' +
-          '<a class="ob-btn ob-btn-glass" style="min-height:38px;padding:6px 14px;" href="./index.html">← ' + tx("Back to Overview", "Kembali ke Ikhtisar") + '</a>' +
+          '<a class="ob-btn ob-btn-glass" style="min-height:38px;padding:6px 14px;" href="./index.html">' + tx("Back to Overview", "Kembali ke Ikhtisar") + '</a>' +
         '</div>' +
       '</div></div>' +
 

@@ -98,7 +98,7 @@
     }).join("");
 
     var mobNavHtml = navItems.map(function (item) {
-      return '<a href="./' + item.file + '"><span>' + item.label + '</span><span>→</span></a>';
+      return '<a href="./' + item.file + '"><span>' + item.label + '</span></a>';
     }).join("");
 
     var oldHdr = document.getElementById("corp-unified-header");
@@ -118,7 +118,7 @@
           '<div class="corp-top-links">' +
             '<a href="' + m.domains.sistar + '" target="_blank" rel="noopener">sistarcompany.com</a>' +
             '<a href="' + m.domains.medix + '" target="_blank" rel="noopener">sistar-medix</a>' +
-            '<a href="' + m.domains.dazzle + '">DAZZLE Portal ↗</a>' +
+            '<a href="' + m.domains.dazzle + '">DAZZLE Portal</a>' +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -136,7 +136,7 @@
             '<button type="button" class="corp-lang-btn' + (currentLang === "en" ? " is-active" : "") + '" data-set-lang="en">EN</button>' +
             '<button type="button" class="corp-lang-btn' + (currentLang === "id" ? " is-active" : "") + '" data-set-lang="id">ID</button>' +
           '</div>' +
-          '<a class="corp-hdr-cta" href="./contact.html">' + ui.hdrCta + ' →</a>' +
+          '<a class="corp-hdr-cta" href="./contact.html">' + ui.hdrCta + '</a>' +
           '<button type="button" class="corp-mob-btn" id="corp-mob-toggle" aria-label="Open Menu">☰</button>' +
         '</div>' +
       '</div>';
@@ -236,7 +236,7 @@
             '<div class="corp-ftr-meta">' +
               '<small>Portal Domains</small>' +
               '<a href="' + m.domains.sispet + '">sispet.sistarcompany.com</a><br>' +
-              '<a href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">PT. SISTAR Indonesia Profile ↗</a>' +
+              '<a href="' + m.domains.ptSistar + '" target="_blank" rel="noopener">PT. SISTAR Indonesia Profile</a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -276,16 +276,16 @@
         '</div>' +
         '<div class="corp-wa-body">' +
           '<a class="corp-wa-opt" href="' + waLink(msg1) + '" target="_blank" rel="noopener">' +
-            '<div>' + ui.waOpt1Title + '<small>' + ui.waOpt1Sub + '</small></div><span>→</span>' +
+            '<div>' + ui.waOpt1Title + '<small>' + ui.waOpt1Sub + '</small></div>' +
           '</a>' +
           '<a class="corp-wa-opt" href="' + waLink(msg2) + '" target="_blank" rel="noopener">' +
-            '<div>' + ui.waOpt2Title + '<small>' + ui.waOpt2Sub + '</small></div><span>→</span>' +
+            '<div>' + ui.waOpt2Title + '<small>' + ui.waOpt2Sub + '</small></div>' +
           '</a>' +
           '<a class="corp-wa-opt" href="' + waLink(msg3) + '" target="_blank" rel="noopener">' +
-            '<div>' + ui.waOpt3Title + '<small>' + ui.waOpt3Sub + '</small></div><span>→</span>' +
+            '<div>' + ui.waOpt3Title + '<small>' + ui.waOpt3Sub + '</small></div>' +
           '</a>' +
           '<a class="corp-wa-opt" href="./contact.html" style="background:#EEF2F7;border-color:#CBD5E1;color:#0B1F3A;">' +
-            '<div>' + (currentLang === "id" ? "Buka Formulir B2B & ODM Lengkap" : "Open Full B2B & ODM Inquiry Form") + '<small>' + m.email + '</small></div><span>→</span>' +
+            '<div>' + (currentLang === "id" ? "Buka Formulir B2B & ODM Lengkap" : "Open Full B2B & ODM Inquiry Form") + '<small>' + m.email + '</small></div>' +
           '</a>' +
         '</div>' +
       '</div>' +
