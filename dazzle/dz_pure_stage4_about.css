@@ -1,0 +1,440 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 4 Pure Brand Story & CEO Message Styles
+   Pure White Surfaces • Authentic DAZZLE Identity • Zero External Brands
+   ========================================================================== */
+.dza-main {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+
+.dza-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Sub-navigation Tabs (Brand Story <-> CEO Message) */
+.dza-subnav {
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 12px 0;
+}
+
+.dza-subnav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dza-tabs {
+  display: inline-flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dza-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #334155;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  transition: all 0.16s ease;
+}
+.dza-tab:hover {
+  border-color: #162B4C;
+  color: #162B4C;
+}
+.dza-tab.is-current {
+  background: #162B4C;
+  border-color: #162B4C;
+  color: #FFFFFF;
+}
+
+.dza-crumb {
+  font-size: 12.5px;
+  color: #64748B;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.dza-hero {
+  padding: 54px 0 60px;
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.dza-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.dza-kicker {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E3A8A;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.dza-h1 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.18;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.dza-lead {
+  font-size: 15.8px;
+  line-height: 1.76;
+  color: #334155;
+  margin: 0 0 22px;
+}
+
+.dza-quote-pill {
+  background: #FFFFFF;
+  border-left: 4px solid #0284C7;
+  border-top: 1px solid #E2E8F0;
+  border-right: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #162B4C;
+  margin-bottom: 20px;
+}
+
+.dza-visual-frame {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 18px 40px -18px rgba(15, 23, 42, 0.10);
+}
+
+.dza-visual-frame img {
+  width: 100%;
+  max-height: 390px;
+  object-fit: contain;
+  display: block;
+  background: #FFFFFF !important;
+  border-radius: 12px;
+}
+
+.dza-visual-cap {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #F1F5F9;
+  font-size: 12.2px;
+  color: #64748B;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Content Sections */
+.dza-sec {
+  padding: 64px 0;
+  background: #FFFFFF;
+}
+.dza-sec.is-soft {
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.dza-sec-head {
+  max-width: 780px;
+  margin-bottom: 34px;
+}
+
+.dza-h2 {
+  font-size: clamp(23px, 2.6vw, 32px);
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 10px;
+}
+
+.dza-sub {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+  margin: 0;
+}
+
+/* 3 Promises Grid */
+.dza-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.dza-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 10px 24px -14px rgba(15, 23, 42, 0.07);
+}
+
+.dza-card-num {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0284C7;
+  margin-bottom: 8px;
+}
+
+.dza-card h3 {
+  font-size: 18.5px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 10px;
+}
+
+.dza-card p {
+  font-size: 14px;
+  line-height: 1.68;
+  color: #475569;
+  margin: 0;
+}
+
+/* 6 Core Values Matrix */
+.dza-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dza-val-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-top: 3.5px solid #162B4C;
+  border-radius: 16px;
+  padding: 22px;
+}
+.dza-val-card:nth-child(even) {
+  border-top-color: #0284C7;
+}
+
+.dza-val-card h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 8px;
+}
+
+.dza-val-card p {
+  font-size: 13.8px;
+  line-height: 1.66;
+  color: #475569;
+  margin: 0;
+}
+
+/* Generation 1 -> Generation 2 Evolution Table & Split */
+.dza-evo-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.dza-table-wrap {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  overflow-x: auto;
+}
+
+.dza-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.6px;
+}
+
+.dza-table th,
+.dza-table td {
+  padding: 13px 15px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+  vertical-align: top;
+}
+
+.dza-table th {
+  background: #F1F5F9;
+  color: #162B4C;
+  font-weight: 800;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.dza-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* CEO Letter Card */
+.dza-letter-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 34px;
+  align-items: start;
+}
+
+.dza-letter-box {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 22px;
+  padding: 36px 34px;
+  box-shadow: 0 14px 34px -16px rgba(15, 23, 42, 0.09);
+}
+
+.dza-letter-box p {
+  font-size: 15.2px;
+  line-height: 1.82;
+  color: #334155;
+  margin: 0 0 18px;
+}
+
+.dza-letter-sign {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.dza-letter-sign strong {
+  display: block;
+  font-size: 16px;
+  color: #162B4C;
+}
+.dza-letter-sign span {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.dza-side-stack {
+  display: grid;
+  gap: 18px;
+}
+
+/* Authentic Playwright Archive Callout */
+.dza-orig-box {
+  margin-top: 26px;
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+.dza-orig-box h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #162B4C;
+}
+.dza-orig-box p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+}
+.dza-orig-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Gallery Strip */
+.dza-gal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.dza-gal-item {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 12px;
+  height: 195px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dza-gal-item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #FFFFFF !important;
+}
+
+.dza-cta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.dza-btn-navy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: #162B4C;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.dza-btn-navy:hover { background: #0284C7; }
+
+.dza-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  color: #0F172A;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.dza-btn-ghost:hover { border-color: #162B4C; }
+
+@media (max-width: 980px) {
+  .dza-hero-grid, .dza-evo-grid, .dza-letter-layout { grid-template-columns: 1fr; }
+  .dza-grid-3, .dza-values-grid { grid-template-columns: repeat(2, 1fr); }
+  .dza-gal-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .dza-grid-3, .dza-values-grid, .dza-gal-grid { grid-template-columns: 1fr; }
+  .dza-letter-box { padding: 24px 20px; }
+}

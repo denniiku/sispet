@@ -1,3 +1,12 @@
 
 dazzle/_legacy_html_vault/
 dazzle/_backups/
+dazzle/_clean_pool/
+dazzle/_pure_backup*/
+dazzle/_upgrade_backup*/
+dazzle/_audit_*.txt
+dazzle/_playwright_*.json
+dazzle/_playwright_*.txt
+dazzle/_purify_*.json
+dazzle/_stage*.txt
+dazzle/_stage*.html

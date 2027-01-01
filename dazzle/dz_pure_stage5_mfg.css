@@ -1,0 +1,374 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 5 Manufacturing & Ingredients Editorial Styles
+   Pure White Surfaces • Original Webpage Manufacturer Fidelity • Zero Clutter
+   ========================================================================== */
+.dzm-main {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+
+.dzm-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.dzm-hero {
+  padding: 54px 0 60px;
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.dzm-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.dzm-kicker {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E3A8A;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.dzm-h1 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.18;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.dzm-lead {
+  font-size: 15.8px;
+  line-height: 1.76;
+  color: #334155;
+  margin: 0 0 22px;
+}
+
+.dzm-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.dzm-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  font-size: 12px;
+  font-weight: 700;
+  color: #162B4C;
+}
+
+.dzm-hero-media {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 18px 40px -18px rgba(15, 23, 42, 0.10);
+}
+.dzm-hero-media img {
+  width: 100%;
+  max-height: 390px;
+  object-fit: contain;
+  display: block;
+  background: #FFFFFF !important;
+  border-radius: 12px;
+}
+.dzm-media-cap {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #F1F5F9;
+  font-size: 12.2px;
+  color: #64748B;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dzm-sec {
+  padding: 64px 0;
+  background: #FFFFFF;
+}
+.dzm-sec.is-soft {
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.dzm-sec-head {
+  max-width: 800px;
+  margin-bottom: 34px;
+}
+
+.dzm-h2 {
+  font-size: clamp(23px, 2.6vw, 32px);
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 10px;
+}
+
+.dzm-sub {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+  margin: 0;
+}
+
+/* Authentic Playwright Original Manufacturer Record Panel */
+.dzm-orig-panel {
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 12px 30px -16px rgba(15, 23, 42, 0.08);
+}
+
+.dzm-orig-headings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.dzm-orig-hchip {
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: #F1F5F9;
+  color: #162B4C;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.dzm-orig-prose {
+  display: grid;
+  gap: 14px;
+}
+.dzm-orig-prose p {
+  margin: 0;
+  padding: 14px 18px;
+  background: #F8FAFC;
+  border-left: 3.5px solid #162B4C;
+  border-radius: 10px;
+  font-size: 14.6px;
+  line-height: 1.76;
+  color: #1E293B;
+}
+
+.dzm-orig-imgs {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+}
+.dzm-orig-imgcard {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 12px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dzm-orig-imgcard img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #FFFFFF !important;
+}
+
+/* 6 Core Raw Ingredient Architecture Cards */
+.dzm-ing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dzm-ing-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-top: 3.5px solid #0284C7;
+  border-radius: 18px;
+  padding: 24px;
+}
+.dzm-ing-card:nth-child(odd) {
+  border-top-color: #162B4C;
+}
+
+.dzm-ing-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #0284C7;
+  margin-bottom: 8px;
+}
+
+.dzm-ing-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.dzm-ing-card p {
+  margin: 0;
+  font-size: 13.8px;
+  line-height: 1.68;
+  color: #475569;
+}
+
+/* Slow-Baking vs Conventional Extrusion Comparison */
+.dzm-comp-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 26px;
+  align-items: stretch;
+}
+
+.dzm-table-wrap {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  overflow-x: auto;
+}
+
+.dzm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.6px;
+}
+.dzm-table th,
+.dzm-table td {
+  padding: 13px 16px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+  vertical-align: top;
+}
+.dzm-table th {
+  background: #F1F5F9;
+  color: #162B4C;
+  font-weight: 800;
+  font-size: 12.2px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.dzm-table tr:last-child td {
+  border-bottom: none;
+}
+
+.dzm-moisture-box {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 18px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dzm-metric-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.dzm-metric {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+}
+.dzm-metric strong {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  color: #162B4C;
+}
+.dzm-metric span {
+  font-size: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* Visual Gallery */
+.dzm-gal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.dzm-gal-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 12px;
+  height: 205px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dzm-gal-card img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #FFFFFF !important;
+}
+
+.dzm-cta-row {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.dzm-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: #162B4C;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.dzm-btn-primary:hover { background: #0284C7; }
+
+.dzm-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  color: #0F172A;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.dzm-btn-outline:hover { border-color: #162B4C; }
+
+@media (max-width: 980px) {
+  .dzm-hero-grid, .dzm-comp-grid { grid-template-columns: 1fr; }
+  .dzm-ing-grid { grid-template-columns: repeat(2, 1fr); }
+  .dzm-gal-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .dzm-ing-grid, .dzm-gal-grid { grid-template-columns: 1fr; }
+  .dzm-orig-panel { padding: 22px 18px; }
+}

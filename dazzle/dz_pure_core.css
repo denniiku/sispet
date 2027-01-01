@@ -1,0 +1,420 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Pure Brand Editorial Shell & White Surface Enforcement
+   Stage 2 / 10 : Strictly DAZZLE Only • Pure White Product Surfaces
+   ========================================================================== */
+:root {
+  --dzp-bg: #FFFFFF;
+  --dzp-surface: #FFFFFF;
+  --dzp-surface-soft: #F8FAFC;
+  --dzp-surface-warm: #FAFBFD;
+  --dzp-ink: #0F172A;
+  --dzp-ink-body: #334155;
+  --dzp-ink-muted: #64748B;
+  --dzp-navy: #162B4C;
+  --dzp-accent: #F59E0B;
+  --dzp-accent-dk: #D97706;
+  --dzp-green: #15803D;
+  --dzp-sky: #0284C7;
+  --dzp-border: #E2E8F0;
+  --dzp-radius: 18px;
+  --dzp-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08);
+}
+
+html, body {
+  background: #FFFFFF !important;
+  color: var(--dzp-ink) !important;
+  font-family: 'Plus Jakarta Sans', 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Enforce pure white background on all product thumbnails, galleries & cards */
+img,
+.product-gallery img,
+.woocommerce-product-gallery img,
+.dz-card-media,
+.dz-img-box,
+.dz-product-thumb,
+.dz-hero-visual,
+.dzp-white-media,
+[class*="img-wrap"],
+[class*="media-box"],
+[class*="thumb"],
+[class*="visual-card"] {
+  background-color: #FFFFFF !important;
+}
+
+/* Hide any legacy multi-brand / corporate portal headers or floating widgets */
+header:not(#dzp-header),
+footer:not(#dzp-footer),
+.dzr-header,
+.dzr-footer,
+.dzr-topbar,
+.corp-header,
+.corp-footer,
+.sispet-global-header,
+.sispet-global-footer,
+.dz-clean-header,
+.dz-clean-footer,
+[id*="sispet-shell"],
+[class*="wa-fab"],
+[class*="dzr-wa"] {
+  display: none !important;
+}
+
+/* Pure DAZZLE Top Header */
+#dzp-header {
+  position: sticky;
+  top: 0;
+  z-index: 9500;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--dzp-border);
+}
+
+.dzp-topbar {
+  background: #F8FAFC;
+  border-bottom: 1px solid #EEF2F6;
+  font-size: 12px;
+  color: var(--dzp-ink-muted);
+}
+
+.dzp-topbar-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 7px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dzp-promise-pills {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-weight: 600;
+  color: var(--dzp-navy);
+}
+
+.dzp-promise-pills span::before {
+  content: "• ";
+  color: var(--dzp-accent-dk);
+  font-weight: 800;
+}
+.dzp-promise-pills span:first-child::before {
+  content: "";
+}
+
+.dzp-hdr-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.dzp-brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.dzp-brand-logo {
+  height: 44px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
+  background: transparent !important;
+}
+
+.dzp-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dzp-nav-item {
+  position: relative;
+}
+
+.dzp-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dzp-ink);
+  text-decoration: none;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.dzp-nav-link:hover,
+.dzp-nav-link.is-active {
+  background: #F1F5F9;
+  color: var(--dzp-navy);
+}
+
+.dzp-nav-link.is-active {
+  box-shadow: inset 0 0 0 1.5px #CBD5E1;
+}
+
+/* Product Dropdown in Header */
+.dzp-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 280px;
+  padding-top: 8px;
+  z-index: 9600;
+}
+
+.dzp-nav-item:hover .dzp-dropdown,
+.dzp-nav-item:focus-within .dzp-dropdown {
+  display: block;
+}
+
+.dzp-dropdown-card {
+  background: #FFFFFF;
+  border: 1px solid var(--dzp-border);
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: 0 18px 38px -12px rgba(15, 23, 42, 0.14);
+}
+
+.dzp-dropdown-card a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 13.2px;
+  font-weight: 600;
+  color: var(--dzp-ink);
+  text-decoration: none;
+}
+
+.dzp-dropdown-card a:hover {
+  background: #F8FAFC;
+  color: var(--dzp-sky);
+}
+
+.dzp-dropdown-group {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dzp-ink-muted);
+  padding: 8px 12px 4px;
+}
+
+/* Language Switcher & Mobile Menu Button */
+.dzp-hdr-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dzp-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  background: #F1F5F9;
+  border: 1px solid var(--dzp-border);
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.dzp-lang-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--dzp-ink-muted);
+  text-decoration: none;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dzp-lang-btn.is-active {
+  background: #FFFFFF;
+  color: var(--dzp-navy);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+.dzp-mob-toggle {
+  display: none;
+  padding: 8px 12px;
+  border: 1px solid var(--dzp-border);
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--dzp-ink);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#dzp-mob-drawer {
+  display: none;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--dzp-border);
+  padding: 14px 24px 20px;
+}
+#dzp-mob-drawer.is-open {
+  display: block;
+}
+#dzp-mob-drawer a {
+  display: block;
+  padding: 10px 4px;
+  border-bottom: 1px solid #F1F5F9;
+  color: var(--dzp-ink);
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Pure DAZZLE Footer */
+#dzp-footer {
+  background: #F8FAFC;
+  border-top: 1px solid var(--dzp-border);
+  color: var(--dzp-ink-body);
+  margin-top: 72px;
+}
+
+.dzp-ftr-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 52px 24px 36px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1fr;
+  gap: 32px;
+}
+
+.dzp-ftr-logo {
+  height: 42px;
+  width: auto;
+  max-width: 175px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 14px;
+  background: transparent !important;
+}
+
+.dzp-ftr-desc {
+  font-size: 13.8px;
+  line-height: 1.7;
+  color: var(--dzp-ink-body);
+  margin: 0 0 14px;
+}
+
+.dzp-ftr-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dzp-ftr-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--dzp-border);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--dzp-navy);
+}
+
+.dzp-ftr-col h4 {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--dzp-navy);
+}
+
+.dzp-ftr-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dzp-ftr-col li {
+  margin-bottom: 9px;
+}
+
+.dzp-ftr-col a {
+  color: var(--dzp-ink-body);
+  text-decoration: none;
+  font-size: 13.8px;
+  font-weight: 500;
+}
+
+.dzp-ftr-col a:hover {
+  color: var(--dzp-sky);
+}
+
+.dzp-ftr-bottom {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 18px 24px 28px;
+  border-top: 1px solid var(--dzp-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--dzp-ink-muted);
+}
+
+/* Pure White Image Lightbox */
+#dzp-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(255, 255, 255, 0.97);
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  cursor: zoom-out;
+}
+#dzp-lightbox.is-open {
+  display: flex;
+}
+#dzp-lightbox img {
+  max-width: 92vw;
+  max-height: 90vh;
+  object-fit: contain;
+  background: #FFFFFF !important;
+  border: 1px solid var(--dzp-border);
+  border-radius: 14px;
+  box-shadow: 0 24px 60px -15px rgba(15, 23, 42, 0.18);
+}
+
+/* Shared Pure Editorial Layout Helpers for Stages 3-9 */
+.dzp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 980px) {
+  .dzp-nav { display: none; }
+  .dzp-mob-toggle { display: inline-flex; }
+  .dzp-ftr-inner { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .dzp-ftr-inner { grid-template-columns: 1fr; }
+  .dzp-topbar { display: none; }
+}
