@@ -1,5 +1,5 @@
 window.DAZZLE_STAGE_ASSETS = {
-  "version": "20270102_curated_020482",
+  "version": "20270102_curated_073402",
   "logo": "./storage/brand/dazzle_nav_logo.png",
   "favicon": "./storage/brand/dazzle_favicon_64.png",
   "videos": [
@@ -11,18 +11,6 @@ window.DAZZLE_STAGE_ASSETS = {
   ],
   "slots": {
     "home": [
-      {
-        "name": "01_1_LE_upscale_prime.jpg",
-        "rel": "./storage/scraped/home/images/01_1_LE_upscale_prime.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "03_1_LE_upscale_prime-scaled.jpg",
-        "rel": "./storage/scraped/home/images/03_1_LE_upscale_prime-scaled.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
       {
         "name": "04_1_Banner-chuyen-dong-1.jpg",
         "rel": "./storage/scraped/home/images/04_1_Banner-chuyen-dong-1.jpg",
@@ -56,12 +44,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
         "rel": "./storage/stage01/KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "brochure_hero.png",
-        "rel": "./storage/clean_v2/brochure_hero.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
@@ -106,12 +88,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "01_Pho_xG_DESIGN_Nero_AI_Image_Upscaler_Photo_Face-.jpg",
         "rel": "./storage/scraped/introduction/images/01_Pho_xG_DESIGN_Nero_AI_Image_Upscaler_Photo_Face-.jpg",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "02_Untitled-1.jpg",
-        "rel": "./storage/scraped/introduction/images/02_Untitled-1.jpg",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
