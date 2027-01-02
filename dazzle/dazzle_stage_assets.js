@@ -1,5 +1,5 @@
 window.DAZZLE_STAGE_ASSETS = {
-  "version": "20270102_curated_984051",
+  "version": "20270102_curated_020482",
   "logo": "./storage/brand/dazzle_nav_logo.png",
   "favicon": "./storage/brand/dazzle_favicon_64.png",
   "videos": [
@@ -86,12 +86,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "home_prod5.png",
         "rel": "./storage/clean_v2/home_prod5.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "rev_hero.png",
-        "rel": "./storage/clean_v2/rev_hero.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
