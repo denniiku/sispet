@@ -1,74 +1,55 @@
 /* ==========================================================================
-   DAZZLE Pet Food — Official Brand & Product Showcase Engine (Final v3)
-   - Default Language: Bahasa Indonesia (Ind) + Top-Right Ind | En Toggle
-   - Header: *sc - sistarcompany + Brand Story, Dazzle Dog, Dazzle Cat, sisPet Inc.
-   - Footer: ONLY sistar company, sispet inc., pt. sistar indonesia + 2 emails
-   - Zero Omission: 6 scraped dazzlepetfood.com pages + 100% of attached PDF/PPTs,
-     all stage01 images, all stage01 videos, and PPTX embedded visuals
+   DAZZLE Pet Food — Complete Brand & Product Showcase Engine (Green v5)
+   - Default Indonesian (Ind) + Instant Top-Right Ind | En Toggle
+   - Light Yellow-Green Header/Footer + Bright Green Titles + Exact Nav Logo & Favicon
+   - Footer strictly: sistar company, sispet inc., pt. sistar indonesia, sispet@sistarcompany.com
+   - 100% Content Coverage: 6 scraped pages + 14-page Catalogue PDF + All PPTX Slides + Videos + All DAZZLE Images
    ========================================================================== */
 (function () {
   "use strict";
 
-  var A = window.DAZZLE_ASSETS || { packages: {}, scraped: {}, stage01Images: [], stage01Videos: [], pptxMedia: [] };
-  var STORAGE_KEY = "dazzle_lang_v3";
+  var A = window.DAZZLE_ASSETS || {};
+  var STORAGE_KEY = "dazzle_lang_v5";
 
   function getInitialLang() {
     try {
       var q = new URLSearchParams(window.location.search || "").get("lang");
       if (q === "en" || q === "id") return q;
-      var saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === "en" || saved === "id") return saved;
+      var s = window.localStorage.getItem(STORAGE_KEY);
+      if (s === "en" || s === "id") return s;
     } catch (_) {}
-    return "id"; // Default Bahasa Indonesia ("Ind")
+    return "id";
   }
 
-  var currentLang = getInitialLang();
-
-  function tx(idStr, enStr) {
-    return currentLang === "en" ? (enStr || idStr) : idStr;
-  }
-
-  function setLang(lang) {
-    currentLang = (lang === "en") ? "en" : "id";
-    try { window.localStorage.setItem(STORAGE_KEY, currentLang); } catch (_) {}
-    document.documentElement.setAttribute("lang", currentLang);
+  var lang = getInitialLang();
+  function tx(idStr, enStr) { return lang === "en" ? (enStr || idStr) : idStr; }
+  function setLang(l) {
+    lang = (l === "en") ? "en" : "id";
+    try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
+    document.documentElement.setAttribute("lang", lang);
     renderAll();
   }
+  function pageId() { return document.body.getAttribute("data-dz-page") || "home"; }
 
-  function pageId() {
-    return document.body.getAttribute("data-dz-page") || "home";
-  }
-
-  function uniqUrls(arr) {
-    var out = [];
-    var seen = {};
+  function uniq(arr) {
+    var out = [], seen = {};
     (arr || []).forEach(function (u) {
-      if (u && typeof u === "string" && !seen[u]) {
-        seen[u] = true;
-        out.push(u);
-      }
+      if (u && typeof u === "string" && !seen[u]) { seen[u] = 1; out.push(u); }
     });
     return out;
   }
-
-  function scrapedImgs(key) {
-    return (A.scraped && A.scraped[key] && A.scraped[key].images) ? A.scraped[key].images : [];
-  }
-
-  function allStage01ImgUrls() {
-    return (A.stage01Images || []).map(function (item) { return item.url; });
-  }
-
-  function stage01FilteredUrls(mode) {
-    var list = A.stage01Images || [];
-    return list.filter(function (item) {
-      var n = (item.name || "").toLowerCase();
-      var isCatOnly = /(7761|7763|7764|8275|8287|8288|cat|ocean)/.test(n) && !/kakaotalk/.test(n);
-      var isDogOnly = /(7762|7765|7766|8274|8289|8291|dog|lamb|bronchi|tear)/.test(n) && !/kakaotalk/.test(n);
-      if (mode === "dog") return !isCatOnly;
-      if (mode === "cat") return !isDogOnly;
+  function scrapedImgs(k) { return (A.scraped && A.scraped[k] && A.scraped[k].images) ? A.scraped[k].images : []; }
+  function scrapedTexts(k) { return (A.scraped && A.scraped[k] && A.scraped[k].texts) ? A.scraped[k].texts : []; }
+  function customImgs(k) { return (A.extraPools && A.extraPools.custom && A.extraPools.custom[k]) ? A.extraPools.custom[k] : []; }
+  function stage01Urls(filterMode) {
+    return (A.stage01 || []).filter(function (it) {
+      var n = (it.name || "").toLowerCase();
+      var catOnly = /(7761|7763|7764|8275|8287|8288|cat|ocean)/.test(n) && !/kakaotalk/.test(n);
+      var dogOnly = /(7762|7765|7766|8274|8289|8291|dog|lamb|bronchi|tear)/.test(n) && !/kakaotalk/.test(n);
+      if (filterMode === "dog") return !catOnly;
+      if (filterMode === "cat") return !dogOnly;
       return true;
-    }).map(function (item) { return item.url; });
+    }).map(function (it) { return it.url; });
   }
 
   /* ---------------- HEADER & FOOTER ---------------- */
@@ -85,10 +66,10 @@
             '<a class="dz-sc-link" href="https://sistarcompany.com" target="_blank" rel="noopener">' +
               '<span>*sc</span> - sistarcompany' +
             '</a>' +
-            '<div class="dz-lang-toggle" role="group" aria-label="Language Switcher">' +
-              '<button type="button" class="dz-lang-btn' + (currentLang === "id" ? " is-active" : "") + '" data-set-lang="id">Ind</button>' +
+            '<div class="dz-lang-toggle" role="group" aria-label="Language">' +
+              '<button type="button" class="dz-lang-btn' + (lang === "id" ? " is-active" : "") + '" data-set-lang="id">Ind</button>' +
               '<span class="dz-lang-sep">|</span>' +
-              '<button type="button" class="dz-lang-btn' + (currentLang === "en" ? " is-active" : "") + '" data-set-lang="en">En</button>' +
+              '<button type="button" class="dz-lang-btn' + (lang === "en" ? " is-active" : "") + '" data-set-lang="en">En</button>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -124,61 +105,51 @@
           '</div>' +
           '<div class="dz-footer-mails">' +
             '<a href="mailto:sispet@sistarcompany.com">sispet@sistarcompany.com</a>' +
-            '<a href="mailto:sc@sistarcompany.com">sc@sistarcompany.com</a>' +
           '</div>' +
         '</div>' +
       '</footer>'
     );
   }
 
-  /* ---------------- MEDIA HELPERS ---------------- */
+  /* ---------------- SHARED MEDIA COMPONENTS ---------------- */
   function buildStageGallery(images, stageId, altText) {
-    var list = uniqUrls(images);
-    if (!list.length && A.packages && A.packages.familyLineup7) {
-      list = [A.packages.familyLineup7];
-    }
+    var list = uniq(images);
+    if (!list.length && A.packages && A.packages.familyLineup7) list = [A.packages.familyLineup7];
     var lead = list[0] || "";
-    var thumbs = "";
-    if (list.length > 1) {
-      thumbs = '<div class="dz-stage-thumbs">' + list.slice(0, 14).map(function (u, i) {
-        return '<button type="button" class="dz-stage-tbtn' + (i === 0 ? " is-active" : "") + '" data-stage-target="' + stageId + '" data-stage-src="' + u + '">' +
-          '<img src="' + u + '" alt="' + altText + ' ' + (i + 1) + '" loading="lazy"></button>';
-      }).join("") + '</div>';
-    }
-    return (
-      '<div class="dz-visual-stage">' +
-        '<img id="' + stageId + '" src="' + lead + '" data-dz-zoom="' + lead + '" alt="' + altText + '">' +
-        thumbs +
-      '</div>'
-    );
+    var thumbs = list.length > 1
+      ? '<div class="dz-stage-thumbs">' + list.slice(0, 14).map(function (u, i) {
+          return '<button type="button" class="dz-stage-tbtn' + (i === 0 ? " is-active" : "") + '" data-stage-target="' + stageId + '" data-stage-src="' + u + '"><img src="' + u + '" alt="' + altText + ' ' + (i + 1) + '" loading="lazy"></button>';
+        }).join("") + '</div>'
+      : "";
+    return '<div class="dz-visual-stage"><img id="' + stageId + '" src="' + lead + '" data-dz-zoom="' + lead + '" alt="' + altText + '">' + thumbs + '</div>';
   }
 
-  /* Renders ALL videos in storage\stage01 (zero video omission) */
-  function renderAllVideosSection() {
-    var vids = A.stage01Videos || [];
+  function renderVideosBlock() {
+    var vids = A.videos || [];
     if (!vids.length) return "";
     return vids.map(function (v, idx) {
+      var mediaHtml = v.kind === "youtube"
+        ? '<iframe class="dz-yt-frame" src="' + v.url + '" title="DAZZLE Video" allowfullscreen loading="lazy"></iframe>'
+        : '<video class="dz-video-player" src="' + v.url + '" controls playsinline preload="metadata"></video>';
       return (
         '<div class="dz-video-card"' + (idx > 0 ? ' style="margin-top:22px;"' : '') + '>' +
+          '<div>' + mediaHtml + '</div>' +
           '<div>' +
-            '<video class="dz-video-player" src="' + v.url + '" controls playsinline preload="metadata"></video>' +
-          '</div>' +
-          '<div>' +
-            '<span class="dz-eyebrow">' + tx("REAKSI NYATA ANJING • KELEZATAN DAZZLE", "REAL PET EXCITEMENT • DAZZLE PALATABILITY") + '</span>' +
-            '<h3 style="font-size:24px;font-weight:800;margin:0 0 12px;color:#0F172A;">' +
-              tx("Antusiasme Tak Sabar Menanti Hidangan DAZZLE", "Unmistakable Excitement Waiting for DAZZLE Mealtime") +
+            '<span class="dz-eyebrow">' + tx("VIDEO WAKTU MAKAN NYATA • KELEZATAN DAZZLE", "REAL MEALTIME VIDEO • DAZZLE PALATABILITY") + '</span>' +
+            '<h3 style="font-size:24px;font-weight:800;margin:0 0 12px;color:#189A48;">' +
+              tx("Tatapan Penuh Harap Menanti Hidangan DAZZLE Disajikan", "Eager Eyes Waiting Impatiently for DAZZLE Mealtime") +
             '</h3>' +
             '<p style="font-size:14.8px;color:#334155;margin:0 0 16px;line-height:1.74;">' +
               tx(
-                "Momen nyata anjing kesayangan yang menatap penuh harap menanti porsi DAZZLE disajikan. Teknologi penguat rasa DAZZLE Premix (memperkaya sinyal asam glutamat umami alami 3–4 kali lebih tinggi dibandingkan kibble standar) dan 99,15% lemak hewani murni membuat anjing maupun kucing pemilih langsung jatuh cinta sejak sajian pertama.",
-                "Real moment of an eager companion waiting impatiently for DAZZLE to be served. Powered by DAZZLE’s proprietary umami-amplifying premix (delivering 3–4× stronger natural glutamic savoriness than generic dry food) and 99.15% pure animal fat, even picky pets fall in love from the very first bowl."
+                "Rekaman nyata anjing kesayangan yang menanti penuh antusias saat kemasan DAZZLE diambil (“I know you love it!”). Berkat teknologi DAZZLE Premix yang memperkuat sinyal asam glutamat alami (rasa gurih umami lebih dalam dibandingkan perisa generik pasar) serta 99,15% lemak hewani segar murni, anjing maupun kucing pemilih langsung makan dengan lahap.",
+                "Real footage of an eager companion waiting with pleading eyes as the DAZZLE bag is grabbed (“I know you love it!”). Powered by DAZZLE’s proprietary umami-amplifying premix (enhancing natural glutamic savoriness beyond generic market flavorings) and 99.15% pure fresh animal fat, even picky pets eat enthusiastically from the first bowl."
               ) +
             '</p>' +
             '<div class="dz-pills">' +
-              '<span class="dz-pill is-green">4.9 / 5 ' + tx("KEPUASAN", "SATISFACTION") + '</span>' +
-              '<span class="dz-pill is-green">92% ' + tx("PEMBELIAN ULANG", "REPURCHASE") + '</span>' +
-              '<span class="dz-pill">DAZZLE UMAMI PREMIX</span>' +
-              '<span class="dz-pill">99.15% ' + tx("LEMAK HEWANI", "ANIMAL FAT") + '</span>' +
+              '<span class="dz-pill is-green">4.9 / 5 ' + tx("KEPUASAN KONSUMEN", "CUSTOMER SATISFACTION") + '</span>' +
+              '<span class="dz-pill is-green">92% ' + tx("PEMBELIAN ULANG", "REPURCHASE RATE") + '</span>' +
+              '<span class="dz-pill">DAZZLE UMAMI AMPLIFIER</span>' +
+              '<span class="dz-pill">99.15% ' + tx("LEMAK HEWANI MURNI", "PURE ANIMAL FAT") + '</span>' +
             '</div>' +
           '</div>' +
         '</div>'
@@ -186,47 +157,66 @@
     }).join("");
   }
 
-  function renderImageGrid(urls, altPrefix) {
-    var list = uniqUrls(urls);
+  function renderSlideDeckViewer(urls, deckLabel) {
+    var list = uniq(urls);
     if (!list.length) return "";
     return (
-      '<div class="dz-gal-grid">' +
-        list.map(function (u, idx) {
-          return '<div class="dz-gal-box"><img src="' + u + '" data-dz-zoom="' + u + '" alt="' + altPrefix + ' ' + (idx + 1) + '" loading="lazy"></div>';
+      '<div class="dz-slide-grid">' +
+        list.map(function (u, i) {
+          return '<div class="dz-slide-card"><img src="' + u + '" data-dz-zoom="' + u + '" alt="' + deckLabel + ' ' + (i + 1) + '" loading="lazy"><div class="dz-slide-cap">' + deckLabel + ' #' + (i + 1) + ' (' + tx("Klik untuk perbesar", "Click to zoom") + ')</div></div>';
         }).join("") +
       '</div>'
     );
   }
 
+  function renderImageGrid(urls, altPrefix) {
+    var list = uniq(urls);
+    if (!list.length) return "";
+    return '<div class="dz-gal-grid">' + list.map(function (u, i) {
+      return '<div class="dz-gal-box"><img src="' + u + '" data-dz-zoom="' + u + '" alt="' + altPrefix + ' ' + (i + 1) + '" loading="lazy"></div>';
+    }).join("") + '</div>';
+  }
+
+  function renderKrInfographics(urls, label) {
+    var list = uniq(urls);
+    if (!list.length) return "";
+    return (
+      '<div style="margin-top:34px;">' +
+        '<h3 style="font-size:21px;font-weight:800;color:#189A48;margin:0 0 14px;">' + label + '</h3>' +
+        '<div class="dz-kr-grid">' +
+          list.map(function (u, i) {
+            return '<div class="dz-kr-card"><img src="' + u + '" data-dz-zoom="' + u + '" alt="' + label + ' ' + (i + 1) + '" loading="lazy"></div>';
+          }).join("") +
+        '</div>' +
+      '</div>'
+    );
+  }
+
   /* ==========================================================================
-     PAGE 1: index.html — Main Landing Page (Mirrors dazzlepetfood.com in Ind/En)
+     PAGE 1: index.html — Main Landing Page (dazzlepetfood.com + Video + All Home Assets)
      ========================================================================== */
   function renderHomePage() {
     var pkg = A.packages || {};
-    var homeImgs = uniqUrls([pkg.familyLineup7].concat(scrapedImgs("home")));
-    var dogPreview = scrapedImgs("dog-lamb-rice")[0] || pkg.dogLambBlend16 || pkg.familyLineup7;
-    var catPreview = scrapedImgs("cat-chicken-salmon")[0] || pkg.catBlend16 || pkg.familyLineup7;
-    var storyPreview = scrapedImgs("introduction")[0] || scrapedImgs("pet-food")[0] || pkg.dogSalmonOrg70 || pkg.familyLineup7;
+    var heroImgs = uniq(customImgs("home").concat([pkg.familyLineup7]).concat(scrapedImgs("home")));
+    var dogPrev = scrapedImgs("dog-lamb-rice")[0] || pkg.dogLambBlend16 || pkg.familyLineup7;
+    var catPrev = scrapedImgs("cat-chicken-salmon")[0] || pkg.catBlend16 || pkg.familyLineup7;
+    var bsPrev  = scrapedImgs("introduction")[0] || (A.slides && A.slides.cataloguePdf && A.slides.cataloguePdf[0]) || pkg.dogSalmonOrg70;
+    var homeArchive = uniq(customImgs("home").concat(scrapedImgs("home")).concat(stage01Urls("all")).concat((A.extraPools && A.extraPools.cleanV2) || []));
 
     return (
-      /* 1. HERO SHOWCASE */
       '<section class="dz-hero">' +
         '<div class="dz-container">' +
           '<div class="dz-hero-grid">' +
             '<div>' +
-              '<span class="dz-eyebrow">' + tx("PAKAN HEWAN PREMIUM DARI KOREA SELATAN", "PREMIUM PET FOOD FROM SOUTH KOREA") + '</span>' +
+              '<span class="dz-eyebrow">' + tx("PAKAN HEWAN HOLISTIK &amp; FUNGSIONAL DARI KOREA SELATAN", "HOLISTIC &amp; FUNCTIONAL PET FOOD FROM SOUTH KOREA") + '</span>' +
               '<h1 class="dz-h1">' +
-                tx(
-                  "DAZZLE Pet Food — <span>Kesehatan &amp; Nutrisi Sejati</span> untuk Masa Depan Gemilang Hewan Kesayangan",
-                  "DAZZLE Pet Food — <span>Premium Health &amp; Real Nutrition</span> for the Dazzling Future of Pets"
-                ) +
+                tx("DAZZLE Pet Food — <span>Kesehatan &amp; Nutrisi Sejati</span> untuk Masa Depan Gemilang Hewan Kesayangan",
+                   "DAZZLE Pet Food — <span>Premium Health &amp; Real Nutrition</span> for the Dazzling Future of Pets") +
               '</h1>' +
               '<div class="dz-quote-bar">“Beyond Science, It’s Just DAZZLE.” — “Supplying healthier and safer products for the dazzling future of pets”</div>' +
               '<p class="dz-lead">' +
-                tx(
-                  "Formula unik DAZZLE menciptakan cita rasa lezat yang menggugah selera makan sekaligus menghadirkan kesehatan dan umur panjang di setiap kemasan. Dikembangkan berdasarkan riset ilmiah para ahli di Korea Selatan—bahkan mendukung pemulihan hewan pasca-sakit—serta telah didistribusikan ke rumah sakit hewan, sekolah pelatihan anjing, dan pet spa di seluruh Korea.",
-                  "DAZZLE’s unique formula creates an irresistible flavor that stimulates appetite while delivering health and longevity in every bag. Developed through scientific research by specialists in South Korea—even supporting pets newly recovered from illness—and distributed across veterinary hospitals, dog training schools, and pet spas throughout South Korea."
-                ) +
+                tx("Formula ilmiah DAZZLE menghadirkan kelezatan umami alami yang menggugah nafsu makan sekaligus menjaga kesehatan organ jangka panjang di setiap kemasan. Dikembangkan berdasarkan riset para ahli nutrisi di Korea Selatan—bahkan mendukung hewan pada masa pemulihan pasca-sakit—serta telah didistribusikan ke rumah sakit hewan, sekolah pelatihan anjing, dan pet spa di Korea.",
+                   "DAZZLE’s scientific formulas deliver savory natural umami palatability that stimulates appetite while supporting long-term organ health in every bag. Developed by nutrition specialists in South Korea—even supporting pets recovering from illness—and distributed to veterinary hospitals, dog training schools, and pet spas across Korea.") +
               '</p>' +
               '<div class="dz-btn-row">' +
                 '<a class="dz-btn dz-btn-primary" href="./dazzle-dog.html">Dazzle Dog →</a>' +
@@ -237,199 +227,161 @@
                 '<span class="dz-pill is-green">PORK FREE</span>' +
                 '<span class="dz-pill is-green">' + tx("TANPA TAMBAHAN GULA", "NO ADDED SUGAR") + '</span>' +
                 '<span class="dz-pill">HUMAN-GRADE INGREDIENTS</span>' +
-                '<span class="dz-pill">3RD-GEN PROBIOTICS</span>' +
+                '<span class="dz-pill">3RD-GEN SYNBIOTICS</span>' +
                 '<span class="dz-pill">BOSWELLIA + MSM</span>' +
               '</div>' +
             '</div>' +
-            buildStageGallery(homeImgs, "dz-home-stage", "DAZZLE Official Lineup") +
+            buildStageGallery(heroImgs, "dz-home-stage", "DAZZLE Official Lineup") +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 2. THREE SIGNATURE GATEWAYS FROM DAZZLEPETFOOD.COM */
       '<section class="dz-sec">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
             '<h2 class="dz-h2">' + tx("Berikan Nutrisi Sejati dengan DAZZLE untuk Kesehatan Nyata", "Give Real Nutrition with DAZZLE Pet Food for Real Health") + '</h2>' +
-            '<p class="dz-sub">' + tx("Menggunakan bahan baku pilihan dan daging segar asli untuk menghadirkan 100% protein berbasis hewani/laut yang merangsang nafsu makan anjing dan kucing Anda.", "Using premium ingredients and real fresh meat to provide animal- and ocean-based protein that delivers real nutrition and stimulates your pet’s appetite.") + '</p>' +
+            '<p class="dz-sub">' + tx("Menggunakan bahan baku pilihan dan daging segar asli untuk menghadirkan protein berbasis hewani serta laut yang menggugah selera makan anjing dan kucing Anda.", "Using carefully selected ingredients and real meat to provide animal- and ocean-based proteins that stimulate your pet’s daily appetite.") + '</p>' +
           '</div>' +
-
           '<div class="dz-grid-3">' +
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + dogPreview + '" data-dz-zoom="' + dogPreview + '" alt="Dazzle Dog"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">DAZZLE DOG</span>' +
-                '<h3 style="margin:0;font-size:20px;font-weight:800;">' + tx("Sajikan Hidangan Lezat untuk Anjing Anda di Sini", "Treat Your Dog to a Delicious Meal Here") + '</h3>' +
-                '<p style="margin:0;font-size:14px;color:#334155;">' +
-                  tx("Pakan Kering Lamb &amp; Rice (Small Breed 5mm &amp; All Life Stages 7mm, CP 28%), Soft Hand Cook Fungsional (Bronchi &amp; Tear Stains, CP 23%), serta Lini Spesialisasi Organic 70% &amp; Blend 1,6kg (CP 26%–27%).",
-                     "Dry Lamb &amp; Rice (Small Breed 5mm &amp; All Life Stages 7mm, CP 28%), Functional Soft Hand Cook (Bronchi &amp; Tear Stains, CP 23%), plus Specialty Organic 70% &amp; Blend 1.6kg series (CP 26%–27%).") +
-                '</p>' +
-                '<a class="dz-btn dz-btn-primary" style="margin-top:auto;" href="./dazzle-dog.html">' + tx("Lihat Semua Produk Anjing →", "Explore Dazzle Dog →") + '</a>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + catPreview + '" data-dz-zoom="' + catPreview + '" alt="Dazzle Cat"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">DAZZLE CAT</span>' +
-                '<h3 style="margin:0;font-size:20px;font-weight:800;">' + tx("Sajikan Hidangan Lezat untuk Kucing Anda di Sini", "Treat Your Cat to a Delicious Meal Here") + '</h3>' +
-                '<p style="margin:0;font-size:14px;color:#334155;">' +
-                  tx("Kibble segitiga Chicken &amp; Salmon All Life Stages (CP 32%, 4.150 Kcal/kg, pH urin FLUTD &amp; hairball) beserta Lini Spesialisasi Gluten-Free Ocean 70%, Animal 80% &amp; Blend 1,6kg (CP 31%–34%).",
-                     "Triangular Chicken &amp; Salmon All Life Stages kibble (CP 32%, 4,150 Kcal/kg, FLUTD urinary pH &amp; hairball care) plus Specialty Gluten-Free Ocean 70%, Animal 80% &amp; Blend 1.6kg (CP 31%–34%).") +
-                '</p>' +
-                '<a class="dz-btn dz-btn-primary" style="margin-top:auto;" href="./dazzle-cat.html">' + tx("Lihat Semua Produk Kucing →", "Explore Dazzle Cat →") + '</a>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + storyPreview + '" data-dz-zoom="' + storyPreview + '" alt="Brand Story"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">BRAND STORY</span>' +
-                '<h3 style="margin:0;font-size:20px;font-weight:800;">' + tx("Sains Nutrisi, DAZZLE Premix &amp; Standar Kualitas Korea", "Nutritional Science, DAZZLE Premix &amp; Korean Quality") + '</h3>' +
-                '<p style="margin:0;font-size:14px;color:#334155;">' +
-                  tx("3 Janji &amp; 6 Nilai Inti DAZZLE, keunggulan DAZZLE Premix vs 71,4% perisa generik pasar, Slow Baking (~18% air, aw 0,65), Tanpa Tambahan Gula, Sinbiotik Gen-3, Boswellia + MSM, dan standar HACCP Korea.",
-                     "DAZZLE’s 3 Promises &amp; 6 Core Values, DAZZLE Premix vs 71.4% generic market flavorings, Slow Baking (~18% moisture, 0.65 aw), No Added Sugar, 3rd-Gen Synbiotics, Boswellia + MSM, and Korean HACCP quality.") +
-                '</p>' +
-                '<a class="dz-btn dz-btn-outline" style="margin-top:auto;" href="./brand-story.html">' + tx("Pelajari Brand Story →", "Read Brand Story →") + '</a>' +
-              '</div>' +
-            '</article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + dogPrev + '" data-dz-zoom="' + dogPrev + '" alt="Dazzle Dog"></div><div class="dz-spec16-body"><span class="dz-card-kicker">DAZZLE DOG</span><h3>' + tx("Sajikan Hidangan Lezat untuk Anjing Anda", "Treat Your Dog to a Delicious Meal") + '</h3><p style="margin:0;font-size:14px;color:#334155;">' + tx("Dry Lamb &amp; Rice (Small Breed 5mm &amp; All Stages 7mm, CP 28%), Soft Hand Cook Fungsional (Bronchi &amp; Tear Stains, CP 23%), serta Lini Spesialisasi Organic 70% &amp; Blend 1,6kg (CP 26%–27%).", "Dry Lamb &amp; Rice (Small Breed 5mm &amp; All Stages 7mm, CP 28%), Soft Hand Cook (Bronchi &amp; Tear Stains, CP 23%), plus Specialty Organic 70% &amp; Blend 1.6kg (CP 26%–27%).") + '</p><a class="dz-btn dz-btn-primary" style="margin-top:auto;" href="./dazzle-dog.html">' + tx("Lihat Semua Dazzle Dog →", "Explore Dazzle Dog →") + '</a></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + catPrev + '" data-dz-zoom="' + catPrev + '" alt="Dazzle Cat"></div><div class="dz-spec16-body"><span class="dz-card-kicker">DAZZLE CAT</span><h3>' + tx("Sajikan Hidangan Lezat untuk Kucing Anda", "Treat Your Cat to a Delicious Meal") + '</h3><p style="margin:0;font-size:14px;color:#334155;">' + tx("Dry Cat Chicken &amp; Salmon kibble segitiga (CP 32%, 4.150 Kcal/kg, FLUTD &amp; Hairball) beserta Lini Spesialisasi Gluten-Free Ocean 70%, Animal 80% &amp; Blend 1,6kg (CP 31%–34%).", "Triangular Dry Cat Chicken &amp; Salmon (CP 32%, 4,150 Kcal/kg, FLUTD &amp; Hairball) plus Specialty Gluten-Free Ocean 70%, Animal 80% &amp; Blend 1.6kg (CP 31%–34%).") + '</p><a class="dz-btn dz-btn-primary" style="margin-top:auto;" href="./dazzle-cat.html">' + tx("Lihat Semua Dazzle Cat →", "Explore Dazzle Cat →") + '</a></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + bsPrev + '" data-dz-zoom="' + bsPrev + '" alt="Brand Story"></div><div class="dz-spec16-body"><span class="dz-card-kicker">BRAND STORY</span><h3>' + tx("Kisah Brand, Sains Klinis &amp; Slide Lengkap", "Brand Story, Clinical Science &amp; Full Slides") + '</h3><p style="margin:0;font-size:14px;color:#334155;">' + tx("3 Janji &amp; 6 Nilai Inti, tabel riset 14 perusahaan pakan, uji klinis Boswellia+MSM, Sinbiotik Gen-3, Slow Baking aw 0,65, Bebas Gula, serta seluruh slide katalog &amp; presentasi.", "3 Promises &amp; 6 Core Values, 14-brand flavoring study, Boswellia+MSM trials, 3rd-Gen Synbiotics, Slow Baking 0.65 aw, No Added Sugar, and complete catalogue &amp; presentation slides.") + '</p><a class="dz-btn dz-btn-outline" style="margin-top:auto;" href="./brand-story.html">' + tx("Buka Brand Story →", "Open Brand Story →") + '</a></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 3. THREE PROMISES + SIX NUTRITIONAL PILLARS FROM DAZZLEPETFOOD.COM */
       '<section class="dz-sec is-soft">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Tiga Janji &amp; Keunggulan Resep Ilmiah DAZZLE", "Three Promises &amp; Core Recipe Highlights of DAZZLE") + '</h2>' +
-            '<p class="dz-sub">' + tx("Dirancang hingga ke kesehatan organ terkecil dengan daya cerna tinggi, keseimbangan pH kemih, perlindungan sendi, dan mikrobioma usus yang kuat.", "Engineered down to the smallest organs with high digestibility, urinary pH balance, joint protection, and resilient gut microbiome support.") + '</p>' +
+            '<h2 class="dz-h2">' + tx("Tiga Janji DAZZLE pada Setiap Hidangan Hewan Kesayangan", "Three Promises from DAZZLE for Every Pet Meal") + '</h2>' +
+            '<p class="dz-sub">' + tx("Komitmen nutrisi holistik DAZZLE dari seleksi daging segar hingga keseimbangan mikrobioma usus.", "DAZZLE’s foundational holistic promises from clean raw meat selection to gut microbiome resilience.") + '</p>' +
           '</div>' +
-
           '<div class="dz-grid-3">' +
-            '<article class="dz-card"><div><span class="dz-card-kicker">PROMISE 01 • REAL MEAT</span><h3>' + tx("Nutrisi Seimbang Secara Alami", "Naturally Balanced Nutrition") + '</h3><p>' + tx("28% Protein pada pakan kering anjing &amp; 32%–34% Protein pada pakan kucing dari daging asli (domba, ayam, salmon) Bebas Babi—ditambah vitamin A, B, C, D, dan E dari tomat, bit, dan 9 sayur-buah alami tanpa pengisi kosong.", "28% Protein in dry dog meals &amp; 32%–34% Protein in cat recipes from real Pork-Free meat (lamb, chicken, salmon)—plus Vitamins A, B, C, D, and E from tomatoes, beetroot, and 9 natural produce items with zero empty fillers.") + '</p></div></article>' +
-            '<article class="dz-card is-sky"><div><span class="dz-card-kicker">PROMISE 02 • EXPERT STANDARDS</span><h3>' + tx("Standar Formulasi Para Ahli Korea", "Expert-Formulated Korean Standards") + '</h3><p>' + tx("Domba mudah dicerna &amp; minim risiko alergi bagi anjing yang sensitif ayam; salmon &amp; ayam menjaga kestabilan pH urin kucing (mencegah gangguan saluran kemih akibat kurang minum); dilengkapi Boswellia + MSM perawat sendi &amp; patela.", "Easily digestible lamb serves dogs sensitive to chicken; salmon &amp; chicken help maintain stable feline urinary pH; optimal ratios of Boswellia + MSM protect aging joints, patellar stability, and skin vitality.") + '</p></div></article>' +
-            '<article class="dz-card is-amber"><div><span class="dz-card-kicker">PROMISE 03 • GUT &amp; YUCCA</span><h3>' + tx("Probiotik Generasi ke-3 &amp; Daun Yucca 90%", "3rd-Gen Probiotics &amp; 90% North American Yucca") + '</h3><p>' + tx("Sinbiotik generasi ke-3 bertahan melewati asam lambung untuk daya cerna hingga 85% serta membantu adaptasi pergantian pakan pada lambung sensitif, dipadukan ekstrak Yucca Amerika Utara (konsentrasi 90%) penekan gas bau NH3 &amp; H2S.", "Acid-surviving 3rd-gen synbiotics reach up to 85% digestibility and ease dietary transitions for sensitive stomachs, paired with authentic North American Yucca extract (90% concentration) reducing NH3 &amp; H2S fecal odor gases.") + '</p></div></article>' +
+            '<article class="dz-card"><div><span class="dz-card-kicker">PROMISE 01</span><h3>' + tx("Nutrisi Seimbang Secara Alami", "Naturally Balanced Nutrition") + '</h3><p>' + tx("Menggunakan bahan Human-Grade dan daging asli (domba, ayam segar tanpa by-products, salmon) Bebas Babi tanpa pengisi kosong, diperkaya 99,15% lemak hewani murni serta vitamin A, B, C, D, E dari 9 sayur &amp; buah.", "Crafted with Human-Grade raw materials and Pork-Free real meats (lamb, by-product-free fresh chicken, salmon) with zero empty fillers, 99.15% pure animal lipid, and Vitamins A–E from 9 vegetables &amp; fruits.") + '</p></div></article>' +
+            '<article class="dz-card is-vivid"><div><span class="dz-card-kicker">PROMISE 02</span><h3>' + tx("Standar Formulasi Para Ahli", "Expert-Formulated Standards") + '</h3><p>' + tx("Dirancang oleh ahli nutrisi Korea sesuai anatomi &amp; usia: kibble 5mm &amp; 7mm anjing, kibble segitiga kucing penjaga pH urin sedikit asam (FLUTD), serta pakan lembut fungsional Bronchi &amp; Tear Stains.", "Engineered by Korean pet-nutrition specialists for each life stage: 5mm &amp; 7mm dog kibbles, urinary-pH-balanced triangular cat kibbles, and slow-baked functional soft foods for Bronchi &amp; Tear Stains.") + '</p></div></article>' +
+            '<article class="dz-card is-orange"><div><span class="dz-card-kicker">PROMISE 03</span><h3>' + tx("Probiotik Generasi Ketiga", "Third-Generation Probiotics") + '</h3><p>' + tx("Sinbiotik generasi ke-3 (Lactobacillus paracasei untuk usus halus + Bifidobacterium bifidum &amp; B. longum untuk usus besar + prebiotik) bertahan di asam lambung guna mendukung daya cerna mencapai 85%.", "3rd-generation synbiotics (small-intestine L. paracasei + large-intestine B. bifidum &amp; B. longum + prebiotics) survive gastric acid to support digestibility reaching up to 85%.") + '</p></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 4. REAL FEEDING VIDEO SECTION */
-      (A.stage01Videos && A.stage01Videos.length
-        ? '<section class="dz-sec"><div class="dz-container">' + renderAllVideosSection() + '</div></section>'
-        : '') +
+      ((A.videos && A.videos.length) ? '<section class="dz-sec"><div class="dz-container">' + renderVideosBlock() + '</div></section>' : '') +
 
-      /* 5. HOME & PACKAGE VISUAL SHOWCASE */
       '<section class="dz-sec is-soft">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Galeri Visual Resmi DAZZLE", "Official DAZZLE Visual Showcase") + '</h2>' +
-            '<p class="dz-sub">' + tx("Klik gambar mana pun untuk melihat detail visual resmi DAZZLE dalam resolusi penuh.", "Click any image below to inspect official DAZZLE visuals in full resolution.") + '</p>' +
+            '<h2 class="dz-h2">' + tx("Galeri Visual Produk &amp; Kemasan Resmi DAZZLE", "Official DAZZLE Product &amp; Packaging Gallery") + '</h2>' +
+            '<p class="dz-sub">' + tx("Klik gambar mana pun untuk memperbesar dalam tampilan penuh.", "Click any image below to inspect in full resolution.") + '</p>' +
           '</div>' +
-          renderImageGrid(uniqUrls(scrapedImgs("home").concat([pkg.familyLineup7, pkg.dogBag15Spec, pkg.catBag15Spec, pkg.dogPouch70B, pkg.catPouch70B]).filter(Boolean)), "DAZZLE Home Visual") +
+          renderImageGrid(homeArchive, "DAZZLE Showcase") +
         '</div>' +
       '</section>'
     );
   }
 
   /* ==========================================================================
-     PAGE 2: brand-story.html — Brand Story (100% of Intro, Pet-Food, PDF & All 3 PPTXs)
+     PAGE 2: brand-story.html — 100% of Brand Story, Marketing PPT, Clinical Research & All Slide Decks
      ========================================================================== */
   function renderBrandStoryPage() {
     var pkg = A.packages || {};
-    var introAndPetFoodImgs = uniqUrls(scrapedImgs("introduction").concat(scrapedImgs("pet-food")));
-    var pptImgs = uniqUrls((A.pptxMedia || []).map(function (m) { return m.url; }));
-    var heroList = uniqUrls([introAndPetFoodImgs[0], pkg.familyLineup7].concat(introAndPetFoodImgs.slice(1, 8)).filter(Boolean));
-    var masterArchiveImgs = uniqUrls(introAndPetFoodImgs.concat(pptImgs).concat(allStage01ImgUrls()));
+    var introImgs = uniq(customImgs("brandStory").concat(scrapedImgs("introduction")).concat(scrapedImgs("pet-food")));
+    var pdfSlides = (A.slides && A.slides.cataloguePdf) || [];
+    var pptSlides = (A.slides && A.slides.pptxDecks) || [];
+    var pptMedia  = (A.slides && A.slides.pptxMedia) || [];
+    var legacyPool = (A.extraPools && A.extraPools.storageLegacy) || [];
+    var assetsPool = (A.extraPools && A.extraPools.assetsFolder) || [];
+
+    var compRows = [
+      ["Domestic R Co.", "Generic S-Palatant", tx("Tidak ada (Komoditisasi)", "None (Commoditized)")],
+      ["Domestic D / W / C / P Co. (4 brands)", "Generic S-Palatant", tx("Tidak ada (Komoditisasi)", "None (Commoditized)")],
+      ["Foreign C Co.", "Generic S & A Palatants", tx("Tidak ada (Komoditisasi)", "None (Commoditized)")],
+      ["Foreign W / WA / F / O Co. (4 brands)", "Generic S-Palatant", tx("Tidak ada (Komoditisasi)", "None (Commoditized)")],
+      ["DAZZLE Pet Food", tx("Fusi Pemanis-Perisa Eksklusif (Umami Amplifier) + 99,15% Lemak Segar", "Proprietary Sweetener-Palatant Fusion (Umami Amplifier) + 99.15% Fresh Animal Lipid"), tx("Diferensiasi Rasa Unggul (4,9/5 Kepuasan · 92% Pembelian Ulang)", "Distinct Savory Umami Depth (4.9/5 Satisfaction · 92% Repurchase)")]
+    ];
 
     return (
       '<div class="dz-jumpbar"><div class="dz-jump-inner">' +
-        '<a class="dz-jump-chip" href="#bs-promises">' + tx("3 Janji &amp; 6 Nilai Inti", "3 Promises &amp; 6 Core Values") + '</a>' +
-        '<a class="dz-jump-chip" href="#bs-palatability">' + tx("DAZZLE Premix &amp; Uji Konsumen Korea", "DAZZLE Premix &amp; Korean Market Proof") + '</a>' +
-        '<a class="dz-jump-chip" href="#bs-clinical">' + tx("Sains Klinis Sendi, Usus &amp; Daya Cerna", "Clinical Joint, Gut &amp; Digestibility Science") + '</a>' +
-        '<a class="dz-jump-chip" href="#bs-baking">' + tx("Slow Baking, aw 0,65 &amp; Bebas Gula", "Slow Baking, 0.65 aw &amp; Sugar-Free") + '</a>' +
-        '<a class="dz-jump-chip" href="#bs-quality">' + tx("Kualitas HACCP, Kemasan &amp; Roadmap", "HACCP Quality, Packaging &amp; Roadmap") + '</a>' +
-        '<a class="dz-jump-chip" href="#bs-visuals">' + tx("Video &amp; Arsip Visual Lengkap", "Video &amp; Complete Visual Archive") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-core">' + tx("3 Janji &amp; 6 Nilai Inti", "3 Promises &amp; 6 Core Values") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-market">' + tx("Riset 14 Perusahaan &amp; Ulasan Korea", "14-Brand Palatability Audit &amp; KR Reviews") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-clinical">' + tx("Boswellia+MSM, Sinbiotik &amp; Yucca 60%", "Boswellia+MSM, Synbiotics &amp; 60% Yucca") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-baking">' + tx("Slow Baking, aw 0,65 &amp; Bebas Gula", "Slow Baking, 0.65 aw &amp; No Sugar") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-quality">' + tx("HACCP/USDA, Kemasan &amp; Roadmap", "HACCP/USDA, Packaging &amp; Roadmap") + '</a>' +
+        '<a class="dz-jump-chip" href="#bs-slides">' + tx("Slide Katalog &amp; Presentasi Lengkap", "Full Catalogue &amp; Presentation Slides") + '</a>' +
       '</div></div>' +
 
-      /* 1. HERO: ABOUT DAZZLE */
       '<section class="dz-hero">' +
         '<div class="dz-container">' +
           '<div class="dz-hero-grid">' +
             '<div>' +
               '<span class="dz-eyebrow">BRAND STORY • BEYOND SCIENCE, IT’S JUST DAZZLE</span>' +
-              '<h1 class="dz-h1">' +
-                tx(
-                  "Menghadirkan Produk <span>Lebih Sehat &amp; Aman</span> untuk Masa Depan Gemilang Hewan Kesayangan",
-                  "Supplying <span>Healthier and Safer</span> Products for the Dazzling Future of Pets"
-                ) +
-              '</h1>' +
+              '<h1 class="dz-h1">' + tx("Menghadirkan Produk <span>Lebih Sehat &amp; Aman</span> untuk Masa Depan Gemilang Hewan Kesayangan", "Supplying <span>Healthier and Safer</span> Products for the Dazzling Future of Pets") + '</h1>' +
               '<p class="dz-lead">' +
-                tx(
-                  "DAZZLE adalah perusahaan spesialis pakan anjing dan kucing premium dari Korea Selatan. Produk DAZZLE berfokus meningkatkan kesehatan hewan peliharaan—bahkan bagi hewan yang baru pulih dari sakit—membantu mereka hidup lebih sehat dan berumur panjang. Dikembangkan melalui riset ilmiah oleh para ahli nutrisi di Korea Selatan, produk DAZZLE telah didistribusikan ke rumah sakit hewan, sekolah pelatihan anjing, dan pet spa di Korea.",
-                  "DAZZLE specializes in premium dog and cat food products from South Korea. Our products focus on improving pet health—even for pets newly recovered from illness—helping them live healthier and longer lives. Developed based on scientific research with formulations designed by experts in South Korea, DAZZLE products have been distributed to veterinary hospitals, dog training schools, and pet spas across Korea."
-                ) +
+                tx("DAZZLE mengkhususkan diri pada produk pakan anjing dan kucing premium dari Korea Selatan. Fokus utama DAZZLE adalah meningkatkan kualitas kesehatan hewan—bahkan bagi hewan yang sedang pulih dari sakit—agar hidup lebih sehat dan berumur panjang. Dikembangkan melalui riset ilmiah oleh para spesialis nutrisi di Korea, DAZZLE telah didistribusikan ke rumah sakit hewan, sekolah pelatihan anjing, dan pet spa di seluruh Korea Selatan.",
+                   "DAZZLE specializes in premium pet food products for dogs and cats from South Korea. Our formulations focus on improving pet health—even for pets recovering from illness—helping them live healthier and longer lives. Developed through scientific research by experts in Korea, DAZZLE products have been distributed to veterinary hospitals, dog training schools, and pet spas across South Korea.") +
               '</p>' +
               '<div class="dz-pills">' +
                 '<span class="dz-pill is-green">MADE IN SOUTH KOREA</span>' +
                 '<span class="dz-pill is-green">PORK FREE</span>' +
                 '<span class="dz-pill">HACCP &amp; SGS CERTIFIED</span>' +
-                '<span class="dz-pill">USDA ORGANIC INGREDIENTS</span>' +
+                '<span class="dz-pill">USDA CERTIFIED ORGANIC INGREDIENTS</span>' +
                 '<span class="dz-pill">RCEP CERTIFIED EXPORTER</span>' +
               '</div>' +
             '</div>' +
-            buildStageGallery(heroList, "dz-bs-stage", "DAZZLE Brand Story") +
+            buildStageGallery(uniq([introImgs[0], pkg.familyLineup7].concat(introImgs.slice(1, 8))), "dz-bs-hero", "DAZZLE Brand Story") +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 2. THREE PROMISES & SIX CORE VALUES */
-      '<section id="bs-promises" class="dz-sec">' +
+      /* 1. 6 CORE VALUES */
+      '<section id="bs-core" class="dz-sec">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Tiga Janji Utama &amp; Enam Nilai Inti DAZZLE", "DAZZLE’s Three Promises &amp; Six Core Values") + '</h2>' +
-            '<p class="dz-sub">' + tx("Nutrisi seimbang alami, standar formulasi ahli untuk pencegahan gangguan kesehatan hewan, probiotik generasi ke-3, serta material kemasan pelindung kesegaran.", "Naturally balanced nutrition, scientifically designed formulas for pet health concerns, 3rd-generation probiotics, and advanced freshness packaging.") + '</p>' +
+            '<h2 class="dz-h2">' + tx("Enam Nilai Inti &amp; Filosofi Formulasi DAZZLE", "DAZZLE’s Six Core Values &amp; Formulation Philosophy") + '</h2>' +
+            '<p class="dz-sub">' + tx("Nutrisi holistik yang seimbang, formula ilmiah untuk pencegahan penyakit hewan, dan kemasan inovatif pelindung kesegaran.", "Well-balanced holistic pet food, scientifically designed formulas for pet health concerns, and advanced freshness-sealing package materials.") + '</p>' +
           '</div>' +
-
           '<div class="dz-grid-3">' +
-            '<article class="dz-card"><div><span class="dz-card-kicker">CORE VALUE 01</span><h3>' + tx("1. Organic 70% (Bersertifikat USDA)", "1. Organic 70% (USDA Certified)") + '</h3><p>' + tx("Lini organik DAZZLE menggunakan 70% bahan organik bersertifikat USDA—bebas GMO, bebas pestisida pertanian, bebas hormon tambahan, dan bebas antibiotik untuk membantu meredakan alergi pakan.", "DAZZLE’s organic line uses 70% USDA-certified organic ingredients—free from GMOs, added hormones, and antibiotics to help relieve dietary allergies.") + '</p></div></article>' +
-            '<article class="dz-card is-sky"><div><span class="dz-card-kicker">CORE VALUE 02</span><h3>' + tx("2. Protein Tinggi Hewani/Laut &amp; Pork-Free", "2. High Ocean/Animal Protein &amp; No Pork") + '</h3><p>' + tx("Mengutamakan daging domba segar Australia, ayam segar tanpa by-products, dan salmon/ikan laut dengan jaminan 100% Bebas Babi (Pork-Free)—tanpa protein semu dari bulu atau pengisi nabati murah.", "Prioritizes clean Australian lamb, by-product-free fresh chicken, and salmon/ocean fish with strict Pork-Free assurance—never using hair/fur derivatives or cheap plant protein inflation.") + '</p></div></article>' +
-            '<article class="dz-card is-amber"><div><span class="dz-card-kicker">CORE VALUE 03</span><h3>' + tx("3. Kelezatan Terbaik (DAZZLE Premix)", "3. Best Palatability &amp; Rich Nutrition") + '</h3><p>' + tx("DAZZLE Premix memperkaya asam glutamat alami untuk menguatkan rasa gurih umami 3–4 kali lipat dibandingkan pakan kering standar sekaligus mendorong hewan minum lebih banyak air tanpa tinggi natrium.", "DAZZLE Premix naturally enhances glutamic acid to intensify savory umami flavor—delivering 3–4× greater palatability than standard dry kibble while encouraging water intake without high sodium.") + '</p></div></article>' +
-            '<article class="dz-card is-green"><div><span class="dz-card-kicker">CORE VALUE 04</span><h3>' + tx("4. Diet Holistik Human-Grade &amp; Tanpa Pengisi Kosong", "4. Holistic Human-Grade Diets &amp; Zero Empty Fillers") + '</h3><p>' + tx("Pakan DAZZLE TIDAK mengandung bahan non-Human-Grade dan TIDAK memakai empty fillers (topping tanpa nilai gizi yang hanya memberi rasa kenyang semu). Bentuk, kekerasan, dan ukuran kibble dirancang sesuai usia.", "Our food excludes non-human-grade ingredients and empty fillers that give a false sense of fullness with zero nutrition. Kibble shape, hardness, and size are engineered for each life stage.") + '</p></div></article>' +
-            '<article class="dz-card"><div><span class="dz-card-kicker">CORE VALUE 05</span><h3>' + tx("5. Asam Amino Lengkap, 99,15% Lemak Murni &amp; 9 Sayur-Buah", "5. Complete Amino Balance, 99.15% Pure Lipid &amp; 9 Produce") + '</h3><p>' + tx("Keseimbangan asam amino dari daging asli dan lemak hewani murni (kemurnian >99%), diperkaya antioksidan alami serta vitamin A, B, C, D, E dari tomat, bit, pisang, apel, jeruk, brokoli, peterseli, mangga, dan stroberi.", "Balanced amino-acid profile paired with high-purity (99.15%) fresh animal fat and natural antioxidants + Vitamins A, B, C, D, E from tomato, beet, banana, apple, orange, broccoli, parsley, mango, and strawberry.") + '</p></div></article>' +
-            '<article class="dz-card is-sky"><div><span class="dz-card-kicker">CORE VALUE 06</span><h3>' + tx("6. Probiotik Gen-3, Boswellia+MSM &amp; Yucca Amerika Utara", "6. Top-Quality Probiotics, Boswellia+MSM &amp; Yucca Extract") + '</h3><p>' + tx("Sinbiotik generasi ke-3 mendukung daya cerna hingga 85%, sinergi Boswellia + MSM merawat sendi &amp; kulit, serta ekstrak Yucca Amerika Utara berkonsentrasi tinggi mengurangi bau amonia (NH3) dan H2S pada feses.", "3rd-generation synbiotics target 85%+ digestibility, Boswellia + MSM protect joints and skin, and high-grade North American Yucca extract suppresses NH3 and H2S stool odor.") + '</p></div></article>' +
+            '<article class="dz-card"><div><span class="dz-card-kicker">VALUE 01 • USDA ORGANIC</span><h3>' + tx("1. Organic 70% Bersertifikat USDA", "1. Organic 70% (USDA Certified)") + '</h3><p>' + tx("Hanya bahan organik yang disertifikasi resmi oleh USDA yang digunakan pada lini organik 70%—bebas GMO, bebas hormon tambahan, dan bebas antibiotik untuk meredakan sensitivitas alergi pakan.", "Only USDA-certified organic ingredients are used in our 70% Organic series—strictly No GMO, No Added Hormones, and No Antibiotics to help relieve dietary allergies.") + '</p></div></article>' +
+            '<article class="dz-card is-vivid"><div><span class="dz-card-kicker">VALUE 02 • PORK FREE</span><h3>' + tx("2. Protein Tinggi Hewani/Laut (No Pork)", "2. High Ocean/Animal Protein (No Pork)") + '</h3><p>' + tx("Menggunakan domba segar Australia, daging ayam segar tanpa by-products, dan salmon/ikan laut kaya DHA &amp; EPA—Bebas Babi serta menolak pengisi protein semu seperti bulu atau limbah nabati.", "Built on Australian fresh lamb, by-product-free chicken, and DHA/EPA-rich salmon &amp; ocean fish—strictly Pork-Free and free from artificial hair/fur or cheap plant fillers.") + '</p></div></article>' +
+            '<article class="dz-card is-orange"><div><span class="dz-card-kicker">VALUE 03 • UMAMI PREMIX</span><h3>' + tx("3. Kelezatan Terbaik &amp; Gizi Kaya", "3. Best Palatability &amp; Rich Nutrition") + '</h3><p>' + tx("DAZZLE Premix berperan sebagai penguat (Amplifier) sinyal glutamat umami alami—menghasilkan kelezatan jauh di atas kibble standar sekaligus mendorong konsumsi air minum tanpa garam berlebih.", "DAZZLE Premix acts as a natural glutamate umami amplifier—delivering standout palatability for picky pets while encouraging healthy water intake without excess sodium.") + '</p></div></article>' +
+            '<article class="dz-card"><div><span class="dz-card-kicker">VALUE 04 • HOLISTIC DIETS</span><h3>' + tx("4. Diet Holistik Human-Grade", "4. Holistic Human-Grade Diets") + '</h3><p>' + tx("Menggunakan bahan berstandar Human-Grade tanpa empty fillers yang hanya memberi rasa kenyang palsu. Ukuran kibble (5mm, 7mm, segitiga, dan hand-cut soft) disesuaikan dengan rahang &amp; usia.", "Formulated with Human-Grade ingredients and zero empty fillers. Kibble geometry (5mm, 7mm, triangular, and hand-cut soft) is tailored to jaw size and life stage.") + '</p></div></article>' +
+            '<article class="dz-card is-vivid"><div><span class="dz-card-kicker">VALUE 05 • AMINO &amp; LIPID</span><h3>' + tx("5. Keseimbangan Asam Amino &amp; Lemak >99%", "5. Complete Amino Balance &amp; >99% Pure Lipid") + '</h3><p>' + tx("Bukan sekadar mengejar angka protein kasar (N × 6,25) tinggi yang dapat membebani ginjal, melainkan kelengkapan asam amino daging #1 domba &amp; #2 ayam serta lemak hewani segar berkemurnian 99,15%.", "Rather than chasing kidney-straining crude protein (N × 6.25) numbers with cheap ingredients, DAZZLE prioritizes complete amino acids from #1 lamb &amp; #2 chicken plus 99.15% pure fresh animal fat.") + '</p></div></article>' +
+            '<article class="dz-card is-orange"><div><span class="dz-card-kicker">VALUE 06 • GUT, JOINT &amp; YUCCA</span><h3>' + tx("6. Probiotik Gen-3, Boswellia+MSM &amp; Yucca", "6. Top-Quality Probiotics, Boswellia+MSM &amp; Yucca") + '</h3><p>' + tx("Sinbiotik generasi ke-3 menargetkan daya cerna ≥85%, Boswellia + MSM merawat sendi &amp; kulit, sementara Yucca Amerika Utara 60%–90% serta 9 sayur-buah menjaga kualitas feses dan imunitas.", "3rd-gen synbiotics support 85%+ digestibility targets, Boswellia + MSM protect joints &amp; skin, and high-grade North American Yucca + 9-produce antioxidants support stool quality and immunity.") + '</p></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 3. MARKET PALATABILITY BREAKTHROUGH & KOREAN CONSUMER REVIEWS (DAZZLE.pptx + Product_ENG.pptx) */
-      '<section id="bs-palatability" class="dz-sec is-soft">' +
+      /* 2. 14-COMPANY PALATANT AUDIT TABLE & KOREAN CONSUMER PROOF (DAZZLE.pptx Slides 1-3) */
+      '<section id="bs-market" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<span class="dz-eyebrow">GAME CHANGER • PALATABILITY AMPLIFIER &amp; KOREAN MARKET FEEDBACK</span>' +
-            '<h2 class="dz-h2">' + tx("Mengatasi Krisis Perisa Generik Pasar &amp; Bukti Kepuasan Konsumen Korea", "Overcoming Generic Market Flavoring Fatigue &amp; Proven Korean Consumer Response") + '</h2>' +
-            '<p class="dz-sub">' + tx("Hasil analisis 14 perusahaan pakan utama, uji silang 40 anjing &amp; 40 kucing, serta ulasan nyata pemilik hewan di Korea Selatan.", "Backed by a 14-company market flavoring audit, 40-dog / 40-cat cross-comparison trials, and verified Korean pet-parent feedback.") + '</p>' +
+            '<span class="dz-eyebrow">GAME CHANGER 01 • PALATABILITY DIFFERENTIATION &amp; KOREAN REVIEWS</span>' +
+            '<h2 class="dz-h2">' + tx("Mengatasi Krisis Komoditisasi Perisa Pasar (71,4%) &amp; Bukti Pasar Korea", "Solving the 71.4% Market Palatant Commoditization Crisis &amp; Korean Market Proof") + '</h2>' +
+            '<p class="dz-sub">' + tx("Data riset terhadap 14 perusahaan pakan domestik &amp; global serta uji perbandingan silang 2 hari pada 40 ekor anjing dan 40 ekor kucing.", "Findings from DAZZLE’s 14-company palatant analysis and 2-day cross-comparison trials across 40 dogs and 40 cats (Student t-test significance).") + '</p>' +
           '</div>' +
 
           '<div class="dz-grid-2" style="margin-bottom:24px;">' +
-            '<article class="dz-card">' +
-              '<div>' +
-                '<span class="dz-card-kicker">' + tx("ANALISIS 14 PERUSAHAAN PAKAN (71,4% PERISA SERAGAM)", "14-COMPANY MARKET AUDIT (71.4% GENERIC FLAVORING)") + '</span>' +
-                '<h3>' + tx("Teknologi Penguat Rasa (Amplifier) Eksklusif DAZZLE", "DAZZLE Proprietary Flavor-Amplifier Fusion Technology") + '</h3>' +
-                '<p>' + tx("Dalam analisis terhadap 14 perusahaan pakan domestik dan global, 71,4% (10 perusahaan) menggunakan bahan perisa generik yang sama sehingga kehilangan diferensiasi rasa. DAZZLE mengembangkan teknologi fusi pemanis-perisa alami eksklusif yang berperan sebagai Amplifier sinyal rasa gurih umami glutamat. Dalam uji perbandingan silang 2 hari pada 40 ekor anjing dan 40 ekor kucing (uji signifikansi Student test), penambahan teknologi penguat rasa DAZZLE terbukti meningkatkan rasio konsumsi secara signifikan.",
-                           "Across an analysis of 14 domestic and international pet food brands, 71.4% (10 companies) relied on the exact same generic palatant—erasing taste differentiation. DAZZLE developed a proprietary savory-sweetener fusion technology acting as an umami signal amplifier. In 2-day cross-comparison feeding trials across 40 dogs and 40 cats (Student t-test), DAZZLE’s enhancer demonstrated significantly higher intake preference.") + '</p>' +
-              '</div>' +
-            '</article>' +
+            '<div class="dz-table-wrap">' +
+              '<table class="dz-table" style="min-width:100%;">' +
+                '<thead><tr><th>' + tx("Kelompok Perusahaan (14 Brand)", "Analyzed Companies (14 Brands)") + '</th><th>' + tx("Perisa yang Digunakan", "Palatant Used") + '</th><th>' + tx("Analisis Diferensiasi", "Differentiation Analysis") + '</th></tr></thead>' +
+                '<tbody>' +
+                  compRows.map(function (r, idx) {
+                    var st = idx === 4 ? ' style="background:#EEFBE8;font-weight:700;"' : '';
+                    return '<tr' + st + '><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+                  }).join("") +
+                '</tbody>' +
+              '</table>' +
+            '</div>' +
 
-            '<article class="dz-card is-amber">' +
+            '<article class="dz-card is-orange">' +
               '<div>' +
-                '<span class="dz-card-kicker">4.9 / 5 SATISFACTION • 92% REPURCHASE RATE</span>' +
-                '<h3>' + tx("Suara Nyata Konsumen di Korea Selatan", "Reviews from Korean Pet Parents (4.9/5 · 92% Repurchase)") + '</h3>' +
+                '<span class="dz-card-kicker">KRW 100M IN 3 MONTHS • 4.9/5 RATING • 92% REPURCHASE</span>' +
+                '<h3>' + tx("Uji Silang 40 Anjing / 40 Kucing &amp; 5 Ulasan Konsumen Korea", "40-Dog / 40-Cat Trial &amp; Verified Korean Naver Reviews") + '</h3>' +
+                '<p style="margin-bottom:10px;">' + tx("Saat 71,4% (10 dari 14 merek) memakai perisa S generik yang sama, DAZZLE menggabungkan pemanis-perisa eksklusif sebagai penguat sinyal umami (peningkatan asupan 2–4× dalam uji silang, menembus penjualan 100 juta KRW dalam 3 bulan peluncuran di Korea):", "While 71.4% (10 of 14 analyzed brands) use the same generic S-palatant, DAZZLE’s proprietary amplifier boosted intake in 40-dog/40-cat cross trials and reached 100M KRW revenue within 3 months of launch:") + '</p>' +
                 '<ul class="dz-benefit-list" style="margin-bottom:0;">' +
-                  '<li>' + tx("“Anjing pemilih saya akhirnya cocok! Biasanya menolak pakan kering, tapi DAZZLE langsung habis begitu kemasan dibuka.”", "“My picky eater finally settled! Normally refuses dry kibble, yet finished DAZZLE the moment we opened the bag.”") + '</li>' +
-                  '<li>' + tx("“Kelezatan terbaik di kelas premium—bahkan kucing senior kami makan dengan lahap tanpa ragu.”", "“Best palatability among premium brands—even our senior cat eats comfortably without hesitation.”") + '</li>' +
-                  '<li>' + tx("“Sempat khawatir alergi makanan, tetapi kulit tetap tenang tanpa masalah dan makannya sangat lahap.”", "“We worried about food allergies, yet there were zero skin flare-ups and mealtime appetite is amazing.”") + '</li>' +
-                  '<li>' + tx("“Setelah ganti ke DAZZLE, kualitas dan bentuk feses menjadi sangat bagus dan sehat.”", "“After switching to DAZZLE, stool shape and quality improved noticeably.”") + '</li>' +
-                  '<li>' + tx("“Kualitas luar biasa—baru pertama kali melihat anjing saya menjilati mangkuknya sampai bersih.”", "“Unbelievable quality—it’s the first time seeing our dog lick the bowl completely clean.”") + '</li>' +
+                  '<li>' + tx("“Anjing pemilih saya akhirnya menetap! Biasanya menolak kibble kering, tapi DAZZLE langsung habis begitu dibuka.”", "“My picky eater finally settled! Normally refuses dry kibble, yet finished DAZZLE right after opening.”") + '</li>' +
+                  '<li>' + tx("“Kelezatan terbaik di antara merek premium—kucing senior kami pun makan dengan sangat lahap.”", "“Best palatability among premium brands—even our senior cat eats without hesitation.”") + '</li>' +
+                  '<li>' + tx("“Khawatir alergi pakan, namun tidak ada reaksi kulit sama sekali dan sangat disukai.”", "“Worried about dietary allergies, yet zero skin trouble and amazing appetite.”") + '</li>' +
+                  '<li>' + tx("“Setelah beralih ke DAZZLE, bentuk dan kondisi feses menjadi sangat bagus dan sehat.”", "“After switching to DAZZLE, stool condition became remarkably healthy and firm.”") + '</li>' +
+                  '<li>' + tx("“Kualitas dan kelezatan luar biasa—baru pertama kali melihat anjing menjilati mangkuk sampai bersih.”", "“Incredible value and palatability—first time seeing our dog lick the bowl clean.”") + '</li>' +
                 '</ul>' +
               '</div>' +
             '</article>' +
@@ -437,115 +389,94 @@
         '</div>' +
       '</section>' +
 
-      /* 4. CLINICAL JOINT, DUAL SYNBIOTICS & DIGESTIBILITY SCIENCE */
+      /* 3. CLINICAL SCIENCE: BOSWELLIA+MSM, 3RD-GEN DUAL SYNBIOTICS, 60% NORTH AMERICAN YUCCA (DAZZLE.pptx Slides 4-9) */
       '<section id="bs-clinical" class="dz-sec">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Sains Klinis: Daya Cerna 85%, Dual-Action Sendi &amp; Sinbiotik Usus Halus-Besar", "Clinical Engineering: 85% Digestibility, Dual-Action Joint Care &amp; Dual-Intestine Synbiotics") + '</h2>' +
-            '<p class="dz-sub">' + tx("Bukan sekadar angka protein kasar tinggi yang membebani ginjal, melainkan kualitas bahan baku, penyerapan usus, dan perlindungan klinis jangka panjang.", "Prioritizing amino-acid quality, high intestinal absorption, and peer-reviewed functional synergy rather than kidney-straining excess crude numbers.") + '</p>' +
+            '<span class="dz-eyebrow">GAME CHANGER 02 • CLINICAL MOBILITY, MICROBIOME &amp; INGREDIENT INTEGRITY</span>' +
+            '<h2 class="dz-h2">' + tx("Sinergi Klinis Boswellia + MSM, Sinbiotik Usus Halus-Besar &amp; Yucca Amerika Utara 60%", "Boswellia + MSM Dual Action, 3rd-Gen Synbiotics &amp; 60% North American Yucca") + '</h2>' +
+            '<p class="dz-sub">' + tx("Data ilmiah lengkap dari materi riset produk DAZZLE tanpa pengurangan.", "Complete clinical and raw-material engineering points from DAZZLE’s research presentations.") + '</p>' +
           '</div>' +
 
           '<div class="dz-grid-3">' +
             '<article class="dz-card">' +
               '<div>' +
-                '<span class="dz-card-kicker">BOSWELLIA + MSM DUAL ACTION</span>' +
-                '<h3>' + tx("Perawatan Sendi &amp; Kulit Generasi Baru", "Next-Gen Osteoarthritis, Cartilage &amp; Skin Care") + '</h3>' +
-                '<p>' + tx("Mengatasi keterbatasan suplemen tunggal dengan memadukan penenang nyeri/inflamasi alami (Boswellia, tradisi Ayurveda ribuan tahun) dan regenerasi struktur kolagen tulang rawan/detoksifikasi sel (MSM sulfur organik). Studi klinis pemberian Boswellia 6 minggu pada anjing radang sendi menunjukkan perbaikan gejala klinis pada 71% anjing mulai minggu ke-2 (Reichling et al., 2004), sementara studi MSM 12 minggu membuktikan peningkatan fungsi gerak dan pemulihan alergi kulit (Pagonis et al., 2014).",
-                           "Combines natural anti-inflammatory pain relief (Boswellia resin) with structural collagen/cartilage synthesis and skin allergy recovery (MSM organic sulfur). Canine clinical research administering Boswellia for 6 weeks showed clinical improvement in 71% of dogs from week 2 (Reichling et al., 2004), while 12-week MSM trials confirmed improved joint mobility and skin comfort (Pagonis et al., 2014).") + '</p>' +
+                '<span class="dz-card-kicker">REICHLING 2004 • PAGONIS 2014</span>' +
+                '<h3>' + tx("Dual-Action Boswellia + MSM (Sendi &amp; Kulit)", "Boswellia + MSM Dual-Action Joint &amp; Skin Care") + '</h3>' +
+                '<p>' + tx("Melampaui kondroitin + glukosamin biasa dengan menggabungkan: (1) Boswellia—herbal Ayurveda pereda nyeri osteoartritis, kekakuan, dan pembengkakan inflamasi (uji klinis 6 minggu pada anjing radang sendi/tulang belakang menunjukkan perbaikan gejala pada 71% anjing sejak minggu ke-2; Reichling et al., 2004), serta (2) MSM (sulfur organik)—pemicu sintesis kolagen tulang rawan, detoksifikasi permeabilitas sel, dan pemulihan alergi kulit (uji 12 minggu; Pagonis et al., 2014).",
+                           "Surpasses conventional chondroitin + glucosamine by pairing: (1) Boswellia resin—relieving osteoarthritis pain, stiffness, and inflammatory swelling (6-week canine trial showed clinical symptom relief in 71% of dogs starting week 2; Reichling et al., 2004), and (2) MSM organic sulfur—promoting collagen/cartilage synthesis, cellular detoxification, and skin allergy recovery (12-week trial; Pagonis et al., 2014).") + '</p>' +
               '</div>' +
             '</article>' +
 
-            '<article class="dz-card is-sky">' +
+            '<article class="dz-card is-vivid">' +
               '<div>' +
-                '<span class="dz-card-kicker">LACTOBACILLUS + BIFIDOBACTERIUM + PREBIOTICS</span>' +
-                '<h3>' + tx("Sistem Triple Care Usus-Imunitas-Metabolisme", "3rd-Gen Dual-Probiotics &amp; Synbiotic Mapping") + '</h3>' +
-                '<p>' + tx("Berbeda dari probiotik generasi 1–2 berbasis mikroba manusia, DAZZLE memetakan mikrobioma anjing &amp; kucing (Grzeskowiak et al., 2015) dengan merawat usus halus (Lactobacillus paracasei) dan usus besar (Bifidobacterium bifidum &amp; B. longum) secara bersamaan bersama prebiotik (sinbiotik)—memperkuat 70% sel imun di usus, menjaga lapisan mukosa, menekan kolesterol/obesitas, dan mencegah diare maupun sembelit.",
-                           "Unlike 1st/2nd-gen human probiotics with limited pet efficacy, DAZZLE applies canine- and feline-mapped synbiotics (Grzeskowiak et al., 2015)—simultaneously caring for the small intestine (Lactobacillus paracasei) and large intestine (Bifidobacterium bifidum &amp; B. longum) alongside prebiotics to fortify gut barrier immunity (where 70% of immune cells reside), ease inflammation, and support weight care.") + '</p></div>' +
+                '<span class="dz-card-kicker">4× COST INVESTMENT • 8× SYNERGY</span>' +
+                '<h3>' + tx("Sinbiotik Generasi ke-3 (6 Manfaat Triple Care)", "3rd-Gen Dual-Probiotics + Prebiotics (6 Benefits)") + '</h3>' +
+                '<p>' + tx("Probiotik generasi 1–2 memakai galur manusia sehingga efeknya minim pada hewan. DAZZLE memetakan mikrobioma anjing &amp; kucing (Grzeskowiak et al., 2015) lewat perawatan ganda Usus Halus (Lactobacillus paracasei) + Usus Besar (Bifidobacterium bifidum &amp; B. longum) + Prebiotik untuk 6 fungsi: (1) Kontrol kolesterol &amp; obesitas, (2) Pencegahan alergi/atopi, (3) Pereda inflamasi kronis, (4) Penekan bakteri jahat &amp; kelancaran feses, (5) Penguat 70% sel imun di usus, (6) Pelindung mukosa gut barrier.",
+                           "Unlike 1st/2nd-gen human strains, DAZZLE uses canine/feline-mapped synbiotics (Grzeskowiak et al., 2015) pairing Small-Intestine Lactobacillus paracasei + Large-Intestine Bifidobacterium bifidum &amp; B. longum + Prebiotics across 6 targets: (1) Cholesterol &amp; obesity care, (2) Allergy/atopy prevention, (3) Chronic inflammation relief, (4) Healthy bowel regularity, (5) Boosting the 70% of immune cells in the gut, and (6) Gut barrier mucosal protection.") + '</p>' +
+              '</div>' +
             '</article>' +
 
-            '<article class="dz-card is-green">' +
+            '<article class="dz-card is-orange">' +
               '<div>' +
-                '<span class="dz-card-kicker">85%+ DIGESTIBILITY &amp; NORTH AMERICAN YUCCA</span>' +
-                '<h3>' + tx("Daya Cerna ≥85% &amp; Yucca Amerika Utara", "85%+ Digestibility Target &amp; North American Yucca") + '</h3>' +
-                '<p>' + tx("Protein kasar berlebih dari bahan berkualitas rendah (<80% daya cerna) dapat membebani ginjal dan memicu gangguan lambung pada anak anjing. DAZZLE menargetkan standar ahli gizi daya cerna ≥85% memakai bahan pertama domba &amp; kedua ayam berkualitas tinggi, lemak segar murni (>99%), ekstrak Yucca Amerika Utara kelas atas (bukan Yucca murah kadar rendah pemicu sembelit), serta premiks antioksidan sayuran.",
-                           "Excessive crude protein from low-grade ingredients (<80% digestibility) can strain kidneys and upset young stomachs. DAZZLE targets nutritionist-recommended 85%+ digestibility using #1 lamb and #2 chicken meats, >99% pure fresh animal fat, premium North American Yucca extract (avoiding low-grade extracts linked to constipation), and natural vegetable antioxidants.") + '</p>' +
+                '<span class="dz-card-kicker">60%–90% NORTH AMERICAN YUCCA &amp; VEGGIE PREMIX</span>' +
+                '<h3>' + tx("Daya Cerna ≥85%, Yucca Amerika Utara &amp; Antioksidan", "85%+ Digestibility, North American Yucca &amp; Antioxidants") + '</h3>' +
+                '<p>' + tx("Bahan berkualitas rendah (<80% daya cerna) memicu gangguan lambung pada anak anjing, sedangkan protein kasar berlebih membebani ginjal. DAZZLE menggunakan daging #1 domba &amp; #2 ayam (3× lebih bernilai dibanding protein nabati) untuk daya cerna ≥85%, menolak Yucca murah kadar 30–40% pemicu sembelit demi Yucca Amerika Utara 60%–90% (setara merek super-premium Kanada), serta menambahkan premiks antioksidan 9 sayur-buah untuk mendukung daya tahan tubuh jangka panjang.",
+                           "Low-grade feeds (<80% digestibility) trigger GI issues in young pets while excessive crude figures burden kidneys. DAZZLE invests in #1 lamb &amp; #2 chicken meats (3× costlier than plant protein) to meet 85%+ digestibility guidelines, uses 60%–90% North American Yucca extract (avoiding low-grade 30–40% extracts linked to constipation, matching top Canadian brands), and adds a 9-produce antioxidant premix supporting long-term immune resilience.") + '</p>' +
               '</div>' +
             '</article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 5. GENERATION-2 SOFT FOOD SCIENCE: SLOW BAKING, MOISTURE (~18% / 0.65 aw) & NO ADDED SUGAR */
+      /* 4. GENERATION-2 SOFT FOOD SCIENCE: SLOW BAKING, MOISTURE (~18% / 0.65 aw), SUGAR-FREE & COMPETITIVE POSITIONING */
       '<section id="bs-baking" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Teknologi Pemanggangan Suhu Rendah (Slow Baking), Kontrol Kelembapan &amp; Bebas Gula", "Low-Temperature Slow Baking, Precision Moisture Control &amp; No Added Sugar") + '</h2>' +
-            '<p class="dz-sub">' + tx("Inovasi Generasi ke-2 DAZZLE Soft Hand Cook berbahan daging ayam segar Human-Grade tanpa produk sampingan (formulated without by-products).", "DAZZLE Generation-2 Soft Hand Cook technology built upon Human-Grade chicken formulated without by-products.") + '</p>' +
+            '<h2 class="dz-h2">' + tx("Sains Soft Hand Cook Generasi ke-2: Slow Baking, Kelembapan ~18% (aw 0,65) &amp; Bebas Gula", "Generation-2 Soft Hand Cook Science: Slow Baking, ~18% Moisture (0.65 aw) &amp; No Added Sugar") + '</h2>' +
+            '<p class="dz-sub">' + tx("Daging ayam berstandar Human-Grade tanpa by-products yang dipanggang perlahan pada suhu rendah sebagai solusi fungsional lembut eksklusif DAZZLE.", "Human-Grade chicken formulated without by-products, slow-baked at low temperatures for DAZZLE’s exclusive soft functional nutrition.") + '</p>' +
           '</div>' +
 
-          '<div class="dz-table-wrap" style="margin-bottom:26px;">' +
+          '<div class="dz-table-wrap" style="margin-bottom:24px;">' +
             '<table class="dz-table">' +
-              '<thead>' +
-                '<tr>' +
-                  '<th>' + tx("Aspek Pemrosesan", "Processing Parameter") + '</th>' +
-                  '<th>' + tx("Ekstrusi Suhu &amp; Tekanan Tinggi Umum", "Conventional High-Heat Extrusion") + '</th>' +
-                  '<th>' + tx("DAZZLE Soft Food Low-Temp Slow Baking", "DAZZLE Soft Food Low-Temp Slow Baking") + '</th>' +
-                '</tr>' +
-              '</thead>' +
+              '<thead><tr><th>' + tx("Parameter", "Parameter") + '</th><th>' + tx("Ekstrusi Suhu &amp; Tekanan Tinggi Umum", "Conventional High-Temp Extrusion") + '</th><th>' + tx("DAZZLE Soft Food Low-Temp Slow Baking", "DAZZLE Soft Food Low-Temp Slow Baking") + '</th></tr></thead>' +
               '<tbody>' +
-                '<tr>' +
-                  '<td><strong>' + tx("Suhu &amp; Struktur Protein", "Temperature &amp; Protein Structure") + '</strong></td>' +
-                  '<td>' + tx("Dimasak pada suhu serta tekanan tinggi berulang sehingga protein berisiko mengalami denaturasi akibat panas.", "Cooked at high temperature and pressure across multiple stages where proteins may become denatured by heat.") + '</td>' +
-                  '<td>' + tx("Dipanggang perlahan pada suhu rendah sehingga struktur alami protein ayam, vitamin, dan enzim alami tetap terjaga serta lebih mudah dicerna.", "Slow-baked at low temperatures so chicken protein retains its natural structure, vitamins, and enzymes for easier digestion.") + '</td>' +
-                '</tr>' +
-                '<tr>' +
-                  '<td><strong>' + tx("Tekstur Kibble &amp; Debu Remah", "Kibble Cohesion &amp; Dust") + '</strong></td>' +
-                  '<td>' + tx("Struktur berpori yang rapuh, mudah hancur, dan menimbulkan serbuk debu.", "Porous structure making kibble fragile and prone to crumbling and fine dust.") + '</td>' +
-                  '<td>' + tx("Dipanggang lembut dan dipotong tangan (hand-cut), tidak mudah hancur atau berdebu sehingga turut mendukung kesehatan pernapasan anjing.", "Hand-cut soft kibble retains softness and moisture without breaking or creating dust—supporting canine respiratory health.") + '</td>' +
-                '</tr>' +
-                '<tr>' +
-                  '<td><strong>' + tx("Aroma &amp; Kemurnian Sumber Protein", "Aroma &amp; Protein Purity") + '</strong></td>' +
-                  '<td>' + tx("Cita rasa alami daging berkurang akibat pemrosesan panas ekstrem.", "Natural meat aroma can fade during intense multi-stage heating.") + '</td>' +
-                  '<td>' + tx("Mempertahankan rasa dan aroma daging asli yang alami, bebas dari sumber protein tiruan seperti bulu atau pengisi nabati.", "Slow cooking preserves natural real-meat taste and aroma, completely free from artificial protein sources like hair or plant fillers.") + '</td>' +
-                '</tr>' +
+                '<tr><td><strong>' + tx("Struktur Protein &amp; Enzim", "Protein &amp; Enzyme Integrity") + '</strong></td><td>' + tx("Dimasak pada suhu serta tekanan tinggi berulang sehingga protein berisiko mengalami denaturasi panas.", "Cooked at high temperature and pressure across multiple stages where proteins may become heat-denatured.") + '</td><td>' + tx("Dipanggang perlahan pada suhu rendah sehingga struktur alami protein ayam, vitamin, dan enzim tetap terjaga serta ramah pencernaan.", "Slow-baked at low temperatures so chicken protein retains its natural digestible structure, vitamins, and enzymes.") + '</td></tr>' +
+                '<tr><td><strong>' + tx("Tekstur &amp; Debu Remah", "Texture &amp; Crumb Dust") + '</strong></td><td>' + tx("Struktur berpori yang rapuh, mudah hancur, dan menimbulkan debu halus.", "Porous structure making kibble fragile and prone to crumbling and dust.") + '</td><td>' + tx("Potongan tangan (hand-cut) dengan pelapisan gliserin (~18% air, aw 0,65) tetap empuk, segar, bebas bakteri, dan tidak berdebu sehingga baik bagi saluran napas.", "Hand-cut pieces with glycerin moisture control (~18% moisture, 0.65 aw) stay soft and fresh, inhibit microbes, and minimize airway-irritating dust.") + '</td></tr>' +
+                '<tr><td><strong>' + tx("Indeks Glikemik (Bebas Gula)", "Glycemic Control (Sugar-Free)") + '</strong></td><td>' + tx("Pakan semi-lembap umum kerap memakai tambahan gula pemicu lonjakan &amp; penurunan energi.", "Conventional semi-moist foods often add sugar that can cause post-meal glucose spikes and crashes.") + '</td><td>' + tx("Tanpa Tambahan Gula (No Added Sugar)—mengontrol Indeks Glikemik (GI), menjaga kestabilan energi/mood harian, dan meringankan beban pankreas.", "No Added Sugar—helps control Glycemic Index (GI), keeps daily energy and mood steady, and reduces pancreatic strain.") + '</td></tr>' +
               '</tbody>' +
             '</table>' +
-          '</div>' +
-
-          '<div class="dz-grid-2">' +
-            '<article class="dz-card is-green"><div><span class="dz-card-kicker">GLYCERIN COATING + SLOW BAKING</span><h3>' + tx("Kontrol Kelembapan ~18% &amp; Aktivitas Air (aw) 0,65", "Moisture Control (~18%) &amp; Water Activity (aw 0.65)") + '</h3><p>' + tx("Kombinasi pelapisan gliserin dan slow baking menjaga kadar air sekitar 18% serta aktivitas air (aw) pada 0,65—tingkat optimal yang menjaga kelembutan dan kesegaran lebih lama, menghambat pertumbuhan mikroorganisme, meminimalkan patah/remah saat penanganan, dan melindungi saluran napas anjing dari debu pakan.", "Glycerin coating plus low-temperature slow baking stabilizes moisture at ~18% and water activity (aw) at 0.65—retaining softness and freshness longer, inhibiting microbial growth, minimizing handling breakage, and reducing dust.") + '</p></div></article>' +
-            '<article class="dz-card is-amber"><div><span class="dz-card-kicker">SUGAR-FREE • GLYCEMIC INDEX (GI) CARE</span><h3>' + tx("Tanpa Tambahan Gula (No Added Sugar)", "No Added Sugar (Steady Energy &amp; Pancreas Care)") + '</h3><p>' + tx("Menghilangkan tambahan gula mengontrol Indeks Glikemik (GI) dan mencegah lonjakan serta penurunan drastis gula darah setelah makan yang memicu fluktuasi energi dan kelelahan—menjaga kestabilan energi serta suasana hati anjing sepanjang hari sekaligus mengurangi beban sistem metabolisme (khususnya pankreas).", "Eliminating added sugar controls the Glycemic Index (GI) and prevents sudden spikes and drops in post-meal blood sugar—maintaining steady daily energy and mood while reducing strain on the metabolic system, especially the pancreas.") + '</p></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* 6. KOREAN FOOD-SAFETY STANDARDS, FRESHNESS PACKAGING & BRAND ROADMAP */
+      /* 5. KOREAN MANUFACTURING QUALITY, PACKAGING & FULL ROADMAP */
       '<section id="bs-quality" class="dz-sec">' +
         '<div class="dz-container">' +
           '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Standar Keamanan Pangan Korea, Kemasan Kedap &amp; Peta Jalan Produk", "Korean Food-Safety Certifications, Freshness Packaging &amp; Brand Roadmap") + '</h2>' +
-            '<p class="dz-sub">' + tx("Diproduksi di Korea Selatan (Sajo Dongone Co., Ltd.) sesuai standar keamanan pangan internasional HACCP, SGS, USDA Organic, dan RCEP Certified Exporter.", "Manufactured in South Korea (Sajo Dongone Co., Ltd.) under HACCP, SGS, USDA Organic ingredient standards, and Korean government RCEP Certified Exporter approval.") + '</p>' +
+            '<h2 class="dz-h2">' + tx("Sertifikasi HACCP/SGS/USDA Korea, Kemasan Pelindung Kesegaran &amp; Roadmap Lini Produk", "Korean HACCP/SGS/USDA Certifications, Freshness Packaging &amp; Full Brand Roadmap") + '</h2>' +
+            '<p class="dz-sub">' + tx("Proses produksi Closed-Loop 5 tahap di Korea Selatan (Sajo Dongone Co., Ltd., RCEP Certified Exporter) dengan ketertelusuran bahan baku penuh.", "5-stage closed-loop Korean production (Sajo Dongone Co., Ltd., RCEP Certified Exporter) with full raw-material traceability.") + '</p>' +
           '</div>' +
 
-          '<div class="dz-grid-2" style="margin-bottom:28px;">' +
-            '<article class="dz-card"><div><span class="dz-card-kicker">HACCP • SGS • USDA • RCEP CERTIFIED EXPORTER</span><h3>' + tx("Proses Produksi Closed-Loop 5 Tahap", "5-Stage Closed-Loop Production Process") + '</h3><p style="margin-bottom:10px;">' + tx("Lingkungan produksi bersih dan higienis dengan pengendalian risiko menyeluruh serta ketertelusuran penuh seluruh bahan baku:", "Clean, hygienic manufacturing environment with full raw-material traceability and strict stage-by-stage quality control:") + '</p><ul class="dz-benefit-list" style="margin-bottom:0;">' +
-              '<li>' + tx("1. Seleksi bahan baku masuk secara cermat &amp; ketat", "1. Carefully selected and inspected input ingredients") + '</li>' +
-              '<li>' + tx("2. Resep nutrisi yang diformulasikan secara ilmiah", "2. Scientifically formulated nutritional recipes") + '</li>' +
-              '<li>' + tx("3. Teknologi ekstrusi &amp; slow-baking pengoptimal daya cerna", "3. Advanced extrusion &amp; slow-baking technology optimizing digestibility") + '</li>' +
-              '<li>' + tx("4. Sistem pengeringan modern &amp; pelapisan nutrisi (nutrient-coating)", "4. Modern drying and nutrient-coating systems") + '</li>' +
-              '<li>' + tx("5. Pengemasan otomatis yang menjamin kebersihan maksimum", "5. Automated packaging ensuring maximum hygiene and consistency") + '</li>' +
+          '<div class="dz-grid-2" style="margin-bottom:26px;">' +
+            '<article class="dz-card"><div><span class="dz-card-kicker">5-STAGE CLOSED-LOOP KOREAN PRODUCTION</span><h3>' + tx("HACCP, SGS, USDA Organic &amp; RCEP Exporter", "HACCP, SGS, USDA Organic &amp; RCEP Certified") + '</h3><ul class="dz-benefit-list" style="margin-bottom:0;">' +
+              '<li>' + tx("1. Seleksi ketat bahan baku masuk &amp; verifikasi bahan organik USDA", "1. Strict incoming raw-material inspection &amp; USDA organic ingredient verification") + '</li>' +
+              '<li>' + tx("2. Formulasi resep nutrisi ilmiah oleh spesialis Korea", "2. Scientifically formulated nutritional recipes by Korean specialists") + '</li>' +
+              '<li>' + tx("3. Ekstrusi presisi &amp; pemanggangan lambat suhu rendah pengoptimal daya cerna", "3. Precision extrusion &amp; low-temp slow baking optimizing digestibility") + '</li>' +
+              '<li>' + tx("4. Pengeringan modern, pelapisan nutrisi &amp; kontrol kelembapan gliserin", "4. Modern drying, nutrient-coating &amp; glycerin moisture stabilization") + '</li>' +
+              '<li>' + tx("5. Pengemasan otomatis higienis bersertifikat HACCP &amp; SGS", "5. Automated hygienic packaging under HACCP &amp; SGS certification") + '</li>' +
             '</ul></div></article>' +
 
-            '<article class="dz-card is-sky"><div><span class="dz-card-kicker">INDIVIDUAL INNER-BAG • ZIPPER • NO AIR-HOLE</span><h3>' + tx("Arsitektur Kemasan Pelindung Kesegaran", "Advanced Freshness-Lock Packaging Materials") + '</h3><p style="margin-bottom:10px;">' + tx("Melindungi kesegaran lemak hewani, aroma umami, dan probiotik dari oksidasi serta kelembapan udara:", "Designed to preserve pure animal lipids, umami aroma, and probiotics from humidity and oxidation:") + '</p><ul class="dz-benefit-list" style="margin-bottom:0;">' +
-              '<li>' + tx("Pouch 70g &amp; Zipper Bag 1,5kg: kemudahan uji coba porsi pertama dan penyimpanan harian yang praktis", "70g Trial Pouches &amp; 1.5kg Zipper Bags: convenient first-bowl trial and resealable daily freshness") + '</li>' +
-              '<li>' + tx("Kemasan Dalam Individual (200g × 8EA pada lini 1,6kg &amp; 200g/800g Soft): seluruh kantong dalam menjaga kesegaran hingga saat disajikan", "Individual 200g Inner-Bags (used on 1.6kg = 200g×8EA &amp; Soft 200g/800g packs): keeps unopened portions crisp and fresh") + '</li>' +
-              '<li>' + tx("Kemasan 15kg Tanpa Lubang Udara (No Air-Hole): mencegah masuknya udara lembap dan menjaga stabilitas mutu kemasan besar", "15kg No Air-Hole Bulk Sacks: eliminates air-hole oxidation and moisture intrusion on large-format bags") + '</li>' +
+            '<article class="dz-card is-vivid"><div><span class="dz-card-kicker">POUCH 70G • ZIPPER 1.5KG • INNER 200G×8 • 15KG NO AIR-HOLE</span><h3>' + tx("Kemasan Individual, Zipper &amp; No Air-Hole", "Individual Inner-Bag, Zipper &amp; No Air-Hole") + '</h3><ul class="dz-benefit-list" style="margin-bottom:0;">' +
+              '<li>' + tx("Pouch 70g (130×150mm / 135×155mm, 4 warna + putih): menjaga kesegaran porsi uji coba pertama", "70g Trial Pouches (130×150mm / 135×155mm barrier pouch): seals aroma for first-bowl sampling") + '</li>' +
+              '<li>' + tx("Zipper Bag 1,5kg (600×380mm) &amp; Kemasan Dalam Individual 200g (pada seluruh lini 1,6kg = 200g×8EA &amp; Soft 200g/800g)", "1.5kg Resealable Zipper Bags (600×380mm) &amp; 200g Individual Inner-Bags (across 1.6kg = 200g×8EA &amp; Soft 200g/800g)") + '</li>' +
+              '<li>' + tx("Kemasan Besar 15kg Tanpa Lubang Udara (No Air-Hole): mencegah oksidasi lemak dan masuknya kelembapan luar", "15kg No Air-Hole Bulk Bags: prevents lipid oxidation and humid air intrusion") + '</li>' +
             '</ul></div></article>' +
           '</div>' +
 
           '<div class="dz-table-wrap">' +
             '<table class="dz-table">' +
-              '<thead><tr><th>' + tx("Lini", "Line") + '</th><th>' + tx("Premium / Specialty (GOLD)", "Premium / Specialty (GOLD)") + '</th><th>' + tx("Basic Blend (SILVER) &amp; Soft", "Basic Blend (SILVER) &amp; Soft") + '</th><th>' + tx("Ekspansi Roadmap (Step 1 → Step 2 → Expansion)", "Brand Roadmap Expansion") + '</th></tr></thead>' +
+              '<thead><tr><th>' + tx("Kategori", "Category") + '</th><th>Step 1 — Premium (GOLD)</th><th>Step 1/2 — Basic Blend (SILVER) &amp; Soft</th><th>Step 2 &amp; Expansion Roadmap</th></tr></thead>' +
               '<tbody>' +
                 '<tr><td><strong>DAZZLE DOG</strong></td><td>Organic 70% Lamb (CP 26%)<br>Organic 70% Salmon (CP 26%)<br><small>1.6kg (200g × 8EA)</small></td><td>Lamb &amp; Rice Small Breed 5mm (CP 28%)<br>Lamb &amp; Rice All Stages 7mm (CP 28%)<br>All-Stage Blend 1.6kg/15kg (CP 27%)<br>Soft Hand Cook Bronchi &amp; Tear Stains (CP 23%)</td><td>Organic 70% Noble Protein · Dual Food · Allergy Relief · Chur-type (Wet)</td></tr>' +
                 '<tr><td><strong>DAZZLE CAT</strong></td><td>[Gluten-Free] Ocean Protein 70% (CP 34%)<br>[Gluten-Free] Animal Protein 80% (CP 34%)<br><small>1.6kg (200g × 8EA)</small></td><td>Chicken &amp; Salmon All Stages Triangle (CP 32%, 70g/1.5kg/15kg)<br>[Gluten-Free] All-Stage Blend 1.6kg/15kg (CP 31%)</td><td>Balanced Weight / Allergy Relief · Chur-type (Wet)</td></tr>' +
@@ -555,27 +486,40 @@
         '</div>' +
       '</section>' +
 
-      /* 7. COMPLETE VIDEO + ALL SCRAPED, PPTX & STAGE01 VISUAL ARCHIVE */
-      '<section id="bs-visuals" class="dz-sec is-soft">' +
+      /* 6. FULL SLIDE DECKS (CATALOGUE PDF 14 PAGES + PPTX SLIDES + VIDEO + ARCHIVE GALLERY) */
+      '<section id="bs-slides" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Video Waktu Makan, Ulasan Konsumen Korea &amp; Arsip Visual Lengkap DAZZLE", "Mealtime Video, Korean Consumer Review Slides &amp; Complete DAZZLE Visual Archive") + '</h2>' +
-            '<p class="dz-sub">' + tx("Menampilkan seluruh video dan gambar resmi dari situs DAZZLE, materi presentasi, serta spesifikasi kemasan. Klik gambar untuk memperbesar.", "Featuring every video and official visual from DAZZLE’s webpages, presentation slides, and package specifications. Click any image to zoom.") + '</p>' +
-          '</div>' +
-          (A.stage01Videos && A.stage01Videos.length ? '<div style="margin-bottom:36px;">' + renderAllVideosSection() + '</div>' : '') +
-          renderImageGrid(masterArchiveImgs, "DAZZLE Official Brand & Presentation Visual") +
+          ((A.videos && A.videos.length) ? '<div style="margin-bottom:44px;">' + renderVideosBlock() + '</div>' : '') +
+
+          (pdfSlides.length ? (
+            '<div style="margin-bottom:44px;">' +
+              '<div class="dz-sec-head"><span class="dz-eyebrow">OFFICIAL 14-PAGE PRODUCT CATALOGUE SLIDES</span><h2 class="dz-h2">' + tx("Katalog Resmi DAZZLE — Seluruh Halaman Lengkap", "Official DAZZLE Product Catalogue — Complete Slide Pages") + '</h2><p class="dz-sub">' + tx("Klik halaman katalog mana pun untuk memperbesar dan membaca setiap diagram serta detail bahan baku.", "Click any catalogue page below to zoom in high resolution.") + '</p></div>' +
+              renderSlideDeckViewer(pdfSlides, "DAZZLE Catalogue") +
+            '</div>'
+          ) : '') +
+
+          (pptSlides.length ? (
+            '<div style="margin-bottom:44px;">' +
+              '<div class="dz-sec-head"><span class="dz-eyebrow">OFFICIAL BRAND &amp; RESEARCH PRESENTATION SLIDES</span><h2 class="dz-h2">' + tx("Slide Presentasi Resmi Brand, Produk &amp; Riset Pasar DAZZLE", "Official DAZZLE Brand, Product &amp; Market Research Presentation Slides") + '</h2></div>' +
+              renderSlideDeckViewer(pptSlides, "DAZZLE Presentation Slide") +
+            '</div>'
+          ) : '') +
+
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("Arsip Visual Lengkap Situs Resmi, Ulasan Korea &amp; Aset Brand DAZZLE", "Complete DAZZLE Webpage, Korean Consumer Review &amp; Brand Visual Archive") + '</h2></div>' +
+          renderImageGrid(uniq(introImgs.concat(pptMedia).concat(assetsPool).concat(legacyPool)), "DAZZLE Brand Archive") +
         '</div>' +
       '</section>'
     );
   }
 
   /* ==========================================================================
-     PAGE 3: dazzle-dog.html — Dazzle Dog (Dry 5mm/7mm + Soft Hand Cook + 1.6kg Specialty)
+     PAGE 3: dazzle-dog.html — All Dog Products (Dry 5mm/7mm + Soft 2 SKUs + 1.6kg Specialty + KR Details)
      ========================================================================== */
   function renderDazzleDogPage() {
     var pkg = A.packages || {};
-    var dog5Imgs = uniqUrls(scrapedImgs("dog-small-breed").concat([pkg.dogPouch70B, pkg.dogPouch70A, pkg.dogBag15Spec]).filter(Boolean));
-    var dog7Imgs = uniqUrls(scrapedImgs("dog-lamb-rice").concat([pkg.dogBag15Spec, pkg.dogPouch70B, pkg.dogPouch70A]).filter(Boolean));
+    var dog5Imgs = uniq(scrapedImgs("dog-small-breed").concat([pkg.dogPouch70B, pkg.dogPouch70A, pkg.dogBag15Spec]).filter(Boolean));
+    var dog7Imgs = uniq(scrapedImgs("dog-lamb-rice").concat([pkg.dogBag15Spec, pkg.dogPouch70B, pkg.dogPouch70A]).filter(Boolean));
+    var krDog    = (A.extraPools && A.extraPools.krDetailDog) || [];
 
     var dryDogIngEn = "Dehydrated Lamb Meal, Dehydrated Chicken Meal, Rice, Corn, Wheat Flour, Soybean Meal, Chicken Oil, Wheat Bran, MCP, Natural Flavour, Cheese, Choline Chloride, DL-Methionine, L-Tryptophan, Boswellia, MSM (methyl sulfonyl methane), Brewers Yeast, Probiotics (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), L-Carnitine, Lecithin, Limestone, Sodium Chloride, Potassium Chloride, Vitamin Premix (Vitamin A, B, C, D, E), Mineral Premix, Bentonite, Antioxidant, Yucca Schidigera Extracts, Vegetable Mix (Tomato, Beet, Banana, Apple, Orange, Broccoli, Parsley, Mango, Strawberry), Beet Pulp.";
     var dryDogIngId = "Tepung Daging Domba Terdehidrasi, Tepung Daging Ayam Terdehidrasi, Beras, Jagung, Tepung Terigu, Bungkil Kedelai, Minyak Ayam, Dedak Gandum, MCP, Perisa Alami, Keju, Kolin Klorida, DL-Metionin, L-Triptofan, Boswellia, MSM (methyl sulfonyl methane), Ragi Bir (Brewers Yeast), Probiotik (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), L-Karnitin, Lesitin, Batu Kapur, Natrium Klorida, Kalium Klorida, Premiks Vitamin (Vitamin A, B, C, D, E), Premiks Mineral, Bentonit, Antioksidan, Ekstrak Yucca Schidigera, Campuran Sayur & Buah (Tomat, Bit, Pisang, Apel, Jeruk, Brokoli, Peterseli, Mangga, Stroberi), Bubur Bit.";
@@ -586,30 +530,26 @@
     var tearIngEn = "Fresh Chicken meat, Isolated Soy Protein, Glycerin, Rice Flour, Dehydrated Chicken Meal, Potato Starch, Chicken Liver, Soybean Oil, Tapioca Starch, Fructooligosaccharide, Powdered Cellulose, Hydrolyzed Protein, Shredded Carrots, Cabbage, Sweet Pumpkin, Potassium Citrate, Potassium Sorbate, Vitamin Premix (Vitamin A, C, D3, E, B1, B2, B6, B12, DL-Pantothenic Acid, Folic Acid, Niacin) and Mineral Mix (Fe, Zn, Mn, Cu, I, Se), Dicalcium Phosphate, Probiotics (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), Boswellia, MSM (Methyl sulfonyl methane), Choline Chloride, Omega-3 fatty acid, Flaxseed Powder, Mixed Phosphates, Beta-Glucan, Magnesium, Maltodextrin, Calcium Carbonate, Citric Acid, Rosemary extract, Zeolite, Brewer's yeast.";
     var tearIngId = "Daging Ayam Segar, Isolat Protein Kedelai, Gliserin, Tepung Beras, Tepung Daging Ayam Terdehidrasi, Pati Kentang, Hati Ayam, Minyak Kedelai, Pati Tapioka, Fruktooligosakarida (FOS), Selulosa Bubuk, Protein Terhidrolisis, Wortel Parut, Kubis, Labu Manis, Kalium Sitrat, Kalium Sorbat, Premiks Vitamin (A, C, D3, E, B1, B2, B6, B12, Asam DL-Pantotenat, Asam Folat, Niasin) & Campuran Mineral (Fe, Zn, Mn, Cu, I, Se), Dikalsium Fosfat, Probiotik (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), Boswellia, MSM, Kolin Klorida, Asam Lemak Omega-3, Bubuk Biji Rami (Flaxseed), Campuran Fosfat, Beta-Glukan, Magnesium, Maltodekstrin, Kalsium Karbonat, Asam Sitrat, Ekstrak Rosemary, Zeolit, Ragi Bir.";
 
-    var allDogGallery = uniqUrls(
-      scrapedImgs("dog-small-breed")
-        .concat(scrapedImgs("dog-lamb-rice"))
-        .concat(stage01FilteredUrls("dog"))
-        .filter(Boolean)
-    );
+    var pdfS = (A.slides && A.slides.cataloguePdf) || [];
+    var softBronchiImgs = uniq([pkg.softBronchi, pdfS[8], pdfS[7], pdfS[10], pdfS[11], pkg.familyLineup7].filter(Boolean));
+    var softTearImgs    = uniq([pkg.softTearStains, pdfS[9], pdfS[7], pdfS[11], pdfS[12], pkg.familyLineup7].filter(Boolean));
+    var dogAllGallery   = uniq(customImgs("dog").concat(scrapedImgs("dog-small-breed")).concat(scrapedImgs("dog-lamb-rice")).concat(stage01Urls("dog")));
 
     return (
       '<div class="dz-jumpbar"><div class="dz-jump-inner">' +
-        '<a class="dz-jump-chip" href="#dog-dry">' + tx("1. Pakan Kering Anjing (5mm &amp; 7mm)", "1. Dog Dry Food (5mm &amp; 7mm)") + '</a>' +
+        '<a class="dz-jump-chip" href="#dog-dry">' + tx("1. Dry Dog Food (5mm &amp; 7mm)", "1. Dry Dog Food (5mm &amp; 7mm)") + '</a>' +
         '<a class="dz-jump-chip" href="#dog-soft">' + tx("2. Soft Hand Cook (Bronchi &amp; Tear Stains)", "2. Soft Hand Cook (Bronchi &amp; Tear Stains)") + '</a>' +
         '<a class="dz-jump-chip" href="#dog-specialty">' + tx("3. Lini Spesialisasi 1,6kg (CP 26% / 27%)", "3. Specialty 1.6kg Series (CP 26% / 27%)") + '</a>' +
-        '<a class="dz-jump-chip" href="#dog-guide">' + tx("4. Takaran, Transisi 7 Hari, FAQ &amp; Galeri", "4. Feeding, 7-Day Transition, FAQ &amp; Gallery") + '</a>' +
+        '<a class="dz-jump-chip" href="#dog-guide">' + tx("4. Takaran, Transisi, Infografis &amp; Galeri", "4. Feeding, Transition, Infographics &amp; Gallery") + '</a>' +
       '</div></div>' +
 
       '<section class="dz-hero">' +
         '<div class="dz-container">' +
-          '<span class="dz-eyebrow">DAZZLE DOG • HOLISTIC &amp; HIGH-FUNCTIONAL CANINE NUTRITION</span>' +
-          '<h1 class="dz-h1">' + tx("Rangkaian Lengkap Nutrisi Anjing <span>DAZZLE Dog</span>", "Complete Canine Nutrition Portfolio — <span>DAZZLE Dog</span>") + '</h1>' +
+          '<span class="dz-eyebrow">DAZZLE DOG • COMPLETE CANINE NUTRITION PORTFOLIO</span>' +
+          '<h1 class="dz-h1">' + tx("Rangkaian Lengkap Produk Anjing <span>DAZZLE Dog</span>", "Complete Canine Nutrition Portfolio — <span>DAZZLE Dog</span>") + '</h1>' +
           '<p class="dz-lead" style="max-width:860px;margin-bottom:18px;">' +
-            tx(
-              "Dirancang di Korea Selatan dengan jaminan Bebas Babi (Pork-Free), daging domba &amp; ayam berstandar Human-Grade tanpa by-products, DAZZLE Premix umami alami, 99,15% lemak hewani murni, perlindungan sendi Boswellia + MSM, sinbiotik generasi ke-3, dan ekstrak Yucca Amerika Utara.",
-              "Formulated in South Korea with Pork-Free assurance, Human-Grade lamb and fresh chicken without by-products, upgraded DAZZLE umami premix, 99.15% pure animal fat, Boswellia + MSM joint support, 3rd-generation synbiotics, and North American Yucca extract."
-            ) +
+            tx("Diformulasikan di Korea Selatan dengan prinsip Bebas Babi (Pork-Free), daging domba &amp; ayam Human-Grade tanpa by-products, DAZZLE Premix umami alami, 99,15% lemak hewani murni, sinergi sendi Boswellia + MSM, sinbiotik generasi ke-3, dan ekstrak Yucca Amerika Utara.",
+               "Formulated in South Korea with Pork-Free assurance, Human-Grade lamb and fresh chicken without by-products, upgraded DAZZLE umami premix, 99.15% pure animal fat, Boswellia + MSM joint care, 3rd-generation synbiotics, and North American Yucca extract.") +
           '</p>' +
           '<div class="dz-pills">' +
             '<span class="dz-pill is-green">PORK FREE</span>' +
@@ -621,470 +561,263 @@
         '</div>' +
       '</section>' +
 
-      /* SECTION 1: PRIMARY DRY DOG FOOD */
+      /* 1. PRIMARY DRY DOG FOOD */
       '<section id="dog-dry" class="dz-sec">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("1. Lini Utama Pakan Kering Anjing (Dog Dry Food)", "1. Primary Commercial Dog Dry Food Lineup") + '</h2>' +
-            '<p class="dz-sub">' + tx("Dua pilihan ukuran kibble (5mm untuk anak anjing/ras kecil dan 7mm untuk semua tahap usia) dalam kemasan 70g, 1,5kg, dan 15kg.", "Two tailored kibble sizes (5mm for puppies/small breeds and 7mm for all life stages) available in 70g, 1.5kg, and 15kg packages.") + '</p>' +
-          '</div>' +
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("1. Lini Utama Pakan Kering Anjing (Dog Dry Food — 5mm &amp; 7mm)", "1. Primary Commercial Dog Dry Food (5mm Small Breed &amp; 7mm All Stages)") + '</h2><p class="dz-sub">' + tx("Tersedia dalam kemasan Pouch 70g, Zipper Bag 1,5kg, dan Kemasan Besar 15kg dengan masa simpan 18 bulan.", "Available in 70g trial pouches, 1.5kg zipper bags, and 15kg bulk bags with an 18-month shelf life.") + '</p></div>' +
 
-          /* SKU 1: Small Breed 5mm */
-          '<article class="dz-pdp-block">' +
-            '<div class="dz-pdp-grid">' +
-              buildStageGallery(dog5Imgs, "dz-dog5-stage", "DAZZLE Dog Lamb & Rice Small Breed 5mm") +
-              '<div>' +
-                '<span class="dz-eyebrow">DOG DRY FOOD • SMALL BREED • 5MM KIBBLE</span>' +
-                '<h3 class="dz-pdp-title">DAZZLE Dog Lamb &amp; Rice — Small Breed</h3>' +
-                '<p style="margin:0 0 12px;color:#334155;font-size:14.6px;">' +
-                  tx("Target: Anjing ras kecil &amp; anak anjing yang baru mulai makan padat (Small breeds &amp; puppies). Ukuran kemasan: 70g · 1,5kg · 15kg | Masa simpan: 18 Bulan | Buatan Korea Selatan.",
-                     "Target Species: Small breeds &amp; puppies just starting solid meals. Available Sizes: 70g · 1.5kg · 15kg | Shelf Life: 18 Months | Origin: South Korea.") +
-                '</p>' +
-                '<div class="dz-spec-strip">' +
-                  '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>28.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>15.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Ukuran Kibble", "Kibble Size") + '</small><strong>5 mm</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Daya Cerna", "Digestibility") + '</small><strong>' + tx("Hingga 85%", "Up to 85%") + '</strong></div>' +
-                '</div>' +
-                '<ul class="dz-benefit-list">' +
-                  '<li>' + tx("Kibble kecil 5mm yang lembut dan mudah dikunyah serta ditelan, membantu mengurangi masalah gigi dan beban pencernaan.", "Small 5mm kibble easy to chew and swallow, helping reduce dental and digestive issues in small breeds and puppies.") + '</li>' +
-                  '<li>' + tx("Bahan Human-Grade daging domba &amp; ayam asli + DAZZLE Premix (glutamat alami umami) + 99,15% lemak hewani murni.", "Made with Human-Grade real lamb &amp; chicken + DAZZLE Premix (natural glutamate umami) + 99.15% pure animal fat.") + '</li>' +
-                  '<li>' + tx("Mengandung Boswellia + MSM untuk meredakan peradangan sendi secara alami, menopang tulang rawan, dan mencegah degenerasi sendi dini.", "Contains Boswellia + MSM to naturally calm joint inflammation, support healthy cartilage, and limit early joint degeneration.") + '</li>' +
-                  '<li>' + tx("Sinbiotik generasi ke-3 (Lactobacillus paracasei, Bifidobacterium bifidum, B. longum + prebiotik) melindungi pencernaan sensitif (daya cerna mencapai 85%).", "Upgraded 3rd-generation synbiotics (L. paracasei, B. bifidum, B. longum + prebiotics) protect sensitive digestion, reaching up to 85% digestibility.") + '</li>' +
-                  '<li>' + tx("Bubuk Yucca Amerika Utara secara efektif mengurangi bau feses • Pork-Free.", "North American Yucca powder effectively reduces stool odor • Pork-Free.") + '</li>' +
-                '</ul>' +
-                '<details class="dz-ing-details" open>' +
-                  '<summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary>' +
-                  '<p>' + tx(dryDogIngId, dryDogIngEn) + '</p>' +
-                '</details>' +
+          '<article class="dz-pdp-block"><div class="dz-pdp-grid">' +
+            buildStageGallery(dog5Imgs, "dz-dog5-stage", "DAZZLE Dog Lamb & Rice Small Breed 5mm") +
+            '<div>' +
+              '<span class="dz-eyebrow">DOG DRY FOOD • SMALL BREED • 5MM KIBBLE</span>' +
+              '<h3 class="dz-pdp-title">DAZZLE Dog Lamb &amp; Rice — Small Breed</h3>' +
+              '<p style="margin:0 0 12px;color:#334155;font-size:14.5px;">' + tx("Target: Anjing ras kecil &amp; anak anjing yang baru belajar makan (Small breeds &amp; puppies) | Kemasan: 70g · 1,5kg · 15kg | Masa Simpan: 18 Bulan.", "Target Species: Small breeds &amp; weaning puppies | Sizes: 70g · 1.5kg · 15kg | Shelf Life: 18 Months.") + '</p>' +
+              '<div class="dz-spec-strip">' +
+                '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>28.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>15.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Ukuran Kibble", "Kibble Size") + '</small><strong>5 mm</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Daya Cerna", "Digestibility") + '</small><strong>' + tx("Hingga 85%", "Up to 85%") + '</strong></div>' +
               '</div>' +
+              '<ul class="dz-benefit-list">' +
+                '<li>' + tx("Kibble mikro 5mm yang mudah dikunyah dan ditelan rahang kecil, mengurangi masalah gigi dan beban pencernaan.", "Small 5mm kibble easy to chew and swallow, helping reduce dental and digestive issues in puppies and small breeds.") + '</li>' +
+                '<li>' + tx("Bahan Human-Grade daging domba &amp; ayam asli + DAZZLE Premix (glutamat umami alami) + 99,15% lemak hewani murni.", "Human-Grade real lamb &amp; chicken + DAZZLE Premix (natural glutamate umami) + 99.15% pure animal fat.") + '</li>' +
+                '<li>' + tx("Boswellia + MSM meredakan inflamasi sendi secara alami, menopang tulang rawan, dan mencegah degenerasi sendi dini.", "Boswellia + MSM support cartilage and joint mobility while helping limit early joint degeneration.") + '</li>' +
+                '<li>' + tx("Sinbiotik generasi ke-3 (L. paracasei, B. bifidum, B. longum + prebiotik) melindungi pencernaan sensitif (daya cerna hingga 85%).", "3rd-generation synbiotics (L. paracasei, B. bifidum, B. longum + prebiotics) protect sensitive digestion, reaching up to 85% digestibility.") + '</li>' +
+                '<li>' + tx("Bubuk Yucca Amerika Utara secara efektif menekan bau feses • Pork-Free.", "North American Yucca powder effectively reduces stool odor • Pork-Free.") + '</li>' +
+              '</ul>' +
+              '<details class="dz-ing-details" open><summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary><p>' + tx(dryDogIngId, dryDogIngEn) + '</p></details>' +
             '</div>' +
-          '</article>' +
+          '</div></article>' +
 
-          /* SKU 2: All Life Stages 7mm */
-          '<article class="dz-pdp-block" style="margin-bottom:0;">' +
-            '<div class="dz-pdp-grid">' +
-              buildStageGallery(dog7Imgs, "dz-dog7-stage", "DAZZLE Dog Lamb & Rice All Life Stages 7mm") +
-              '<div>' +
-                '<span class="dz-eyebrow">DOG DRY FOOD • ALL LIFE STAGES • 7MM KIBBLE</span>' +
-                '<h3 class="dz-pdp-title">DAZZLE Dog Lamb &amp; Rice — All Life Stages</h3>' +
-                '<p style="margin:0 0 12px;color:#334155;font-size:14.6px;">' +
-                  tx("Target: Semua ras (Anak anjing, Dewasa, dan Senior). Kemasan: 70g · 1,5kg (dilengkapi konsep kemasan dalam/uji coba 70g) · 15kg | Masa simpan: 18 Bulan | Diproduksi di Korea Selatan (Sajo Dongone Co., Ltd.).",
-                     "Target Audience: Suitable for all breeds (Puppies, Adults, and Seniors). Packaging: 70g · 1.5kg bag (with convenient 70g inner/trial pack) · 15kg bulk bag | Shelf Life: 18 Months | Manufactured in South Korea (Sajo Dongone Co., Ltd.).") +
-                '</p>' +
-                '<div class="dz-spec-strip">' +
-                  '<div class="dz-spec-box"><small>' + tx("Protein (Min)", "Protein (Min)") + '</small><strong>28.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Lemak (Min)", "Fat (Min)") + '</small><strong>15.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Ukuran Kibble", "Kibble Size") + '</small><strong>7 mm</strong></div>' +
-                  '<div class="dz-spec-box"><small>Ca / P / Air</small><strong>0.9–2.4% / ≤12%</strong></div>' +
-                '</div>' +
-                '<ul class="dz-benefit-list">' +
-                  '<li>' + tx("Ukuran kibble universal 7mm ideal untuk membersihkan plak &amp; membantu membatasi karang gigi sekaligus mencegah kebiasaan menelan makanan tanpa dikunyah pada anjing ras besar.", "Universal 7mm kibble cleans dental plaque naturally, limits tartar buildup, and prevents larger breeds from bolting food without chewing.") + '</li>' +
-                  '<li>' + tx("100% daging asli domba &amp; ayam berstandar Human-Grade tanpa produk sampingan + beras berkualitas sebagai sumber energi stabil tanpa gangguan lambung.", "Human-Grade real lamb &amp; chicken without by-products combined with quality rice for stable energy without digestive upset.") + '</li>' +
-                  '<li>' + tx("99,15% lemak hewani murni &amp; DAZZLE Premix umami alami menciptakan rasa daging yang lezat dan menggugah selera.", "99.15% animal fat and upgraded DAZZLE umami premix deliver rich, savory palatability.") + '</li>' +
-                  '<li>' + tx("Boswellia + MSM meredakan radang sendi pada anjing senior maupun aktif serta menjaga kesehatan kulit dan kilau bulu.", "Boswellia + MSM reduce joint inflammation in seniors and active dogs while promoting a healthy, shiny coat.") + '</li>' +
-                  '<li>' + tx("Analisis Nutrisi: Protein Kasar Min 28,0% · Lemak Kasar Min 15,0% · Serat Kasar Maks 8,0% · Kalsium 0,9%–2,4% · Fosfor 1,5%–2,5% · Kadar Air Maks 12%.", "Nutritional Analysis: Crude Protein Min 28.0% · Crude Fat Min 15.0% · Crude Fiber Max 8.0% · Calcium 0.9%–2.4% · Phosphorus 1.5%–2.5% · Moisture Max 12%.") + '</li>' +
-                '</ul>' +
-                '<details class="dz-ing-details">' +
-                  '<summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary>' +
-                  '<p>' + tx(dryDogIngId, dryDogIngEn) + '</p>' +
-                '</details>' +
+          '<article class="dz-pdp-block" style="margin-bottom:0;"><div class="dz-pdp-grid">' +
+            buildStageGallery(dog7Imgs, "dz-dog7-stage", "DAZZLE Dog Lamb & Rice All Life Stages 7mm") +
+            '<div>' +
+              '<span class="dz-eyebrow">DOG DRY FOOD • ALL LIFE STAGES • 7MM KIBBLE</span>' +
+              '<h3 class="dz-pdp-title">DAZZLE Dog Lamb &amp; Rice — All Life Stages</h3>' +
+              '<p style="margin:0 0 12px;color:#334155;font-size:14.5px;">' + tx("Target: Semua ras — Anak anjing, Dewasa, dan Senior | Kemasan: 70g · 1,5kg · 15kg | Diproduksi di Korea Selatan (Sajo Dongone Co., Ltd.).", "Target Species: All breeds — Puppies, Adults, and Seniors | Sizes: 70g · 1.5kg · 15kg | Manufactured in South Korea (Sajo Dongone Co., Ltd.).") + '</p>' +
+              '<div class="dz-spec-strip">' +
+                '<div class="dz-spec-box"><small>' + tx("Protein (Min)", "Protein (Min)") + '</small><strong>28.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Lemak (Min)", "Fat (Min)") + '</small><strong>15.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Ukuran Kibble", "Kibble Size") + '</small><strong>7 mm</strong></div>' +
+                '<div class="dz-spec-box"><small>Ca / P / Air</small><strong>0.9–2.4% / ≤12%</strong></div>' +
               '</div>' +
+              '<ul class="dz-benefit-list">' +
+                '<li>' + tx("Kibble universal 7mm ideal untuk gigi anjing dewasa/besar guna membersihkan plak, membatasi karang gigi, dan mencegah makanan ditelan tanpa dikunyah.", "7mm kibble cleans dental plaque, helps limit tartar buildup, and prevents larger dogs from bolting food without chewing.") + '</li>' +
+                '<li>' + tx("Daging asli domba &amp; ayam berstandar Human-Grade tanpa by-products + beras pilihan ramah lambung.", "Human-Grade real lamb &amp; chicken without by-products paired with rice for gentle daily energy.") + '</li>' +
+                '<li>' + tx("99,15% lemak hewani murni &amp; DAZZLE Premix umami alami menciptakan rasa lezat yang menggugah nafsu makan.", "99.15% pure animal fat &amp; upgraded DAZZLE umami premix stimulate strong mealtime appetite.") + '</li>' +
+                '<li>' + tx("Boswellia + MSM + L-Karnitin merawat persendian anjing aktif maupun senior serta menjaga kilau kulit &amp; bulu.", "Boswellia + MSM + L-Carnitine protect active and senior joints while supporting healthy skin and coat.") + '</li>' +
+                '<li>' + tx("Analisis Terjamin: Protein Min 28,0% · Lemak Min 15,0% · Serat Maks 8,0% · Kalsium 0,9%–2,4% · Fosfor 1,5%–2,5% · Air Maks 12%.", "Guaranteed Analysis: Crude Protein Min 28.0% · Crude Fat Min 15.0% · Crude Fiber Max 8.0% · Calcium 0.9%–2.4% · Phosphorus 1.5%–2.5% · Moisture Max 12%.") + '</li>' +
+              '</ul>' +
+              '<details class="dz-ing-details"><summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary><p>' + tx(dryDogIngId, dryDogIngEn) + '</p></details>' +
             '</div>' +
-          '</article>' +
+          '</div></article>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 2: GENERATION-2 SOFT HAND COOK DOG FOOD */
+      /* 2. SOFT HAND COOK DOG FOOD (BRONCHI & TEAR STAINS) */
       '<section id="dog-soft" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("2. Pakan Lembut Fungsional Generasi ke-2 — Dog Soft Hand Cook", "2. Generation-2 Functional Soft Dog Food — Soft Hand Cook") + '</h2>' +
-            '<p class="dz-sub">' + tx("Dipanggang perlahan pada suhu rendah dengan pelapisan gliserin (~18% kelembapan, aw 0,65), potongan tangan empuk bebas debu remah, berbahan ayam segar Human-Grade, Bebas Babi, dan Tanpa Tambahan Gula.", "Low-temperature slow-baked hand-cut soft kibble (~18% moisture, 0.65 aw) crafted with fresh Human-Grade chicken meat, zero crumb dust, Pork-Free, and No Added Sugar.") + '</p>' +
-          '</div>' +
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("2. Pakan Lembut Fungsional Generasi ke-2 — Dog Soft Hand Cook", "2. Generation-2 Functional Soft Dog Food — Soft Hand Cook") + '</h2><p class="dz-sub">' + tx("Dipanggang perlahan pada suhu rendah dengan pelapisan gliserin (~18% kelembapan, aw 0,65), potongan tangan empuk bebas debu remah, berbahan daging ayam segar Human-Grade, Bebas Babi, dan Tanpa Tambahan Gula.", "Low-temperature slow-baked hand-cut soft kibble (~18% moisture, 0.65 aw) made with fresh Human-Grade chicken without by-products, zero crumb dust, Pork-Free, and No Added Sugar.") + '</p></div>' +
 
-          /* Soft 1: Bronchi */
-          '<article class="dz-pdp-block">' +
-            '<div class="dz-pdp-grid">' +
-              buildStageGallery([pkg.softBronchi, pkg.familyLineup7], "dz-soft-bronchi-stage", "DAZZLE Dog Soft Hand Cook Bronchi") +
-              '<div>' +
-                '<span class="dz-eyebrow">DOG SOFT HAND COOK • RESPIRATORY &amp; AIRWAY CARE</span>' +
-                '<h3 class="dz-pdp-title">DAZZLE Dog Soft Hand Cook — Bronchi</h3>' +
-                '<p style="margin:0 0 12px;color:#334155;font-size:14.6px;">' +
-                  tx("Nutrisi ilmiah untuk sistem pernapasan yang sehat pada anak anjing, dewasa, dan senior (All Life Stages). Kemasan: 200g · 800g | Masa simpan: 18 Bulan.",
-                     "Scientifically formulated soft nutrition for a healthy respiratory system across puppies, adult dogs, and seniors. Available Sizes: 200g · 800g | Shelf Life: 18 Months.") +
-                '</p>' +
-                '<div class="dz-spec-strip">' +
-                  '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>23.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>13.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Air / aw", "Moisture / aw") + '</small><strong>~18% / 0.65</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Tekstur", "Kibble") + '</small><strong>Hand-Cut Soft</strong></div>' +
-                '</div>' +
-                '<ul class="dz-benefit-list">' +
-                  '<li>' + tx("Konsentrat Sari Buah Pir (Luteolin): bahan herbal tradisional kaya luteolin yang membantu meredakan peradangan saluran napas, melembapkan selaput lendir, dan melindungi dari debu halus.", "Pear Concentrate (Luteolin): traditional herbal ingredient helping reduce airway inflammation, moisturize mucous membranes, and protect against fine dust.") + '</li>' +
-                  '<li>' + tx("Bubuk Dandelion Eropa (Taraxasterol): membantu menghambat bakteri pemicu radang pernapasan, mendukung detoksifikasi paru-paru, dan meredakan gejala dingin/pilek.", "European Dandelion (Taraxasterol): helps inhibit bacteria linked to respiratory inflammation, supports lung detoxification, and eases cold symptoms.") + '</li>' +
-                  '<li>' + tx("Ekstrak Kubis &amp; Formula Rendah Natrium: mendukung vasodilatasi pembuluh darah serta kesehatan jantung dan paru-paru sambil mengurangi asupan garam berlebih.", "Cabbage Extract &amp; Low-Sodium Formula: promotes vasodilation and protects cardiovascular and respiratory health while limiting excess salt.") + '</li>' +
-                  '<li>' + tx("Tekstur lembut bebas serbuk remah + Tanpa Tambahan Gula + Boswellia, MSM, L-Karnitin, Zeolit &amp; Probiotik Generasi ke-3.", "Dust-minimized tender texture + No Added Sugar + Boswellia, MSM, L-Carnitine, Zeolite &amp; 3rd-generation probiotics.") + '</li>' +
-                '</ul>' +
-                '<details class="dz-ing-details" open>' +
-                  '<summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary>' +
-                  '<p>' + tx(bronchiIngId, bronchiIngEn) + '</p>' +
-                '</details>' +
+          '<article class="dz-pdp-block"><div class="dz-pdp-grid">' +
+            buildStageGallery(softBronchiImgs, "dz-bronchi-stage", "DAZZLE Dog Soft Hand Cook Bronchi") +
+            '<div>' +
+              '<span class="dz-eyebrow">DOG SOFT HAND COOK • RESPIRATORY &amp; AIRWAY CARE</span>' +
+              '<h3 class="dz-pdp-title">DAZZLE Dog Soft Hand Cook — Bronchi</h3>' +
+              '<p style="margin:0 0 12px;color:#334155;font-size:14.5px;">' + tx("Target: Anak anjing, dewasa, dan senior (All Life Stages) | Kemasan: 200g · 800g | Masa Simpan: 18 Bulan.", "Target Species: All dog life stages | Available Sizes: 200g · 800g | Shelf Life: 18 Months.") + '</p>' +
+              '<div class="dz-spec-strip">' +
+                '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>23.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>13.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Air / aw", "Moisture / aw") + '</small><strong>~18% / 0.65</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Tekstur", "Kibble") + '</small><strong>Hand-Cut Soft</strong></div>' +
               '</div>' +
+              '<ul class="dz-benefit-list">' +
+                '<li>' + tx("Konsentrat Buah Pir (Luteolin): herbal tradisional kaya luteolin yang membantu meredakan peradangan saluran napas, melembapkan selaput lendir, dan melindungi dari debu halus.", "Pear Concentrate (Luteolin): helps reduce airway inflammation, moisturize respiratory mucous membranes, and guard against fine dust.") + '</li>' +
+                '<li>' + tx("Dandelion Eropa (Taraxasterol): membantu menghambat bakteri pemicu radang pernapasan, mendukung detoksifikasi paru-paru, dan meredakan gejala flu/dingin.", "European Dandelion (Taraxasterol): helps inhibit respiratory-inflammation bacteria, supports lung detoxification, and eases cold symptoms.") + '</li>' +
+                '<li>' + tx("Ekstrak Kubis Rendah Natrium: mendukung vasodilatasi pembuluh darah serta kesehatan kardiovaskular dan pernapasan sambil membatasi asupan garam berlebih.", "Low-Sodium Cabbage Extract: promotes vasodilation and supports cardiovascular &amp; respiratory wellness while limiting salt intake.") + '</li>' +
+                '<li>' + tx("Bebas Gula (kontrol GI stabil) &amp; bebas debu remah + Boswellia, MSM, L-Karnitin, Zeolit &amp; Probiotik Generasi ke-3.", "No Added Sugar (steady GI) &amp; dust-free soft bite + Boswellia, MSM, L-Carnitine, Zeolite &amp; 3rd-gen probiotics.") + '</li>' +
+              '</ul>' +
+              '<details class="dz-ing-details" open><summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary><p>' + tx(bronchiIngId, bronchiIngEn) + '</p></details>' +
             '</div>' +
-          '</article>' +
+          '</div></article>' +
 
-          /* Soft 2: Tear Stains */
-          '<article class="dz-pdp-block" style="margin-bottom:0;">' +
-            '<div class="dz-pdp-grid">' +
-              buildStageGallery([pkg.softTearStains, pkg.familyLineup7], "dz-soft-tear-stage", "DAZZLE Dog Soft Hand Cook Tear Stains") +
-              '<div>' +
-                '<span class="dz-eyebrow">DOG SOFT HAND COOK • TEAR STAIN &amp; SKIN BARRIER CARE</span>' +
-                '<h3 class="dz-pdp-title">DAZZLE Dog Soft Hand Cook — Tear Stains</h3>' +
-                '<p style="margin:0 0 12px;color:#334155;font-size:14.6px;">' +
-                  tx("Solusi ilmiah pakan lembut fungsional untuk masalah noda air mata pada anjing semua tahap usia (All Life Stages). Kemasan: 200g · 800g | Masa simpan: 18 Bulan.",
-                     "Exclusive functional soft meal offering a scientific nutritional solution for tear-staining issues across all dog life stages. Available Sizes: 200g · 800g | Shelf Life: 18 Months.") +
-                '</p>' +
-                '<div class="dz-spec-strip">' +
-                  '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>23.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>13.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Air / aw", "Moisture / aw") + '</small><strong>~18% / 0.65</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Tekstur", "Kibble") + '</small><strong>Hand-Cut Soft</strong></div>' +
-                '</div>' +
-                '<ul class="dz-benefit-list">' +
-                  '<li>' + tx("Zeolit Berpori: memiliki struktur mikro berpori yang membantu mengikat dan membuang racun dari dalam tubuh.", "Porous Zeolite: features a porous mineral structure that helps adsorb and remove toxins from the body.") + '</li>' +
-                  '<li>' + tx("Beta-Glukan: meredakan respons peradangan akibat epifora dan porfirin penyebab noda air mata, mengurangi produksi air mata berlebih, memperkuat imunitas, dan membatasi reaksi alergi.", "Beta-Glucan: targets epiphora and porphyrin-related eye inflammation—helping reduce tear overproduction, enhance immunity, and limit allergic reactions.") + '</li>' +
-                  '<li>' + tx("Asam Lemak Omega-3 &amp; Rasio Optimal Omega-3 : Omega-6: menghambat sitokin inflamasi sehingga sekresi air mata akibat iritasi hidung kembali normal, sekaligus memperkuat regenerasi skin barrier dan mencegah dermatitis.", "Omega-3 &amp; Optimal Omega-3:6 Ratio: inhibits inflammatory cytokines to normalize nasal-triggered tear secretion while strengthening skin regeneration and preventing dermatitis.") + '</li>' +
-                  '<li>' + tx("Pakan lembut fungsional eksklusif DAZZLE tanpa tambahan gula (kontrol GI stabil) dengan Boswellia + MSM &amp; Probiotik Generasi ke-3.", "Exclusive DAZZLE sugar-free slow-baked soft functional diet fortified with Boswellia + MSM and 3rd-generation probiotics.") + '</li>' +
-                '</ul>' +
-                '<details class="dz-ing-details" open>' +
-                  '<summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary>' +
-                  '<p>' + tx(tearIngId, tearIngEn) + '</p>' +
-                '</details>' +
+          '<article class="dz-pdp-block" style="margin-bottom:0;"><div class="dz-pdp-grid">' +
+            buildStageGallery(softTearImgs, "dz-tear-stage", "DAZZLE Dog Soft Hand Cook Tear Stains") +
+            '<div>' +
+              '<span class="dz-eyebrow">DOG SOFT HAND COOK • TEAR STAIN &amp; SKIN BARRIER CARE</span>' +
+              '<h3 class="dz-pdp-title">DAZZLE Dog Soft Hand Cook — Tear Stains</h3>' +
+              '<p style="margin:0 0 12px;color:#334155;font-size:14.5px;">' + tx("Solusi pakan lembut fungsional eksklusif untuk noda air mata anjing semua tahap usia | Kemasan: 200g · 800g | Masa Simpan: 18 Bulan.", "Exclusive soft functional nutritional solution for tear staining across all dog life stages | Sizes: 200g · 800g | Shelf Life: 18 Months.") + '</p>' +
+              '<div class="dz-spec-strip">' +
+                '<div class="dz-spec-box"><small>' + tx("Protein Kasar", "Crude Protein") + '</small><strong>23.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>13.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Air / aw", "Moisture / aw") + '</small><strong>~18% / 0.65</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Tekstur", "Kibble") + '</small><strong>Hand-Cut Soft</strong></div>' +
               '</div>' +
+              '<ul class="dz-benefit-list">' +
+                '<li>' + tx("Zeolit Berpori: struktur mikro berpori yang membantu menyerap dan membuang racun dari dalam tubuh.", "Porous Zeolite: porous mineral structure helping remove metabolic toxins from the body.") + '</li>' +
+                '<li>' + tx("Beta-Glukan: meredakan respons inflamasi akibat epifora &amp; porfirin, mengurangi produksi air mata berlebih, meningkatkan imunitas, dan membatasi reaksi alergi.", "Beta-Glucan: helps calm epiphora &amp; porphyrin eye inflammation, decrease excess tear secretion, boost immunity, and limit allergic reactions.") + '</li>' +
+                '<li>' + tx("Omega-3 &amp; Rasio Optimal Omega-3:6: menghambat sitokin inflamasi untuk menormalkan sekresi air mata akibat radang hidung sekaligus meregenerasi skin barrier.", "Omega-3 &amp; Optimal Omega-3:6 Ratio: inhibits inflammatory cytokines to normalize nasal-related tear secretion while strengthening skin barrier regeneration.") + '</li>' +
+                '<li>' + tx("Posisi nutrisi unggul sebagai suplemen/pakan lembut fungsional tanpa tambahan gula dengan Boswellia + MSM &amp; Probiotik Gen-3.", "Superior soft functional nutritional positioning with zero added sugar, Boswellia + MSM, and 3rd-generation probiotics.") + '</li>' +
+              '</ul>' +
+              '<details class="dz-ing-details" open><summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary><p>' + tx(tearIngId, tearIngEn) + '</p></details>' +
             '</div>' +
-          '</article>' +
+          '</div></article>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 3: SEPARATED SPECIALTY 1.6KG (200G x 8EA) DOG SERIES (HIGHER PROTEIN DISPLAYED: CP 26% / CP 27%) */
+      /* 3. SEPARATED 1.6KG SPECIALTY DOG SERIES (HIGHER PROTEIN: CP 26% / CP 27%) */
       '<section id="dog-specialty" class="dz-sec">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<span class="dz-eyebrow">SEPARATED SPECIALTY SERIES • 1.6 KG (200G × 8 INNER-BAGS)</span>' +
-            '<h2 class="dz-h2">' + tx("3. Lini Spesialisasi DAZZLE Dog — Organic 70% &amp; All-Stage Blend (1,6 kg)", "3. DAZZLE Dog Specialty Series — Organic 70% &amp; All-Stage Blend (1.6 kg)") + '</h2>' +
-            '<p class="dz-sub">' + tx("Dikemas dengan 8 kantong dalam individual (@200g) untuk kesegaran maksimal—Bebas Babi, Bebas Hormon Tambahan, dan Bebas Antibiotik.", "Packaged in 8 hygienic 200g individual inner bags (1.6 kg) for lasting freshness—strictly No Pork, No Added Hormones, and No Antibiotics.") + '</p>' +
-          '</div>' +
-
+          '<div class="dz-sec-head"><span class="dz-eyebrow">SEPARATED SPECIALTY SERIES • 1.6 KG (200G × 8 INNER-BAGS)</span><h2 class="dz-h2">' + tx("3. Lini Spesialisasi DAZZLE Dog — Organic 70% &amp; All-Stage Blend (1,6 kg)", "3. DAZZLE Dog Specialty Series — Organic 70% &amp; All-Stage Blend (1.6 kg)") + '</h2><p class="dz-sub">' + tx("Dikemas dalam 8 kantong dalam individual (@200g) untuk menjaga kesegaran—Bebas Babi, Bebas Hormon Tambahan, dan Bebas Antibiotik.", "Sealed in 8 hygienic 200g inner bags (1.6 kg) for lasting freshness—No Pork, No Added Hormones, and No Antibiotics.") + '</p></div>' +
           '<div class="dz-grid-3">' +
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.dogLambOrg70 + '" data-dz-zoom="' + pkg.dogLambOrg70 + '" alt="DAZZLE Dog Organic 70% Lamb"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">PREMIUM LINE (GOLD) • USDA ORGANIC 70%</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Dog Organic 70% Lamb</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 26% · CF 11%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g × 8EA)</span>' +
-                  '<span class="dz-pill">NON-GMO · PORK FREE</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("70% bahan organik bersertifikat USDA (No GMO, No Antibiotics, No Hormones)", "70% USDA-certified organic ingredients (No GMO, No Antibiotics, No Hormones)") + '</li>' +
-                  '<li>' + tx("Daging domba segar Australia kaya asam amino seimbang", "Australian fresh lamb delivering abundant balanced amino acids") + '</li>' +
-                  '<li>' + tx("Kelezatan tinggi, kaya antioksidan alami &amp; rasio CP/CF pencegah obesitas", "Extreme palatability, abundant natural antioxidants &amp; proper CP/CF preventing obesity") + '</li>' +
-                  '<li>' + tx("Probiotik pencernaan sehat &amp; ekstrak Yucca pengurang bau feses", "Probiotics for healthy intestine &amp; top-quality Yucca extract reducing fecal odor") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.dogSalmonOrg70 + '" data-dz-zoom="' + pkg.dogSalmonOrg70 + '" alt="DAZZLE Dog Organic 70% Salmon"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">PREMIUM LINE (GOLD) • USDA ORGANIC 70%</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Dog Organic 70% Salmon</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 26% · CF 11%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g × 8EA)</span>' +
-                  '<span class="dz-pill">NON-GMO · PORK FREE</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("70% bahan organik bersertifikat USDA membantu meredakan alergi pakan", "70% USDA-certified organic formula relieving dietary allergies") + '</li>' +
-                  '<li>' + tx("Salmon segar kaya asam lemak tak jenuh untuk kesehatan kulit &amp; bulu", "Fresh salmon rich in unsaturated fatty acids supporting skin health") + '</li>' +
-                  '<li>' + tx("Kelezatan tinggi &amp; profil protein-lemak seimbang pencegah obesitas", "Extreme palatability &amp; proper CP/CF ratio helping prevent obesity") + '</li>' +
-                  '<li>' + tx("Probiotik pencegah diare &amp; ekstrak Yucca kelas atas", "Intestinal probiotics &amp; top-quality Yucca extract for stool odor care") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.dogLambBlend16 + '" data-dz-zoom="' + pkg.dogLambBlend16 + '" alt="DAZZLE Dog All-Stage Blend Lamb & Rice"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">BASIC LINE (SILVER) • HOLISTIC BLEND</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Dog All-Stage (Blend Lamb &amp; Rice)</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 27% · CF 13%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g×8) / 15 kg</span>' +
-                  '<span class="dz-pill">PORK FREE · NO AIR-HOLE</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("Keseimbangan nutrisi optimal untuk seluruh tahap usia anjing", "Optimal nutritional balance across all canine life stages") + '</li>' +
-                  '<li>' + tx("Daging domba segar Australia &amp; kelezatan tinggi untuk anjing pemilih", "Fresh Australian lamb meat &amp; extreme palatability for picky dogs") + '</li>' +
-                  '<li>' + tx("Rasio seimbang Kalsium : Fosfor (1:1) penopang tulang &amp; gigi", "Balanced Calcium : Phosphorus (1:1) ratio") + '</li>' +
-                  '<li>' + tx("Kemasan 1,6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Ekstrak Yucca &amp; Probiotik", "1.6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Top-quality Yucca &amp; Probiotics") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.dogLambOrg70 + '" data-dz-zoom="' + pkg.dogLambOrg70 + '" alt="DAZZLE Dog Organic 70% Lamb"></div><div class="dz-spec16-body"><span class="dz-card-kicker">PREMIUM LINE (GOLD) • USDA ORGANIC 70%</span><h3>DAZZLE Dog Organic 70% Lamb</h3><div class="dz-pills"><span class="dz-pill is-green">CP 26% · CF 11%</span><span class="dz-pill">1.6 kg (200g × 8EA)</span><span class="dz-pill">NON-GMO · PORK FREE</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("70% bahan organik bersertifikat USDA (No GMO, No Antibiotics, No Hormones)", "70% USDA-certified organic ingredients (No GMO, No Antibiotics, No Hormones)") + '</li><li>' + tx("Domba segar Australia kaya asam amino &amp; antioksidan alami", "Australian fresh lamb with abundant amino acids &amp; natural antioxidants") + '</li><li>' + tx("Rasio CP/CF pencegah obesitas, probiotik usus &amp; ekstrak Yucca", "Proper CP/CF preventing obesity, intestinal probiotics &amp; Yucca odor care") + '</li></ul></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.dogSalmonOrg70 + '" data-dz-zoom="' + pkg.dogSalmonOrg70 + '" alt="DAZZLE Dog Organic 70% Salmon"></div><div class="dz-spec16-body"><span class="dz-card-kicker">PREMIUM LINE (GOLD) • USDA ORGANIC 70%</span><h3>DAZZLE Dog Organic 70% Salmon</h3><div class="dz-pills"><span class="dz-pill is-green">CP 26% · CF 11%</span><span class="dz-pill">1.6 kg (200g × 8EA)</span><span class="dz-pill">NON-GMO · PORK FREE</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("70% bahan organik bersertifikat USDA pereda sensitivitas alergi pakan", "70% USDA-certified organic recipe helping relieve dietary allergies") + '</li><li>' + tx("Salmon segar kaya asam lemak tak jenuh untuk kesehatan kulit &amp; bulu", "Fresh salmon rich in unsaturated fatty acids for skin &amp; coat health") + '</li><li>' + tx("Kelezatan tinggi, pencegahan obesitas, probiotik &amp; Yucca", "Extreme palatability, obesity-preventing CP/CF, probiotics &amp; Yucca") + '</li></ul></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.dogLambBlend16 + '" data-dz-zoom="' + pkg.dogLambBlend16 + '" alt="DAZZLE Dog All-Stage Blend"></div><div class="dz-spec16-body"><span class="dz-card-kicker">BASIC LINE (SILVER) • HOLISTIC BLEND</span><h3>DAZZLE Dog All-Stage (Blend Lamb &amp; Rice)</h3><div class="dz-pills"><span class="dz-pill is-green">CP 27% · CF 13%</span><span class="dz-pill">1.6 kg (200g×8) / 15 kg</span><span class="dz-pill">PORK FREE · NO AIR-HOLE</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("Keseimbangan nutrisi optimal lintas usia dengan domba segar Australia", "Optimal all-stage balance crafted with fresh Australian lamb") + '</li><li>' + tx("Rasio Kalsium : Fosfor seimbang (1:1) untuk kekuatan tulang &amp; gigi", "Balanced Calcium : Phosphorus (1:1) ratio for strong bones &amp; teeth") + '</li><li>' + tx("1,6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Ekstrak Yucca &amp; Probiotik", "1.6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Top-quality Yucca &amp; Probiotics") + '</li></ul></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 4: FEEDING TABLE, 7-DAY TRANSITION, FAQ, VIDEO & COMPLETE DOG GALLERY */
+      /* 4. FEEDING TABLE, TRANSITION, FAQ, VIDEO, KR INFOGRAPHICS & FULL DOG GALLERY */
       '<section id="dog-guide" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Panduan Takaran Harian, Transisi 7 Hari, FAQ &amp; Galeri Lengkap Dazzle Dog", "Daily Feeding Guidelines, 7-Day Transition Plan, FAQs &amp; Complete Dazzle Dog Gallery") + '</h2>' +
-            '<p class="dz-sub">' + tx("Sesuaikan porsi harian dengan tingkat aktivitas anjing Anda dan lakukan pergantian pakan bertahap selama 7 hari.", "Adjust daily portions to your dog’s activity level and transition gradually over 7 days.") + '</p>' +
-          '</div>' +
-
-          '<div class="dz-table-wrap" style="margin-bottom:26px;">' +
-            '<table class="dz-table">' +
-              '<thead><tr><th>' + tx("Berat Badan Anjing", "Dog Body Weight") + '</th><th>' + tx("Pertumbuhan / Sangat Aktif", "Growing / Very Active") + '</th><th>' + tx("Dewasa Aktif", "Active Adult") + '</th><th>' + tx("Normal / Rumahan", "Normal Indoor") + '</th><th>' + tx("Kurang Aktif / Senior", "Less Active / Senior") + '</th></tr></thead>' +
-              '<tbody>' +
-                '<tr><td><strong>1 – 5 kg</strong></td><td>40 – 140 g</td><td>35 – 120 g</td><td>30 – 105 g</td><td>25 – 90 g</td></tr>' +
-                '<tr><td><strong>5 – 10 kg</strong></td><td>140 – 235 g</td><td>120 – 205 g</td><td>105 – 175 g</td><td>90 – 150 g</td></tr>' +
-                '<tr><td><strong>10 – 20 kg</strong></td><td>235 – 395 g</td><td>205 – 345 g</td><td>175 – 295 g</td><td>150 – 255 g</td></tr>' +
-                '<tr><td><strong>20 – 30 kg</strong></td><td>395 – 535 g</td><td>345 – 465 g</td><td>295 – 400 g</td><td>255 – 345 g</td></tr>' +
-                '<tr><td><strong>30 kg +</strong></td><td>535 g +</td><td>465 g +</td><td>400 g +</td><td>345 g +</td></tr>' +
-              '</tbody>' +
-            '</table>' +
-          '</div>' +
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("Panduan Takaran Harian, Transisi 7 Hari, FAQ &amp; Galeri Lengkap Dazzle Dog", "Daily Feeding Guidelines, 7-Day Transition, FAQs &amp; Complete Dazzle Dog Visuals") + '</h2></div>' +
+          '<div class="dz-table-wrap" style="margin-bottom:24px;"><table class="dz-table"><thead><tr><th>' + tx("Berat Badan Anjing", "Dog Body Weight") + '</th><th>' + tx("Pertumbuhan / Sangat Aktif", "Growing / Very Active") + '</th><th>' + tx("Dewasa Aktif", "Active Adult") + '</th><th>' + tx("Normal / Rumahan", "Normal Indoor") + '</th><th>' + tx("Kurang Aktif / Senior", "Less Active / Senior") + '</th></tr></thead><tbody>' +
+            '<tr><td><strong>1 – 5 kg</strong></td><td>40 – 140 g</td><td>35 – 120 g</td><td>30 – 105 g</td><td>25 – 90 g</td></tr>' +
+            '<tr><td><strong>5 – 10 kg</strong></td><td>140 – 235 g</td><td>120 – 205 g</td><td>105 – 175 g</td><td>90 – 150 g</td></tr>' +
+            '<tr><td><strong>10 – 20 kg</strong></td><td>235 – 395 g</td><td>205 – 345 g</td><td>175 – 295 g</td><td>150 – 255 g</td></tr>' +
+            '<tr><td><strong>20 – 30 kg</strong></td><td>395 – 535 g</td><td>345 – 465 g</td><td>295 – 400 g</td><td>255 – 345 g</td></tr>' +
+            '<tr><td><strong>30 kg +</strong></td><td>535 g +</td><td>465 g +</td><td>400 g +</td><td>345 g +</td></tr>' +
+          '</tbody></table></div>' +
 
           '<div class="dz-grid-2" style="margin-bottom:32px;">' +
-            '<article class="dz-card"><div><span class="dz-card-kicker">7-DAY TRANSITION PLAN</span><h3>' + tx("Jadwal Pergantian Pakan Bertahap", "7-Day Gradual Transition Schedule") + '</h3><ul class="dz-benefit-list" style="margin-bottom:0;">' +
-              '<li><strong>' + tx("Hari 1–2:", "Days 1–2:") + '</strong> 25% DAZZLE + 75% ' + tx("pakan lama", "old food") + '</li>' +
-              '<li><strong>' + tx("Hari 3–4:", "Days 3–4:") + '</strong> 50% DAZZLE + 50% ' + tx("pakan lama", "old food") + '</li>' +
-              '<li><strong>' + tx("Hari 5–6:", "Days 5–6:") + '</strong> 75% DAZZLE + 25% ' + tx("pakan lama", "old food") + '</li>' +
-              '<li><strong>' + tx("Hari 7+:", "Day 7+:") + '</strong> 100% DAZZLE Dog Food (' + tx("selalu sediakan air minum bersih", "always keep fresh drinking water available") + ')</li>' +
-            '</ul></div></article>' +
-
-            '<article class="dz-card is-sky"><div><span class="dz-card-kicker">FREQUENTLY ASKED QUESTIONS</span><h3>' + tx("Pertanyaan Umum (FAQ) DAZZLE Dog", "DAZZLE Dog Product FAQs") + '</h3>' +
-              '<p style="margin-bottom:10px;"><strong>Q1. ' + tx("Apakah pakan ini dapat diberikan untuk anjing senior?", "Can I feed this to my senior dog?") + '</strong><br>' + tx("Tentu saja. Kandungan MSM dan Boswellia merawat persendian yang menua, sementara formula berdaya cerna tinggi sangat lembut untuk lambung anjing senior.", "Absolutely. MSM and Boswellia make this an ideal choice for aging joints, while the highly digestible formula is gentle on senior stomachs.") + '</p>' +
-              '<p><strong>Q2. ' + tx("Apakah kibble 7mm cocok untuk anak anjing, dan apa bedanya dengan 5mm?", "Is the 7mm kibble okay for puppies, and how does it compare to 5mm?") + '</strong><br>' + tx("Varian 5mm Small Breed dikhususkan bagi ras mungil dan anak anjing yang baru belajar makan padat; sedangkan 7mm merupakan ukuran standar universal yang tetap mudah dikunyah anak anjing sekaligus mencegah kebiasaan menelan tanpa mengunyah pada anjing ras besar.", "The 5mm Small Breed formula is tailored for toy jaws and weaning puppies, while the universal 7mm kibble is small enough for puppies to crunch easily yet prevents larger breeds from bolting food.") + '</p>' +
-            '</div></article>' +
+            '<article class="dz-card"><div><span class="dz-card-kicker">7-DAY TRANSITION PLAN</span><h3>' + tx("Jadwal Transisi Pakan 7 Hari", "7-Day Gradual Transition Plan") + '</h3><ul class="dz-benefit-list" style="margin-bottom:0;"><li><strong>' + tx("Hari 1–2:", "Days 1–2:") + '</strong> 25% DAZZLE + 75% ' + tx("pakan lama", "previous food") + '</li><li><strong>' + tx("Hari 3–4:", "Days 3–4:") + '</strong> 50% DAZZLE + 50% ' + tx("pakan lama", "previous food") + '</li><li><strong>' + tx("Hari 5–6:", "Days 5–6:") + '</strong> 75% DAZZLE + 25% ' + tx("pakan lama", "previous food") + '</li><li><strong>' + tx("Hari 7+:", "Day 7+:") + '</strong> 100% DAZZLE (' + tx("sediakan air minum bersih", "keep clean drinking water available") + ')</li></ul></div></article>' +
+            '<article class="dz-card is-vivid"><div><span class="dz-card-kicker">PRODUCT FAQ</span><h3>' + tx("Pertanyaan Umum DAZZLE Dog", "DAZZLE Dog FAQs") + '</h3><p style="margin-bottom:8px;"><strong>Q1. ' + tx("Apakah cocok untuk anjing senior?", "Can I feed this to my senior dog?") + '</strong><br>' + tx("Ya, sinergi MSM + Boswellia merawat sendi yang menua dan daya cerna tinggi ramah bagi lambung senior.", "Yes—MSM + Boswellia support aging joints while high digestibility is gentle on senior stomachs.") + '</p><p><strong>Q2. ' + tx("Kibble 5mm vs 7mm?", "5mm vs 7mm kibble?") + '</strong><br>' + tx("5mm dikhususkan untuk ras kecil &amp; anak anjing; 7mm adalah ukuran universal pembersih plak yang juga mencegah anjing besar menelan tanpa mengunyah.", "5mm suits toy jaws &amp; puppies; 7mm is a universal plaque-cleaning size preventing larger breeds from bolting food.") + '</p></div></article>' +
           '</div>' +
 
-          (A.stage01Videos && A.stage01Videos.length ? '<div style="margin-bottom:34px;">' + renderAllVideosSection() + '</div>' : '') +
-          renderImageGrid(allDogGallery, "DAZZLE Dog Product & Specification") +
+          ((A.videos && A.videos.length) ? '<div style="margin-bottom:34px;">' + renderVideosBlock() + '</div>' : '') +
+          renderImageGrid(dogAllGallery, "DAZZLE Dog Gallery") +
+          renderKrInfographics(krDog, tx("Infografis Detail Nutrisi Dazzle Dog", "Dazzle Dog Detailed Nutritional Infographics")) +
         '</div>' +
       '</section>'
     );
   }
 
   /* ==========================================================================
-     PAGE 4: dazzle-cat.html — Dazzle Cat (Primary CP 32% + Specialty Gluten-Free CP 34%/31%)
+     PAGE 4: dazzle-cat.html — All Cat Products (Primary CP 32% + Specialty CP 34%/31% + KR Details)
      ========================================================================== */
   function renderDazzleCatPage() {
     var pkg = A.packages || {};
-    var catMainImgs = uniqUrls(scrapedImgs("cat-chicken-salmon").concat([pkg.catBag15Spec, pkg.catPouch70B, pkg.catPouch70A]).filter(Boolean));
+    var catMainImgs = uniq(scrapedImgs("cat-chicken-salmon").concat([pkg.catBag15Spec, pkg.catPouch70B, pkg.catPouch70A]).filter(Boolean));
+    var krCat       = (A.extraPools && A.extraPools.krDetailCat) || [];
+    var catAllGal   = uniq(customImgs("cat").concat(scrapedImgs("cat-chicken-salmon")).concat(stage01Urls("cat")));
 
     var catIngEn = "Dehydrated Chicken Meal, Dehydrated Salmon Meal, Corn, Soybean Meal, Wheat Flour, Wheat Bran, Chicken Oil, Beet Pulp, Corn Gluten Meal, Cranberry, Blueberry, Natural Flavor, Fish Meal, Sodium Chloride, Limestone, Fish Oil, MCP, Banana Powder, Egg Powder, Boswellia, MSM (methyl sulfonyl methane), Brewers Yeast, Probiotics (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), L-Carnitine, Vitacell, Choline Chloride, Taurine, Oligosaccharide, Lecithin, Vitamin Premix (Vitamin A, B, C, D, E), Mineral Premix, Yucca Schidigera Extracts, Vegetable Mix (Tomato, Beet, Banana, Apple, Orange, Broccoli, Parsley, Mango, Strawberry), DL-Methionine, Propolis, Glucosamine, L-Lysine.";
     var catIngId = "Tepung Daging Ayam Terdehidrasi, Tepung Salmon Terdehidrasi, Jagung, Bungkil Kedelai, Tepung Terigu, Dedak Gandum, Minyak Ayam, Bubur Bit, Tepung Gluten Jagung, Cranberry, Blueberry, Perisa Alami, Tepung Ikan, Natrium Klorida, Batu Kapur, Minyak Ikan, MCP, Bubuk Pisang, Bubuk Telur, Boswellia, MSM (methyl sulfonyl methane), Ragi Bir, Probiotik (Lactobacillus paracasei, Bifidobacterium bifidum, Bifidobacterium longum), L-Karnitin, Serat Vitacell, Kolin Klorida, Taurin, Oligosakarida, Lesitin, Premiks Vitamin (Vitamin A, B, C, D, E), Premiks Mineral, Ekstrak Yucca Schidigera, Campuran Sayur & Buah (Tomat, Bit, Pisang, Apel, Jeruk, Brokoli, Peterseli, Mangga, Stroberi), DL-Metionin, Propolis, Glukosamin, L-Lisin.";
-
-    var allCatGallery = uniqUrls(
-      scrapedImgs("cat-chicken-salmon")
-        .concat(stage01FilteredUrls("cat"))
-        .filter(Boolean)
-    );
 
     return (
       '<div class="dz-jumpbar"><div class="dz-jump-inner">' +
         '<a class="dz-jump-chip" href="#cat-primary">' + tx("1. Dry Cat Chicken &amp; Salmon (CP 32%)", "1. Dry Cat Chicken &amp; Salmon (CP 32%)") + '</a>' +
         '<a class="dz-jump-chip" href="#cat-specialty">' + tx("2. Lini Spesialisasi Gluten-Free 1,6kg (CP 34% / 31%)", "2. Specialty Gluten-Free 1.6kg (CP 34% / 31%)") + '</a>' +
-        '<a class="dz-jump-chip" href="#cat-feeding">' + tx("3. Analisis Terjamin, Takaran Harian &amp; Galeri", "3. Guaranteed Analysis, Daily Feeding &amp; Gallery") + '</a>' +
+        '<a class="dz-jump-chip" href="#cat-feeding">' + tx("3. Analisis Terjamin, Takaran, Infografis &amp; Galeri", "3. Analysis, Feeding, Infographics &amp; Gallery") + '</a>' +
       '</div></div>' +
 
       '<section class="dz-hero">' +
         '<div class="dz-container">' +
           '<span class="dz-eyebrow">DAZZLE CAT • SCIENTIFIC FELINE NUTRITION FROM SOUTH KOREA</span>' +
-          '<h1 class="dz-h1">' + tx("Nutrisi Ilmiah Kucing Sehat — <span>DAZZLE Cat</span>", "Scientifically Formulated Nutrition for Healthy Cats — <span>DAZZLE Cat</span>") + '</h1>' +
+          '<h1 class="dz-h1">' + tx("Nutrisi Ilmiah untuk Kucing Sehat — <span>DAZZLE Cat</span>", "Scientifically Formulated Nutrition for Healthy Cats — <span>DAZZLE Cat</span>") + '</h1>' +
           '<p class="dz-lead" style="max-width:860px;margin-bottom:18px;">' +
-            tx(
-              "Diteliti dan diproduksi di Korea Selatan untuk anak kucing, kucing dewasa, hingga kucing senior: menjaga pH urin sedikit asam (pencegahan FLUTD), membersihkan plak lewat kibble segitiga, mengelola hairball dengan serat Vitacell, merawat mulut dengan Propolis, serta melindungi sendi &amp; kulit bersama Boswellia + MSM.",
-              "Meticulously researched and manufactured in South Korea for kittens, adult cats, and seniors: maintaining a slightly acidic urinary pH (FLUTD prevention), removing plaque via triangular kibbles, managing hairballs with Vitacell fiber, supporting oral care with Propolis, and protecting joints &amp; coat with Boswellia + MSM."
-            ) +
+            tx("Diteliti dan diproduksi di Korea Selatan untuk anak kucing, dewasa, dan senior: menjaga pH urin sedikit asam (pencegahan FLUTD), membersihkan plak melalui kibble segitiga, mengelola hairball dengan serat Vitacell, merawat rongga mulut dengan Propolis, serta melindungi sendi &amp; kulit bersama Boswellia + MSM.",
+               "Researched and manufactured in South Korea for kittens, adults, and seniors: maintaining slightly acidic urinary pH (FLUTD care), removing plaque via triangular kibbles, managing hairballs with Vitacell fiber, supporting oral hygiene with Propolis, and protecting joints &amp; coat with Boswellia + MSM.") +
           '</p>' +
           '<div class="dz-pills">' +
             '<span class="dz-pill is-green">PORK FREE</span>' +
             '<span class="dz-pill is-green">PREVENT FLUTD (URINARY pH)</span>' +
             '<span class="dz-pill">TRIANGULAR DENTAL KIBBLE</span>' +
-            '<span class="dz-pill">HAIRBALL &amp; PROPOLIS ORAL CARE</span>' +
-            '<span class="dz-pill">GLUTEN-FREE 70% / 80% PROTEIN LINE</span>' +
+            '<span class="dz-pill">VITACELL HAIRBALL &amp; PROPOLIS</span>' +
+            '<span class="dz-pill">GLUTEN-FREE 70% / 80% PROTEIN</span>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 1: PRIMARY DRY CAT FOOD */
+      /* 1. PRIMARY CAT CHICKEN & SALMON */
       '<section id="cat-primary" class="dz-sec">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("1. Lini Utama Pakan Kering Kucing — Chicken &amp; Salmon (All Life Stages)", "1. Primary Dry Cat Food — Chicken &amp; Salmon (All Life Stages)") + '</h2>' +
-            '<p class="dz-sub">' + tx("Nutrisi harian lengkap berenergi metabolisme 4.150 Kcal/kg untuk kucing segala ras dan ukuran dalam kemasan 70g, 1,5kg, dan 15kg.", "Complete daily feline kibble delivering 4,150 Kcal/kg metabolizable energy across 70g, 1.5kg, and 15kg packaging options.") + '</p>' +
-          '</div>' +
-
-          '<article class="dz-pdp-block" style="margin-bottom:0;">' +
-            '<div class="dz-pdp-grid">' +
-              buildStageGallery(catMainImgs, "dz-cat-main-stage", "DAZZLE Cat Chicken & Salmon All Life Stages") +
-              '<div>' +
-                '<span class="dz-eyebrow">CAT DRY FOOD • ALL LIFE STAGES • TRIANGULAR KIBBLE</span>' +
-                '<h3 class="dz-pdp-title">DAZZLE Cat Chicken &amp; Salmon — All Life Stages</h3>' +
-                '<p style="margin:0 0 12px;color:#334155;font-size:14.6px;">' +
-                  tx("Target: Anak kucing (kittens), kucing dewasa, dan kucing senior semua ras. Pilihan kemasan: 70g · 1,5kg (dengan konsep sampel 70g) · 15kg | Masa simpan: 18 Bulan | Diproduksi di Korea Selatan (Sajo Dongone Co., Ltd.).",
-                     "Suitable For: Kittens, adult cats, and senior cats of all breeds. Packaging Options: 70g · 1.5kg (with 70g sample pack concept) · 15kg | Shelf Life: 18 Months | Manufactured in South Korea (Sajo Dongone Co., Ltd.).") +
-                '</p>' +
-                '<div class="dz-spec-strip">' +
-                  '<div class="dz-spec-box"><small>' + tx("Protein (Min)", "Protein (Min)") + '</small><strong>32.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Lemak", "Crude Fat") + '</small><strong>12.0%</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Energi (ME)", "Energy (ME)") + '</small><strong>4,150 Kcal/kg</strong></div>' +
-                  '<div class="dz-spec-box"><small>' + tx("Bentuk Kibble", "Kibble Shape") + '</small><strong>' + tx("Segitiga", "Triangular") + '</strong></div>' +
-                '</div>' +
-                '<ul class="dz-benefit-list">' +
-                  '<li>' + tx("Cocok untuk Semua Ras (Kibble Segitiga): mudah dikunyah dan ditelan oleh kucing segala ukuran serta berat badan sekaligus membantu mengangkat plak gigi.", "Suitable for All Breeds (Triangular Kibble): easy to chew and swallow for cats of any size and weight while helping remove dental plaque.") + '</li>' +
-                  '<li>' + tx("Kesehatan Saluran Kemih (FLUTD Care): protein ayam &amp; salmon berkualitas bersama Cranberry &amp; Blueberry menjaga tingkat pH urin sedikit asam.", "Urinary Tract Health (FLUTD Care): high-quality chicken &amp; salmon proteins with Cranberry &amp; Blueberry maintain a slightly acidic urinary pH level.") + '</li>' +
-                  '<li>' + tx("Imunitas, Hairball &amp; Kondisi Bulu: mendukung sistem imun serta mengelola hairball dan kilau bulu lewat serat Vitacell, Taurin, L-Lisin, dan Omega-3 minyak ikan.", "Immune, Hairball &amp; Coat Care: supports immune vitality and manages hairball/coat condition with Vitacell fiber, Taurine, L-Lysine, and fish-oil Omega-3.") + '</li>' +
-                  '<li>' + tx("Dukungan Otot, Sendi &amp; Perawatan Mulut: nutrisi seimbang bagi kucing rumahan yang kurang aktif, Boswellia + MSM + Glukosamin pereda radang sendi, serta Propolis untuk kesehatan rongga mulut.", "Muscle, Joint &amp; Oral Care: optimal nutritional balance for less-active cats, Boswellia + MSM + Glucosamine for joints/skin, and Propolis improving oral health.") + '</li>' +
-                  '<li>' + tx("Kontrol Bau &amp; Kelancaran Pencernaan: ekstrak Yucca premium menekan bau feses; Lactobacillus &amp; Bifidobacterium mendukung kesehatan usus dan mencegah sembelit.", "Odor Control &amp; Regularity: premium Yucca extract reduces fecal odor while Lactobacillus &amp; Bifidobacterium support gut health and prevent constipation.") + '</li>' +
-                '</ul>' +
-                '<details class="dz-ing-details" open>' +
-                  '<summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary>' +
-                  '<p>' + tx(catIngId, catIngEn) + '</p>' +
-                '</details>' +
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("1. Lini Utama Pakan Kering Kucing — Chicken &amp; Salmon (All Life Stages)", "1. Primary Dry Cat Food — Chicken &amp; Salmon (All Life Stages)") + '</h2><p class="dz-sub">' + tx("5 manfaat terbukti secara ilmiah dengan energi metabolisme 4.150 Kcal/kg dalam kemasan 70g, 1,5kg, dan 15kg.", "5 scientifically proven feline wellness benefits delivering 4,150 Kcal/kg metabolizable energy in 70g, 1.5kg, and 15kg packs.") + '</p></div>' +
+          '<article class="dz-pdp-block" style="margin-bottom:0;"><div class="dz-pdp-grid">' +
+            buildStageGallery(catMainImgs, "dz-cat-stage", "DAZZLE Cat Chicken & Salmon All Life Stages") +
+            '<div>' +
+              '<span class="dz-eyebrow">CAT DRY FOOD • ALL LIFE STAGES • TRIANGULAR KIBBLE</span>' +
+              '<h3 class="dz-pdp-title">DAZZLE Cat Chicken &amp; Salmon — All Life Stages</h3>' +
+              '<p style="margin:0 0 12px;color:#334155;font-size:14.5px;">' + tx("Target: Anak kucing, dewasa, dan senior semua ras | Kemasan: 70g · 1,5kg · 15kg | Masa Simpan: 18 Bulan | Buatan Korea Selatan (Sajo Dongone Co., Ltd.).", "Target Species: Kittens, adult cats, and senior cats | Sizes: 70g · 1.5kg · 15kg | Shelf Life: 18 Months | Origin: South Korea (Sajo Dongone Co., Ltd.).") + '</p>' +
+              '<div class="dz-spec-strip">' +
+                '<div class="dz-spec-box"><small>' + tx("Protein (Min)", "Protein (Min)") + '</small><strong>32.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Lemak Kasar", "Crude Fat") + '</small><strong>12.0%</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Energi (ME)", "Energy (ME)") + '</small><strong>4,150 Kcal/kg</strong></div>' +
+                '<div class="dz-spec-box"><small>' + tx("Bentuk Kibble", "Kibble Shape") + '</small><strong>' + tx("Segitiga", "Triangular") + '</strong></div>' +
               '</div>' +
+              '<ul class="dz-benefit-list">' +
+                '<li>' + tx("Kibble Segitiga Pembersih Plak: mudah dikunyah &amp; ditelan oleh kucing segala ukuran sekaligus membantu mengangkat plak gigi.", "Triangular Kibble: easy to chew and swallow for cats of all sizes while helping remove dental plaque.") + '</li>' +
+                '<li>' + tx("Kesehatan Saluran Kemih (FLUTD): protein ayam &amp; salmon bersama Cranberry &amp; Blueberry menjaga pH urin tetap sedikit asam.", "Urinary Tract Wellness (FLUTD): chicken &amp; salmon proteins with Cranberry &amp; Blueberry maintain a slightly acidic urinary pH.") + '</li>' +
+                '<li>' + tx("Imunitas, Hairball &amp; Kilau Bulu: serat Vitacell &amp; oligosakarida melancarkan pengeluaran hairball, didukung Taurin, L-Lisin &amp; minyak ikan Omega-3.", "Immunity, Hairball &amp; Coat: Vitacell fiber &amp; oligosaccharides manage hairballs alongside Taurine, L-Lysine &amp; fish-oil Omega-3.") + '</li>' +
+                '<li>' + tx("Sendi, Kucing Kurang Aktif &amp; Rongga Mulut: gizi seimbang untuk kucing rumahan, Boswellia + MSM + Glukosamin untuk sendi/kulit, dan Propolis untuk kesehatan mulut.", "Joint, Indoor Weight &amp; Oral Care: balanced calories for less-active indoor cats, Boswellia + MSM + Glucosamine for joints, and Propolis for oral care.") + '</li>' +
+                '<li>' + tx("Kontrol Bau &amp; Anti-Sembelit: ekstrak Yucca Amerika Utara menekan bau feses; sinbiotik generasi ke-3 mencegah sembelit.", "Odor &amp; Gut Regularity: premium Yucca reduces litter-box odor while 3rd-gen synbiotics help prevent constipation.") + '</li>' +
+              '</ul>' +
+              '<details class="dz-ing-details" open><summary>' + tx("Komposisi Bahan Utama Lengkap (Main Ingredients)", "Full Main Ingredients Disclosure") + '</summary><p>' + tx(catIngId, catIngEn) + '</p></details>' +
             '</div>' +
-          '</article>' +
+          '</div></article>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 2: SEPARATED SPECIALTY GLUTEN-FREE 1.6KG CAT SERIES (HIGHER PROTEIN DISPLAYED: CP 34% / CP 31%) */
+      /* 2. SEPARATED 1.6KG GLUTEN-FREE SPECIALTY CAT SERIES (HIGHER PROTEIN: CP 34% / CP 31%) */
       '<section id="cat-specialty" class="dz-sec is-soft">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<span class="dz-eyebrow">SEPARATED SPECIALTY SERIES • GLUTEN-FREE • 1.6 KG (200G × 8 INNER-BAGS)</span>' +
-            '<h2 class="dz-h2">' + tx("2. Lini Spesialisasi Gluten-Free DAZZLE Cat — Ocean 70%, Animal 80% &amp; Blend", "2. DAZZLE Cat Gluten-Free Specialty Series — Ocean 70%, Animal 80% &amp; Blend") + '</h2>' +
-            '<p class="dz-sub">' + tx("Seluruh lini spesialisasi kucing DAZZLE di bawah ini Bebas Gluten (Gluten-Free), Bebas Babi, Bebas Hormon Tambahan, dan Bebas Antibiotik dalam kemasan dalam higienis 200g × 8EA.", "All three specialty feline recipes are strictly Gluten-Free, Pork-Free, Hormone-Free, and Antibiotic-Free—sealed in 200g × 8 individual inner packs.") + '</p>' +
-          '</div>' +
-
+          '<div class="dz-sec-head"><span class="dz-eyebrow">SEPARATED SPECIALTY SERIES • GLUTEN-FREE • 1.6 KG (200G × 8 INNER-BAGS)</span><h2 class="dz-h2">' + tx("2. Lini Spesialisasi Gluten-Free DAZZLE Cat — Ocean 70%, Animal 80% &amp; Blend", "2. DAZZLE Cat Gluten-Free Specialty Series — Ocean 70%, Animal 80% &amp; Blend") + '</h2><p class="dz-sub">' + tx("Bebas Gluten (No Gluten), Bebas Babi, Bebas Hormon Tambahan, dan Bebas Antibiotik dalam 8 kemasan dalam higienis (@200g).", "Strictly Gluten-Free, Pork-Free, Hormone-Free, and Antibiotic-Free—sealed in 8 hygienic 200g inner bags.") + '</p></div>' +
           '<div class="dz-grid-3">' +
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.catOcean70 + '" data-dz-zoom="' + pkg.catOcean70 + '" alt="DAZZLE Cat Ocean Protein 70% Ocean Fish"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">PREMIUM LINE (GOLD) • GLUTEN FREE</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Cat Ocean Protein 70% (Ocean Fish)</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 34% · CF 12.5%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g × 8EA)</span>' +
-                  '<span class="dz-pill">70% OCEAN PROTEIN</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("70% protein ikan laut berkualitas tinggi untuk keseimbangan gizi kucing", "70% high-quality ocean fish protein optimized for overall cat nutritional balance") + '</li>' +
-                  '<li>' + tx("Tinggi DHA (kesehatan otak) &amp; EPA (menurunkan kolesterol darah) serta Omega-3 &amp; 6", "High in DHA &amp; EPA plus rich salmon Omega-3 &amp; 6 fatty acids for skin &amp; coat") + '</li>' +
-                  '<li>' + tx("Membantu mencegah FLUTD dan penyakit jantung kucing", "Helps prevent FLUTD and supports feline cardiac wellness") + '</li>' +
-                  '<li>' + tx("Hairball Care, Lactobacillus pencernaan &amp; kelezatan luar biasa • Gluten-Free", "Hairball care, high-utilization Lactobacillus &amp; extreme palatability • Gluten-Free") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.catChicken80 + '" data-dz-zoom="' + pkg.catChicken80 + '" alt="DAZZLE Cat Animal Protein 80% Chicken Cat"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">PREMIUM LINE (GOLD) • GLUTEN FREE</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Cat Animal Protein 80% (Chicken Cat)</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 34% · CF 13%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g × 8EA)</span>' +
-                  '<span class="dz-pill">80% ANIMAL PROTEIN</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("80% protein daging hewani yang ideal bagi kucing sebagai karnivora sejati", "Made with 80% animal meat protein suitable for obligate carnivores") + '</li>' +
-                  '<li>' + tx("Mencegah FLUTD lewat pH urin sedikit asam &amp; desain rendah garam/lemak untuk jantung", "Helps prevent FLUTD via slightly acidic urinary pH &amp; low-sodium cardiac care") + '</li>' +
-                  '<li>' + tx("Pencegahan obesitas, Hairball Care &amp; kelezatan sangat tinggi", "Supports prevention from obesity, hairball care, and extreme palatability") + '</li>' +
-                  '<li>' + tx("Lactobacillus anti-sembelit &amp; pelindung usus • Gluten-Free", "Anti-constipation Lactobacillus intestinal support • Gluten-Free") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
-
-            '<article class="dz-spec16-card">' +
-              '<div class="dz-spec16-img"><img src="' + pkg.catBlend16 + '" data-dz-zoom="' + pkg.catBlend16 + '" alt="DAZZLE Cat All-Stage Blend Chicken & Salmon"></div>' +
-              '<div class="dz-spec16-body">' +
-                '<span class="dz-card-kicker">BASIC LINE (SILVER) • GLUTEN FREE BLEND</span>' +
-                '<h3 style="margin:0;font-size:19px;font-weight:800;">DAZZLE Cat All-Stage (Blend Chicken &amp; Salmon)</h3>' +
-                '<div class="dz-pills">' +
-                  '<span class="dz-pill is-green">CP 31% · CF 11%</span>' +
-                  '<span class="dz-pill">1.6 kg (200g×8) / 15 kg</span>' +
-                  '<span class="dz-pill">GLUTEN FREE · NO AIR-HOLE</span>' +
-                '</div>' +
-                '<ul class="dz-benefit-list" style="margin-top:4px;margin-bottom:0;">' +
-                  '<li>' + tx("Mencegah FLUTD dengan menjaga pH urin sedikit asam", "Helps prevent FLUTD by maintaining slightly acidic urine") + '</li>' +
-                  '<li>' + tx("Rendah natrium &amp; nilai biologis (BV) tinggi untuk kesehatan kardiovaskular", "Low-sodium and high biological value (BV) supporting cardiovascular health") + '</li>' +
-                  '<li>' + tx("Serat berkualitas Hairball Care, anti-sembelit &amp; kelezatan bagi kucing pemilih", "High-quality fiber hairball care, anti-constipation &amp; picky-eater palatability") + '</li>' +
-                  '<li>' + tx("Ekstrak Yucca pengurang bau feses • Kemasan 1,6kg (200g × 8EA) &amp; 15kg (No Air-Hole)", "Top-quality Yucca extract • 1.6kg (200g × 8EA) &amp; 15kg (No Air-Hole)") + '</li>' +
-                '</ul>' +
-              '</div>' +
-            '</article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.catOcean70 + '" data-dz-zoom="' + pkg.catOcean70 + '" alt="DAZZLE Cat Ocean Protein 70%"></div><div class="dz-spec16-body"><span class="dz-card-kicker">PREMIUM LINE (GOLD) • GLUTEN FREE</span><h3>DAZZLE Cat Ocean Protein 70% (Ocean Fish)</h3><div class="dz-pills"><span class="dz-pill is-green">CP 34% · CF 12.5%</span><span class="dz-pill">1.6 kg (200g × 8EA)</span><span class="dz-pill">70% OCEAN PROTEIN</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("70% protein ikan laut berkualitas tinggi kaya DHA, EPA &amp; Omega-3 &amp; 6", "70% ocean protein rich in DHA, EPA &amp; salmon Omega-3 &amp; 6 fatty acids") + '</li><li>' + tx("Mencegah FLUTD &amp; menjaga kesehatan jantung kucing", "Helps prevent FLUTD and supports feline cardiac health") + '</li><li>' + tx("Hairball Care, Lactobacillus pencernaan &amp; kelezatan tinggi • Gluten-Free", "Hairball care, high-utilization Lactobacillus &amp; extreme palatability • Gluten-Free") + '</li></ul></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.catChicken80 + '" data-dz-zoom="' + pkg.catChicken80 + '" alt="DAZZLE Cat Animal Protein 80%"></div><div class="dz-spec16-body"><span class="dz-card-kicker">PREMIUM LINE (GOLD) • GLUTEN FREE</span><h3>DAZZLE Cat Animal Protein 80% (Chicken Cat)</h3><div class="dz-pills"><span class="dz-pill is-green">CP 34% · CF 13%</span><span class="dz-pill">1.6 kg (200g × 8EA)</span><span class="dz-pill">80% ANIMAL PROTEIN</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("80% protein daging hewani untuk kebutuhan kucing karnivora sejati", "80% animal meat protein tailored for obligate carnivores") + '</li><li>' + tx("Pencegahan FLUTD (pH urin sedikit asam), rendah garam &amp; anti-obesitas", "Prevents FLUTD via slightly acidic urine, low-sodium cardiac &amp; obesity care") + '</li><li>' + tx("Hairball Care &amp; Lactobacillus anti-sembelit • Gluten-Free", "Hairball care &amp; anti-constipation Lactobacillus • Gluten-Free") + '</li></ul></div></article>' +
+            '<article class="dz-spec16-card"><div class="dz-spec16-img"><img src="' + pkg.catBlend16 + '" data-dz-zoom="' + pkg.catBlend16 + '" alt="DAZZLE Cat All-Stage Blend"></div><div class="dz-spec16-body"><span class="dz-card-kicker">BASIC LINE (SILVER) • GLUTEN FREE BLEND</span><h3>DAZZLE Cat All-Stage (Blend Chicken &amp; Salmon)</h3><div class="dz-pills"><span class="dz-pill is-green">CP 31% · CF 11%</span><span class="dz-pill">1.6 kg (200g×8) / 15 kg</span><span class="dz-pill">GLUTEN FREE · NO AIR-HOLE</span></div><ul class="dz-benefit-list" style="margin:4px 0 0;"><li>' + tx("Mencegah FLUTD lewat pH urin sedikit asam, rendah natrium &amp; BV tinggi", "Helps prevent FLUTD by slight urine acidity; low-sodium &amp; high BV") + '</li><li>' + tx("Serat Hairball Care, anti-sembelit &amp; ekstrak Yucca pengurang bau", "Hairball fiber care, anti-constipation &amp; top-quality Yucca extract") + '</li><li>' + tx("Kemasan 1,6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Gluten-Free", "1.6kg (200g × 8EA) &amp; 15kg (No Air-Hole) • Gluten-Free") + '</li></ul></div></article>' +
           '</div>' +
         '</div>' +
       '</section>' +
 
-      /* SECTION 3: GUARANTEED ANALYSIS, DAILY FEEDING, 7-DAY SWITCH & COMPLETE CAT GALLERY */
+      /* 3. GUARANTEED ANALYSIS, FEEDING GUIDE, KR INFOGRAPHICS & FULL CAT GALLERY */
       '<section id="cat-feeding" class="dz-sec">' +
         '<div class="dz-container">' +
-          '<div class="dz-sec-head">' +
-            '<h2 class="dz-h2">' + tx("Analisis Terjamin, Panduan Takaran Harian &amp; Galeri Lengkap Dazzle Cat", "Guaranteed Analysis, Daily Feeding Guidelines &amp; Complete Dazzle Cat Gallery") + '</h2>' +
-            '<p class="dz-sub">' + tx("Data nutrisi resmi DAZZLE Cat Chicken &amp; Salmon All Life Stages beserta panduan takaran harian dan transisi 7 hari (25% → 50% → 75% → 100%).", "Official guaranteed analysis for DAZZLE Cat Chicken &amp; Salmon All Life Stages alongside daily feeding portions and 7-day gradual transition (25% → 50% → 75% → 100%).") + '</p>' +
-          '</div>' +
-
+          '<div class="dz-sec-head"><h2 class="dz-h2">' + tx("Analisis Terjamin, Panduan Takaran Harian &amp; Galeri Lengkap Dazzle Cat", "Guaranteed Analysis, Daily Feeding Guidelines &amp; Complete Dazzle Cat Visuals") + '</h2></div>' +
           '<div class="dz-grid-2" style="margin-bottom:32px;">' +
-            '<div class="dz-table-wrap">' +
-              '<table class="dz-table" style="min-width:100%;">' +
-                '<thead><tr><th>' + tx("Komponen Nutrisi", "Guaranteed Analysis") + '</th><th>' + tx("Nilai Resmi", "Official Value") + '</th></tr></thead>' +
-                '<tbody>' +
-                  '<tr><td><strong>' + tx("Protein Kasar (Min)", "Crude Protein (Min)") + '</strong></td><td><strong>32.0%</strong></td></tr>' +
-                  '<tr><td><strong>' + tx("Lemak Kasar", "Crude Fat") + '</strong></td><td><strong>12.0%</strong></td></tr>' +
-                  '<tr><td>' + tx("Serat Kasar (Maks)", "Crude Fiber (Max)") + '</td><td>4.0%</td></tr>' +
-                  '<tr><td>' + tx("Abu Kasar (Maks)", "Crude Ash (Max)") + '</td><td>9.0%</td></tr>' +
-                  '<tr><td>' + tx("Kalsium (Min) / Fosfor (Min)", "Calcium (Min) / Phosphorus (Min)") + '</td><td>1.2% / 0.8%</td></tr>' +
-                  '<tr><td>' + tx("Kadar Air (Maks)", "Moisture (Max)") + '</td><td>14.0%</td></tr>' +
-                  '<tr><td><strong>' + tx("Energi Metabolisme (Min)", "Metabolizable Energy (Min)") + '</strong></td><td><strong>4,150 Kcal/kg</strong></td></tr>' +
-                '</tbody>' +
-              '</table>' +
-            '</div>' +
+            '<div class="dz-table-wrap"><table class="dz-table" style="min-width:100%;"><thead><tr><th>' + tx("Komponen Nutrisi", "Guaranteed Analysis") + '</th><th>' + tx("Nilai Resmi", "Official Value") + '</th></tr></thead><tbody>' +
+              '<tr><td><strong>' + tx("Protein Kasar (Min)", "Crude Protein (Min)") + '</strong></td><td><strong>32.0%</strong></td></tr>' +
+              '<tr><td><strong>' + tx("Lemak Kasar", "Crude Fat") + '</strong></td><td><strong>12.0%</strong></td></tr>' +
+              '<tr><td>' + tx("Serat Kasar (Maks) / Abu Kasar (Maks)", "Crude Fiber (Max) / Crude Ash (Max)") + '</td><td>4.0% / 9.0%</td></tr>' +
+              '<tr><td>' + tx("Kalsium (Min) / Fosfor (Min)", "Calcium (Min) / Phosphorus (Min)") + '</td><td>1.2% / 0.8%</td></tr>' +
+              '<tr><td>' + tx("Kadar Air (Maks)", "Moisture (Max)") + '</td><td>14.0%</td></tr>' +
+              '<tr><td><strong>' + tx("Energi Metabolisme (Min)", "Metabolizable Energy (Min)") + '</strong></td><td><strong>4,150 Kcal/kg</strong></td></tr>' +
+            '</tbody></table></div>' +
 
-            '<div class="dz-table-wrap">' +
-              '<table class="dz-table" style="min-width:100%;">' +
-                '<thead><tr><th>' + tx("Tahap Usia Kucing", "Feline Life Stage") + '</th><th>' + tx("Berat Badan", "Body Weight") + '</th><th>' + tx("Takaran / Hari", "Daily Portion") + '</th></tr></thead>' +
-                '<tbody>' +
-                  '<tr><td>' + tx("Anak Kucing (< 4 bulan)", "Kitten (Under 4 months)") + '</td><td>0.5 – 1.8 kg</td><td>35 – 65 g</td></tr>' +
-                  '<tr><td>' + tx("Anak Kucing (4 – 8 bulan)", "Kitten (4 – 8 months)") + '</td><td>1.8 – 3.2 kg</td><td>60 – 85 g</td></tr>' +
-                  '<tr><td>' + tx("Anak Kucing (8 – 12 bulan)", "Kitten (8 – 12 months)") + '</td><td>3.0 – 4.2 kg</td><td>65 – 90 g</td></tr>' +
-                  '<tr><td>' + tx("Kucing Dewasa (1+ tahun)", "Adult Cat (1+ years)") + '</td><td>3.0 – 5.0 kg</td><td>50 – 80 g</td></tr>' +
-                  '<tr><td>' + tx("Kucing Dewasa Besar", "Adult Cat (Large)") + '</td><td>5.0 – 7.0 kg</td><td>80 – 105 g</td></tr>' +
-                  '<tr><td>' + tx("Kucing Senior (7+ tahun)", "Senior Cat (7+ years)") + '</td><td>3.0 – 5.5 kg</td><td>45 – 75 g</td></tr>' +
-                '</tbody>' +
-              '</table>' +
-            '</div>' +
+            '<div class="dz-table-wrap"><table class="dz-table" style="min-width:100%;"><thead><tr><th>' + tx("Tahap Usia Kucing", "Feline Life Stage") + '</th><th>' + tx("Berat Badan", "Body Weight") + '</th><th>' + tx("Takaran / Hari", "Daily Portion") + '</th></tr></thead><tbody>' +
+              '<tr><td>' + tx("Anak Kucing (< 4 bulan)", "Kitten (< 4 months)") + '</td><td>0.5 – 1.8 kg</td><td>35 – 65 g</td></tr>' +
+              '<tr><td>' + tx("Anak Kucing (4 – 8 bulan)", "Kitten (4 – 8 months)") + '</td><td>1.8 – 3.2 kg</td><td>60 – 85 g</td></tr>' +
+              '<tr><td>' + tx("Anak Kucing (8 – 12 bulan)", "Kitten (8 – 12 months)") + '</td><td>3.0 – 4.2 kg</td><td>65 – 90 g</td></tr>' +
+              '<tr><td>' + tx("Kucing Dewasa (1+ tahun)", "Adult Cat (1+ years)") + '</td><td>3.0 – 5.0 kg</td><td>50 – 80 g</td></tr>' +
+              '<tr><td>' + tx("Kucing Dewasa Besar", "Adult Cat (Large)") + '</td><td>5.0 – 7.0 kg</td><td>80 – 105 g</td></tr>' +
+              '<tr><td>' + tx("Kucing Senior (7+ tahun)", "Senior Cat (7+ years)") + '</td><td>3.0 – 5.5 kg</td><td>45 – 75 g</td></tr>' +
+            '</tbody></table></div>' +
           '</div>' +
 
-          renderImageGrid(allCatGallery, "DAZZLE Cat Product & Specification") +
+          renderImageGrid(catAllGal, "DAZZLE Cat Gallery") +
+          renderKrInfographics(krCat, tx("Infografis Detail Nutrisi Dazzle Cat", "Dazzle Cat Detailed Nutritional Infographics")) +
         '</div>' +
       '</section>'
     );
   }
 
-  /* ---------------- INTERACTIONS & LIGHTBOX ---------------- */
+  /* ---------------- EVENTS & RENDER ---------------- */
   function ensureLightbox() {
     var lb = document.getElementById("dz-lightbox");
     if (!lb) {
       lb = document.createElement("div");
       lb.id = "dz-lightbox";
-      lb.innerHTML = '<img id="dz-lightbox-img" src="" alt="DAZZLE Full Visual">';
+      lb.innerHTML = '<img id="dz-lightbox-img" src="" alt="DAZZLE Visual">';
       document.body.appendChild(lb);
       lb.addEventListener("click", function () { lb.classList.remove("is-open"); });
     }
@@ -1092,46 +825,28 @@
   }
 
   function bindEvents() {
-    document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        setLang(btn.getAttribute("data-set-lang"));
-      });
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
     });
+    var mb = document.getElementById("dz-mob-toggle"), md = document.getElementById("dz-mob-drawer");
+    if (mb && md) mb.addEventListener("click", function () { md.classList.toggle("is-open"); });
 
-    var mobBtn = document.getElementById("dz-mob-toggle");
-    var mobDrw = document.getElementById("dz-mob-drawer");
-    if (mobBtn && mobDrw) {
-      mobBtn.addEventListener("click", function () {
-        mobDrw.classList.toggle("is-open");
-      });
-    }
-
-    document.querySelectorAll("[data-stage-target]").forEach(function (tbtn) {
-      tbtn.addEventListener("click", function () {
-        var targetId = tbtn.getAttribute("data-stage-target");
-        var newSrc   = tbtn.getAttribute("data-stage-src");
-        var imgEl    = document.getElementById(targetId);
-        if (imgEl && newSrc) {
-          imgEl.src = newSrc;
-          imgEl.setAttribute("data-dz-zoom", newSrc);
-          var parent = tbtn.parentElement;
-          if (parent) {
-            parent.querySelectorAll(".dz-stage-tbtn").forEach(function (b) { b.classList.remove("is-active"); });
-          }
-          tbtn.classList.add("is-active");
+    document.querySelectorAll("[data-stage-target]").forEach(function (tb) {
+      tb.addEventListener("click", function () {
+        var tid = tb.getAttribute("data-stage-target"), src = tb.getAttribute("data-stage-src"), el = document.getElementById(tid);
+        if (el && src) {
+          el.src = src; el.setAttribute("data-dz-zoom", src);
+          if (tb.parentElement) tb.parentElement.querySelectorAll(".dz-stage-tbtn").forEach(function (x) { x.classList.remove("is-active"); });
+          tb.classList.add("is-active");
         }
       });
     });
 
-    var lb = ensureLightbox();
-    var lbImg = document.getElementById("dz-lightbox-img");
+    var lb = ensureLightbox(), lbImg = document.getElementById("dz-lightbox-img");
     document.querySelectorAll("[data-dz-zoom]").forEach(function (el) {
       el.addEventListener("click", function () {
-        var src = el.getAttribute("data-dz-zoom") || el.getAttribute("src");
-        if (src && lbImg) {
-          lbImg.src = src;
-          lb.classList.add("is-open");
-        }
+        var s = el.getAttribute("data-dz-zoom") || el.getAttribute("src");
+        if (s && lbImg) { lbImg.src = s; lb.classList.add("is-open"); }
       });
     });
   }
@@ -1139,21 +854,15 @@
   function renderAll() {
     var app = document.getElementById("dz-app");
     if (!app) return;
-
     var p = pageId();
-    var mainBody = "";
-    if (p === "brand-story")     mainBody = renderBrandStoryPage();
-    else if (p === "dazzle-dog") mainBody = renderDazzleDogPage();
-    else if (p === "dazzle-cat") mainBody = renderDazzleCatPage();
-    else                         mainBody = renderHomePage();
-
-    app.innerHTML = renderHeader() + '<main>' + mainBody + '</main>' + renderFooter();
+    var body = p === "brand-story" ? renderBrandStoryPage()
+             : p === "dazzle-dog"  ? renderDazzleDogPage()
+             : p === "dazzle-cat"  ? renderDazzleCatPage()
+             : renderHomePage();
+    app.innerHTML = renderHeader() + '<main>' + body + '</main>' + renderFooter();
     bindEvents();
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", renderAll);
-  } else {
-    renderAll();
-  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderAll);
+  else renderAll();
 })();
