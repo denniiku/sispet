@@ -1,5 +1,5 @@
 window.DAZZLE_STAGE_ASSETS = {
-  "version": "20270102_s10_full_restore",
+  "version": "20270102_curated_984051",
   "logo": "./storage/brand/dazzle_nav_logo.png",
   "favicon": "./storage/brand/dazzle_favicon_64.png",
   "videos": [
@@ -14,12 +14,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "01_1_LE_upscale_prime.jpg",
         "rel": "./storage/scraped/home/images/01_1_LE_upscale_prime.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "02_bafrino-acana.webp",
-        "rel": "./storage/scraped/home/images/02_bafrino-acana.webp",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
@@ -60,24 +54,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "home_hero_or_lineup"
       },
       {
-        "name": "cat & dog 1.png",
-        "rel": "./storage/stage01/cat%20%26%20dog%201.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "cat & dog image.png",
-        "rel": "./storage/stage01/cat%20%26%20dog%20image.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "dog & cat images ---.png",
-        "rel": "./storage/stage01/dog%20%26%20cat%20images%20---.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
         "name": "KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
         "rel": "./storage/stage01/KakaoTalk_Photo_2023-11-16-11-04-02.jpeg",
         "pageSlot": "home",
@@ -90,32 +66,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "home_hero_or_lineup"
       },
       {
-        "name": "ceo_hero.jpg",
-        "rel": "./storage/clean_v2/ceo_hero.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "cnt_hero.png",
-        "rel": "./storage/clean_v2/cnt_hero.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
         "name": "fac_hero.jpg",
         "rel": "./storage/clean_v2/fac_hero.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_barrier.png",
-        "rel": "./storage/clean_v2/home_barrier.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_facility.png",
-        "rel": "./storage/clean_v2/home_facility.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
@@ -126,62 +78,14 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "home_hero_or_lineup"
       },
       {
-        "name": "home_joint.png",
-        "rel": "./storage/clean_v2/home_joint.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_premix.png",
-        "rel": "./storage/clean_v2/home_premix.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
         "name": "home_prod1.png",
         "rel": "./storage/clean_v2/home_prod1.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
       {
-        "name": "home_prod2.png",
-        "rel": "./storage/clean_v2/home_prod2.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_prod3.png",
-        "rel": "./storage/clean_v2/home_prod3.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_prod4.png",
-        "rel": "./storage/clean_v2/home_prod4.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
         "name": "home_prod5.png",
         "rel": "./storage/clean_v2/home_prod5.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_purity.png",
-        "rel": "./storage/clean_v2/home_purity.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "home_synbiotic.png",
-        "rel": "./storage/clean_v2/home_synbiotic.png",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "part_hero.png",
-        "rel": "./storage/clean_v2/part_hero.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
@@ -194,12 +98,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "sci_hero.jpg",
         "rel": "./storage/clean_v2/sci_hero.jpg",
-        "pageSlot": "home",
-        "subSlot": "home_hero_or_lineup"
-      },
-      {
-        "name": "shop_hero.png",
-        "rel": "./storage/clean_v2/shop_hero.png",
         "pageSlot": "home",
         "subSlot": "home_hero_or_lineup"
       },
@@ -266,26 +164,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "02_a6f545962a-1.jpg",
-        "rel": "./storage/scraped/pet-food/images/02_a6f545962a-1.jpg",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "03_slate-Background-scaled.webp",
-        "rel": "./storage/scraped/pet-food/images/03_slate-Background-scaled.webp",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
         "name": "04_Gemini_Generated_Image_pb23pxpb23pxpb23-1.png",
         "rel": "./storage/scraped/pet-food/images/04_Gemini_Generated_Image_pb23pxpb23pxpb23-1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "05_ChatGPT-Image-09_04_24-24-thg-3-2026.png",
-        "rel": "./storage/scraped/pet-food/images/05_ChatGPT-Image-09_04_24-24-thg-3-2026.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -308,98 +188,14 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "Gemini_Generated_Image_54ac70a34aa0f227.png",
-        "rel": "./storage/stage01/Gemini_Generated_Image_54ac70a34aa0f227.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "Gemini_Generated_Image_ace79ae05281122a (9).png",
-        "rel": "./storage/stage01/Gemini_Generated_Image_ace79ae05281122a%20(9).png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "Gemini_Generated_Image_cb0dacd707701e7e (2).png",
-        "rel": "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(2).png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "Gemini_Generated_Image_cb0dacd707701e7e (6).png",
-        "rel": "./storage/stage01/Gemini_Generated_Image_cb0dacd707701e7e%20(6).png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "Gemini_Generated_Image_e7cf5730117a1fe2 (4).png",
-        "rel": "./storage/stage01/Gemini_Generated_Image_e7cf5730117a1fe2%20(4).png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "good for bones ---.png",
-        "rel": "./storage/stage01/good%20for%20bones%20---.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "good for bones....png",
-        "rel": "./storage/stage01/good%20for%20bones....png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "good for cardiac.png",
-        "rel": "./storage/stage01/good%20for%20cardiac.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "good for teeth.png",
-        "rel": "./storage/stage01/good%20for%20teeth.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "healthy fo rbones.png",
-        "rel": "./storage/stage01/healthy%20fo%20rbones.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
         "name": "healthy ingredienets ---.png",
         "rel": "./storage/stage01/healthy%20ingredienets%20---.png",
         "pageSlot": "brand-story",
         "subSlot": "story_general"
       },
       {
-        "name": "healthy ingredient.png",
-        "rel": "./storage/stage01/healthy%20ingredient.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "healthy ingredients --.png",
-        "rel": "./storage/stage01/healthy%20ingredients%20--.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
         "name": "healthy ingredients.....png",
         "rel": "./storage/stage01/healthy%20ingredients.....png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "healthy ingredients....png",
-        "rel": "./storage/stage01/healthy%20ingredients....png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "healthy ingredients.png",
-        "rel": "./storage/stage01/healthy%20ingredients.png",
         "pageSlot": "brand-story",
         "subSlot": "story_general"
       },
@@ -440,60 +236,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "story_general"
       },
       {
-        "name": "kibble --.png",
-        "rel": "./storage/stage01/kibble%20--.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibble -.png",
-        "rel": "./storage/stage01/kibble%20-.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibble.png",
-        "rel": "./storage/stage01/kibble.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibbles..........png",
-        "rel": "./storage/stage01/kibbles..........png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibbles.......png",
-        "rel": "./storage/stage01/kibbles.......png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibbles.....png",
-        "rel": "./storage/stage01/kibbles.....png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibbles....png",
-        "rel": "./storage/stage01/kibbles....png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "kibbles.png",
-        "rel": "./storage/stage01/kibbles.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
-        "name": "petfood.png",
-        "rel": "./storage/stage01/petfood.png",
-        "pageSlot": "brand-story",
-        "subSlot": "story_general"
-      },
-      {
         "name": "petshop.png",
         "rel": "./storage/stage01/petshop.png",
         "pageSlot": "brand-story",
@@ -504,36 +246,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "rel": "./storage/stage01/vet.png",
         "pageSlot": "brand-story",
         "subSlot": "story_general"
-      },
-      {
-        "name": "ceo_sec1.png",
-        "rel": "./storage/clean_v2/ceo_sec1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "fac_coa.png",
-        "rel": "./storage/clean_v2/fac_coa.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "fac_extrude.png",
-        "rel": "./storage/clean_v2/fac_extrude.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "fac_noairhole.png",
-        "rel": "./storage/clean_v2/fac_noairhole.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "fac_orig1.jpg",
-        "rel": "./storage/clean_v2/fac_orig1.jpg",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
       },
       {
         "name": "fac_postcool.png",
@@ -554,116 +266,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "part_retail.png",
-        "rel": "./storage/clean_v2/part_retail.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "part_salon.png",
-        "rel": "./storage/clean_v2/part_salon.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "part_supply.png",
-        "rel": "./storage/clean_v2/part_supply.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "part_vet.png",
-        "rel": "./storage/clean_v2/part_vet.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_pack.png",
-        "rel": "./storage/clean_v2/pdp1_pack.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_s1.png",
-        "rel": "./storage/clean_v2/pdp1_s1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_s2.png",
-        "rel": "./storage/clean_v2/pdp1_s2.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_s3.png",
-        "rel": "./storage/clean_v2/pdp1_s3.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_s4.png",
-        "rel": "./storage/clean_v2/pdp1_s4.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp1_s5.png",
-        "rel": "./storage/clean_v2/pdp1_s5.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_pack.png",
-        "rel": "./storage/clean_v2/pdp2_pack.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_s1.png",
-        "rel": "./storage/clean_v2/pdp2_s1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_s2.png",
-        "rel": "./storage/clean_v2/pdp2_s2.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_s3.png",
-        "rel": "./storage/clean_v2/pdp2_s3.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_s4.png",
-        "rel": "./storage/clean_v2/pdp2_s4.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp2_s5.png",
-        "rel": "./storage/clean_v2/pdp2_s5.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
         "name": "pdp3_pack.png",
         "rel": "./storage/clean_v2/pdp3_pack.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp3_s1.png",
-        "rel": "./storage/clean_v2/pdp3_s1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp3_s2.png",
-        "rel": "./storage/clean_v2/pdp3_s2.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -674,26 +278,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "pdp3_s4.png",
-        "rel": "./storage/clean_v2/pdp3_s4.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
         "name": "pdp3_s5.png",
         "rel": "./storage/clean_v2/pdp3_s5.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp4_pack.png",
-        "rel": "./storage/clean_v2/pdp4_pack.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp4_s1.png",
-        "rel": "./storage/clean_v2/pdp4_s1.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -704,38 +290,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "pdp4_s3.png",
-        "rel": "./storage/clean_v2/pdp4_s3.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp4_s4.png",
-        "rel": "./storage/clean_v2/pdp4_s4.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
         "name": "pdp5_pack.png",
         "rel": "./storage/clean_v2/pdp5_pack.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp5_s1.png",
-        "rel": "./storage/clean_v2/pdp5_s1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp5_s2.png",
-        "rel": "./storage/clean_v2/pdp5_s2.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "pdp5_s3.png",
-        "rel": "./storage/clean_v2/pdp5_s3.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -746,86 +302,8 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "brand_story_feature"
       },
       {
-        "name": "rev_clinic.png",
-        "rel": "./storage/clean_v2/rev_clinic.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "rev_salon.png",
-        "rel": "./storage/clean_v2/rev_salon.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "rev_trial70.png",
-        "rel": "./storage/clean_v2/rev_trial70.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "sci_gut.png",
-        "rel": "./storage/clean_v2/sci_gut.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "sci_pept1.png",
-        "rel": "./storage/clean_v2/sci_pept1.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "sci_umami.png",
-        "rel": "./storage/clean_v2/sci_umami.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "sci_yucca.jpg",
-        "rel": "./storage/clean_v2/sci_yucca.jpg",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
         "name": "shop_card1.jpg",
         "rel": "./storage/clean_v2/shop_card1.jpg",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_card2.png",
-        "rel": "./storage/clean_v2/shop_card2.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_card3.png",
-        "rel": "./storage/clean_v2/shop_card3.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_card4.png",
-        "rel": "./storage/clean_v2/shop_card4.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_card5.png",
-        "rel": "./storage/clean_v2/shop_card5.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_packs.png",
-        "rel": "./storage/clean_v2/shop_packs.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "shop_transition.png",
-        "rel": "./storage/clean_v2/shop_transition.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -844,12 +322,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "cat_slide_01.png",
         "rel": "./storage/slides/catalogue_pdf/cat_slide_01.png",
-        "pageSlot": "brand-story",
-        "subSlot": "brand_story_feature"
-      },
-      {
-        "name": "cat_slide_02.png",
-        "rel": "./storage/slides/catalogue_pdf/cat_slide_02.png",
         "pageSlot": "brand-story",
         "subSlot": "brand_story_feature"
       },
@@ -1144,12 +616,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "dog_dry_7mm"
       },
       {
-        "name": "dog image.png",
-        "rel": "./storage/stage01/dog%20image.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_dry_7mm"
-      },
-      {
         "name": "dog with petgood.png",
         "rel": "./storage/stage01/dog%20with%20petgood.png",
         "pageSlot": "dazzle-dog",
@@ -1162,22 +628,10 @@ window.DAZZLE_STAGE_ASSETS = {
         "subSlot": "dog_dry_7mm"
       },
       {
-        "name": "dogs.......png",
-        "rel": "./storage/stage01/dogs.......png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_dry_7mm"
-      },
-      {
         "name": "dogs.png",
         "rel": "./storage/stage01/dogs.png",
         "pageSlot": "dazzle-dog",
         "subSlot": "dog_dry_7mm"
-      },
-      {
-        "name": "good for eye.png",
-        "rel": "./storage/stage01/good%20for%20eye.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_soft_tear"
       },
       {
         "name": "IMG_7762.JPG",
@@ -1196,12 +650,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "rel": "./storage/stage01/IMG_7766.JPG",
         "pageSlot": "dazzle-dog",
         "subSlot": "dog_specialty_16kg"
-      },
-      {
-        "name": "nutrient for eye.png",
-        "rel": "./storage/stage01/nutrient%20for%20eye.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_soft_tear"
       },
       {
         "name": "kr_01.jpg",
@@ -1262,30 +710,6 @@ window.DAZZLE_STAGE_ASSETS = {
         "rel": "./storage/kr-detail/allstage-dog/kr_10.jpg",
         "pageSlot": "dazzle-dog",
         "subSlot": "dog_dry_7mm"
-      },
-      {
-        "name": "sci_softphyto.png",
-        "rel": "./storage/clean_v2/sci_softphyto.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_soft_tech"
-      },
-      {
-        "name": "shop_kib_5mm.png",
-        "rel": "./storage/clean_v2/shop_kib_5mm.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_dry_5mm"
-      },
-      {
-        "name": "shop_kib_7mm.png",
-        "rel": "./storage/clean_v2/shop_kib_7mm.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_dry_7mm"
-      },
-      {
-        "name": "shop_kib_soft.png",
-        "rel": "./storage/clean_v2/shop_kib_soft.png",
-        "pageSlot": "dazzle-dog",
-        "subSlot": "dog_soft_tech"
       },
       {
         "name": "cat_slide_04.png",
@@ -1496,18 +920,6 @@ window.DAZZLE_STAGE_ASSETS = {
       {
         "name": "kr_04.jpg",
         "rel": "./storage/kr-detail/cat-allstage/kr_04.jpg",
-        "pageSlot": "dazzle-cat",
-        "subSlot": "cat_dry_main"
-      },
-      {
-        "name": "sci_flutd.jpg",
-        "rel": "./storage/clean_v2/sci_flutd.jpg",
-        "pageSlot": "dazzle-cat",
-        "subSlot": "cat_dry_main"
-      },
-      {
-        "name": "shop_kib_cat.png",
-        "rel": "./storage/clean_v2/shop_kib_cat.png",
         "pageSlot": "dazzle-cat",
         "subSlot": "cat_dry_main"
       },
