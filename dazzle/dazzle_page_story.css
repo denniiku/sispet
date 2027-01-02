@@ -1,0 +1,210 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 5 Brand Story Spacious Showcase Styles
+   Warm Brand Storytelling • Full-Size Original Visuals • Zero Academic Clutter
+   ========================================================================== */
+.dz-story-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 36px 0 12px;
+}
+
+.dz-story-metric {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.dz-story-metric strong {
+  display: block;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 900;
+  color: var(--dz-green-title);
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.dz-story-metric span {
+  display: block;
+  font-size: 15.5px;
+  color: var(--dz-body);
+  font-weight: 600;
+}
+
+.dz-values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+  margin-top: 36px;
+}
+
+.dz-value-box {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-left: 6px solid var(--dz-green-vivid);
+  border-radius: 20px;
+  padding: 30px 28px;
+}
+
+.dz-value-box:nth-child(even) {
+  border-left-color: var(--dz-orange);
+}
+
+.dz-value-box h3 {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--dz-green-title);
+  margin: 0 0 12px;
+  line-height: 1.35;
+}
+
+.dz-value-box p {
+  font-size: 16.5px;
+  line-height: 1.82;
+  color: var(--dz-body);
+  margin: 0;
+}
+
+.dz-review-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.dz-review-card {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  padding: 26px 26px;
+}
+
+.dz-review-stars {
+  color: var(--dz-orange);
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.dz-review-card h4 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--dz-green-deep);
+}
+
+.dz-review-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.78;
+  color: var(--dz-body);
+}
+
+.dz-compare-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-top: 32px;
+}
+
+.dz-compare-col {
+  background: #FFFFFF;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 22px;
+  padding: 32px 30px;
+}
+
+.dz-compare-col.is-dazzle {
+  background: #F6FDF3;
+  border-color: #98D886;
+}
+
+.dz-compare-col h3 {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  color: var(--dz-ink);
+}
+
+.dz-compare-col.is-dazzle h3 {
+  color: var(--dz-green-title);
+}
+
+.dz-compare-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.dz-compare-col li {
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: var(--dz-body);
+  padding-left: 24px;
+  position: relative;
+}
+
+.dz-compare-col li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--dz-muted);
+  font-weight: 900;
+}
+
+.dz-compare-col.is-dazzle li::before {
+  content: "✓";
+  color: var(--dz-green-title);
+}
+
+.dz-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.dz-roadmap-step {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-top: 5px solid var(--dz-green-title);
+  border-radius: 20px;
+  padding: 28px 26px;
+}
+
+.dz-roadmap-step:nth-child(2) {
+  border-top-color: var(--dz-green-vivid);
+}
+
+.dz-roadmap-step:nth-child(3) {
+  border-top-color: var(--dz-orange);
+}
+
+.dz-roadmap-step h3 {
+  margin: 8px 0 12px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--dz-green-title);
+}
+
+.dz-roadmap-step p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.78;
+  color: var(--dz-body);
+}
+
+@media (max-width: 960px) {
+  .dz-story-metrics,
+  .dz-values-grid,
+  .dz-review-list,
+  .dz-compare-pair,
+  .dz-roadmap-grid {
+    grid-template-columns: 1fr;
+  }
+}

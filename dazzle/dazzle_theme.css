@@ -1,0 +1,590 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 3 Brand Showcase & Marketplace-Scroll Theme CSS
+   - Top Utility Bar & Footer: Light Yellow-Green
+   - Main Navigator: Pure White (#FFFFFF)
+   - Big Headings: Bright Brand Green (#189A48 / #22B455)
+   - Images: Full-Size Original Aspect Ratio Flow (Zero Thumbnails / Zero Modals)
+   ========================================================================== */
+:root {
+  --dz-lime-top: #D4F5C5;
+  --dz-lime-ftr: #DCF7CE;
+  --dz-lime-line: #B8E7A2;
+  --dz-green-title: #189A48;
+  --dz-green-vivid: #22B455;
+  --dz-green-deep: #14532D;
+  --dz-green-tint: #F4FCF1;
+  --dz-orange: #E6860B;
+  --dz-orange-bg: #FFF4E5;
+  --dz-orange-line: #F5C37F;
+  --dz-orange-ink: #B45309;
+  --dz-ink: #1E293B;
+  --dz-body: #334155;
+  --dz-muted: #64748B;
+  --dz-border: #E5ECE3;
+  --dz-radius-lg: 26px;
+  --dz-radius-md: 18px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  color: var(--dz-ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.88;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dz-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.dz-wrap-narrow {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ================= 1. TOP UTILITY BAR (LIGHT YELLOW-GREEN) ================= */
+.dz-util {
+  background: var(--dz-lime-top);
+  border-bottom: 1px solid var(--dz-lime-line);
+  font-size: 13.8px;
+}
+
+.dz-util-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 9px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dz-util-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.dz-util-links a {
+  color: var(--dz-green-deep);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.dz-util-links a:hover {
+  color: var(--dz-green-title);
+  text-decoration: underline;
+}
+
+.dz-util-sep {
+  color: #77A86A;
+  user-select: none;
+}
+
+.dz-lang-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #FFFFFF;
+  border: 1px solid #A7DC92;
+  border-radius: 999px;
+  padding: 3px 6px;
+}
+
+.dz-lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--dz-green-deep);
+  font-size: 12.8px;
+  font-weight: 800;
+  padding: 4px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.dz-lang-btn.is-active {
+  background: var(--dz-green-title);
+  color: #FFFFFF;
+}
+
+.dz-lang-div {
+  color: #9DD687;
+  font-size: 12px;
+  user-select: none;
+}
+
+/* ================= 2. MAIN NAVIGATOR (PURE WHITE BACKGROUND) ================= */
+.dz-header {
+  position: sticky;
+  top: 0;
+  z-index: 9000;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--dz-border);
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+}
+
+.dz-nav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.dz-logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.dz-logo-img {
+  height: 48px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  display: block;
+  background: transparent;
+}
+
+.dz-logo-fallback {
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+  letter-spacing: 0.03em;
+}
+
+.dz-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dz-nav a {
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--dz-ink);
+  text-decoration: none;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.dz-nav a:hover {
+  background: #F0FDF4;
+  color: var(--dz-green-title);
+}
+
+.dz-nav a.is-active {
+  background: var(--dz-green-title);
+  color: #FFFFFF;
+}
+
+.dz-nav a.is-ext {
+  border: 1.5px solid #B7E4C7;
+  color: var(--dz-green-deep);
+}
+
+.dz-nav a.is-ext:hover {
+  background: var(--dz-green-tint);
+  border-color: var(--dz-green-title);
+  color: var(--dz-green-title);
+}
+
+.dz-mob-btn {
+  display: none;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: var(--dz-ink);
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.dz-mob-drawer {
+  display: none;
+  background: #FFFFFF;
+  border-top: 1px solid var(--dz-border);
+  padding: 12px 28px 20px;
+}
+
+.dz-mob-drawer.is-open {
+  display: block;
+}
+
+.dz-mob-drawer a {
+  display: block;
+  padding: 12px 4px;
+  border-bottom: 1px solid #F1F5F9;
+  color: var(--dz-ink);
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* ================= 3. SPACIOUS EDITORIAL / MARKETPLACE TYPOGRAPHY ================= */
+.dz-hero {
+  padding: 88px 0 96px;
+  background: linear-gradient(180deg, #F6FDF3 0%, #FFFFFF 100%);
+  border-bottom: 1px solid #EEF3EC;
+}
+
+.dz-sec {
+  padding: 96px 0;
+  background: #FFFFFF;
+}
+
+.dz-sec.is-soft {
+  background: var(--dz-green-tint);
+  border-top: 1px solid #E7F3E3;
+  border-bottom: 1px solid #E7F3E3;
+}
+
+.dz-kicker {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: #E2F8DA;
+  color: var(--dz-green-deep);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-bottom: 18px;
+}
+
+.dz-h1 {
+  font-size: clamp(34px, 4.3vw, 54px);
+  line-height: 1.2;
+  font-weight: 900;
+  color: var(--dz-green-title);
+  letter-spacing: -0.02em;
+  margin: 0 0 22px;
+}
+
+.dz-h1 span {
+  color: var(--dz-orange);
+}
+
+.dz-h2 {
+  font-size: clamp(28px, 3.3vw, 42px);
+  line-height: 1.24;
+  font-weight: 800;
+  color: var(--dz-green-title);
+  letter-spacing: -0.015em;
+  margin: 0 0 18px;
+}
+
+.dz-h3 {
+  font-size: clamp(22px, 2.3vw, 28px);
+  line-height: 1.32;
+  font-weight: 800;
+  color: var(--dz-green-title);
+  margin: 0 0 14px;
+}
+
+.dz-lead {
+  font-size: 19.5px;
+  line-height: 1.9;
+  color: var(--dz-body);
+  margin: 0 0 30px;
+  max-width: 780px;
+}
+
+.dz-copy {
+  font-size: 18px;
+  line-height: 1.9;
+  color: var(--dz-body);
+  margin: 0 0 22px;
+}
+
+.dz-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.dz-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.dz-btn:hover {
+  transform: translateY(-1px);
+}
+
+.dz-btn-primary {
+  background: var(--dz-green-title);
+  color: #FFFFFF;
+}
+
+.dz-btn-primary:hover {
+  background: var(--dz-green-deep);
+}
+
+.dz-btn-outline {
+  background: #FFFFFF;
+  color: var(--dz-green-title);
+  border: 2px solid #86EFAC;
+}
+
+.dz-btn-outline:hover {
+  background: #F0FDF4;
+}
+
+/* ================= 4. FULL-SIZE ORIGINAL IMAGE FLOW (NO GALLERY / NO MODAL) ================= */
+.dz-full-figure {
+  margin: 44px 0;
+  background: #FFFFFF;
+  border-radius: var(--dz-radius-lg);
+  overflow: hidden;
+}
+
+.dz-full-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 20px;
+}
+
+.dz-full-figure figcaption {
+  margin-top: 14px;
+  font-size: 15px;
+  color: var(--dz-muted);
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Marketplace Storytelling Alternating Band (Big Image + Spacious Text) */
+.dz-story-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 56px 0;
+  border-bottom: 1px solid #EEF3EC;
+}
+
+.dz-story-block:last-child {
+  border-bottom: 0;
+}
+
+.dz-story-block.is-flip .dz-story-img {
+  order: -1;
+}
+
+.dz-story-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #FFFFFF;
+  border-radius: 22px;
+}
+
+/* Consumer-Friendly Nutrition Feature Cards (2-Col Spacious) */
+.dz-nutri-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.dz-nutri-card {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-top: 5px solid var(--dz-green-vivid);
+  border-radius: 22px;
+  padding: 32px 30px;
+}
+
+.dz-nutri-num {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--dz-orange);
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.dz-nutri-card h3 {
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 800;
+  color: var(--dz-green-title);
+  margin: 0 0 14px;
+}
+
+.dz-nutri-card p {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: var(--dz-body);
+  margin: 0 0 10px;
+}
+
+.dz-nutri-card p:last-child {
+  margin-bottom: 0;
+  color: var(--dz-green-deep);
+  font-weight: 600;
+}
+
+.dz-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 26px;
+}
+
+.dz-chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #E8F9E2;
+  color: var(--dz-green-deep);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Video Feature Block */
+.dz-video-wrap {
+  margin: 48px 0;
+  background: #F5FBF2;
+  border: 1.5px solid #C6E8B8;
+  border-radius: var(--dz-radius-lg);
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.dz-video-wrap video {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  border-radius: 18px;
+  background: #0F172A;
+  display: block;
+}
+
+/* ================= 5. FOOTER (LIGHT YELLOW-GREEN + ACCENTED DAZZLE KOREA) ================= */
+.dz-footer {
+  background: var(--dz-lime-ftr);
+  border-top: 1.5px solid var(--dz-lime-line);
+  padding: 42px 0;
+  margin-top: 88px;
+}
+
+.dz-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.dz-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.dz-footer-links a {
+  color: var(--dz-green-deep);
+  text-decoration: none;
+  font-size: 15.5px;
+  font-weight: 800;
+}
+
+.dz-footer-links a:hover {
+  color: var(--dz-green-title);
+  text-decoration: underline;
+}
+
+/* Distinct accented color for 'dazzle korea' right next to pt. sistar indonesia */
+.dz-footer-links a.dz-ftr-korea {
+  color: var(--dz-orange-ink);
+  background: var(--dz-orange-bg);
+  border: 1.5px solid var(--dz-orange-line);
+  padding: 6px 15px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.dz-footer-links a.dz-ftr-korea:hover {
+  background: var(--dz-orange);
+  border-color: var(--dz-orange);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.dz-footer-mail a {
+  color: var(--dz-green-deep);
+  text-decoration: none;
+  font-size: 15.5px;
+  font-weight: 800;
+}
+
+.dz-footer-mail a:hover {
+  color: var(--dz-green-title);
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .dz-nav { display: none; }
+  .dz-mob-btn { display: inline-flex; }
+  .dz-story-block, .dz-nutri-grid, .dz-video-wrap { grid-template-columns: 1fr; gap: 32px; }
+  .dz-story-block.is-flip .dz-story-img { order: 0; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 16.5px; }
+  .dz-hero { padding: 56px 0 64px; }
+  .dz-sec { padding: 64px 0; }
+  .dz-footer-inner { flex-direction: column; align-items: flex-start; }
+}
+
+/* DAZZLE-S09-ORIGINAL-SIZE-LOCK */
+.dz-full-figure img,
+.dz-story-img img,
+.dz-spec16-media img,
+.dz-cat16-media img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  cursor: default !important;
+  pointer-events: auto;
+}

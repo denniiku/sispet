@@ -1,0 +1,243 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 6 & 7 Dazzle Dog Marketplace-Scroll Product Styles
+   Spacious Typography • Full-Size Original Product Photos • Easy Scanning
+   ========================================================================== */
+.dz-jumpbar {
+  background: #F4FCF0;
+  border-bottom: 1px solid #DCEAD7;
+  padding: 12px 0;
+}
+
+.dz-jump-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dz-jump-pill {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid #BFE3B4;
+  color: var(--dz-green-deep);
+  font-size: 13.8px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.dz-jump-pill:hover {
+  background: var(--dz-green-title);
+  border-color: var(--dz-green-title);
+  color: #FFFFFF;
+}
+
+/* Marketplace Vertical Product Showcase Card */
+.dz-sku-showcase {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 28px;
+  padding: 46px 44px;
+  margin-bottom: 48px;
+  box-shadow: 0 16px 40px rgba(20, 83, 45, 0.05);
+}
+
+.dz-sku-showcase:last-child {
+  margin-bottom: 0;
+}
+
+.dz-sku-header {
+  max-width: 860px;
+  margin-bottom: 28px;
+}
+
+.dz-sku-specs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 26px 0 30px;
+}
+
+.dz-sku-spec {
+  background: #F5FBF2;
+  border: 1px solid #DCEAD7;
+  border-radius: 16px;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.dz-sku-spec small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--dz-muted);
+  margin-bottom: 4px;
+}
+
+.dz-sku-spec strong {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+}
+
+.dz-sku-points {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 28px;
+  display: grid;
+  gap: 14px;
+}
+
+.dz-sku-points li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 17.5px;
+  line-height: 1.82;
+  color: var(--dz-body);
+}
+
+.dz-sku-points li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--dz-green-title);
+  font-weight: 900;
+}
+
+.dz-ing-box {
+  margin-top: 26px;
+  background: #F6FDF3;
+  border: 1px solid #C6E8B8;
+  border-radius: 18px;
+  padding: 18px 22px;
+}
+
+.dz-ing-box summary {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--dz-green-deep);
+  cursor: pointer;
+}
+
+.dz-ing-box p {
+  margin: 12px 0 0;
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: var(--dz-body);
+}
+
+/* Feeding Table & 7-Day Transition Cards */
+.dz-feed-table-wrap {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  overflow-x: auto;
+  margin-top: 28px;
+}
+
+.dz-feed-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 640px;
+}
+
+.dz-feed-table th,
+.dz-feed-table td {
+  padding: 16px 18px;
+  text-align: left;
+  border-bottom: 1px solid #E5ECE3;
+}
+
+.dz-feed-table th {
+  background: #E8F8E2;
+  color: var(--dz-green-deep);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.dz-feed-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.dz-transition-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.dz-trans-step {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 18px;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.dz-trans-step.is-final {
+  background: #ECFDF5;
+  border-color: #86EFAC;
+}
+
+.dz-trans-step strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+  margin-bottom: 6px;
+}
+
+.dz-trans-step span {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dz-green-deep);
+}
+
+.dz-trans-step small {
+  display: block;
+  font-size: 13.5px;
+  color: var(--dz-muted);
+  margin-top: 4px;
+}
+
+.dz-faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.dz-faq-card {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  padding: 28px 26px;
+}
+
+.dz-faq-card h3 {
+  margin: 0 0 12px;
+  font-size: 19.5px;
+  font-weight: 800;
+  color: var(--dz-green-title);
+}
+
+.dz-faq-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.82;
+  color: var(--dz-body);
+}
+
+@media (max-width: 960px) {
+  .dz-sku-showcase { padding: 30px 24px; }
+  .dz-sku-specs { grid-template-columns: repeat(2, 1fr); }
+  .dz-transition-grid { grid-template-columns: repeat(2, 1fr); }
+  .dz-faq-grid { grid-template-columns: 1fr; }
+}

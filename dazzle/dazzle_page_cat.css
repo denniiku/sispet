@@ -1,0 +1,305 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 8 Dazzle Cat Marketplace-Scroll Product Styles
+   Spacious Typography • Full-Size Original Visuals • Zero Click Galleries
+   ========================================================================== */
+.dz-cat-jump {
+  background: #F4FCF0;
+  border-bottom: 1px solid #DCEAD7;
+  padding: 12px 0;
+}
+
+.dz-cat-jump-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dz-cat-jpill {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1.5px solid #BFE3B4;
+  color: var(--dz-green-deep);
+  font-size: 13.8px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.dz-cat-jpill:hover {
+  background: var(--dz-green-title);
+  border-color: var(--dz-green-title);
+  color: #FFFFFF;
+}
+
+.dz-cat-showcase {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 28px;
+  padding: 46px 44px;
+  box-shadow: 0 16px 40px rgba(20, 83, 45, 0.05);
+}
+
+.dz-cat-specs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 26px 0 30px;
+}
+
+.dz-cat-spec {
+  background: #F5FBF2;
+  border: 1px solid #DCEAD7;
+  border-radius: 16px;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.dz-cat-spec small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--dz-muted);
+  margin-bottom: 4px;
+}
+
+.dz-cat-spec strong {
+  font-size: 19.5px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+}
+
+.dz-cat-points {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 28px;
+  display: grid;
+  gap: 14px;
+}
+
+.dz-cat-points li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 17.5px;
+  line-height: 1.82;
+  color: var(--dz-body);
+}
+
+.dz-cat-points li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--dz-green-title);
+  font-weight: 900;
+}
+
+.dz-cat-ing {
+  margin-top: 26px;
+  background: #F6FDF3;
+  border: 1px solid #C6E8B8;
+  border-radius: 18px;
+  padding: 18px 22px;
+}
+
+.dz-cat-ing summary {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--dz-green-deep);
+  cursor: pointer;
+}
+
+.dz-cat-ing p {
+  margin: 12px 0 0;
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: var(--dz-body);
+}
+
+/* Separated 1.6 kg Gluten-Free Specialty Editorial Bands */
+.dz-cat16-stack {
+  display: grid;
+  gap: 40px;
+  margin-top: 38px;
+}
+
+.dz-cat16-band {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 28px;
+  padding: 40px 42px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: center;
+  box-shadow: 0 16px 38px rgba(20, 83, 45, 0.05);
+}
+
+.dz-cat16-band.is-flip .dz-cat16-media {
+  order: 2;
+}
+
+.dz-cat16-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 18px;
+}
+
+.dz-cat16-tier {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #E8F9E2;
+  color: var(--dz-green-deep);
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.dz-cat16-tier.is-gold {
+  background: #FFF4E5;
+  color: #B45309;
+}
+
+.dz-cat16-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 20px;
+}
+
+.dz-cat16-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #F4FCF0;
+  border: 1.5px solid #B8E7A2;
+  color: var(--dz-green-deep);
+  font-size: 14.5px;
+  font-weight: 900;
+}
+
+/* Guaranteed Analysis & Feeding Split Tables */
+.dz-cat-tables {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-top: 30px;
+}
+
+.dz-cat-tbox {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  overflow-x: auto;
+}
+
+.dz-cat-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15.5px;
+}
+
+.dz-cat-table th,
+.dz-cat-table td {
+  padding: 15px 18px;
+  text-align: left;
+  border-bottom: 1px solid #E5ECE3;
+}
+
+.dz-cat-table th {
+  background: #E8F8E2;
+  color: var(--dz-green-deep);
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.dz-cat-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.dz-cat-trans {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.dz-cat-tstep {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 18px;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.dz-cat-tstep.is-final {
+  background: #ECFDF5;
+  border-color: #86EFAC;
+}
+
+.dz-cat-tstep strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+  margin-bottom: 6px;
+}
+
+.dz-cat-tstep span {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dz-green-deep);
+}
+
+.dz-cat-tstep small {
+  display: block;
+  font-size: 13.5px;
+  color: var(--dz-muted);
+  margin-top: 4px;
+}
+
+.dz-cat-faqs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.dz-cat-faq {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 20px;
+  padding: 28px 26px;
+}
+
+.dz-cat-faq h3 {
+  margin: 0 0 12px;
+  font-size: 19.5px;
+  font-weight: 800;
+  color: var(--dz-green-title);
+}
+
+.dz-cat-faq p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.82;
+  color: var(--dz-body);
+}
+
+@media (max-width: 960px) {
+  .dz-cat-showcase { padding: 30px 24px; }
+  .dz-cat-specs { grid-template-columns: repeat(2, 1fr); }
+  .dz-cat16-band { grid-template-columns: 1fr; padding: 28px 22px; gap: 28px; }
+  .dz-cat16-band.is-flip .dz-cat16-media { order: 0; }
+  .dz-cat-tables, .dz-cat-faqs { grid-template-columns: 1fr; }
+  .dz-cat-trans { grid-template-columns: repeat(2, 1fr); }
+}

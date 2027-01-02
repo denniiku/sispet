@@ -1,0 +1,123 @@
+/* ==========================================================================
+   DAZZLE Pet Food — Stage 7 Soft Hand Cook & 1.6 kg Specialty Dog Styles
+   Full-Size Original Visuals • Spacious Vertical Flow • Zero Click Galleries
+   ========================================================================== */
+.dz-soft-badge-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 28px;
+}
+
+.dz-soft-badge {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #FFF4E5;
+  border: 1px solid #F5C37F;
+  color: #B45309;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.dz-soft-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 28px 0 36px;
+}
+
+.dz-soft-metric {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 18px;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.dz-soft-metric strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--dz-green-title);
+  margin-bottom: 6px;
+}
+
+.dz-soft-metric span {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dz-body);
+}
+
+/* Separated 1.6 kg Specialty Full-Width Editorial Cards (No Cramped Thumbnails) */
+.dz-spec16-stack {
+  display: grid;
+  gap: 40px;
+  margin-top: 38px;
+}
+
+.dz-spec16-band {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEAD7;
+  border-radius: 28px;
+  padding: 40px 42px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: center;
+  box-shadow: 0 16px 38px rgba(20, 83, 45, 0.05);
+}
+
+.dz-spec16-band.is-flip .dz-spec16-media {
+  order: 2;
+}
+
+.dz-spec16-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 18px;
+}
+
+.dz-spec16-tier {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #E8F9E2;
+  color: var(--dz-green-deep);
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.dz-spec16-tier.is-gold {
+  background: #FFF4E5;
+  color: #B45309;
+}
+
+.dz-spec16-protein {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0 20px;
+}
+
+.dz-spec16-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #F4FCF0;
+  border: 1.5px solid #B8E7A2;
+  color: var(--dz-green-deep);
+  font-size: 14.5px;
+  font-weight: 900;
+}
+
+@media (max-width: 960px) {
+  .dz-soft-metrics { grid-template-columns: 1fr; }
+  .dz-spec16-band { grid-template-columns: 1fr; padding: 28px 22px; gap: 28px; }
+  .dz-spec16-band.is-flip .dz-spec16-media { order: 0; }
+}
